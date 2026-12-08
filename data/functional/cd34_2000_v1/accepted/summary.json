@@ -1,0 +1,254 @@
+{
+  "status": "G04D2_R1_SELECTED_PASS",
+  "pool": 8170,
+  "results": [
+    {
+      "name": "balanced_98_2000",
+      "n": 2000,
+      "mode": "balanced",
+      "alpha": 0.98,
+      "scale": [
+        145882.4,
+        69346.6,
+        78827.7,
+        55.1
+      ],
+      "initial_coverage": 0.8206186003360619,
+      "floor": 0.8042062283293406,
+      "final_coverage": 0.8064577515212881,
+      "initial_counts": [
+        133164,
+        64930,
+        70018,
+        54
+      ],
+      "final_counts": [
+        233367,
+        98296,
+        145074,
+        681
+      ],
+      "initial_objective": 1.9795456503276174,
+      "final_objective": 4.518876134699029,
+      "swaps": 355,
+      "sweeps_executed": 8,
+      "profile_coverage": 0.8064577481300186,
+      "tf_count": 177,
+      "rna_total_quantiles": [
+        20.0,
+        71.0,
+        146.0,
+        329.0,
+        13427.0
+      ],
+      "hic_min_quantiles": [
+        100.0,
+        1491.0,
+        4706.5,
+        11709.0,
+        259330.0
+      ],
+      "length_quantiles": [
+        690.0,
+        21221.5,
+        47175.5,
+        103195.5,
+        2473539.0
+      ],
+      "amplitude_quantiles": [
+        0.1004211325695443,
+        0.5879075155167567,
+        0.9416141410204011,
+        1.3353425631196014,
+        2.34821524701989
+      ],
+      "degree_quantiles": [
+        70.0,
+        404.75,
+        553.5,
+        881.5,
+        16882.0
+      ],
+      "chrom_counts": {
+        "chr1": 234,
+        "chr2": 151,
+        "chr6": 120,
+        "chr11": 120,
+        "chr3": 109,
+        "chr17": 108,
+        "chr7": 107,
+        "chr12": 102,
+        "chr19": 98,
+        "chr5": 94,
+        "chr10": 90,
+        "chr4": 74,
+        "chr9": 73,
+        "chr8": 70,
+        "chr14": 70,
+        "chrX": 66,
+        "chr16": 64,
+        "chr20": 52,
+        "chr15": 47,
+        "chr22": 46,
+        "chr18": 45,
+        "chr13": 42,
+        "chr21": 18
+      },
+      "stratum_counts": {
+        "0/2/1/0": 126,
+        "2/0/0/0": 104,
+        "0/2/2/0": 94,
+        "2/0/1/0": 92,
+        "2/2/0/0": 87,
+        "0/1/2/0": 86,
+        "1/1/1/0": 86,
+        "0/2/0/0": 81,
+        "2/0/2/0": 77,
+        "1/0/2/0": 76,
+        "1/0/1/0": 73,
+        "1/1/2/0": 72,
+        "1/1/0/0": 69,
+        "0/0/2/0": 68,
+        "0/1/1/0": 68,
+        "1/2/0/0": 67,
+        "2/1/1/0": 67,
+        "2/1/0/0": 67,
+        "1/0/0/0": 66,
+        "1/2/1/0": 62,
+        "2/1/2/0": 48,
+        "0/1/0/0": 44,
+        "2/2/1/0": 41,
+        "1/2/2/0": 36,
+        "0/0/1/0": 26,
+        "0/0/0/0": 20,
+        "2/2/2/0": 20,
+        "0/2/2/1": 20,
+        "1/0/2/1": 15,
+        "2/0/2/1": 14,
+        "2/1/0/1": 11,
+        "1/1/0/1": 11,
+        "2/0/0/1": 11,
+        "1/0/0/1": 10,
+        "0/1/2/1": 10,
+        "2/1/2/1": 8,
+        "1/1/2/1": 7,
+        "1/2/2/1": 6,
+        "2/2/2/1": 6,
+        "0/2/1/1": 6,
+        "0/0/2/1": 6,
+        "1/2/0/1": 4,
+        "2/0/1/1": 4,
+        "0/1/0/1": 4,
+        "0/2/0/1": 4,
+        "1/0/1/1": 4,
+        "1/1/1/1": 3,
+        "2/2/0/1": 3,
+        "0/1/1/1": 3,
+        "2/1/1/1": 3,
+        "0/0/1/1": 1,
+        "2/2/1/1": 1,
+        "0/0/0/1": 1,
+        "1/2/1/1": 1
+      },
+      "relations": {
+        "union": {
+          "arcs": 233367,
+          "universe_arcs": 2452924,
+          "isolates": 0,
+          "largest_weak": 2000,
+          "largest_strong": 1996,
+          "outreach_fraction": 0.9986536107711138,
+          "inreach_fraction": 0.9953488372093023
+        },
+        "ppi": {
+          "arcs": 98296,
+          "universe_arcs": 1161600,
+          "isolates": 4,
+          "largest_weak": 1996,
+          "largest_strong": 1996,
+          "outreach_fraction": 0.9948592411260709,
+          "inreach_fraction": 0.9948592411260709
+        },
+        "hi_union": {
+          "arcs": 1758,
+          "universe_arcs": 25190,
+          "isolates": 1447,
+          "largest_weak": 522,
+          "largest_strong": 522,
+          "outreach_fraction": 0.43990208078335374,
+          "inreach_fraction": 0.43990208078335374
+        },
+        "huri": {
+          "arcs": 1304,
+          "universe_arcs": 19138,
+          "isolates": 1537,
+          "largest_weak": 413,
+          "largest_strong": 413,
+          "outreach_fraction": 0.4113831089351285,
+          "inreach_fraction": 0.4113831089351285
+        },
+        "lit_bm": {
+          "arcs": 1756,
+          "universe_arcs": 12074,
+          "isolates": 1440,
+          "largest_weak": 494,
+          "largest_strong": 494,
+          "outreach_fraction": 0.4152998776009792,
+          "inreach_fraction": 0.4152998776009792
+        },
+        "string_gt300": {
+          "arcs": 96800,
+          "universe_arcs": 1140374,
+          "isolates": 6,
+          "largest_weak": 1994,
+          "largest_strong": 1994,
+          "outreach_fraction": 0.9941248470012239,
+          "inreach_fraction": 0.9941248470012239
+        },
+        "tflink": {
+          "arcs": 145074,
+          "universe_arcs": 1331074,
+          "isolates": 74,
+          "largest_weak": 1926,
+          "largest_strong": 102,
+          "outreach_fraction": 0.9385556915544676,
+          "inreach_fraction": 0.283843329253366
+        },
+        "trrust": {
+          "arcs": 681,
+          "universe_arcs": 1040,
+          "isolates": 1667,
+          "largest_weak": 327,
+          "largest_strong": 30,
+          "outreach_fraction": 0.26401468788249693,
+          "inreach_fraction": 0.2534883720930233
+        },
+        "activation": {
+          "arcs": 451,
+          "universe_arcs": 693,
+          "isolates": 1729,
+          "largest_weak": 262,
+          "largest_strong": 5,
+          "outreach_fraction": 0.2587515299877601,
+          "inreach_fraction": 0.25018359853121175
+        },
+        "repression": {
+          "arcs": 230,
+          "universe_arcs": 347,
+          "isolates": 1813,
+          "largest_weak": 173,
+          "largest_strong": 8,
+          "outreach_fraction": 0.25091799265605874,
+          "inreach_fraction": 0.24969400244798043
+        }
+      },
+      "overlap_pairs": 51,
+      "pairwise_overlap_bp": 962937,
+      "nested_pairs": 5
+    }
+  ],
+  "git": [
+    "7d1943a274d144d7dbd7e247eadf7330b7aa21db\n",
+    "?? .cursor/rules/handoff.mdc\n?? .gitignore\n?? AGENTS.md\n?? data/functional/hwg_unified_v1/build.py\n?? data/functional/hwg_unified_v1/graph.h5\n?? data/functional/hwg_unified_v1/manifest.json\n?? data/pseudotime/cd34_v1/CD-0722-1_cells.tsv\n?? data/pseudotime/cd34_v1/CD-0722-2_cells.tsv\n?? data/pseudotime/cd34_v1/CD-0722-4_cells.tsv\n?? data/pseudotime/cd34_v1/G04C2_original_TASK.md\n?? data/pseudotime/cd34_v1/TASK.md\n?? data/pseudotime/cd34_v1/archive.py\n?? data/pseudotime/cd34_v1/archive_manifest.json\n?? data/pseudotime/cd34_v1/cohort.tsv\n?? data/pseudotime/cd34_v1/compare.py\n?? data/pseudotime/cd34_v1/fast_higashi/cache/fh_meta/label_info.pickle\n?? data/pseudotime/cd34_v1/fast_higashi/cache/fh_raw/chr10_sparse_adj.npy\n?? data/pseudotime/cd34_v1/fast_higashi/cache/fh_raw/chr11_sparse_adj.npy\n?? data/pseudotime/cd34_v1/fast_higashi/cache/fh_raw/chr12_sparse_adj.npy\n?? data/pseudotime/cd34_v1/fast_higashi/cache/fh_raw/chr13_sparse_adj.npy\n?? data/pseudotime/cd34_v1/fast_higashi/cache/fh_raw/chr14_sparse_adj.npy\n?? data/pseudotime/cd34_v1/fast_higashi/cache/fh_raw/chr15_sparse_adj.npy\n?? data/pseudotime/cd34_v1/fast_higashi/cache/fh_raw/chr16_sparse_adj.npy\n?? data/pseudotime/cd34_v1/fast_higashi/cache/fh_raw/chr17_sparse_adj.npy\n?? data/pseudotime/cd34_v1/fast_higashi/cache/fh_raw/chr18_sparse_adj.npy\n?? data/pseudotime/cd34_v1/fast_higashi/cache/fh_raw/chr19_sparse_adj.npy\n?? data/pseudotime/cd34_v1/fast_higashi/cache/fh_raw/chr1_sparse_adj.npy\n?? data/pseudotime/cd34_v1/fast_higashi/cache/fh_raw/chr20_sparse_adj.npy\n?? data/pseudotime/cd34_v1/fast_higashi/cache/fh_raw/chr21_sparse_adj.npy\n?? data/pseudotime/cd34_v1/fast_higashi/cache/fh_raw/chr22_sparse_adj.npy\n?? data/pseudotime/cd34_v1/fast_higashi/cache/fh_raw/chr2_sparse_adj.npy\n?? data/pseudotime/cd34_v1/fast_higashi/cache/fh_raw/chr3_sparse_adj.npy\n?? data/pseudotime/cd34_v1/fast_higashi/cache/fh_raw/chr4_sparse_adj.npy\n?? data/pseudotime/cd34_v1/fast_higashi/cache/fh_raw/chr5_sparse_adj.npy\n?? data/pseudotime/cd34_v1/fast_higashi/cache/fh_raw/chr6_sparse_adj.npy\n?? data/pseudotime/cd34_v1/fast_higashi/cache/fh_raw/chr7_sparse_adj.npy\n?? data/pseudotime/cd34_v1/fast_higashi/cache/fh_raw/chr8_sparse_adj.npy\n?? data/pseudotime/cd34_v1/fast_higashi/cache/fh_raw/chr9_sparse_adj.npy\n?? data/pseudotime/cd34_v1/fast_higashi/cache/fh_work/qc.npy\n?? data/pseudotime/cd34_v1/fast_higashi/cache/fh_work/reorder.npy\n?? data/pseudotime/cd34_v1/fast_higashi/cache/hg38.chrom.sizes\n?? data/pseudotime/cd34_v1/fast_higashi/history/configs/fasthigashi_837.json\n?? data/pseudotime/cd34_v1/fast_higashi/history/fh_provenance.json\n?? data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/configs/author_pipeline.json\n?? data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/configs/fasthigashi_837.json\n?? data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/final_report.md\n?? data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/logs/build_sparse.log\n?? data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/logs/errors.log\n?? data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/logs/fast_higashi.log\n?? data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/logs/git_after.txt\n?? data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/logs/git_before.txt\n?? data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/logs/plot_fh.log\n?? data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/results/figure_metrics.json\n?? data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/results/fit_error.txt\n?? data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/results/gates.json\n?? data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/results/verdict.json\n?? \"data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/PFC tutorial.ipynb\"\n?? data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/README.md\n?? data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/FastHigashi_Wrapper.py\n?? data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/Fast_process.py\n?? data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/parafac2_intergrative.py\n?? data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/parafac_integrative.py\n?? data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/preprocessing.py\n?? data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/project2orthogonal.py\n?? data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/sparse_for_schic.py\n?? data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/setup.py\n?? data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/contract.py\n?? data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/tests/test_edge_cases.py\n?? data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/src/build_sparse.py\n?? data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/src/check_sparse.py\n?? data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/src/plot_fh.py\n?? data/pseudotime/cd34_v1/fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/src/run_fh.py\n?? data/pseudotime/cd34_v1/fast_higashi/history/results/fh_fig6a_coords.tsv\n?? data/pseudotime/cd34_v1/fast_higashi/history/results/fh_fig6c_coords.tsv\n?? data/pseudotime/cd34_v1/fast_higashi/history/rna_environment.json\n?? data/pseudotime/cd34_v1/fast_higashi/manifests/cohort837.tsv\n?? data/pseudotime/cd34_v1/fast_higashi/manifests/contacts_500kb_qc.tsv\n?? data/pseudotime/cd34_v1/fast_higashi/results/fh_fit/results_alldim1_0.6_rank_64_niterp_1_r52b837.pkl\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/Fast-Higashi/LICENSE\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/Fast-Higashi/README.md\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/Fast-Higashi/fasthigashi/FastHigashi_Wrapper.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/Fast-Higashi/fasthigashi/Fast_process.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/Fast-Higashi/fasthigashi/__init__.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/Fast-Higashi/fasthigashi/parafac2_intergrative.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/Fast-Higashi/fasthigashi/parafac_integrative.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/Fast-Higashi/fasthigashi/partial_rwr.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/Fast-Higashi/fasthigashi/preprocessing.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/Fast-Higashi/fasthigashi/project2orthogonal.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/Fast-Higashi/fasthigashi/sparse_for_schic.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/Fast-Higashi/fasthigashi/util.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/Fast-Higashi/setup.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum-3.4.0.dist-info/INSTALLER\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum-3.4.0.dist-info/METADATA\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum-3.4.0.dist-info/RECORD\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum-3.4.0.dist-info/REQUESTED\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum-3.4.0.dist-info/WHEEL\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum-3.4.0.dist-info/licenses/LICENSE\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum/__init__.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum/_version.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum/backends/__init__.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum/backends/cupy.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum/backends/dispatch.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum/backends/jax.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum/backends/object_arrays.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum/backends/tensorflow.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum/backends/theano.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum/backends/torch.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum/blas.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum/contract.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum/helpers.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum/parser.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum/path_random.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum/paths.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum/sharing.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum/testing.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum/tests/__init__.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum/tests/test_backends.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum/tests/test_blas.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum/tests/test_contract.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum/tests/test_edge_cases.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum/tests/test_input.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum/tests/test_parser.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum/tests/test_paths.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum/tests/test_sharing.py\n?? data/pseudotime/cd34_v1/fast_higashi/sandbox/pydeps/opt_einsum/typing.py\n?? data/pseudotime/cd34_v1/fast_higashi/src/run_fh.py\n?? data/pseudotime/cd34_v1/fh.npz\n?? data/pseudotime/cd34_v1/fh_manifest.tsv\n?? data/pseudotime/cd34_v1/membership.tsv\n?? data/pseudotime/cd34_v1/package_return.py\n?? data/pseudotime/cd34_v1/pilot.py\n?? data/pseudotime/cd34_v1/previous_audit.py\n?? data/pseudotime/cd34_v1/publish_candidates.py\n?? data/pseudotime/cd34_v1/replay_fh.py\n?? data/pseudotime/cd34_v1/rna_r2.tsv\n?? data/pseudotime/cd34_v1/rna_r2_panel.txt\n?? data/pseudotime/cd34_v1/run.sh\n?? data/pseudotime/cd34_v1/run_fh_local.py\n?? data/pseudotime/cd34_v1/shared_data_sources.json\n?? data/pseudotime/cd34_v1/snapshot.py\n?? data/pseudotime/cd34_v1/test_archive.py\n?? data/pseudotime/cd34_v1/test_compare.py\n?? data/pseudotime/g04c2_candidates_v1/coordinates.tsv\n?? data/pseudotime/g04c2_candidates_v1/manifest.json\n?? data/pseudotime/g04c2_candidates_v1/primary.json\n?? data/pseudotime/g04c2_candidates_v1/refits.json\n?? data/pseudotime/g04c2_candidates_v1/summary.json\n?? data/pseudotime/g04c2_candidates_v1/topology_837.json\n?? data/pseudotime/official_v1/cells.tsv\n?? data/pseudotime/official_v1/manifest.json\n?? data/reference/GRCh38.p14/gencode_v48/GCF_000001405.40_GRCh38.p14_assembly_report.txt\n?? data/reference/GRCh38.p14/gencode_v48/chrom.sizes\n?? data/reference/GRCh38.p14/gencode_v48/gencode.v48.annotation.gtf.gz\n?? data/reference/GRCh38.p14/gencode_v48/genes_v48.tsv\n?? data/reference/GRCh38.p14/gencode_v48/manifest.json\n?? docs/GeneCoDy_Official_Pseudotime_Contract_v1.0.md\n"
+  ]
+}

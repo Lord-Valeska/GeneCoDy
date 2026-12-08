@@ -1,0 +1,86 @@
+[
+  {
+    "left_out": "CD-0722-1",
+    "n": 428,
+    "comparison": {
+      "FH": {
+        "spearman": 0.9651514411741163,
+        "kendall": 0.8859025148285146
+      },
+      "RNA": {
+        "spearman": 0.9470775891796269,
+        "kendall": 0.8033881240561186
+      },
+      "JOINT_RAW": {
+        "spearman": 0.9471706476455979,
+        "kendall": 0.8037164306507036
+      },
+      "JOINT_BALANCED": {
+        "spearman": 0.9048396065402348,
+        "kendall": 0.7500273588828821
+      }
+    },
+    "components": {
+      "RNA": 1,
+      "FH": 1,
+      "JOINT_RAW": 1,
+      "JOINT_BALANCED": 1
+    }
+  },
+  {
+    "left_out": "CD-0722-2",
+    "n": 422,
+    "comparison": {
+      "FH": {
+        "spearman": 0.4920519647995226,
+        "kendall": 0.33622271504317186
+      },
+      "RNA": {
+        "spearman": 0.9759369353121008,
+        "kendall": 0.8689421485742589
+      },
+      "JOINT_RAW": {
+        "spearman": 0.9756772981382851,
+        "kendall": 0.8684017966700814
+      },
+      "JOINT_BALANCED": {
+        "spearman": 0.732693310135247,
+        "kendall": 0.5596131980952596
+      }
+    },
+    "components": {
+      "RNA": 1,
+      "FH": 1,
+      "JOINT_RAW": 1,
+      "JOINT_BALANCED": 1
+    }
+  },
+  {
+    "left_out": "CD-0722-4",
+    "n": 392,
+    "comparison": {
+      "FH": {
+        "spearman": 0.9245496406328876,
+        "kendall": 0.7672112323190147
+      },
+      "RNA": {
+        "spearman": 0.9729162823443349,
+        "kendall": 0.8642152513179187
+      },
+      "JOINT_RAW": {
+        "spearman": 0.973001347900594,
+        "kendall": 0.8641630565269588
+      },
+      "JOINT_BALANCED": {
+        "spearman": 0.961944220104238,
+        "kendall": 0.8357168954538339
+      }
+    },
+    "components": {
+      "RNA": 1,
+      "FH": 1,
+      "JOINT_RAW": 1,
+      "JOINT_BALANCED": 1
+    }
+  }
+]

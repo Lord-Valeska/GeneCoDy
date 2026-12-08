@@ -1,0 +1,53 @@
+{
+  "locked_before_figures": true,
+  "fit_cohort": "837-cell author-method reimplementation",
+  "fit_cohort_reason": "Supplementary methods name the human bone marrow Fast-Higashi settings, and the notebook filename PCA_DNA-FH-G1_CD_complete implies a G1-complete fit followed by a subset to the plotted cells. The phase file and the original embedding CSV are absent, so the larger fit set cannot be rebuilt. The single fit uses the R51 six-class 837 and does not add unknown cells.",
+  "original_embedding_found": false,
+  "parameters": {
+    "genome": {"value": "hg38 autosomes chr1-chr22", "status": "AUTHOR_EXACT", "source": "GAGE-seq supplementary methods: Fast-Higashi was run on the autosome"},
+    "resolution_bp": {"value": 500000, "status": "AUTHOR_EXACT", "source": "notebook filename 500kb and supplementary 500 kb contact maps"},
+    "position_to_bin": {"value": "floor(pos / 500000) on the stored pairs coordinate", "status": "CODE_DEFAULT", "source": "Fast-Higashi commit 71182a9b Fast_process.data2mtx"},
+    "cis_only": {"value": true, "status": "CODE_DEFAULT", "source": "data2mtx keeps chrom1==chrom2"},
+    "distance_filter": {"value": "keep pair if chrom1==chrom2 and (abs(pos2-pos1)>=2500 or abs==0)", "status": "CODE_DEFAULT", "source": "data2mtx"},
+    "symmetrize": {"value": "csr + transpose", "status": "CODE_DEFAULT", "source": "data2mtx m1+m1.T"},
+    "blacklist": {"value": "none", "status": "CODE_DEFAULT", "source": "config blacklist omitted"},
+    "off_diag": {"value": 100, "status": "AUTHOR_EXACT", "source": "supplementary: first 100 diagonal lines"},
+    "filter": {"value": false, "status": "AUTHOR_EXACT", "source": "supplementary: without filter"},
+    "do_conv": {"value": false, "status": "AUTHOR_EXACT", "source": "supplementary: without convolutional imputation"},
+    "do_rwr": {"value": true, "status": "AUTHOR_EXACT", "source": "supplementary: partial RWR enabled for human bone marrow"},
+    "do_col": {"value": false, "status": "AUTHOR_EXACT", "source": "supplementary: do_col false"},
+    "no_col": {"value": false, "status": "AUTHOR_EXACT", "source": "supplementary: no_col false, automatic column shift"},
+    "rank": {"value": 64, "status": "AUTHOR_EXACT", "source": "supplementary: rank 64 for the human bone marrow dataset"},
+    "tol": {"value": 1e-5, "status": "AUTHOR_EXACT", "source": "supplementary: tol=1e-5"},
+    "dim1": {"value": 0.6, "status": "CODE_DEFAULT", "source": "Fast-Higashi paper default r_c=0.6 N_c and the pinned tutorial"},
+    "n_iter_parafac": {"value": 1, "status": "CODE_DEFAULT", "source": "pinned tutorial run_model; GAGE-seq text does not name this integer"},
+    "n_iter_max": {"value": null, "status": "CODE_DEFAULT", "source": "wrapper uses good_qc_num/15 when n_iter_max is None"},
+    "batch_norm": {"value": true, "status": "CODE_DEFAULT", "source": "pinned tutorial prep_dataset(batch_norm=True); no batch_id is supplied, so the per-batch branch stays off and per-cell coverage normalization still runs"},
+    "embedding_key": {"value": "embed_l2_norm_correct_coverage_fh", "status": "AUTHOR_EXACT", "source": "supplementary: extract embed_l2_norm_correct_coverage_fh"},
+    "restore_order": {"value": true, "status": "CODE_DEFAULT", "source": "QC reorder must be inverted so rows match the author cell order"},
+    "labels_in_fit": {"value": false, "status": "AUTHOR_EXACT", "source": "label_info.pickle contains only a placeholder column"}
+  },
+  "figure_6a": {
+    "status": "AUTHOR_EXACT",
+    "calls": ["sc.pp.pca(adata)", "sc.tl.pca(adata, n_comps=20, svd_solver='arpack')", "sc.pp.neighbors(adata, n_neighbors=30, n_pcs=8)", "sc.tl.umap(adata, min_dist=0.05)"],
+    "note": "The notebook calls sc.pp.pca and then sc.tl.pca. The second call replaces X_pca. Both calls are executed. random_state is the Scanpy default 0 because the notebook does not set one."
+  },
+  "figure_6c": {
+    "pca_components": 2,
+    "svd_solver": "arpack",
+    "neighbors": 20,
+    "diffusion_components": 10,
+    "root_rule": "R52 locked HSC CD-0722-4_C2,F2 if that cell is in the 621 and is still labeled HSC; otherwise stop",
+    "caption": "root-adapted author-method reproduction",
+    "status": "AUTHOR_METHOD_ADAPTED",
+    "source": "The public notebook has no diffmap, DPT, or root id. The task locks PCA2, 20 neighbors, 10 diffusion components, and DPT."
+  },
+  "colors": {
+    "status": "R52_TABLE",
+    "reason": "The notebook does not publish a six-class hex table in the Hi-C cell.",
+    "map": {"HSC": "#4C78A8", "MPP": "#F58518", "LMPP": "#54A24B", "MEP": "#E45756", "MLP": "#B279A2", "B-NK": "#72B7B2"}
+  },
+  "qc_cells_rule": "Before any figure, the accounting cells are the first author-order Train-split cell on CD34-1, CD34-2, and CD34-3.",
+  "source_commit": "71182a9bdee2b96cd1676e1448285c5705a354e7",
+  "gpu": "CUDA_VISIBLE_DEVICES=0"
+}

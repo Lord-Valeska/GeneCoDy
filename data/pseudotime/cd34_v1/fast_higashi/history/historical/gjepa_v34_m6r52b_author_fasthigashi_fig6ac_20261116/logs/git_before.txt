@@ -1,0 +1,166 @@
+HEAD aa9a179c27109208e0c144ed7d1cf15cdfe8ee49
+BRANCH cursor/gjepa-v4-feedback-4176
+ M .cursor/rules/handoff.mdc
+M  .gitmodules
+ M README.md
+ D app/decoder/contact_map.py
+ D app/decoder/expression.py
+ D app/decoder/pairs.py
+ M app/decoder/train.py
+ M app/decoder/utils.py
+ M app/manifold/__init__.py
+ M app/manifold/adaptive_kernel.py
+ M app/manifold/diagnostics.py
+ M app/manifold/genomic_index.py
+ M app/manifold/graph_heat.py
+ M app/manifold/graph_kernel.py
+ M app/manifold/hic_geometry.py
+ M app/manifold/isomap_parent.py
+ M app/manifold/rna_geometry.py
+ M app/manifold/unified_parent.py
+ D docs/JEPA_DESIGN.md
+ D docs/gjepa_joint_experience.md
+ D docs/jsf_common_manifold_design.md
+ D experiments/synthetic_image_hic/README.md
+ D experiments/synthetic_image_hic/__init__.py
+ D experiments/synthetic_image_hic/benchmark.py
+ D experiments/synthetic_image_hic/results/REPORT.md
+ D experiments/synthetic_image_hic/results/config.json
+ D experiments/synthetic_image_hic/results/figures/inversion_and_landmarks.png
+ D experiments/synthetic_image_hic/results/figures/reconstruction_by_scale.png
+ D experiments/synthetic_image_hic/results/figures/synthetic_overview.png
+ D experiments/synthetic_image_hic/results/hic_inversion.csv
+ D experiments/synthetic_image_hic/results/landmark_ablation.csv
+ D experiments/synthetic_image_hic/results/learning_curve_cd7.csv
+ D experiments/synthetic_image_hic/results/learning_curve_confocal.csv
+ D experiments/synthetic_image_hic/results/learning_curve_sim.csv
+ D experiments/synthetic_image_hic/results/reconstruction_metrics.csv
+ D experiments/synthetic_image_hic/results/synthetic_example.npz
+ D experiments/synthetic_image_hic/smoke_results/REPORT.md
+ D experiments/synthetic_image_hic/smoke_results/config.json
+ D experiments/synthetic_image_hic/smoke_results/figures/inversion_and_landmarks.png
+ D experiments/synthetic_image_hic/smoke_results/figures/reconstruction_by_scale.png
+ D experiments/synthetic_image_hic/smoke_results/figures/synthetic_overview.png
+ D experiments/synthetic_image_hic/smoke_results/hic_inversion.csv
+ D experiments/synthetic_image_hic/smoke_results/landmark_ablation.csv
+ D experiments/synthetic_image_hic/smoke_results/learning_curve_cd7.csv
+ D experiments/synthetic_image_hic/smoke_results/learning_curve_confocal.csv
+ D experiments/synthetic_image_hic/smoke_results/learning_curve_sim.csv
+ D experiments/synthetic_image_hic/smoke_results/reconstruction_metrics.csv
+ D experiments/synthetic_image_hic/smoke_results/synthetic_example.npz
+ D experiments/synthetic_image_hic/smoke_results_v2/REPORT.md
+ D experiments/synthetic_image_hic/smoke_results_v2/config.json
+ D experiments/synthetic_image_hic/smoke_results_v2/figures/inversion_and_landmarks.png
+ D experiments/synthetic_image_hic/smoke_results_v2/figures/reconstruction_by_scale.png
+ D experiments/synthetic_image_hic/smoke_results_v2/figures/synthetic_overview.png
+ D experiments/synthetic_image_hic/smoke_results_v2/hic_inversion.csv
+ D experiments/synthetic_image_hic/smoke_results_v2/landmark_ablation.csv
+ D experiments/synthetic_image_hic/smoke_results_v2/learning_curve_cd7.csv
+ D experiments/synthetic_image_hic/smoke_results_v2/learning_curve_confocal.csv
+ D experiments/synthetic_image_hic/smoke_results_v2/learning_curve_sim.csv
+ D experiments/synthetic_image_hic/smoke_results_v2/reconstruction_metrics.csv
+ D experiments/synthetic_image_hic/smoke_results_v2/synthetic_example.npz
+ D scripts/audit_stage1_rollout.py
+ D scripts/diag_cf_cca.py
+ D scripts/diag_cis_band_local.py
+ D scripts/diag_cis_layers.py
+ D scripts/diag_cis_multinomial.py
+ D scripts/diag_cis_shape_norm.py
+ D scripts/diag_conditional_dist.py
+ D scripts/diag_dcca.py
+ D scripts/diag_fixed_probe.py
+ D scripts/diag_hic_affinity_fusion.py
+ D scripts/diag_hic_balanced_diffusion.py
+ D scripts/diag_hic_graph_gdd.py
+ D scripts/diag_hic_graph_heat.py
+ D scripts/diag_hic_graph_stationary.py
+ D scripts/diag_hic_graph_walk.py
+ D scripts/diag_hic_isomap_parent.py
+ D scripts/diag_hic_kernels.py
+ D scripts/diag_hic_old_manifold.py
+ D scripts/diag_hic_or_operator.py
+ D scripts/diag_hic_parent_signal.py
+ D scripts/diag_hic_unified_parent.py
+ D scripts/diag_jsf_bootstrap.py
+ D scripts/diag_jsf_common.py
+ D scripts/diag_jsf_conditional_specific.py
+ D scripts/diag_jsf_deflation.py
+ D scripts/diag_jsf_deltacon_sample_size.py
+ D scripts/diag_jsf_deltacon_specific.py
+ D scripts/diag_jsf_deltacon_specific_core.py
+ D scripts/diag_jsf_e0.py
+ D scripts/diag_jsf_graph_kernel.py
+ D scripts/diag_jsf_graph_shared_core.py
+ D scripts/diag_jsf_h_branch_capacity.py
+ D scripts/diag_jsf_h_branch_coverage.py
+ D scripts/diag_jsf_h_decay_capacity.py
+ D scripts/diag_jsf_h_decay_patterns.py
+ D scripts/diag_jsf_h_stable_directions.py
+ D scripts/diag_jsf_h_trans_consensus.py
+ D scripts/diag_jsf_oidm_specific.py
+ D scripts/diag_jsf_pair_deflation.py
+ D scripts/diag_jsf_persistence.py
+ D scripts/diag_jsf_residual_capacity.py
+ D scripts/diag_jsf_residual_routing.py
+ D scripts/diag_jsf_s_oos.py
+ D scripts/diag_jsf_shared_manifold.py
+ D scripts/diag_manifold_thinning.py
+ D scripts/diag_oracle_decode.py
+ D scripts/diag_principal_angles.py
+ D scripts/diag_residual_nstat.py
+ D scripts/diag_rna_bootstrap_affinity.py
+ D scripts/diag_rna_glmpca_hellinger.py
+ D scripts/diag_rna_operator_family.py
+ D scripts/diag_rna_thinning_layers.py
+ D scripts/diag_specific_predict.py
+ D scripts/diag_specific_predict_side.py
+ D scripts/diag_stage2_cnf.py
+ D scripts/diag_stage2_gjepa_cause.py
+ D scripts/diag_val_probes.py
+ D scripts/eval_final_decoders.py
+ D scripts/eval_final_jepa.py
+ D scripts/eval_stage1_onset.py
+ D scripts/run_manifold_v0.py
+ D scripts/train_final_decoders.py
+ D scripts/train_residual_heads.py
+ D scripts/train_stage2_dist_jepa.py
+ D scripts/train_stage2_gjepa_feedback.py
+ D scripts/train_stage2_privileged_noise.py
+AM src/third_party/GeneJEPA
+ D src/third_party/HiCFoundation
+ M src/third_party/UCE
+ M src/third_party/biomed-multi-omic
+?? CLEANUP_RESULT.txt
+?? app/arch3d_ft/
+?? app/decoder/p1_data.py
+?? app/decoder/p1_eval.py
+?? app/decoder/p1_hic.py
+?? app/decoder/p1_rna.py
+?? app/foundation_cache/
+?? app/manifold/contact_mmd.py
+?? app/manifold/graph_rwr.py
+?? app/manifold/graph_rwr_eb.py
+?? archive/
+?? cleanup_manifest.json
+?? docs/GJEPA_P1_Design_v1.5.md
+?? docs/GJEPA_P1_Design_v1.6.md
+?? docs/GJEPA_P1_Design_v1.7.md
+?? docs/GJEPA_P1_Design_v1.8.md
+?? docs/GJEPA_P1_Design_v1.9.md
+?? docs/GJEPA_P1_Design_v1.md
+?? docs/GJEPA_P1_Design_v2.0.md
+?? docs/GJEPA_P1_Design_v2.1.md
+?? docs/GJEPA_P1_Design_v2.2.md
+?? docs/GJEPA_P1_Design_v2.3.md
+?? docs/GJEPA_P1_Design_v2.4.md
+?? docs/GJEPA_P1_Design_v2.5.md
+?? docs/GJEPA_P1_Design_v2.6.md
+?? docs/GJEPA_P1_Design_v2.7.md
+?? docs/GJEPA_P1_Design_v2.8.md
+?? docs/GJEPA_P1_Design_v2.9.md
+?? docs/GJEPA_P1_Design_v3.0.md
+?? docs/GJEPA_P1_Design_v3.1.md
+?? docs/GJEPA_P1_Design_v3.2.md
+?? docs/GJEPA_P1_Design_v3.3.md
+?? docs/GJEPA_P1_Design_v3.4.md
+?? reports/

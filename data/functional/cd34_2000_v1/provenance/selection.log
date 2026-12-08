@@ -1,0 +1,2 @@
+balanced_98_2000 {'initial_coverage': 0.8206186003360619, 'floor': 0.8042062283293406, 'final_coverage': 0.8064577515212881, 'initial_counts': [133164, 64930, 70018, 54], 'final_counts': [233367, 98296, 145074, 681], 'initial_objective': 1.9795456503276174, 'final_objective': 4.518876134699029, 'swaps': 355, 'sweeps_executed': 8}
+G04D2_R1_SELECTED_PASS 8170 2000

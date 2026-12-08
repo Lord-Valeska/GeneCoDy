@@ -1,0 +1,13 @@
+{
+  "status": "OFFICIAL_PSEUDOTIME_V1",
+  "primary": "RNA_tau",
+  "companion": "RNA_rho",
+  "ode_time_approved": false,
+  "cells": 621,
+  "source_coordinates_sha256": "162ff67072663b8bf16cff00ac27c08287cd609e273cc6e8b8205d235f646fb9",
+  "archive_manifest_sha256": "efca1ab531715e7b3f4fd63280569eeae401c45b747c8ee454e31af32e6fe09e",
+  "contract": "docs/GeneCoDy_Official_Pseudotime_Contract_v1.0.md",
+  "contract_sha256": "dcdf43b5a870085f61cb2cdacc940a5bab53797c5c69c6a319c6c6595b543a10",
+  "cells_sha256": "5ad861aedff575fb06eee5df4cf378e3598f09e71d5bb8e6f748a936349018d4",
+  "cells_bytes": 43097
+}

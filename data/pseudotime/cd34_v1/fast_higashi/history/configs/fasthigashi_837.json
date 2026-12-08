@@ -1,0 +1,33 @@
+{
+  "chrom_list": [
+    "chr1",
+    "chr2",
+    "chr3",
+    "chr4",
+    "chr5",
+    "chr6",
+    "chr7",
+    "chr8",
+    "chr9",
+    "chr10",
+    "chr11",
+    "chr12",
+    "chr13",
+    "chr14",
+    "chr15",
+    "chr16",
+    "chr17",
+    "chr18",
+    "chr19",
+    "chr20",
+    "chr21",
+    "chr22"
+  ],
+  "resolution": 500000,
+  "resolution_fh": [
+    500000
+  ],
+  "temp_dir": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_work",
+  "data_dir": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_meta",
+  "genome_reference_path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/hg38.chrom.sizes"
+}

@@ -1,0 +1,1818 @@
+{
+  "report_root": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116",
+  "files": {
+    "manifests/fast_higashi_fit_cells.tsv": {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/manifests/fast_higashi_fit_cells.tsv",
+      "exists": true,
+      "bytes": 31901,
+      "sha256": "b2532d164769d2ddfb4dd977477cdfce7b6f4dcaf64d7b423270a92afd72c54d",
+      "header": [
+        "author_order",
+        "author_cell_id",
+        "cell_type",
+        "local_split",
+        "qc_pass",
+        "packed_position"
+      ],
+      "rows": 837,
+      "ids": {
+        "n": 837,
+        "unique": 837,
+        "matches_837_set": true,
+        "matches_621_set": false,
+        "same_order_as_fit_manifest": true,
+        "first_5": [
+          "CD-0722-1_A1,A5",
+          "CD-0722-1_A1,E3",
+          "CD-0722-1_A2,B7",
+          "CD-0722-1_A2,D12",
+          "CD-0722-1_A2,E9"
+        ],
+        "last_5": [
+          "CD-0722-4_H11,H6",
+          "CD-0722-4_H12,C4",
+          "CD-0722-4_H12,C11",
+          "CD-0722-4_H12,D2",
+          "CD-0722-4_H12,H8"
+        ]
+      },
+      "matches_R1_sha": true
+    },
+    "results/fh_computed_embedding.npz": {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/results/fh_computed_embedding.npz",
+      "exists": true,
+      "bytes": 554747,
+      "sha256": "fde959bcec414f2145c9933d54abb8af60983a27c1b8276c049a49cf0ceffb9d"
+    },
+    "configs/fasthigashi_837.json": {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/configs/fasthigashi_837.json",
+      "exists": true,
+      "bytes": 789,
+      "sha256": "0f8a54641250ce936cb1a296d746593ef489e676b2455415e480952d1f567b9e",
+      "config": {
+        "chrom_list": [
+          "chr1",
+          "chr2",
+          "chr3",
+          "chr4",
+          "chr5",
+          "chr6",
+          "chr7",
+          "chr8",
+          "chr9",
+          "chr10",
+          "chr11",
+          "chr12",
+          "chr13",
+          "chr14",
+          "chr15",
+          "chr16",
+          "chr17",
+          "chr18",
+          "chr19",
+          "chr20",
+          "chr21",
+          "chr22"
+        ],
+        "resolution": 500000,
+        "resolution_fh": [
+          500000
+        ],
+        "temp_dir": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_work",
+        "data_dir": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_meta",
+        "genome_reference_path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/hg38.chrom.sizes"
+      }
+    },
+    "results/fh_fig6a_coords.tsv": {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/results/fh_fig6a_coords.tsv",
+      "exists": true,
+      "bytes": 54588,
+      "sha256": "7acbb289837b1fee4efc054d905dae6d0eeb84cb78917ef789bdfff3aacafedb",
+      "header": [
+        "author_cell_id",
+        "cell_type",
+        "local_split",
+        "x",
+        "y"
+      ],
+      "rows": 837,
+      "ids": {
+        "n": 837,
+        "unique": 837,
+        "matches_837_set": true,
+        "matches_621_set": false,
+        "same_order_as_fit_manifest": true,
+        "first_5": [
+          "CD-0722-1_A1,A5",
+          "CD-0722-1_A1,E3",
+          "CD-0722-1_A2,B7",
+          "CD-0722-1_A2,D12",
+          "CD-0722-1_A2,E9"
+        ],
+        "last_5": [
+          "CD-0722-4_H11,H6",
+          "CD-0722-4_H12,C4",
+          "CD-0722-4_H12,C11",
+          "CD-0722-4_H12,D2",
+          "CD-0722-4_H12,H8"
+        ]
+      }
+    },
+    "results/fh_fig6c_coords.tsv": {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/results/fh_fig6c_coords.tsv",
+      "exists": true,
+      "bytes": 55476,
+      "sha256": "588d06eb0e0c82498549f6a0887a3d3311f8b97c62cdb1455fec55e5b5ae52f1",
+      "header": [
+        "author_cell_id",
+        "cell_type",
+        "local_split",
+        "x",
+        "y",
+        "dpt"
+      ],
+      "rows": 621,
+      "ids": {
+        "n": 621,
+        "unique": 621,
+        "matches_837_set": false,
+        "matches_621_set": true,
+        "same_order_as_fit_manifest": false,
+        "first_5": [
+          "CD-0722-1_A1,A5",
+          "CD-0722-1_A1,E3",
+          "CD-0722-1_A2,D12",
+          "CD-0722-1_A2,G8",
+          "CD-0722-1_A2,G10"
+        ],
+        "last_5": [
+          "CD-0722-4_H11,H6",
+          "CD-0722-4_H12,C4",
+          "CD-0722-4_H12,C11",
+          "CD-0722-4_H12,D2",
+          "CD-0722-4_H12,H8"
+        ]
+      }
+    }
+  },
+  "provenance_status": "REVIEW_REQUIRED",
+  "no_automatic_adoption": true,
+  "source_records": [
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/configs/author_pipeline.json",
+      "sha256": "9aa5c6511810838dac3f7fc80d54129d82894d86750f00e0feadfe82845b5c27",
+      "bytes": 4836,
+      "matching_lines": [
+        {
+          "line": 4,
+          "text": "  \"fit_cohort_reason\": \"Supplementary methods name the human bone marrow Fast-Higashi settings, and the notebook filename PCA_DNA-FH-G1_CD_complete implies a G1-complete fit followed by a subset to the plotted cells. The phase file and the original embedding CSV are absent, so the larger fit set cannot be rebuilt. The single fit uses the R51 six-class 837 and does not add unknown cells.\","
+        },
+        {
+          "line": 7,
+          "text": "    \"genome\": {\"value\": \"hg38 autosomes chr1-chr22\", \"status\": \"AUTHOR_EXACT\", \"source\": \"GAGE-seq supplementary methods: Fast-Higashi was run on the autosome\"},"
+        },
+        {
+          "line": 8,
+          "text": "    \"resolution_bp\": {\"value\": 500000, \"status\": \"AUTHOR_EXACT\", \"source\": \"notebook filename 500kb and supplementary 500 kb contact maps\"},"
+        },
+        {
+          "line": 9,
+          "text": "    \"position_to_bin\": {\"value\": \"floor(pos / 500000) on the stored pairs coordinate\", \"status\": \"CODE_DEFAULT\", \"source\": \"Fast-Higashi commit 71182a9b Fast_process.data2mtx\"},"
+        },
+        {
+          "line": 20,
+          "text": "    \"rank\": {\"value\": 64, \"status\": \"AUTHOR_EXACT\", \"source\": \"supplementary: rank 64 for the human bone marrow dataset\"},"
+        },
+        {
+          "line": 22,
+          "text": "    \"dim1\": {\"value\": 0.6, \"status\": \"CODE_DEFAULT\", \"source\": \"Fast-Higashi paper default r_c=0.6 N_c and the pinned tutorial\"},"
+        },
+        {
+          "line": 26,
+          "text": "    \"embedding_key\": {\"value\": \"embed_l2_norm_correct_coverage_fh\", \"status\": \"AUTHOR_EXACT\", \"source\": \"supplementary: extract embed_l2_norm_correct_coverage_fh\"},"
+        }
+      ]
+    },
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/configs/fasthigashi_837.json",
+      "sha256": "0f8a54641250ce936cb1a296d746593ef489e676b2455415e480952d1f567b9e",
+      "bytes": 789,
+      "matching_lines": [
+        {
+          "line": 26,
+          "text": "  \"resolution\": 500000,"
+        },
+        {
+          "line": 27,
+          "text": "  \"resolution_fh\": ["
+        },
+        {
+          "line": 30,
+          "text": "  \"temp_dir\": \"/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_work\","
+        },
+        {
+          "line": 31,
+          "text": "  \"data_dir\": \"/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_meta\","
+        },
+        {
+          "line": 32,
+          "text": "  \"genome_reference_path\": \"/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/hg38.chrom.sizes\""
+        }
+      ]
+    },
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/final_report.md",
+      "sha256": "4f6f040c7151273fab63df69f5ce4162fbe9c8a88b4b6373ca44778b31143916",
+      "bytes": 22108,
+      "matching_lines": [
+        {
+          "line": 1,
+          "text": "# M6-R52B Fast-Higashi 500 kb author-method recomputation"
+        },
+        {
+          "line": 10,
+          "text": "(A) \u4f7f\u7528\u672c\u5730\u771f\u5b9e GAGE-seq CD34 \u539f\u59cb\u5355\u7ec6\u80de Hi-C pairs\uff0c\u4e25\u683c\u8ffd\u6eaf\u4f5c\u8005\u65b9\u6cd5\uff0c\u5728 500 kb\u3001hg38 \u4e0a\u8fd0\u884c\u5b98\u65b9 Fast-Higashi\uff08\u5305\u62ec\u5176\u5408\u6cd5 preprocessing\u3001tensor decomposition \u548c whole-cell embedding\uff09\uff0c\u4fdd\u5b58\u771f\u5b9e\u8ba1\u7b97\u7684 [cell, feature] \u8868\u793a\uff1b"
+        },
+        {
+          "line": 12,
+          "text": "(C) \u590d\u7528 R52 \u5df2\u8ba1\u7b97\u5e76\u6838\u9a8c\u7684\u540c\u4e00 837/621 \u7ec6\u80de\u7684 ARCH3D legacy\u3001R48 signed sketch E15\uff08\u4e24\u4e2a seed\uff09\u4e0e combined\uff0c\u5236\u4f5c**\u7b2c\u4e8c\u7ec4**\u65b9\u6cd5\u6bd4\u8f83\u56fe\uff1b\u4e3b\u4ea7\u7269\u987a\u5e8f\u662f Fast-Higashi \u539f\u65b9\u6cd5\u590d\u73b0\u56fe\u5728\u524d\u3001\u6211\u4eec\u6a21\u578b\u7684\u6bd4\u8f83\u5728\u540e\u3002\u7edd\u4e0d\u4ee5\u5bf9\u7167\u56fe\u4ee3\u66ff\u539f\u8bba\u6587\u7b97\u6cd5\u590d\u7b97\u3002"
+        },
+        {
+          "line": 14,
+          "text": "\u672c\u8f6e\u4ec5\u8ba1\u7b97/\u590d\u73b0\uff0c\u4e0d\u6539 HiC-JEPA/ARCH3D/Sketch/Fusion\uff0c\u4e0d\u7814\u7a76 RNA-JEPA\u3001\u4e0d\u6539 GJEPA Design\u3001\u4e0d\u542f\u52a8 R53 \u7684\u67b6\u6784\u7814\u7a76\u3002\u65e0\u76d1\u7763 Fast-Higashi \u56e0\u5176\u7b97\u6cd5\u9700\u8981\u5728\u672c\u8f6e\u7684 837 \u4e2a\u7ec6\u80de\u4e0a\u62df\u5408 tensor factors\uff0c\u5141\u8bb8\u62df\u5408**\u539f\u8bba\u6587 baseline**\uff1b\u8fd9\u4e0e\u7981\u6b62\u6539\u52a8 HiC-JEPA \u6743\u91cd\u4e0d\u51b2\u7a81\u3002\u4f5c\u8005\u516d\u7c7b\u6807\u7b7e**\u4e0d\u80fd**\u7528\u4e8e Fast-Higashi fitting\u3001\u9009\u62e9 tensor rank\u3001\u7b5b\u53c2\u6570\u6216\u6a21\u578b\u9009\u62e9\uff0c\u53ea\u7528\u4e8e\u56fe\u4f8b\u53ca\u4e8b\u540e\u8bca\u65ad\u3002"
+        },
+        {
+          "line": 25,
+          "text": "\u539f\u4f5c\u8005 Fast-Higashi \u5b9e\u73b0\uff1ahttps://github.com/ma-compbio/Fast-Higashi"
+        },
+        {
+          "line": 26,
+          "text": "Fast-Higashi \u65b9\u6cd5\u8bba\u6587\uff1aZhang, Zhou, Ma, Cell Systems 2022, doi:10.1016/j.cels.2022.09.004\u3002"
+        },
+        {
+          "line": 38,
+          "text": "Figure 6c\uff1a\u539f\u8bba\u6587\u4e3a Hi-C-only Fast-Higashi \u5206\u5316\u8f68\u8ff9\uff1b\u5df2\u77e5\u4f7f\u7528 Fast-Higashi \u8868\u793a\u524d 2 PCs\u300120-neighbor graph\u300110 diffusion components \u548c DPT\uff1b\u5fc5\u987b\u5b9e\u9645\u67e5\u8bba\u6587 Methods/Supplementary Methods \u4ee5\u53ca\u672c\u5730\u4f5c\u8005\u811a\u672c\uff0c\u6062\u590d\u4f18\u5148\u53c2\u6570\u3002\u516c\u5f00 analysis-CD.ipynb \u672a\u63d0\u4f9b 6c \u5b8c\u6574 diffmap/DPT \u6267\u884c\u811a\u672c\u6216\u51c6\u786e root cell ID\uff0c\u6240\u4ee5\u4e0d\u80fd\u64c5\u81ea\u5ba3\u79f0 root \u5df2\u7ecf\u50cf\u7d20\u7ea7\u590d\u73b0\u3002\u82e5\u65e0\u6cd5\u6062\u590d\u539f\u59cb root\uff0c\u53ef\u4f7f\u7528**\u552f\u4e00\u4e00\u4e2a\u9884\u5148\u56fa\u5b9a\u7684 HSC-root adaptation**\uff08\u89c1 4\uff09\uff0c\u5fc5\u987b\u5728\u6587\u4ef6\u540d\u548c\u56fe\u6ce8\u5199 'root-adapted author-method reproduction'\u3002"
+        },
+        {
+          "line": 41,
+          "text": " - \u771f\u5b9e\u5355\u7ec6\u80de contacts\uff0c\u800c\u975e 1Mb \u805a\u5408 D3 \u7279\u5f81 / sketch\u3001\u4e5f\u975e mock high-resolution map\u3002"
+        },
+        {
+          "line": 42,
+          "text": " - hg38\u3001500 kb genomic binning\uff0c\u6574\u6761 genome \u7684\u67d3\u8272\u4f53\u5904\u7406\u7b26\u5408\u5b98\u65b9 Fast-Higashi \u8f93\u5165\u5408\u540c\u3002"
+        },
+        {
+          "line": 43,
+          "text": " - \u8bb0\u5f55 raw pairs -> per-cell contact map -> Fast-Higashi inputs -> Fast-Higashi output -> (\u4f5c\u8005 PCA/Scanpy) -> \u56fe\u7684\u5b8c\u6574 lineage\u3002"
+        },
+        {
+          "line": 47,
+          "text": "R51\uff1areports/gjepa_v34_m6r51_gage837_cohort_recovery_20261116/manifests/author_837_membership.tsv"
+        },
+        {
+          "line": 55,
+          "text": "3. P0\uff1a\u5148\u5bfb\u627e\u4f5c\u8005\u539f\u59cb embedding \u548c Fast-Higashi \u5b9e\u9645\u914d\u7f6e\uff08\u6709\u754c\u68c0\u7d22\uff0c\u4e0d\u5f97\u4ee5\u7f3a\u6587\u4ef6\u7ec8\u6b62\u590d\u7b97\uff09"
+        },
+        {
+          "line": 60,
+          "text": "  Fast-Higashi config.JSON\u3001input tensor/meta\u3001bin maps\u3001PC ranks\u3001\u9884\u5904\u7406\u811a\u672c\u3001weights/embeddings\u3001Fast-Higashi release\u3001Supplementary Methods\u3001\u6e90 notebook history\u3002"
+        },
+        {
+          "line": 62,
+          "text": "\u91cd\u70b9\u6838\u5bf9\uff1a\u8bad\u7ec3/Fast-Higashi \u5206\u89e3\u662f\u5426\u5728 837\u3001\u6240\u6709 G1\u30012815 \u6216\u66f4\u5e7f\u7ec6\u80de\u96c6\u4e0a\u62df\u5408\uff0c\u7136\u540e\u5728\u56fe\u4e2d\u53d6 837\uff1b\u8fd9\u662f\u533a\u522b\u201c\u4e25\u683c\u8ba1\u7b97\u590d\u73b0\u201d\u548c\u201c837-cell author-method adaptation\u201d\u7684\u5173\u952e\u3002\u5fc5\u987b\u5982\u5b9e\u6807\u8bb0\uff0c\u4e0d\u80fd\u731c\u3002\u82e5\u4f5c\u8005\u539f embedding \u627e\u5230\u4e86\uff0c\u5141\u8bb8\u7528\u5b83\u505a\u6570\u503c parity\uff0c\u4f46**\u4ecd\u5e94\u72ec\u7acb\u8fd0\u884c\u5b98\u65b9 Fast-Higashi \u590d\u7b97**\u3002\u82e5\u6ca1\u627e\u5230\uff0c\u4e0d\u80fd\u50cf R52 \u4e00\u6837\u56e0\u4e3a CSV \u4e0d\u5728\u5c31\u53ea\u590d\u73b0\u540e\u534a\u6bb5\uff1b\u7ee7\u7eed\u6b65\u9aa4 P1-P3 \u771f\u6b63\u8ba1\u7b97 Fast-Higashi\u3002"
+        },
+        {
+          "line": 64,
+          "text": "\u786e\u5b9a preprocessing\uff1acis/trans \u5904\u7406\uff1b\u9009\u62e9 chromosomes\uff1bmask diagonal/\u8ddd\u79bb\u9608\u503c\uff1bbin\u8fb9\u754c\u4e0e hg38 chromsizes\uff1bcounts \u6743\u91cd\u3001duplicates\u3001filtering\uff1blinear convolution (conv)\u3001partial RWR / RWR\u3001column normalization\uff1btensor rank\u3001\u968f\u673a\u79cd\u5b50\u3001\u5b66\u4e60\u8fed\u4ee3\u4e0e\u5bb9\u5dee\uff1b\u4f5c\u8005\u811a\u672c\u5b9e\u9645\u91c7\u7528\u503c\u3002\u9010\u9879\u8bb0\u5f55 AUTHOR_EXACT / CODE_DEFAULT / UNRECOVERABLE\u3002\u7981\u6b62\u6839\u636e\u751f\u6210\u7684 UMAP \u89c6\u89c9\u6548\u679c\u8c03\u53c2\u3002"
+        },
+        {
+          "line": 69,
+          "text": " (iii) \u5f53\u524d Fast-Higashi \u7684\u56fa\u5b9a\u9ed8\u8ba4\u8bbe\u7f6e\uff0c\u4f46\u6807\u4e3a METHOD_ADAPTATION\u3002"
+        },
+        {
+          "line": 70,
+          "text": "\u4e0d\u5f97\u5728\u591a\u4e2a rank\u3001\u968f\u673a\u79cd\u5b50\u3001preprocessing\u3001training cohort \u4e4b\u95f4\u8bd5\u9519\u540e\u6311\u6700\u50cf\u8bba\u6587\u7684\u4e00\u7248\u3002"
+        },
+        {
+          "line": 72,
+          "text": "\u5982\u679c\u4f5c\u8005\u539f\u59cb fitting cohort \u4e0d\u53ef\u6062\u590d\uff0c\u672c\u8f6e\u7684**\u4e3b\u5355\u6b21\u8ba1\u7b97**\u5728 837 \u4e2a\u4f5c\u8005\u6807\u6ce8\u7ec6\u80de\u4e0a\u62df\u5408\uff08\u4e0d\u989d\u5916\u6269\u5230 2815\uff0c\u4e5f\u4e0d\u91cd\u7b97 G1 phase\uff09\uff1b\u6807\u4e3a 'Fast-Higashi 500kb, 837-cell author-method reimplementation'\uff0c\u4e0d\u79f0 exact original pipeline\u3002\u5982\u679c\u8bba\u6587/\u6e90\u4ee3\u7801\u660e\u786e\u8bc1\u660e\u4f5c\u8005\u62df\u5408\u7684\u662f\u66f4\u591a\u7ec6\u80de\uff0c\u5148\u8bb0\u5f55\u540e\u518d\u51b3\u5b9a\u662f\u5426\u53ef\u5bf9\u539f\u59cb\u5b8c\u6574 cohort \u7b49\u4ef7\u590d\u73b0\uff1b\u4e0d\u53ef\u91cd\u5efa\u65f6\u4e0d\u64c5\u81ea\u5f15\u5165\u672a\u77e5\u7ec6\u80de\u3002"
+        },
+        {
+          "line": 74,
+          "text": "4. P1\uff1a\u771f\u5b9e\u8f93\u5165\u9884\u5904\u7406 + P2\uff1a\u5b8c\u6574 Fast-Higashi \u5b9e\u9645\u6267\u884c"
+        },
+        {
+          "line": 77,
+          "text": "- \u6309 Fast-Higashi \u5b98\u65b9 Higashi-compatible preprocessing \u5408\u540c\u6784\u5efa 500 kb hg38 \u6bcf\u7ec6\u80de/\u6bcf\u67d3\u8272\u4f53 sparse contact inputs\uff1b\u4fdd\u8bc1 bin index\u3001chromosome ranges\u3001cell IDs\u3001counts\u3001distance/diagonal filters \u7b26\u5408\u5b9e\u73b0\u3002\u7981\u7528 label-conditioned preprocessing\u3002"
+        },
+        {
+          "line": 79,
+          "text": "- \u5c06\u5b98\u65b9 Fast-Higashi \u6e90\u7801 pin \u5230\u53ef\u590d\u73b0 commit\uff0c\u5e76\u5728\u672c\u8f6e\u5b50\u76ee\u5f55 sandbox \u5b89\u88c5\uff1b\u8bb0\u5f55 commit\u3001Python/CUDA\u3001torch/scanpy/numpy/fast-higashi \u7248\u672c\u3002\u82e5\u73b0\u6709 /data/envs/gjepa \u51b2\u7a81\uff0c\u91c7\u7528\u540c\u76ee\u5f55\u9694\u79bb venv/conda/pip --target \u6216\u5176\u4ed6\u4e0d\u4fee\u6539\u539f\u73af\u5883\u7684\u65b9\u6cd5\uff1b\u7981\u6b62\u6539\u751f\u4ea7 src/third_party \u6216\u8986\u76d6\u7528\u6237\u7684 conda env\u3002\u8bb0\u5f55 CPU/GPU/peak RAM\u3001\u5931\u8d25\u548c\u4fee\u590d\u3002"
+        },
+        {
+          "line": 80,
+          "text": "- \u6309\u5b98\u65b9 preprocessing pipeline \u5b8c\u6210\u6240\u6709\u5fc5\u8981\u6b65\u9aa4\u3002\u4e0d\u80fd\u53ea\u662f import \u6210\u529f / \u8dd1\u51e0\u5206\u949f toy smoke \u5c31\u505c\u6b62\uff1b\u5982\u771f\u5b9e\u6570\u636e\u5b8c\u6574\u53ef\u8bfb\u4e14\u8d44\u6e90\u5145\u8db3\uff0c\u5fc5\u987b\u5b9e\u9645\u8fdb\u884c Fast-Higashi decomposition \u5e76\u5199\u51fa **\u771f\u5b9e\u7684 837\u00d7D cell embedding**\uff08D=\u5b9e\u9645\u6a21\u578b\u8f93\u51fa\uff09\uff0c\u4e0d\u9884\u5148\u5192\u5145\u201cPCA_DNA-FH...\u201d\u7684\u539f\u7ef4\u5ea6\u6216\u503c\u3002"
+        },
+        {
+          "line": 83,
+          "text": "- \u82e5\u5b98\u65b9 Fast-Higashi \u5728\u660e\u786e\u8d44\u6e90\u9650\u5236\u4e0b\u5931\u8d25\uff0c\u5fc5\u987b\u5728 final_report \u4fdd\u5b58\u6700\u540e\u4e00\u6b65\u6210\u529f\u7684\u771f\u5b9e\u8f93\u5165\u548c\u5168\u90e8 blocker\u3001debug \u8bc1\u636e\uff1b\u4e0d\u5f97\u81ea\u884c\u4ee5 scHiCluster/PCA/count-hist \u6216\u6211\u4eec\u5df2\u6709 sketch \u66ff\u4ee3 Fast-Higashi \u540e\u4ecd\u79f0 author's figure reproduction\u3002"
+        },
+        {
+          "line": 88,
+          "text": "- **\u76f4\u63a5\u4ece\u672c\u8f6e\u65b0\u7b97\u7684 Fast-Higashi cell embedding** \u5f00\u59cb\uff0c\u8fd0\u884c\u4f5c\u8005 notebook \u5bf9 `s` \u540e\u9762\u7684 PCA20/8PC neighbors30/UMAP min_dist .05 \u5b9e\u73b0\u3002\u5bf9\u6240\u6709\u5173\u952e\u7248\u672c\u5dee\u5f02\u505a\u8bb0\u5f55\u3002"
+        },
+        {
+          "line": 94,
+          "text": "- \u4ece\u672c\u8f6e\u7684 Fast-Higashi \u8868\u793a\u6309\u540c\u4e00\u4e2a\u4f5c\u8005 cohort ID \u53d6 HSC/MPP/MLP/B-NK\uff1b\u6309\u8bba\u6587/Methods \u5df2\u8bc1\u7684 PCA2 \u2192 20-neighbor \u2192 Diffusion Map 10 components \u2192 DPT \u8ba1\u7b97\u3002"
+        },
+        {
+          "line": 96,
+          "text": "- \u5728\u4e24\u5f20\u72ec\u7acb\u56fe\u4e2d\u7528\u76f8\u540c diffusion coordinates\uff0c\u5206\u522b\u6309 4 \u7c7b\u548c pseudotime \u8272\u6807\u5448\u73b0\u3002\u8bb0\u5f55 graph connectivity\u3001root component coverage\u3001pseudotime finite\u3001HSC/MPP/MLP/B-NK median \u548c MPP<MLP \u987a\u5e8f\u3002\u5c55\u793a\u4e0d\u662f\u8c03\u4f18\uff1b\u4e0d\u7528 order score \u56de\u5934\u8c03 rank/root/PC/k\u3002"
+        },
+        {
+          "line": 99,
+          "text": "6. P5\uff1a\u5bf9\u7167\u56fe\uff08\u660e\u786e\u6b21\u4e8e Fast-Higashi \u590d\u73b0\uff09"
+        },
+        {
+          "line": 101,
+          "text": "- \u590d\u7528 R52 \u7684\u540c\u4e00 R51 837/621 \u5168\u7ec6\u80de\u771f\u5b9e embedding\uff1aARCH3D legacy\u3001Sketch E15 \u4e24\u9897 seed\u3001Concat E15\u3002\u4e25\u683c\u4ece R52 \u4fdd\u5b58\u7684\u6587\u4ef6\u3001cell IDs\u3001hash \u5f15\u5165\uff0c\u4e0d\u80fd\u4e3a\u753b\u56fe\u53e6\u9020\u65b0\u6a21\u578b\u3002"
+        },
+        {
+          "line": 102,
+          "text": "- \u4e0e\u65b0 Fast-Higashi \u5171\u7528\u540c\u4e00 R51 \u7ec6\u80de\u96c6\u5408\u3001\u6807\u7b7e\u8272\u8868\u3001\u70b9\u5927\u5c0f\u3001\u540c\u4e00\u4f5c\u8005 PCA/Scanpy \u4f5c\u56fe\u914d\u65b9\uff1b\u6bcf\u79cd embedding \u5355\u72ec\u4ece\u81ea\u5df1\u7684\u7a7a\u95f4\u6784\u9020 neighbors \u548c UMAP/diffusion\uff0c**\u4e0d\u5c1d\u8bd5\u5bf9\u9f50\u7edd\u5bf9\u4e8c\u7ef4\u5750\u6807**\u3002"
+        },
+        {
+          "line": 103,
+          "text": "- \u53ea\u6709 Fast-Higashi \u662f\u201c\u4f5c\u8005\u539f\u65b9\u6cd5\u91cd\u7b97\u201d\u7684 baseline\uff1bLegacy/Sketch/Concat \u662f\u201cours\u201d\u540c\u53c2\u6570\u89c6\u89c9\u5bf9\u7167\u3002\u4e0d\u8981\u628a\u8fd9\u51e0\u4e2a\u6df7\u6210\u539f\u8bba\u6587\u4f5c\u8005\u7684\u65b9\u6cd5\u3002"
+        },
+        {
+          "line": 104,
+          "text": "- \u82e5\u8d44\u6e90\u7d27\u5f20\uff0c\u4f18\u5148\u4fdd\u8bc1\u4e24\u5f20\u4f5c\u8005\u65b9\u6cd5\u91cd\u7b97\u56fe + \u6570\u503c\u5750\u6807\uff1b\u4e0d\u7528\u4e3a\u4e86\u5bf9\u7167\u91cd\u753b\u800c\u62d6\u5ef6 Fast-Higashi \u771f\u6b63\u6267\u884c\u3002"
+        },
+        {
+          "line": 109,
+          "text": "`FAST_HIGASHI_ACTUALLY_EXECUTED=YES` \u4ec5\u5728\u5b98\u65b9\u65b9\u6cd5\u4ece\u771f\u5b9e 500 kb scHi-C contacts \u5b8c\u6210\u5206\u89e3\uff0c\u5e76\u8f93\u51fa\u771f\u6b63 837-cell embedding\uff08\u6216\u5982\u5b9e\u62a5\u544a\u5b9e\u9645 n\uff09\u65f6\u6210\u7acb\u3002"
+        },
+        {
+          "line": 110,
+          "text": "`FIG6A_AUTHOR_METHOD_RECOMPUTED=YES` \u4ec5\u5f53\u672c\u8f6e Fast-Higashi embedding \u751f\u6210\u7684 837 \u516d\u7c7b UMAP \u6210\u529f\u4fdd\u5b58\u3002"
+        },
+        {
+          "line": 111,
+          "text": "`FIG6C_AUTHOR_METHOD_RECOMPUTED=YES` \u4ec5\u5f53\u672c\u8f6e Fast-Higashi embedding \u751f\u6210\u7684 621 \u56db\u7c7b diffusion/pseudotime \u6210\u529f\u4fdd\u5b58\u3002"
+        },
+        {
+          "line": 114,
+          "text": "  AUTHOR_METHOD_ADAPTED\uff08\u786e\u5b9e\u8fd0\u884c Fast-Higashi\uff0c\u4f46\u4e2a\u522b\u4f5c\u8005\u914d\u7f6e\u3001fit cohort \u6216 root \u4e0d\u53ef\u6062\u590d\uff09\uff1b"
+        },
+        {
+          "line": 115,
+          "text": "  NOT_RECOMPUTED\uff08Fast-Higashi \u771f\u5b9e\u5206\u89e3\u672a\u6267\u884c\u5b8c\u6210\uff09\u3002"
+        },
+        {
+          "line": 121,
+          "text": "P0 \u2014 R51 837 ID\u3001R52 \u5168\u7ec6\u80de\u7f13\u5b58\u3001\u539f\u59cb pairs \u6587\u4ef6\u53ca source hash \u786e\u8ba4\uff1b\u9501\u5b9a\u8ba1\u5212\u540e\u518d\u63d0\u53d6/\u4f5c\u56fe\u3002\u4f5c\u8005\u539f Fast-Higashi \u914d\u7f6e\u3001\u7248\u672c\u53ca\u9ed8\u8ba4\u9879\u6838\u9a8c\u7ed3\u679c\u653e manifest\u3002"
+        },
+        {
+          "line": 123,
+          "text": "P2 \u2014 \u771f\u5b9e Fast-Higashi pipeline\u3001\u6e90\u7801\u7248\u672c\u3001input count\u3001\u8f93\u51fa\u7ef4\u5ea6\u3001\u6bcf\u7ec6\u80de\u6709\u9650\u503c\u3001cell ID \u987a\u5e8f\uff1b\u8bc1\u660e fit \u6ca1\u6709\u6807\u7b7e\uff1b\u5982\u672a\u6210\u529f\u660e\u786e blocker\u3002"
+        },
+        {
+          "line": 124,
+          "text": "P3 \u2014 Fig6a UMAP \u5b8c\u6210\u4e14\u8f93\u5165\u6765\u6e90\u662f\u672c\u8f6e Fast-Higashi \u8f93\u51fa\u3002"
+        },
+        {
+          "line": 125,
+          "text": "P4 \u2014 Fig6c DPT \u5b8c\u6210\u4e14\u8f93\u5165\u6765\u6e90\u662f\u672c\u8f6e Fast-Higashi \u8f93\u51fa\uff1broot provenance \u5982\u5b9e\u6807\u8bb0\u3002"
+        },
+        {
+          "line": 134,
+          "text": "  manifests/fast_higashi_fit_cells.tsv  \u5b9e\u9645\u8fdb\u5165 FH fit \u7684 IDs\uff1b"
+        },
+        {
+          "line": 135,
+          "text": "  results/fh_computed_embedding.npz [n,D] + cell_ids\uff0c\u660e\u786e\u6765\u6e90\u4e3a\u672c\u8f6e tensor fit\uff1b"
+        },
+        {
+          "line": 138,
+          "text": "  figures/fig6a_FASTHIGASHI_RECOMPUTED_837.png \u548c .pdf\uff1b"
+        },
+        {
+          "line": 139,
+          "text": "  figures/fig6c_FASTHIGASHI_RECOMPUTED_621.png \u548c .pdf\uff1b"
+        },
+        {
+          "line": 144,
+          "text": "  logs/commands.log; logs/fast_higashi.log; logs/errors.log; logs/git_before.txt; logs/git_after.txt\u3002"
+        },
+        {
+          "line": 145,
+          "text": "\u82e5\u771f\u5b9e\u8ba1\u7b97\u5931\u8d25\uff0c\u4e0d\u5f97\u521b\u5efa\u5047\u7684 `fh_computed_embedding.npz` \u6216\u7a7a\u56fe\u5192\u5145\u5b8c\u6210\uff1b\u5931\u8d25\u6750\u6599\u4fdd\u7559\u5e76\u660e\u786e `NOT_RECOMPUTED`\u3002"
+        },
+        {
+          "line": 147,
+          "text": "\u5168\u6d41\u7a0b plan-vs-implementation \u4e00\u4e00\u6838\u5bf9\uff1a\u4f5c\u8005\u54ea\u4e9b\u6b65\u9aa4\u76f4\u63a5\u590d\u73b0\u3001\u54ea\u4e9b\u7528\u9ed8\u8ba4\u503c\u3001\u539f\u59cb embedding/\u6839\u4e3a\u4f55\u4e0d\u53ef\u53d6\u3001\u8f93\u5165\u662f\u5426\u540c\u6570\u636e\u3001\u771f\u5b9e FH \u7b97\u6cd5\u662f\u5426\u771f\u7684\u8fd0\u884c\u3001\u4e0e R52 \u5bf9\u7167\u662f\u4e0d\u662f\u540c\u4e00\u6279 837/621\u3002\u4e0d\u5f97\u56e0\u56fe\u5f62\u4e0d\u597d\u770b\u800c\u91cd\u590d\u8c03 rank \u6216\u5220\u4e0d\u5229\u9762\u677f\u3002"
+        },
+        {
+          "line": 151,
+          "text": "\u53ea\u5141\u8bb8\u5199 `reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/`\uff0c\u4e0d\u89e6\u78b0\u5df2\u5b58\u5728\u7684 app/\u3001\u4ed3\u5e93 src/\u3001docs/\u3001R21\u2013R52 \u62a5\u544a\u548c checkpoints\uff1b\u7981\u6b62 checkout/reset/clean/commit/push\u3002\u542f\u52a8\u524d\u8bb0\u5f55 git HEAD/dirty state\uff0c\u7ed3\u675f\u518d\u6b21\u6838\u9a8c\u3002\u5b9e\u9645\u4f7f\u7528 GPU \u65f6\u8bb0\u5f55\u663e\u5b58\u3001\u8d44\u6e90\uff0c\u4e0d\u5728\u53e6\u4e00\u8fdb\u7a0b\u540e\u53f0\u8dd1\u5b8c\u540e\u58f0\u79f0\u5df2\u5b8c\u6210\u3002"
+        },
+        {
+          "line": 152,
+          "text": "\u5141\u8bb8 Fast-Higashi \u72ec\u7acb sandbox \u5185\u65e0\u76d1\u7763\u62df\u5408\u8fd9 837 \u4e2a\u7ec6\u80de\uff0c\u4e0d\u5141\u8bb8\u7528\u8fd9\u4e9b\u6807\u7b7e\u8bad\u7ec3\u76d1\u7763\u6a21\u578b\uff0c\u4e0d\u5141\u8bb8\u8bad\u7ec3/\u6539\u9020\u6211\u4eec\u81ea\u5df1\u7684 HiC-JEPA/ARCH3D\uff1bEMA updates=0\u3002"
+        },
+        {
+          "line": 162,
+          "text": "\u8fd9\u662f\u5728 837 \u4e2a\u7ec6\u80de\u4e0a\u7684 transductive author-baseline \u590d\u7b97\uff0c\u52a0\u4e0a\u540c\u4e00\u6279\u7ec6\u80de\u7684\u5f00\u53d1\u5bf9\u7167\u3002837 \u542b Train 672\u3001Validation 75\u3001Test 90\uff1b621 \u542b Train 499\u3001Validation 51\u3001Test 71\u3002HiC-JEPA \u7684 sketch \u53ea\u5728 Train \u4e0a\u8bad\u7ec3\u8fc7\uff0c\u6240\u4ee5\u5bf9\u7167\u4e0d\u662f\u672a\u8bfb\u8fc7\u7684\u76f2\u6d4b\u3002Fast-Higashi \u672c\u8f6e\u624d\u5728\u5168\u90e8 837 \u4e0a\u62df\u5408\u3002\u6807\u7b7e\u6ca1\u6709\u8fdb\u5165\u62df\u5408\u3001rank\u3001\u9884\u5904\u7406\u6216\u6a21\u578b\u9009\u62e9\u3002\u6211\u4eec\u7684\u6a21\u578b\u6ca1\u6709 optimizer step\uff0cEMA \u66f4\u65b0\u662f 0\u3002"
+        },
+        {
+          "line": 164,
+          "text": "\u7cbe\u786e\u6027\u662f `AUTHOR_METHOD_ADAPTED`\u3002\u8865\u5145\u6750\u6599\u7ed9\u51fa\u4e86\u9aa8\u9ad3 Fast-Higashi \u7684\u8bbe\u7f6e\uff0c\u4f46\u539f\u59cb G1 \u5168\u96c6\u548c `PCA_DNA-FH-G1_CD_complete_hg38_filtered_500kb.csv` \u4e0d\u5728\u672c\u5730\uff0c\u6240\u4ee5\u6ca1\u6709\u628a\u62df\u5408\u6269\u5230 2815\uff0c\u4e5f\u6ca1\u6709\u628a\u8fd9 837 \u4e2a\u7ed3\u679c\u53eb\u6210\u4f5c\u8005\u6d41\u6c34\u7ebf\u7684\u9010\u6587\u4ef6\u590d\u73b0\u3002Figure 6c \u7684 public notebook \u6ca1\u6709 diffusion\u3001DPT \u6216 root id\u3002Root \u4f7f\u7528 R52 \u9501\u5b9a\u7684 HSC `CD-0722-4_C2,F2`\uff0c\u5b83\u4ecd\u5728\u8fd9 621 \u4e2a\u7ec6\u80de\u91cc\u3002\u56fe\u548c\u5750\u6807\u6587\u4ef6\u7684\u6807\u9898\u662f \u201croot-adapted author-method reproduction\u201d\u3002\u5750\u6807\u6ca1\u6709\u65cb\u8f6c\u53bb\u8d34\u8fd1\u8bba\u6587 JPEG\u3002"
+        },
+        {
+          "line": 166,
+          "text": "Fast-Higashi commit `71182a9bdee2b96cd1676e1448285c5705a354e7` \u653e\u5728\u672c\u76ee\u5f55 `sandbox/Fast-Higashi`\u3002`opt_einsum` 3.4.0 \u88c5\u5728 `sandbox/pydeps`\uff0c\u6ca1\u6709\u88c5\u8fdb `/data/envs/gjepa`\u3002\u5e38\u67d3\u8272\u4f53 chr1\u2013chr22\uff0c\u5206\u8fa8\u7387 500000\uff0c`off_diag=100`\uff0c`filter=False`\uff0c`do_conv=False`\uff0c`do_rwr=True`\uff0c`do_col=False`\uff0c`no_col=False`\uff0crank 64\uff0c`tol=1e-5`\u3002`dim1=0.6`\u3001`n_iter_parafac=1` \u548c `prep_dataset(batch_norm=True)` \u662f\u8be5 commit \u7684 tutorial \u9ed8\u8ba4\u503c\uff1b\u6ca1\u6709 `batch_id`\uff0c\u6240\u4ee5\u6ca1\u6709\u6309 batch \u5f52\u4e00\u5316\u3002`label_info.pickle` \u53ea\u6709 placeholder \u548c cell id\u3002\u8f93\u51fa\u952e\u662f `embed_l2_norm_correct_coverage_fh`\uff0c`restore_order=True`\u3002`n_iter_max` \u7528\u4ee3\u7801\u9ed8\u8ba4 `int(837/15)=55`\uff0c\u8fed\u4ee3 0 \u5230 54 \u90fd\u8dd1\u5b8c\u3002GPU \u9009\u62e9\u5668\u9009\u4e86\u7269\u7406 GPU 4\u3002\u7b2c\u4e00\u6b21\u628a `CUDA_VISIBLE_DEVICES=0` \u548c nvidia-smi \u7684\u7269\u7406\u7f16\u53f7\u4e00\u8d77\u7528\uff0c`set_device` \u62a5\u4e86 invalid device ordinal\uff0c\u90a3\u6b21\u6ca1\u6709\u5199 embedding\u3002\u6210\u529f\u7684\u4e00\u6b21\u4ece 2026-11-16 22:31:00 \u5230 22:32:08\uff0c\u5206\u89e3 54.67 \u79d2\uff0c\u8fdb\u7a0b 68.3 \u79d2\uff0c`torch.cuda.max_memory_allocated` \u662f 616060416 \u5b57\u8282\u3002837 \u4e2a\u7ec6\u80de\u5168\u90e8\u901a\u8fc7 QC\u3002\u7a00\u758f\u5ea6 0.04113344076449022\uff0c\u9ad8\u4e8e 0.03\uff0c\u6240\u4ee5\u81ea\u52a8\u5217\u79fb\u4f4d\u4fdd\u6301\u5173\u95ed\uff0c`final_do_col=False`\u3002Embedding \u662f 837\u00d764\uff0c\u6709\u9650\uff0c\u884c\u5411\u91cf\u662f L2 \u5355\u4f4d\u5411\u91cf\uff0c\u6709\u6548\u79e9 44.198264155115695\uff0c\u7b2c\u4e00\u4e3b\u6210\u5206\u80fd\u91cf 0.13626499739932357\u3002"
+        },
+        {
+          "line": 170,
+          "text": "Figure 6a \u6309 notebook \u5148 `sc.pp.pca`\uff0c\u518d `sc.tl.pca(n_comps=20, svd_solver='arpack')`\uff0c\u7136\u540e `neighbors(n_neighbors=30, n_pcs=8)` \u548c `umap(min_dist=0.05)`\u3002Notebook \u6ca1\u6709 random_state\uff0c\u8fd9\u91cc\u7528 Scanpy 1.10.2 \u7684\u9ed8\u8ba4 0\u3002\u516d\u7c7b kNN purity\uff0ck=30\uff0c\u5728 8 \u4e2a PCA \u5750\u6807\u4e0a\uff1aFast-Higashi 0.7574671445639187\uff0cARCH3D legacy 0.5925925925925926\uff0csketch E15 seed 20261171 0.5483870967741935\uff0cseed 20261172 0.5555555555555556\uff0ccombined E15 \u5206\u522b\u662f 0.6021505376344086 \u548c 0.5878136200716846\u3002LMPP / MLP / MEP \u7684 neighbor purity \u5728 Fast-Higashi \u4e0a\u662f 0.5678486997635934 / 0.35333333333333333 / 0.5742222222222222\uff0cnearest-neighbor recall \u662f 0.5957446808510638 / 0.475 / 0.6266666666666667\u3002B-NK \u5728\u91cd\u7b97 UMAP \u4e0a\u5355\u72ec\u6210\u56e2\uff0c\u5176\u4f59\u4e94\u7c7b\u6cbf\u53e6\u4e00\u56e2\u5206\u5e03\u3002"
+        },
+        {
+          "line": 172,
+          "text": "Figure 6c \u5728 621 \u4e2a\u7ec6\u80de\u4e0a\u505a PCA 2\u300120 \u90bb\u5c45\u300110 \u4e2a diffusion components \u548c DPT\uff0c\u753b\u7684\u662f\u975e\u5e73\u51e1 DC1/DC2\u3002\u56db\u4e2a\u7c7b\u5728\u4e00\u4e2a\u8fde\u901a\u5206\u91cf\u91cc\uff0croot \u5206\u91cf\u6bd4\u4f8b\u662f 1\u3002DPT \u6210\u5bf9\u987a\u5e8f\uff1aFast-Higashi \u7684 HSC<MPP \u662f 0.6093503339404979\uff0cMPP<MLP \u662f 0.9113387978142077\uff0cMLP<B-NK \u662f 0.984059633027523\u3002Legacy \u7684 MPP<MLP \u662f 0.38729508196721313\u3002\u4e24\u4e2a sketch \u662f 0.3569672131147541 \u548c 0.24672131147540985\u3002\u4e24\u4e2a combined \u662f 0.2908469945355191 \u548c 0.32226775956284154\u3002\u8fd9\u4e9b\u662f root-adapted DPT \u7684\u63cf\u8ff0\u7edf\u8ba1\uff0c\u4e0d\u662f\u65b0\u7684\u9608\u503c\uff0c\u4e5f\u6ca1\u6709\u56de\u5934\u6539\u56fe\u3002\u91cd\u7b97\u7684 diffusion \u56fe\u662f\u4e00\u6761 V \u5f62\uff0cHSC \u548c B-NK \u5206\u5728\u4e24\u81c2\uff0cMLP \u9760\u8fd1\u8f6c\u6298\u5904\u3002\u5bf9\u7167\u56fe\u91cc\u7684 legacy\u3001sketch \u548c combined \u4ecd\u7136\u662f\u73af\u6216\u62f1\u3002"
+        }
+      ]
+    },
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/logs/build_sparse.log",
+      "sha256": "8d197b0da1d81708a597a86276c878345a69dd400a5cfd0bed84f36dd656514a",
+      "bytes": 928,
+      "matching_lines": [
+        {
+          "line": 8,
+          "text": "  File \"/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/src/build_sparse.py\", line 270, in <module>"
+        },
+        {
+          "line": 10,
+          "text": "  File \"/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/src/build_sparse.py\", line 209, in build"
+        },
+        {
+          "line": 13,
+          "text": "  File \"/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/src/build_sparse.py\", line 100, in official_matrix"
+        },
+        {
+          "line": 16,
+          "text": "TypeError: data2mtx() got an unexpected keyword argument 'resolution'"
+        }
+      ]
+    },
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/logs/errors.log",
+      "sha256": "dded7a470d831ff53ab5d3ee532b9946b46260cbe3803db0505be175663f4ee0",
+      "bytes": 1352,
+      "matching_lines": [
+        {
+          "line": 2,
+          "text": "  File \"/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/src/run_fh.py\", line 171, in <module>"
+        },
+        {
+          "line": 4,
+          "text": "  File \"/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/src/run_fh.py\", line 106, in main"
+        },
+        {
+          "line": 5,
+          "text": "    model = FastHigashi("
+        },
+        {
+          "line": 7,
+          "text": "  File \"/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/FastHigashi_Wrapper.py\", line 157, in __init__"
+        },
+        {
+          "line": 10,
+          "text": "  File \"/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/FastHigashi_Wrapper.py\", line 69, in get_free_gpu"
+        },
+        {
+          "line": 12,
+          "text": "  File \"/data/envs/gjepa/lib/python3.11/site-packages/torch/cuda/__init__.py\", line 476, in set_device"
+        }
+      ]
+    },
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/logs/fast_higashi.log",
+      "sha256": "a48c528265bc71dee811b9013cb80d447a5d40570a2913d6c31042ad08a8d3e3",
+      "bytes": 1085,
+      "matching_lines": [
+        {
+          "line": 2,
+          "text": "2026-11-16T22:30:42 device_count=1 opt_einsum_target=/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps"
+        },
+        {
+          "line": 4,
+          "text": "2026-11-16T22:30:42 construct FastHigashi off_diag=100 filter=False do_conv=False do_rwr=True do_col=False no_col=False"
+        },
+        {
+          "line": 6,
+          "text": "2026-11-16T22:31:00 device_count=8 opt_einsum_target=/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps"
+        },
+        {
+          "line": 8,
+          "text": "2026-11-16T22:31:00 construct FastHigashi off_diag=100 filter=False do_conv=False do_rwr=True do_col=False no_col=False"
+        }
+      ]
+    },
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/logs/git_after.txt",
+      "sha256": "30c89decd8858d310f3b752ed8ab49f52cfb98c18d400421ff00789ef9a30fe4",
+      "bytes": 1274,
+      "matching_lines": [
+        {
+          "line": 2,
+          "text": "BRANCH cursor/gjepa-v4-feedback-4176"
+        },
+        {
+          "line": 23,
+          "text": " D docs/gjepa_joint_experience.md"
+        }
+      ]
+    },
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/logs/git_before.txt",
+      "sha256": "e5039307ec8bef4d91ea2785043559641a9b76434376038e7568fe9f34e9e01c",
+      "bytes": 6911,
+      "matching_lines": [
+        {
+          "line": 2,
+          "text": "BRANCH cursor/gjepa-v4-feedback-4176"
+        },
+        {
+          "line": 22,
+          "text": " D docs/gjepa_joint_experience.md"
+        },
+        {
+          "line": 118,
+          "text": " D scripts/diag_stage2_gjepa_cause.py"
+        },
+        {
+          "line": 127,
+          "text": " D scripts/train_stage2_gjepa_feedback.py"
+        },
+        {
+          "line": 134,
+          "text": "?? app/arch3d_ft/"
+        },
+        {
+          "line": 145,
+          "text": "?? docs/GJEPA_P1_Design_v1.5.md"
+        },
+        {
+          "line": 146,
+          "text": "?? docs/GJEPA_P1_Design_v1.6.md"
+        },
+        {
+          "line": 147,
+          "text": "?? docs/GJEPA_P1_Design_v1.7.md"
+        },
+        {
+          "line": 148,
+          "text": "?? docs/GJEPA_P1_Design_v1.8.md"
+        },
+        {
+          "line": 149,
+          "text": "?? docs/GJEPA_P1_Design_v1.9.md"
+        },
+        {
+          "line": 150,
+          "text": "?? docs/GJEPA_P1_Design_v1.md"
+        },
+        {
+          "line": 151,
+          "text": "?? docs/GJEPA_P1_Design_v2.0.md"
+        },
+        {
+          "line": 152,
+          "text": "?? docs/GJEPA_P1_Design_v2.1.md"
+        },
+        {
+          "line": 153,
+          "text": "?? docs/GJEPA_P1_Design_v2.2.md"
+        },
+        {
+          "line": 154,
+          "text": "?? docs/GJEPA_P1_Design_v2.3.md"
+        },
+        {
+          "line": 155,
+          "text": "?? docs/GJEPA_P1_Design_v2.4.md"
+        },
+        {
+          "line": 156,
+          "text": "?? docs/GJEPA_P1_Design_v2.5.md"
+        },
+        {
+          "line": 157,
+          "text": "?? docs/GJEPA_P1_Design_v2.6.md"
+        },
+        {
+          "line": 158,
+          "text": "?? docs/GJEPA_P1_Design_v2.7.md"
+        },
+        {
+          "line": 159,
+          "text": "?? docs/GJEPA_P1_Design_v2.8.md"
+        },
+        {
+          "line": 160,
+          "text": "?? docs/GJEPA_P1_Design_v2.9.md"
+        },
+        {
+          "line": 161,
+          "text": "?? docs/GJEPA_P1_Design_v3.0.md"
+        },
+        {
+          "line": 162,
+          "text": "?? docs/GJEPA_P1_Design_v3.1.md"
+        },
+        {
+          "line": 163,
+          "text": "?? docs/GJEPA_P1_Design_v3.2.md"
+        },
+        {
+          "line": 164,
+          "text": "?? docs/GJEPA_P1_Design_v3.3.md"
+        },
+        {
+          "line": 165,
+          "text": "?? docs/GJEPA_P1_Design_v3.4.md"
+        }
+      ]
+    },
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/logs/plot_fh.log",
+      "sha256": "41335e04b01f9d38331feb205e8c47826d296ece55d7a7ba3ccf5a625877aed5",
+      "bytes": 11189,
+      "matching_lines": [
+        {
+          "line": 1,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/_utils/__init__.py:27: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('anndata')` instead."
+        },
+        {
+          "line": 3,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/anndata/__init__.py:70: FutureWarning: Importing read_csv from `anndata` is deprecated. Import anndata.io.read_csv instead."
+        },
+        {
+          "line": 5,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/anndata/__init__.py:70: FutureWarning: Importing read_excel from `anndata` is deprecated. Import anndata.io.read_excel instead."
+        },
+        {
+          "line": 7,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/anndata/__init__.py:70: FutureWarning: Importing read_hdf from `anndata` is deprecated. Import anndata.io.read_hdf instead."
+        },
+        {
+          "line": 9,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/anndata/__init__.py:70: FutureWarning: Importing read_loom from `anndata` is deprecated. Import anndata.io.read_loom instead."
+        },
+        {
+          "line": 11,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/anndata/__init__.py:70: FutureWarning: Importing read_mtx from `anndata` is deprecated. Import anndata.io.read_mtx instead."
+        },
+        {
+          "line": 13,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/anndata/__init__.py:70: FutureWarning: Importing read_text from `anndata` is deprecated. Import anndata.io.read_text instead."
+        },
+        {
+          "line": 15,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/anndata/__init__.py:70: FutureWarning: Importing read_umi_tools from `anndata` is deprecated. Import anndata.io.read_umi_tools instead."
+        },
+        {
+          "line": 17,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/preprocessing/_pca.py:208: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('anndata')` instead."
+        },
+        {
+          "line": 19,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/preprocessing/_pca.py:208: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('anndata')` instead."
+        },
+        {
+          "line": 21,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/neighbors/__init__.py:411: FutureWarning: The method obsm_keys is deprecated and will be removed in the future. Use obsm instead of obsm_keys. (e.g. `k in adata.obsm` or `adata.obsm.keys() | {'u'}`)"
+        },
+        {
+          "line": 23,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/preprocessing/_pca.py:208: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('anndata')` instead."
+        },
+        {
+          "line": 25,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/neighbors/__init__.py:411: FutureWarning: The method obsm_keys is deprecated and will be removed in the future. Use obsm instead of obsm_keys. (e.g. `k in adata.obsm` or `adata.obsm.keys() | {'u'}`)"
+        },
+        {
+          "line": 27,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/neighbors/__init__.py:411: FutureWarning: The method obsm_keys is deprecated and will be removed in the future. Use obsm instead of obsm_keys. (e.g. `k in adata.obsm` or `adata.obsm.keys() | {'u'}`)"
+        },
+        {
+          "line": 29,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/preprocessing/_pca.py:208: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('anndata')` instead."
+        },
+        {
+          "line": 31,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/preprocessing/_pca.py:208: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('anndata')` instead."
+        },
+        {
+          "line": 33,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/neighbors/__init__.py:411: FutureWarning: The method obsm_keys is deprecated and will be removed in the future. Use obsm instead of obsm_keys. (e.g. `k in adata.obsm` or `adata.obsm.keys() | {'u'}`)"
+        },
+        {
+          "line": 35,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/preprocessing/_pca.py:208: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('anndata')` instead."
+        },
+        {
+          "line": 37,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/neighbors/__init__.py:411: FutureWarning: The method obsm_keys is deprecated and will be removed in the future. Use obsm instead of obsm_keys. (e.g. `k in adata.obsm` or `adata.obsm.keys() | {'u'}`)"
+        },
+        {
+          "line": 39,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/neighbors/__init__.py:411: FutureWarning: The method obsm_keys is deprecated and will be removed in the future. Use obsm instead of obsm_keys. (e.g. `k in adata.obsm` or `adata.obsm.keys() | {'u'}`)"
+        },
+        {
+          "line": 41,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/preprocessing/_pca.py:208: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('anndata')` instead."
+        },
+        {
+          "line": 43,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/preprocessing/_pca.py:208: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('anndata')` instead."
+        },
+        {
+          "line": 45,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/neighbors/__init__.py:411: FutureWarning: The method obsm_keys is deprecated and will be removed in the future. Use obsm instead of obsm_keys. (e.g. `k in adata.obsm` or `adata.obsm.keys() | {'u'}`)"
+        },
+        {
+          "line": 47,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/preprocessing/_pca.py:208: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('anndata')` instead."
+        },
+        {
+          "line": 49,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/neighbors/__init__.py:411: FutureWarning: The method obsm_keys is deprecated and will be removed in the future. Use obsm instead of obsm_keys. (e.g. `k in adata.obsm` or `adata.obsm.keys() | {'u'}`)"
+        },
+        {
+          "line": 51,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/neighbors/__init__.py:411: FutureWarning: The method obsm_keys is deprecated and will be removed in the future. Use obsm instead of obsm_keys. (e.g. `k in adata.obsm` or `adata.obsm.keys() | {'u'}`)"
+        },
+        {
+          "line": 53,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/preprocessing/_pca.py:208: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('anndata')` instead."
+        },
+        {
+          "line": 55,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/preprocessing/_pca.py:208: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('anndata')` instead."
+        },
+        {
+          "line": 57,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/neighbors/__init__.py:411: FutureWarning: The method obsm_keys is deprecated and will be removed in the future. Use obsm instead of obsm_keys. (e.g. `k in adata.obsm` or `adata.obsm.keys() | {'u'}`)"
+        },
+        {
+          "line": 59,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/preprocessing/_pca.py:208: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('anndata')` instead."
+        },
+        {
+          "line": 61,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/neighbors/__init__.py:411: FutureWarning: The method obsm_keys is deprecated and will be removed in the future. Use obsm instead of obsm_keys. (e.g. `k in adata.obsm` or `adata.obsm.keys() | {'u'}`)"
+        },
+        {
+          "line": 63,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/neighbors/__init__.py:411: FutureWarning: The method obsm_keys is deprecated and will be removed in the future. Use obsm instead of obsm_keys. (e.g. `k in adata.obsm` or `adata.obsm.keys() | {'u'}`)"
+        },
+        {
+          "line": 65,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/preprocessing/_pca.py:208: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('anndata')` instead."
+        },
+        {
+          "line": 67,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/preprocessing/_pca.py:208: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('anndata')` instead."
+        },
+        {
+          "line": 69,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/neighbors/__init__.py:411: FutureWarning: The method obsm_keys is deprecated and will be removed in the future. Use obsm instead of obsm_keys. (e.g. `k in adata.obsm` or `adata.obsm.keys() | {'u'}`)"
+        },
+        {
+          "line": 71,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/preprocessing/_pca.py:208: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('anndata')` instead."
+        },
+        {
+          "line": 73,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/neighbors/__init__.py:411: FutureWarning: The method obsm_keys is deprecated and will be removed in the future. Use obsm instead of obsm_keys. (e.g. `k in adata.obsm` or `adata.obsm.keys() | {'u'}`)"
+        },
+        {
+          "line": 75,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/neighbors/__init__.py:411: FutureWarning: The method obsm_keys is deprecated and will be removed in the future. Use obsm instead of obsm_keys. (e.g. `k in adata.obsm` or `adata.obsm.keys() | {'u'}`)"
+        },
+        {
+          "line": 77,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/preprocessing/_pca.py:208: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('anndata')` instead."
+        },
+        {
+          "line": 79,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/preprocessing/_pca.py:208: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('anndata')` instead."
+        },
+        {
+          "line": 81,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/neighbors/__init__.py:411: FutureWarning: The method obsm_keys is deprecated and will be removed in the future. Use obsm instead of obsm_keys. (e.g. `k in adata.obsm` or `adata.obsm.keys() | {'u'}`)"
+        },
+        {
+          "line": 83,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/preprocessing/_pca.py:208: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('anndata')` instead."
+        },
+        {
+          "line": 85,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/neighbors/__init__.py:411: FutureWarning: The method obsm_keys is deprecated and will be removed in the future. Use obsm instead of obsm_keys. (e.g. `k in adata.obsm` or `adata.obsm.keys() | {'u'}`)"
+        },
+        {
+          "line": 87,
+          "text": "/data/envs/gjepa/lib/python3.11/site-packages/scanpy/neighbors/__init__.py:411: FutureWarning: The method obsm_keys is deprecated and will be removed in the future. Use obsm instead of obsm_keys. (e.g. `k in adata.obsm` or `adata.obsm.keys() | {'u'}`)"
+        }
+      ]
+    },
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/results/figure_metrics.json",
+      "sha256": "9e440885980ee52e846239e25e4b6f19c6565c579559234474820ee081337bd1",
+      "bytes": 5114,
+      "matching_lines": [
+        {
+          "line": 3,
+          "text": "    \"fasthigashi\": {"
+        },
+        {
+          "line": 24,
+          "text": "    \"ARCH3D legacy\": {"
+        },
+        {
+          "line": 131,
+          "text": "    \"fasthigashi\": {"
+        },
+        {
+          "line": 146,
+          "text": "    \"ARCH3D legacy\": {"
+        }
+      ]
+    },
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/results/fit_error.txt",
+      "sha256": "dded7a470d831ff53ab5d3ee532b9946b46260cbe3803db0505be175663f4ee0",
+      "bytes": 1352,
+      "matching_lines": [
+        {
+          "line": 2,
+          "text": "  File \"/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/src/run_fh.py\", line 171, in <module>"
+        },
+        {
+          "line": 4,
+          "text": "  File \"/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/src/run_fh.py\", line 106, in main"
+        },
+        {
+          "line": 5,
+          "text": "    model = FastHigashi("
+        },
+        {
+          "line": 7,
+          "text": "  File \"/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/FastHigashi_Wrapper.py\", line 157, in __init__"
+        },
+        {
+          "line": 10,
+          "text": "  File \"/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/FastHigashi_Wrapper.py\", line 69, in get_free_gpu"
+        },
+        {
+          "line": 12,
+          "text": "  File \"/data/envs/gjepa/lib/python3.11/site-packages/torch/cuda/__init__.py\", line 476, in set_device"
+        }
+      ]
+    },
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/results/gates.json",
+      "sha256": "79d0277dfe23ae4120d3133f4c372bd172231342632f9cebf3f94cd8640492a3",
+      "bytes": 560,
+      "matching_lines": [
+        {
+          "line": 3,
+          "text": "  \"FAST_HIGASHI_ACTUALLY_EXECUTED\": \"YES\","
+        },
+        {
+          "line": 12,
+          "text": "  \"embedding_key\": \"embed_l2_norm_correct_coverage_fh\","
+        }
+      ]
+    },
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/results/verdict.json",
+      "sha256": "1e3242d72688aced21d6c7b650c0dc2af03b339ebc2c15a46b42401a2230d687",
+      "bytes": 841,
+      "matching_lines": [
+        {
+          "line": 2,
+          "text": "  \"FAST_HIGASHI_ACTUALLY_EXECUTED\": \"YES\","
+        },
+        {
+          "line": 10,
+          "text": "  \"embedding_file\": \"results/fh_computed_embedding.npz\","
+        },
+        {
+          "line": 11,
+          "text": "  \"embedding_key\": \"embed_l2_norm_correct_coverage_fh\","
+        },
+        {
+          "line": 12,
+          "text": "  \"rank\": 64,"
+        },
+        {
+          "line": 13,
+          "text": "  \"resolution_bp\": 500000,"
+        }
+      ]
+    },
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/PFC tutorial.ipynb",
+      "sha256": "d5316f44ab01ce0a1ca34d9bf32eda63ebd0d87f3eeff55c8909ae4139a9a885",
+      "bytes": 188365,
+      "matching_lines": [
+        {
+          "line": 7,
+          "text": "    \"# Fast-Higashi on Lee et al. dataset (sn-m3c-seq on PFC)\""
+        },
+        {
+          "line": 22,
+          "text": "    \"To run Fast-Higashi for a new dataset, please prepare the same input files for the Higashi software. Use the Higashi software `higashi.process_data()` to transform contact pair files to sparse contact maps. The config JSON file you used for Higashi software will be the exact same config JSON file you will use for Fast-Higashi. It only contains one extra parameter `resolution_fh=[xx]` where `xx` could generally be the same as the resolution you used for scHi-C analysis.\\n\","
+        },
+        {
+          "line": 25,
+          "text": "    \"### Install Fast-Higashi\\n\","
+        },
+        {
+          "line": 27,
+          "text": "    \"2. `conda install -c ruochiz fasthigashi`\\n\","
+        },
+        {
+          "line": 28,
+          "text": "    \"(Although fasthigashi would install pytorch when needed, there is no guarantee that it will install the correct version with cuda support. It is recommended to install pytorch separately before higashi.)\""
+        },
+        {
+          "line": 54,
+          "text": "    \"from fasthigashi.FastHigashi_Wrapper import *\\n\","
+        },
+        {
+          "line": 57,
+          "text": "    \"config = \\\"/work/magroup/ruochiz/fast_higashi_git/config_pfc.JSON\\\"\""
+        },
+        {
+          "line": 64,
+          "text": "    \"### 2. Process data for fast-higashi model (pack from sparse mtx to tensors)\\n\","
+        },
+        {
+          "line": 566,
+          "text": "      \"cache file = /work/magroup/ruochiz/fast_higashi_git/pfc_500k/cache_intra_500000.pkl\\n\","
+        },
+        {
+          "line": 1555,
+          "text": "      \"saving cached input to /work/magroup/ruochiz/fast_higashi_git/pfc_500k/cache_intra_500000.pkl\\n\","
+        },
+        {
+          "line": 1587,
+          "text": "    \"model = FastHigashi(config_path=config,\\n\","
+        },
+        {
+          "line": 1588,
+          "text": "    \"\\t             path2input_cache=\\\"/work/magroup/ruochiz/fast_higashi_git/pfc_500k\\\",\\n\","
+        },
+        {
+          "line": 1589,
+          "text": "    \"\\t             path2result_dir=\\\"/work/magroup/ruochiz/fast_higashi_git/pfc_500k\\\",\\n\","
+        },
+        {
+          "line": 1617,
+          "text": "      \"dim1_0.6_rank_256_niterp_1_\\n\","
+        },
+        {
+          "line": 2560,
+          "text": "    \"                rank=256,\\n\","
+        },
+        {
+          "line": 2586,
+          "text": "      \"image/png\": \"iVBORw0KGgoAAAANSUhEUgAABC4AAAKwCAYAAABXkz6vAAAABHNCSVQICAgIfAhkiAAAAAlwSFlzAAALEgAACxIB0t1+/AAAADh0RVh0U29mdHdhcmUAbWF0cGxvdGxpYiB2ZXJzaW9uMy4xLjMsIGh0dHA6Ly9tYXRwbG90bGliLm9yZy+AADFEAAAgAElEQVR4nOzdeXxTVd4/8M9N0jRN93RJN0j3lbZCoci++VNUUEQdZeuIo07FB3hk8XFGRIYZx10ZUAbHERxAEDdAGEDF0YKgYFGW0pVKCy0t3femWe79/VHKsBRoSdqk7ef9evXV5txzz/kGwZx+71kESZJARERERERERGSPZLYOgIiIiIiIiIjoWpi4ICIiIiIiIiK7xcQFEREREREREdktJi6IiIiIiIiIyG4xcUFEREREREREdouJCyIiIiIiIiKyWwpbB9Aeb29vKTg42NZhEBH1SEeOHKmQJMnHwjZ8FQrFPwEMQN9JcosAMkwm02NJSUlltg6Gbh7HEUREluFYos/oMWMfu0xcBAcHIz093dZhEBH1SIIgFFrahkKh+Kefn1+Mj49PtUwmk6wRl70TRVEoLy+PLS0t/SeAe2wdD908jiOIiCzDsUTf0JPGPsx8ERFRewb4+PjU9aWBhkwmk3x8fGrR+mSIiIiILNPnxhI9TU8a+zBxQURE7ZH1xYHGhffMz0YiIiLL9cmxRE/TU8Y+dh8gERH1XevXr/cQBCHpl19+UV2v3rPPPuvXXTERERERUfdi4oKIiOzWRx99pBk0aFDDhg0bNNert3LlSv/2ykVRhNls7prgiIiIyK7l5OQoIyIi4jpaf+XKlV4FBQUON6qTkpLSv6Ntzp07N9DPzy9BrVYPvLQ8Ly9POXTo0MiYmJjYyMjI2C1btrgDQGlpqXzo0KGRarV64KX91NfXy8aOHRseEhISFx4eHjdnzpzAtmu7d+92iY2NjVEoFEnr1q3zvLSf1NTUoPDw8LjQ0NC4Rx55pJ8oih0N3a4wcUFERBarMGzTZDZOiT/eMCops3FKfIVh23UTDR1RW1srS09Pd1m3bl3B1q1bPQGgsLDQYfDgwVHR0dGxERERcXv27HGZM2dOYEtLiyw6Ojr2nnvuCcnJyVGGhobGzZw5s39cXFxsfn6+8t1339VERkbGRkRExD355JOBN+qbiIiIutfGHws1yS/ujQ959t9JyS/ujd/4Y6HFY4lOx7Bxo/eZM2eum7jorClTptQcOnQo68rypUuX+k+dOrU6Kysrc/Pmzb8uWLCgPwCo1Wpp+fLl55YtW1Z05T0LFy48f/r06ZMZGRmZhw4dcvn444/dACA0NNSwbt26gsmTJ1deWv/rr792Pnz4sEt2dvbJ3Nzck0ePHnXetWuXqzXfX3dh4oKIiCxSYdimKTGs0pmkSiUAmKRKZYlhlc7S5MWHH37oMXbs2NqEhIQWDw8P8/fff69eu3at"
+        }
+      ]
+    },
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/README.md",
+      "sha256": "3851485141a5cde2f211499d10490226b653ce0713bb6d1fb953cf70f0603f3d",
+      "bytes": 2031,
+      "matching_lines": [
+        {
+          "line": 1,
+          "text": "# Fast-Higashi: Ultrafast and interpretable single-cell 3D genome analysis"
+        },
+        {
+          "line": 4,
+          "text": "Fast-Higashi is an interpretable model that takes single-cell Hi-C (scHi-C) contact maps as input and jointly infers cell embeddings as well as meta-interactions."
+        },
+        {
+          "line": 5,
+          "text": "![figs/fig1.png](https://github.com/ma-compbio/Fast-Higashi/blob/main/figs/fig1.png)"
+        },
+        {
+          "line": 8,
+          "text": "We now have Fast-Higashi on conda!"
+        },
+        {
+          "line": 11,
+          "text": "`conda install -c ruochiz fasthigashi`"
+        },
+        {
+          "line": 13,
+          "text": "`mamba install -c ruochiz fasthigashi`"
+        },
+        {
+          "line": 15,
+          "text": "After that install the latest pytorch with corresponding CUDA support. Check https://pytorch.org for details. Note that fasthigashi won't check if you have pytorch installed. So, the user would have to install the correct pytorch version individually."
+        },
+        {
+          "line": 18,
+          "text": "git clone https://github.com/ma-compbio/Fast-Higashi/"
+        },
+        {
+          "line": 19,
+          "text": "cd Fast-Higashi"
+        },
+        {
+          "line": 27,
+          "text": "Detailed documentation will be updated here at the [Higashi wiki](https://github.com/ma-compbio/Higashi/wiki/Fast-Higashi-Usage)"
+        },
+        {
+          "line": 30,
+          "text": "- [Lee et al. (sn-m3c-seq on PFC)](https://github.com/ma-compbio/Fast-Higashi/blob/main/PFC%20tutorial.ipynb)"
+        },
+        {
+          "line": 39,
+          "text": "\ttitle = {Ultrafast and interpretable single-cell 3D genome analysis with Fast-Higashi},"
+        },
+        {
+          "line": 51,
+          "text": "![figs/Overview.png](https://github.com/ma-compbio/Fast-Higashi/blob/main/figs/higashi_cellsystems.png)"
+        }
+      ]
+    },
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/FastHigashi_Wrapper.py",
+      "sha256": "0b0d640278f27f93edd48cb495704209749ec7659fb101eb2389746ce8f8108e",
+      "bytes": 34900,
+      "matching_lines": [
+        {
+          "line": 13,
+          "text": "\tfrom .parafac2_intergrative import Fast_Higashi_core"
+        },
+        {
+          "line": 18,
+          "text": "\t\tfrom parafac2_intergrative import Fast_Higashi_core"
+        },
+        {
+          "line": 30,
+          "text": "\tparser.add_argument('--rank', type=int, default=256)"
+        },
+        {
+          "line": 88,
+          "text": "# \t\tprint (\"Otherwise Fast-Higashi would have an incorrect estimation of the gpu memory\")"
+        },
+        {
+          "line": 115,
+          "text": "class FastHigashi():"
+        },
+        {
+          "line": 139,
+          "text": "\t\tself.fh_resolutions = self.config['resolution_fh']"
+        },
+        {
+          "line": 433,
+          "text": "\t\tscale = int(1000000 / self.config['resolution'])"
+        },
+        {
+          "line": 471,
+          "text": "\t\ttensor_list = [None] * len(self.fh_resolutions) * len(self.chrom_list)"
+        },
+        {
+          "line": 476,
+          "text": "\t\tfor res in self.fh_resolutions:"
+        },
+        {
+          "line": 490,
+          "text": "\t\t\t\tmerge_fac_row=int(res / self.config['resolution']), merge_fac_col=int(res / self.config['resolution']),"
+        },
+        {
+          "line": 535,
+          "text": "\t\t\t\t\tresolution=res)"
+        },
+        {
+          "line": 658,
+          "text": "\t\t\t\t  rank=256,"
+        },
+        {
+          "line": 664,
+          "text": "\t\tself.rank = rank"
+        },
+        {
+          "line": 665,
+          "text": "\t\tsave_str = \"dim1_%.1f_rank_%d_niterp_%d_%s\" % (dim1, rank, n_iter_parafac, extra)"
+        },
+        {
+          "line": 670,
+          "text": "\t\t\tself.model = Fast_Higashi_core(rank=rank, off_diag=self.off_diag, res_list=self.fh_resolutions).to(self.device)"
+        },
+        {
+          "line": 705,
+          "text": "\t\t\t\t  rank=256,"
+        },
+        {
+          "line": 708,
+          "text": "\t\tsave_str = \"dim1_%.1f_rank_%d_niterp_%d_%s\" % (dim1, rank, n_iter_parafac, extra)"
+        },
+        {
+          "line": 753,
+          "text": "\t\tfinal_dim = self.rank if final_dim is None else final_dim"
+        },
+        {
+          "line": 791,
+          "text": "\tdef calc_modularity(self, A, label, resolution=1, normalize=True):"
+        },
+        {
+          "line": 805,
+          "text": "\t\tscore -= k @ k * resolution"
+        },
+        {
+          "line": 808,
+          "text": "\t\t\tmax_score = k @ (1 - k*resolution)"
+        },
+        {
+          "line": 886,
+          "text": "\twrapper = FastHigashi(config_path=args.config,"
+        },
+        {
+          "line": 906,
+          "text": "\t                  rank=args.rank,"
+        },
+        {
+          "line": 912,
+          "text": "\t                   rank=args.rank,"
+        },
+        {
+          "line": 920,
+          "text": "\tembed = wrapper.fetch_cell_embedding(final_dim=args.rank,"
+        },
+        {
+          "line": 944,
+          "text": "\t# evaluate_combine(wrapper.config, wrapper.sig_list, [slice(None)], embed['embed_l2_norm_correct_coverage_fh'], project=None,"
+        }
+      ]
+    },
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/Fast_process.py",
+      "sha256": "17715b3b74f1181230b36fb937c8e3383e041118271a692c46a15ab0a1addc61",
+      "bytes": 10939,
+      "matching_lines": [
+        {
+          "line": 74,
+          "text": "\tres = config['resolution']"
+        },
+        {
+          "line": 112,
+          "text": "\tres = config['resolution']"
+        }
+      ]
+    },
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/parafac2_intergrative.py",
+      "sha256": "7a38e38b9d6854a5b06b2af4ac7f47432fd6187ffc8261fe62c3c4d7f108eb5c",
+      "bytes": 36060,
+      "matching_lines": [
+        {
+          "line": 24,
+          "text": "## rank: R"
+        },
+        {
+          "line": 45,
+          "text": "class Fast_Higashi_core():"
+        },
+        {
+          "line": 47,
+          "text": "\tdef __init__(self, rank, off_diag, res_list):"
+        },
+        {
+          "line": 48,
+          "text": "\t\tself.rank = rank"
+        },
+        {
+          "line": 62,
+          "text": "\t\trank = self.rank"
+        },
+        {
+          "line": 76,
+          "text": "\t\t# B one for each chromosome (multi-resolution)"
+        },
+        {
+          "line": 102,
+          "text": "\t\t\tnum_bin_1m = int(math.ceil(chrom_data.num_bin * chrom_data.resolution / 1000000))"
+        },
+        {
+          "line": 104,
+          "text": "\t\t\t                          chrom_data.resolution / 1000000)) + 2 * self.off_diag + 1,"
+        },
+        {
+          "line": 110,
+          "text": "\t\t\tll = int(math.ceil(1000000 / chrom_data.resolution))"
+        },
+        {
+          "line": 160,
+          "text": "\t\t\t\t\t\t\t\tprint (B.shape, feats_start, feats_dim, num_bin_1m, chrom_data.resolution, chrom_data.num_bin, chrom_data.chrom)"
+        },
+        {
+          "line": 285,
+          "text": "\t\tmeta_embedding = U[:, :rank]"
+        },
+        {
+          "line": 286,
+          "text": "\t\tSVh = Vh[:rank].mul_(S[:rank, None])"
+        },
+        {
+          "line": 314,
+          "text": "\t\trank = self.rank"
+        },
+        {
+          "line": 421,
+          "text": "\t\t\t\t# lhs: rank, # bin1, size"
+        },
+        {
+          "line": 483,
+          "text": "\t\tmeta_embedding, S = project2orthogonal(SVD_term.T, rank=rank, compute_device=device)"
+        },
+        {
+          "line": 554,
+          "text": "\t\trank = self.rank"
+        },
+        {
+          "line": 559,
+          "text": "\t\t\tsize_list = [min(int(chrom_data.shape[0] * size_ratio * chrom_data.resolution / 1000000), rank)"
+        },
+        {
+          "line": 616,
+          "text": "\t\t\ttorch.empty([self.chrom2num_bin[chrom], self.chrom2size[chrom], rank], dtype=torch.float32)"
+        },
+        {
+          "line": 673,
+          "text": "\t\t\t# Run parafac on projected tensors (size of (dim1, size, rank))"
+        },
+        {
+          "line": 682,
+          "text": "\t\t\t\t\trank=self.chrom2size[chrom],"
+        },
+        {
+          "line": 753,
+          "text": "\t\trank = self.rank"
+        },
+        {
+          "line": 771,
+          "text": "\t\t\t\t# lhs: rank, # bin1, size"
+        },
+        {
+          "line": 831,
+          "text": "\t\tmeta_embedding, S = project2orthogonal(SVD_term.T, rank=rank, compute_device=device)"
+        }
+      ]
+    },
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/parafac_integrative.py",
+      "sha256": "604fdb9a95d9a472dd41cb38752e21672ac76e11a8290c0bb62f93ecc16fc183",
+      "bytes": 2694,
+      "matching_lines": [
+        {
+          "line": 29,
+          "text": "\t\tX, rank, n_iter_max=100, init=None, verbose=False,"
+        },
+        {
+          "line": 44,
+          "text": "\t\t# A = torch.full([rank] * 2, 1. if share_factors[i] == 'shared' else (1.+l2_reg), **context)"
+        },
+        {
+          "line": 45,
+          "text": "\t\tA = torch.full([rank] * 2, 1., **context)"
+        }
+      ]
+    },
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/preprocessing.py",
+      "sha256": "b08c2a817f70c55e03c5423b6d17d3b791b17284ba66d3e133fc89809bacd506",
+      "bytes": 16216,
+      "matching_lines": [
+        {
+          "line": 108,
+          "text": "\t\trank_mean = df.stack().groupby(df.rank(method='first').stack().astype(int)).mean()"
+        },
+        {
+          "line": 109,
+          "text": "\t\tdf = df.rank(method='min').stack().astype(int).map(rank_mean).unstack()"
+        },
+        {
+          "line": 298,
+          "text": "\t\toff_diag = int(50000000 / config['resolution'])"
+        },
+        {
+          "line": 301,
+          "text": "\t\tfac_size = int(300000 / config['resolution'])"
+        }
+      ]
+    },
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/project2orthogonal.py",
+      "sha256": "a748c35100c7ff7411e394e8762f9caa2bdf70933baeb7d3540c175de8b001c7",
+      "bytes": 4939,
+      "matching_lines": [
+        {
+          "line": 6,
+          "text": "def project2orthogonal(matrix: torch.Tensor, rank:int, compute_device:torch.device):"
+        },
+        {
+          "line": 8,
+          "text": "\tif rank is None: rank = min(matrix.shape[-2:])"
+        },
+        {
+          "line": 13,
+          "text": "\t\t\t\tfinal =  U[..., :rank].to(compute_device) @ Vh[..., :rank, :].to(compute_device)"
+        },
+        {
+          "line": 16,
+          "text": "\t\t\t\t\tfinal = U[..., :rank].to(compute_device) @ Vh[..., :rank, :].to(compute_device)"
+        },
+        {
+          "line": 19,
+          "text": "\t\t\t\tfinal = U[..., :rank].to(compute_device) @ Vh[..., :rank, :].to(compute_device)"
+        },
+        {
+          "line": 22,
+          "text": "\t\t\tfinal = U[..., :rank].to(compute_device) @ Vh[..., :rank, :].to(compute_device)"
+        },
+        {
+          "line": 23,
+          "text": "\t\t# a = U[..., :rank].to(compute_device) @ Vh[..., :rank, :].to(compute_device)"
+        },
+        {
+          "line": 29,
+          "text": "\t\treturn final, S[..., :rank]"
+        },
+        {
+          "line": 41,
+          "text": "\t\teigvecs = eigvecs[..., -rank:].flip(-1)"
+        },
+        {
+          "line": 59,
+          "text": "# def project2orthogonal(matrix: torch.Tensor, rank:int, compute_device:torch.device):"
+        },
+        {
+          "line": 61,
+          "text": "# \tif rank is None: rank = min(matrix.shape[-2:])"
+        },
+        {
+          "line": 64,
+          "text": "# \treturn U[..., :rank].to(compute_device) @ Vh[..., :rank, :].to(compute_device), S[..., :rank]"
+        },
+        {
+          "line": 67,
+          "text": "# def project2orthogonal_ill(matrix: torch.Tensor, rank:int, compute_device:torch.device):"
+        },
+        {
+          "line": 69,
+          "text": "# \tif rank is None: rank = min(matrix.shape[-2:])"
+        },
+        {
+          "line": 81,
+          "text": "# \teigvecs = eigvecs[..., -rank:].flip(-1)"
+        },
+        {
+          "line": 98,
+          "text": "def torch_svd_eigh(matrix, rank=None):"
+        },
+        {
+          "line": 99,
+          "text": "\tif rank is None: rank = min(matrix.shape[-2:])"
+        },
+        {
+          "line": 109,
+          "text": "\t\tS = S[..., -rank:].flip(-1).sub_(kk).clip_(min=kkk).sqrt_()"
+        },
+        {
+          "line": 110,
+          "text": "\t\tU = U[..., -rank:].flip(-1)"
+        },
+        {
+          "line": 118,
+          "text": "\t\tS = S[..., -rank:].flip(-1).sub_(kk).clip_(min=kkk).sqrt_()"
+        },
+        {
+          "line": 119,
+          "text": "\t\tV = V[..., -rank:].flip(-1)"
+        }
+      ]
+    },
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/sparse_for_schic.py",
+      "sha256": "7a6c7a5e98ade8ce9c39bf65d4b499dc71204ecfce721b619cb6718987ad2148",
+      "bytes": 24143,
+      "matching_lines": [
+        {
+          "line": 358,
+          "text": "\t             upper_sim=False, compact=False, flank=0, chrom='chr1', resolution=10000):"
+        },
+        {
+          "line": 367,
+          "text": "\t\t# chrom: the chromosome of this dataset (which can associate it with other dataset of same chrom but different resolution)"
+        },
+        {
+          "line": 368,
+          "text": "\t\t# resolution: the resolution of this dataset"
+        },
+        {
+          "line": 370,
+          "text": "\t\tself.resolution = resolution"
+        }
+      ]
+    },
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/setup.py",
+      "sha256": "bb1761202a7931ec296cf48b488150fd7121cd0417db5ad7b793b67419dc480c",
+      "bytes": 497,
+      "matching_lines": [
+        {
+          "line": 4,
+          "text": "    name='fast-higashi',"
+        },
+        {
+          "line": 6,
+          "text": "    description='Fast-Higashi: Ultrafast and interpretable single-cell 3D genome analysis',"
+        },
+        {
+          "line": 7,
+          "text": "    url='https://github.com/ma-compbio/Fast-Higashi',"
+        }
+      ]
+    },
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/contract.py",
+      "sha256": "a42ad5ed83e0903ee9458d0a8973986c6bb2c12098f9c60ccb28f9ec7af9f0f2",
+      "bytes": 40341,
+      "matching_lines": [
+        {
+          "line": 901,
+          "text": "                \" - the number and rank of the array arguments must match the original expression. \""
+        },
+        {
+          "line": 990,
+          "text": "        the same rank (number of dimensions) as the original shapes, however, if"
+        }
+      ]
+    },
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/tests/test_edge_cases.py",
+      "sha256": "db330d30add8a8e84463142ef77eea93f72c2b1502644cc45de5bf7dd7227994",
+      "bytes": 5283,
+      "matching_lines": [
+        {
+          "line": 30,
+          "text": "    # check still get errors when wrong ranks supplied to expression"
+        }
+      ]
+    },
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/src/build_sparse.py",
+      "sha256": "1a5c8e88b3e6198a53680483289e81d393b6c511563504e1368787d1db6948b0",
+      "bytes": 11868,
+      "matching_lines": [
+        {
+          "line": 1,
+          "text": "\"\"\"Build the official Fast-Higashi 500 kb cis matrices for the locked 837 cells."
+        },
+        {
+          "line": 25,
+          "text": "FH = ROOT / \"sandbox\" / \"Fast-Higashi\""
+        },
+        {
+          "line": 28,
+          "text": "from fasthigashi.Fast_process import data2mtx  # noqa: E402"
+        },
+        {
+          "line": 30,
+          "text": "R51 = REPO / \"reports/gjepa_v34_m6r51_gage837_cohort_recovery_20261116/manifests\""
+        },
+        {
+          "line": 31,
+          "text": "CACHE = REPO / \"reports/gjepa_pq_p0_m5r3_real_joint_steps_20261025/cache\""
+        },
+        {
+          "line": 32,
+          "text": "SIZES = REPO / \"src/third_party/arch3d/digitalcell/data/ref/hg38.chrom.sizes\""
+        },
+        {
+          "line": 38,
+          "text": "RESOLUTION = 500000"
+        },
+        {
+          "line": 99,
+          "text": "    n_bin = int(np.ceil(size / RESOLUTION))"
+        },
+        {
+          "line": 101,
+          "text": "    config = {\"chrom_list\": [chrom], \"resolution\": RESOLUTION}"
+        },
+        {
+          "line": 116,
+          "text": "    bins = {name: int(np.ceil(sizes[name] / RESOLUTION)) for name in CHROMS}"
+        },
+        {
+          "line": 160,
+          "text": "                slot[\"bins\"][left][0].append(pos1 // RESOLUTION)"
+        },
+        {
+          "line": 161,
+          "text": "                slot[\"bins\"][left][1].append(pos2 // RESOLUTION)"
+        },
+        {
+          "line": 260,
+          "text": "        \"resolution\": RESOLUTION,"
+        }
+      ]
+    },
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/src/check_sparse.py",
+      "sha256": "5a2d64b4c7933b2c85f772f3c5b9ed26de048644e0c9653bc317ea62c9e2d7f1",
+      "bytes": 5798,
+      "matching_lines": [
+        {
+          "line": 22,
+          "text": "sys.path.insert(0, str(ROOT / \"sandbox\" / \"Fast-Higashi\"))"
+        },
+        {
+          "line": 23,
+          "text": "from fasthigashi.Fast_process import data2mtx  # noqa: E402"
+        },
+        {
+          "line": 30,
+          "text": "CACHE = REPO / \"reports/gjepa_pq_p0_m5r3_real_joint_steps_20261025/cache\""
+        },
+        {
+          "line": 31,
+          "text": "SIZES = REPO / \"src/third_party/arch3d/digitalcell/data/ref/hg38.chrom.sizes\""
+        },
+        {
+          "line": 32,
+          "text": "RESOLUTION = 500000"
+        },
+        {
+          "line": 79,
+          "text": "            n_bin = int(np.ceil(sizes[name] / RESOLUTION))"
+        },
+        {
+          "line": 82,
+          "text": "                {\"chrom_list\": [name], \"resolution\": RESOLUTION},"
+        }
+      ]
+    },
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/src/plot_fh.py",
+      "sha256": "e250714a2355741d3ce74c37180ee31b2d0b12b3712d0d21bad49cc3b6c7084d",
+      "bytes": 13131,
+      "matching_lines": [
+        {
+          "line": 1,
+          "text": "\"\"\"Draw the Fast-Higashi Fig 6a/6c panels and the same-cell comparison."
+        },
+        {
+          "line": 26,
+          "text": "R52 = REPO / \"reports/gjepa_v34_m6r52_gageseq_full837_fig6ac_20261116\""
+        },
+        {
+          "line": 27,
+          "text": "R24 = REPO / \"reports/gjepa_v32_m6r24_geometric_softbackground_20261110\""
+        },
+        {
+          "line": 28,
+          "text": "R48 = REPO / \"reports/gjepa_v34_m6r48_signed_sketch_readout_20261116\""
+        },
+        {
+          "line": 195,
+          "text": "    fh_path = ROOT / \"results\" / \"fh_computed_embedding.npz\""
+        },
+        {
+          "line": 197,
+          "text": "        raise SystemExit(\"FAST-HIGASHI EMBEDDING MISSING\")"
+        },
+        {
+          "line": 202,
+          "text": "    if str(fh[\"embedding_key\"]) != \"embed_l2_norm_correct_coverage_fh\":"
+        },
+        {
+          "line": 207,
+          "text": "    metrics6a = {\"fasthigashi\": knn_tables(space6a, labels, 30)}"
+        },
+        {
+          "line": 216,
+          "text": "        \"fasthigashi\": dpt_metrics("
+        },
+        {
+          "line": 225,
+          "text": "        ROOT / \"figures\" / \"fig6a_FASTHIGASHI_RECOMPUTED_837.png\","
+        },
+        {
+          "line": 228,
+          "text": "        \"Fast-Higashi 500kb, 837-cell author-method reimplementation\","
+        },
+        {
+          "line": 233,
+          "text": "        ROOT / \"figures\" / \"fig6c_FASTHIGASHI_RECOMPUTED_621.png\","
+        },
+        {
+          "line": 244,
+          "text": "        (\"Fast-Higashi\", embedding),"
+        },
+        {
+          "line": 245,
+          "text": "        (\"ARCH3D legacy\", matrices[\"legacy\"]),"
+        },
+        {
+          "line": 251,
+          "text": "    stored = {\"Fast-Higashi\": (umap, dc)}"
+        }
+      ]
+    },
+    {
+      "path": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/src/run_fh.py",
+      "sha256": "eb6649a139e53ffbdacd91c88a167c74cc7f8fbf4a857b25e7b8fa7f77c79398",
+      "bytes": 6690,
+      "matching_lines": [
+        {
+          "line": 1,
+          "text": "\"\"\"Run the locked Fast-Higashi decomposition on the 837-cell 500 kb matrices."
+        },
+        {
+          "line": 4,
+          "text": "embed_l2_norm_correct_coverage_fh, with QC order restored."
+        },
+        {
+          "line": 24,
+          "text": "sys.path.insert(0, str(ROOT / \"sandbox\" / \"Fast-Higashi\"))"
+        },
+        {
+          "line": 43,
+          "text": "from fasthigashi.FastHigashi_Wrapper import FastHigashi  # noqa: E402"
+        },
+        {
+          "line": 48,
+          "text": "    log_path = ROOT / \"logs\" / \"fast_higashi.log\""
+        },
+        {
+          "line": 87,
+          "text": "        \"resolution\": 500000,"
+        },
+        {
+          "line": 88,
+          "text": "        \"resolution_fh\": [500000],"
+        },
+        {
+          "line": 95,
+          "text": "        source_sizes = Path(\"/data/projects/VirtualGenome/Virtual-Genome/src/third_party/arch3d/digitalcell/data/ref/hg38.chrom.sizes\")"
+        },
+        {
+          "line": 101,
+          "text": "    config_path = ROOT / \"configs\" / \"fasthigashi_837.json\""
+        },
+        {
+          "line": 105,
+          "text": "    say(\"construct FastHigashi off_diag=100 filter=False do_conv=False do_rwr=True do_col=False no_col=False\")"
+        },
+        {
+          "line": 106,
+          "text": "    model = FastHigashi("
+        },
+        {
+          "line": 120,
+          "text": "    model.run_model(dim1=0.6, rank=64, n_iter_parafac=1, tol=1e-5, extra=\"r52b837\")"
+        },
+        {
+          "line": 124,
+          "text": "    key = \"embed_l2_norm_correct_coverage_fh\""
+        },
+        {
+          "line": 131,
+          "text": "    np.savez("
+        },
+        {
+          "line": 132,
+          "text": "        ROOT / \"results\" / \"fh_computed_embedding.npz\","
+        },
+        {
+          "line": 135,
+          "text": "        source=np.asarray([\"r52b_fasthigashi_fit\"] * 837),"
+        },
+        {
+          "line": 138,
+          "text": "        rank=np.asarray(64),"
+        },
+        {
+          "line": 144,
+          "text": "    with (ROOT / \"manifests\" / \"fast_higashi_fit_cells.tsv\").open(\"w\", newline=\"\") as handle:"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "npz_arrays": {
+    "embeddings": {
+      "shape": [
+        837,
+        64
+      ],
+      "dtype": "float64",
+      "finite": true,
+      "candidate_row_axis_0": true
+    },
+    "cell_ids": {
+      "shape": [
+        837
+      ],
+      "dtype": "<U17",
+      "id_check": {
+        "n": 837,
+        "unique": 837,
+        "matches_837_set": true,
+        "matches_621_set": false,
+        "same_order_as_fit_manifest": true,
+        "first_5": [
+          "CD-0722-1_A1,A5",
+          "CD-0722-1_A1,E3",
+          "CD-0722-1_A2,B7",
+          "CD-0722-1_A2,D12",
+          "CD-0722-1_A2,E9"
+        ],
+        "last_5": [
+          "CD-0722-4_H11,H6",
+          "CD-0722-4_H12,C4",
+          "CD-0722-4_H12,C11",
+          "CD-0722-4_H12,D2",
+          "CD-0722-4_H12,H8"
+        ]
+      }
+    },
+    "source": {
+      "shape": [
+        837
+      ],
+      "dtype": "<U20",
+      "id_check": {
+        "n": 837,
+        "unique": 1,
+        "matches_837_set": false,
+        "matches_621_set": false,
+        "same_order_as_fit_manifest": false,
+        "first_5": [
+          "r52b_fasthigashi_fit",
+          "r52b_fasthigashi_fit",
+          "r52b_fasthigashi_fit",
+          "r52b_fasthigashi_fit",
+          "r52b_fasthigashi_fit"
+        ],
+        "last_5": [
+          "r52b_fasthigashi_fit",
+          "r52b_fasthigashi_fit",
+          "r52b_fasthigashi_fit",
+          "r52b_fasthigashi_fit",
+          "r52b_fasthigashi_fit"
+        ]
+      }
+    },
+    "embedding_key": {
+      "shape": [],
+      "dtype": "<U33"
+    },
+    "commit": {
+      "shape": [],
+      "dtype": "<U40"
+    },
+    "rank": {
+      "shape": [],
+      "dtype": "int64",
+      "finite": true
+    },
+    "final_do_col": {
+      "shape": [],
+      "dtype": "bool",
+      "finite": true
+    },
+    "good_qc_num": {
+      "shape": [],
+      "dtype": "int64",
+      "finite": true
+    }
+  },
+  "source_scope_truncated": false,
+  "report_entries_seen": 160,
+  "manifest_exact_cohort": true,
+  "note": "Set equality does not prove row alignment. Inspect actual save code and explicit ordered ID array or writer/manifest linkage. No model pickle opened. No FH/joint DPT computed."
+}

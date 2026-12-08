@@ -1,0 +1,12 @@
+{
+  "status": "G04C2_EVIDENCE_RETURNED",
+  "cells": 621,
+  "complete_coordinates": [
+    "RNA",
+    "FH",
+    "JOINT_RAW",
+    "JOINT_BALANCED"
+  ],
+  "no_permanent_partition": true,
+  "scientific_coordinate_approved": false
+}

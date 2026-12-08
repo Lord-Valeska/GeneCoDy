@@ -1,0 +1,8 @@
+{
+  "executable": "/data/envs/gjepa/bin/python",
+  "python": "3.11.15 (main, Jun 11 2026, 15:20:16) [GCC 14.3.0]",
+  "scanpy": "1.10.2",
+  "anndata": "0.12.18",
+  "numpy": "1.26.4",
+  "scipy": "1.14.1"
+}

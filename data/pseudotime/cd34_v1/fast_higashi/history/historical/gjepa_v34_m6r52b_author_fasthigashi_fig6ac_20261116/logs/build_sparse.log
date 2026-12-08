@@ -1,0 +1,17 @@
+stream CD34-1 cells=264
+done CD34-1 205.8s
+stream CD34-2 cells=266
+done CD34-2 408.5s
+stream CD34-3 cells=307
+done CD34-3 658.9s
+Traceback (most recent call last):
+  File "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/src/build_sparse.py", line 270, in <module>
+    
+  File "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/src/build_sparse.py", line 209, in build
+    for name in ("chr1", "chr7", "chr19"):
+                   ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/src/build_sparse.py", line 100, in official_matrix
+    chrom_start_end = np.array([[0, n_bin]], dtype=np.int64)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: data2mtx() got an unexpected keyword argument 'resolution'
+EXIT:1

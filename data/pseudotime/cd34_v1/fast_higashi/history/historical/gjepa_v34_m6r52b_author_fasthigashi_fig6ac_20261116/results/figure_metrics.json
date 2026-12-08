@@ -1,0 +1,222 @@
+{
+  "fig6a": {
+    "fasthigashi": {
+      "knn_purity": 0.7574671445639187,
+      "k": 30,
+      "per_type": {
+        "LMPP": {
+          "nn_purity": 0.5678486997635934,
+          "nn_recall": 0.5957446808510638,
+          "n": 141
+        },
+        "MLP": {
+          "nn_purity": 0.35333333333333333,
+          "nn_recall": 0.475,
+          "n": 40
+        },
+        "MEP": {
+          "nn_purity": 0.5742222222222222,
+          "nn_recall": 0.6266666666666667,
+          "n": 75
+        }
+      }
+    },
+    "ARCH3D legacy": {
+      "knn_purity": 0.5925925925925926,
+      "k": 30,
+      "per_type": {
+        "LMPP": {
+          "nn_purity": 0.33617021276595743,
+          "nn_recall": 0.4326241134751773,
+          "n": 141
+        },
+        "MLP": {
+          "nn_purity": 0.09416666666666666,
+          "nn_recall": 0.075,
+          "n": 40
+        },
+        "MEP": {
+          "nn_purity": 0.13377777777777777,
+          "nn_recall": 0.12,
+          "n": 75
+        }
+      }
+    },
+    "sketch E15 seed 20261171": {
+      "knn_purity": 0.5483870967741935,
+      "k": 30,
+      "per_type": {
+        "LMPP": {
+          "nn_purity": 0.283451536643026,
+          "nn_recall": 0.3191489361702128,
+          "n": 141
+        },
+        "MLP": {
+          "nn_purity": 0.06666666666666667,
+          "nn_recall": 0.075,
+          "n": 40
+        },
+        "MEP": {
+          "nn_purity": 0.14044444444444446,
+          "nn_recall": 0.14666666666666667,
+          "n": 75
+        }
+      }
+    },
+    "sketch E15 seed 20261172": {
+      "knn_purity": 0.5555555555555556,
+      "k": 30,
+      "per_type": {
+        "LMPP": {
+          "nn_purity": 0.3198581560283688,
+          "nn_recall": 0.3262411347517731,
+          "n": 141
+        },
+        "MLP": {
+          "nn_purity": 0.11083333333333334,
+          "nn_recall": 0.125,
+          "n": 40
+        },
+        "MEP": {
+          "nn_purity": 0.12355555555555556,
+          "nn_recall": 0.05333333333333334,
+          "n": 75
+        }
+      }
+    },
+    "combined E15 seed 20261171": {
+      "knn_purity": 0.6021505376344086,
+      "k": 30,
+      "per_type": {
+        "LMPP": {
+          "nn_purity": 0.34278959810874704,
+          "nn_recall": 0.375886524822695,
+          "n": 141
+        },
+        "MLP": {
+          "nn_purity": 0.10666666666666667,
+          "nn_recall": 0.125,
+          "n": 40
+        },
+        "MEP": {
+          "nn_purity": 0.14622222222222223,
+          "nn_recall": 0.14666666666666667,
+          "n": 75
+        }
+      }
+    },
+    "combined E15 seed 20261172": {
+      "knn_purity": 0.5878136200716846,
+      "k": 30,
+      "per_type": {
+        "LMPP": {
+          "nn_purity": 0.3404255319148936,
+          "nn_recall": 0.375886524822695,
+          "n": 141
+        },
+        "MLP": {
+          "nn_purity": 0.10083333333333333,
+          "nn_recall": 0.15,
+          "n": 40
+        },
+        "MEP": {
+          "nn_purity": 0.13644444444444445,
+          "nn_recall": 0.18666666666666668,
+          "n": 75
+        }
+      }
+    }
+  },
+  "fig6c": {
+    "fasthigashi": {
+      "order": {
+        "HSC<MPP": 0.6093503339404979,
+        "MPP<MLP": 0.9113387978142077,
+        "MLP<B-NK": 0.984059633027523
+      },
+      "components": 1,
+      "root_component_fraction": 1.0,
+      "root_component_types": [
+        "B-NK",
+        "HSC",
+        "MLP",
+        "MPP"
+      ]
+    },
+    "ARCH3D legacy": {
+      "order": {
+        "HSC<MPP": 0.6212204007285974,
+        "MPP<MLP": 0.38729508196721313,
+        "MLP<B-NK": 0.9842889908256881
+      },
+      "components": 1,
+      "root_component_fraction": 1.0,
+      "root_component_types": [
+        "B-NK",
+        "HSC",
+        "MLP",
+        "MPP"
+      ]
+    },
+    "sketch E15 seed 20261171": {
+      "order": {
+        "HSC<MPP": 0.6343958712811172,
+        "MPP<MLP": 0.3569672131147541,
+        "MLP<B-NK": 0.6559633027522935
+      },
+      "components": 1,
+      "root_component_fraction": 1.0,
+      "root_component_types": [
+        "B-NK",
+        "HSC",
+        "MLP",
+        "MPP"
+      ]
+    },
+    "sketch E15 seed 20261172": {
+      "order": {
+        "HSC<MPP": 0.6796296296296296,
+        "MPP<MLP": 0.24672131147540985,
+        "MLP<B-NK": 0.7512614678899082
+      },
+      "components": 1,
+      "root_component_fraction": 1.0,
+      "root_component_types": [
+        "B-NK",
+        "HSC",
+        "MLP",
+        "MPP"
+      ]
+    },
+    "combined E15 seed 20261171": {
+      "order": {
+        "HSC<MPP": 0.7201578627808136,
+        "MPP<MLP": 0.2908469945355191,
+        "MLP<B-NK": 0.9889908256880734
+      },
+      "components": 1,
+      "root_component_fraction": 1.0,
+      "root_component_types": [
+        "B-NK",
+        "HSC",
+        "MLP",
+        "MPP"
+      ]
+    },
+    "combined E15 seed 20261172": {
+      "order": {
+        "HSC<MPP": 0.691772920461445,
+        "MPP<MLP": 0.32226775956284154,
+        "MLP<B-NK": 0.9872706422018349
+      },
+      "components": 1,
+      "root_component_fraction": 1.0,
+      "root_component_types": [
+        "B-NK",
+        "HSC",
+        "MLP",
+        "MPP"
+      ]
+    }
+  }
+}

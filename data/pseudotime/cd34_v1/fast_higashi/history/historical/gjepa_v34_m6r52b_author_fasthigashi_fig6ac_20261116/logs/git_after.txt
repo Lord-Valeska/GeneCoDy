@@ -1,0 +1,35 @@
+HEAD aa9a179c27109208e0c144ed7d1cf15cdfe8ee49
+BRANCH cursor/gjepa-v4-feedback-4176
+PORCELAIN 164
+ M .cursor/rules/handoff.mdc
+M  .gitmodules
+ M README.md
+ D app/decoder/contact_map.py
+ D app/decoder/expression.py
+ D app/decoder/pairs.py
+ M app/decoder/train.py
+ M app/decoder/utils.py
+ M app/manifold/__init__.py
+ M app/manifold/adaptive_kernel.py
+ M app/manifold/diagnostics.py
+ M app/manifold/genomic_index.py
+ M app/manifold/graph_heat.py
+ M app/manifold/graph_kernel.py
+ M app/manifold/hic_geometry.py
+ M app/manifold/isomap_parent.py
+ M app/manifold/rna_geometry.py
+ M app/manifold/unified_parent.py
+ D docs/JEPA_DESIGN.md
+ D docs/gjepa_joint_experience.md
+ D docs/jsf_common_manifold_design.md
+ D experiments/synthetic_image_hic/README.md
+ D experiments/synthetic_image_hic/__init__.py
+ D experiments/synthetic_image_hic/benchmark.py
+ D experiments/synthetic_image_hic/results/REPORT.md
+ D experiments/synthetic_image_hic/results/config.json
+ D experiments/synthetic_image_hic/results/figures/inversion_and_landmarks.png
+ D experiments/synthetic_image_hic/results/figures/reconstruction_by_scale.png
+ D experiments/synthetic_image_hic/results/figures/synthetic_overview.png
+ D experiments/synthetic_image_hic/results/hic_inversion.csv
+...
+ M .cursor/rules/handoff.mdc

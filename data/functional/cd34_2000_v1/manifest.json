@@ -1,0 +1,50 @@
+{
+  "status": "G04D3_GRAPH_VERIFIED",
+  "nodes": 2000,
+  "gene_list_sha256": "498946a670ad4d7363e81c64fcd7bfa5f61c5f0b9e3d8cb20b7bd824c6b68bbc",
+  "graph_sha256": "2051b20580972ad6904e0b8e56c7a7df6ead73603ca20c22099c06d0a865b3c7",
+  "source_graph_sha256": "f80328a9fdafd43049c43d5cae5207e4e6e6371530b3cdb81f1953e5cc63d5e0",
+  "annotation_path": "data/reference/GRCh38.p14/ensembl_113",
+  "counts": {
+    "all": {
+      "union": 233632,
+      "ppi": 98499,
+      "hi_union": 1855,
+      "huri": 1363,
+      "lit_bm": 1884,
+      "string_gt300": 96800,
+      "tflink": 145157,
+      "trrust": 688,
+      "activation": 455,
+      "repression": 233
+    },
+    "nonloop": {
+      "union": 233367,
+      "ppi": 98296,
+      "hi_union": 1758,
+      "huri": 1304,
+      "lit_bm": 1756,
+      "string_gt300": 96800,
+      "tflink": 145074,
+      "trrust": 681,
+      "activation": 451,
+      "repression": 230
+    },
+    "native_loops": {
+      "union": 265,
+      "ppi": 203,
+      "hi_union": 97,
+      "huri": 59,
+      "lit_bm": 128,
+      "string_gt300": 0,
+      "tflink": 83,
+      "trrust": 7,
+      "activation": 4,
+      "repression": 3
+    }
+  },
+  "node_order": "ascending stable Ensembl ID, genes.tsv row order",
+  "native_loops": "preserved; modeling usage not approved",
+  "selection": "G04D2-R1 balanced_98_2000; no re-selection",
+  "rna_node_state": "not defined in this task"
+}

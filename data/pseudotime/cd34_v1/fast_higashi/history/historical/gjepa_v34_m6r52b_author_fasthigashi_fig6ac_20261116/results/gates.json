@@ -1,0 +1,18 @@
+{
+  "pass": true,
+  "FAST_HIGASHI_ACTUALLY_EXECUTED": "YES",
+  "FIG6A_AUTHOR_METHOD_RECOMPUTED": "YES",
+  "FIG6C_AUTHOR_METHOD_RECOMPUTED": "YES",
+  "EXACTNESS": "AUTHOR_METHOD_ADAPTED",
+  "cells": 837,
+  "trajectory_cells": 621,
+  "zero_model_cells": 0,
+  "qc_pass": 837,
+  "embedding_shape": [837, 64],
+  "embedding_key": "embed_l2_norm_correct_coverage_fh",
+  "final_do_col": false,
+  "sparsity": 0.04113344076449022,
+  "pixel_check_max_abs": 0.0,
+  "plan_sha256": "a6dc7194d58d8fc0196bdd932c0d51be14ed27bc68fb5e62470adb2bc79eb20c",
+  "plan_bytes": 16936
+}

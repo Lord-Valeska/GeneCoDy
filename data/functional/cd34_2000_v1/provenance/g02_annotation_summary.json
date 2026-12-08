@@ -1,0 +1,232 @@
+{
+  "v48_unique": 78686,
+  "hwg_v48_unique": 19528,
+  "hwg_v48_coverage": 0.9950066238662998,
+  "reference_installed": true,
+  "e113": {
+    "tsv_sha256": "bc58d7aed9f89f7ebc08251237e04e8e860f1a12658100f0e413733e273f19fb",
+    "gtf_sha256": "62f1709b40e083ce9d4cdc64a86b5ffec2c5d5371434bb7095c74dc89079c466",
+    "tsv_vs_gtf": {
+      "common_unique": 78724,
+      "identical_all": 78724,
+      "identical_coordinates_strand": 78724,
+      "field_differences": {},
+      "only_left": 0,
+      "only_right": 0
+    },
+    "gtf_v48_hwg": {
+      "common_unique": 19528,
+      "identical_all": 19176,
+      "identical_coordinates_strand": 19456,
+      "field_differences": {
+        "end0": 44,
+        "version": 115,
+        "start0": 30,
+        "symbol": 237,
+        "biotype": 2
+      },
+      "only_left": 4,
+      "only_right": 0
+    },
+    "hwg_e113_unique": 19532,
+    "tsv_coordinate_validation": true
+  },
+  "rna": {
+    "path": "/data/data/rna_seq/human/normal/single_cell/blood/GSE238001_CD34/GSE238001_CD34_rnaseq_hg38.h5ad",
+    "bytes": 19384009,
+    "sha256": "02a03a8a7bc5312531e2a7af48afde964dc0c90a2612dd2957afd85bd9af369a",
+    "root_keys": [
+      "X",
+      "layers",
+      "obs",
+      "obsm",
+      "obsp",
+      "uns",
+      "var",
+      "varm",
+      "varp"
+    ],
+    "axis": {
+      "obs": {
+        "index": "_index",
+        "columns": [
+          "_index",
+          "barcode",
+          "frac_signal_retained",
+          "gsm",
+          "n_genes_detected",
+          "sample",
+          "total_counts"
+        ],
+        "fields": {
+          "barcode": {
+            "length": 27619,
+            "unique": 9216,
+            "empty": 0,
+            "ensembl_valid_rows": 0,
+            "unique_stable_ids": 0,
+            "hwg_intersection": 0,
+            "v48_intersection": 0,
+            "triple_intersection": 0,
+            "sample": [
+              "A1,A1",
+              "A1,A10",
+              "A1,A11",
+              "A1,A12",
+              "A1,A2"
+            ]
+          },
+          "n_genes_detected": {
+            "length": 27619,
+            "unique": 1971,
+            "empty": 0,
+            "ensembl_valid_rows": 0,
+            "unique_stable_ids": 0,
+            "hwg_intersection": 0,
+            "v48_intersection": 0,
+            "triple_intersection": 0,
+            "sample": [
+              "25",
+              "15",
+              "57",
+              "78",
+              "71"
+            ]
+          },
+          "sample": {
+            "length": 27619,
+            "unique": 3,
+            "empty": 0,
+            "ensembl_valid_rows": 0,
+            "unique_stable_ids": 0,
+            "hwg_intersection": 0,
+            "v48_intersection": 0,
+            "triple_intersection": 0,
+            "sample": [
+              "GSM7657703_RNA_CD-RNA-0722-1",
+              "GSM7657703_RNA_CD-RNA-0722-1",
+              "GSM7657703_RNA_CD-RNA-0722-1",
+              "GSM7657703_RNA_CD-RNA-0722-1",
+              "GSM7657703_RNA_CD-RNA-0722-1"
+            ],
+            "value_counts": {
+              "GSM7657703_RNA_CD-RNA-0722-1": 9215,
+              "GSM7657705_RNA_CD-RNA-0722-2": 9215,
+              "GSM7657707_RNA_CD-RNA-0722-4": 9189
+            }
+          }
+        }
+      },
+      "var": {
+        "index": "gene_id",
+        "columns": [
+          "chrom",
+          "end",
+          "gene_biotype",
+          "gene_id",
+          "gene_name",
+          "n_source_ids",
+          "start",
+          "strand"
+        ],
+        "fields": {
+          "gene_biotype": {
+            "length": 27565,
+            "unique": 26,
+            "empty": 0,
+            "ensembl_valid_rows": 0,
+            "unique_stable_ids": 0,
+            "hwg_intersection": 0,
+            "v48_intersection": 0,
+            "triple_intersection": 0,
+            "sample": [
+              "protein_coding",
+              "protein_coding",
+              "protein_coding",
+              "protein_coding",
+              "protein_coding"
+            ],
+            "value_counts": {
+              "protein_coding": 16206,
+              "transcribed_unitary_pseudogene": 111,
+              "transcribed_unprocessed_pseudogene": 715,
+              "processed_pseudogene": 1541,
+              "lncRNA": 7966,
+              "transcribed_processed_pseudogene": 328,
+              "unprocessed_pseudogene": 228,
+              "unitary_pseudogene": 15,
+              "TR_V_pseudogene": 7,
+              "snRNA": 67,
+              "misc_RNA": 90,
+              "rRNA_pseudogene": 13,
+              "snoRNA": 14,
+              "rRNA": 3,
+              "miRNA": 12,
+              "Mt_rRNA": 2,
+              "IG_V_gene": 26,
+              "IG_C_gene": 11,
+              "TR_C_gene": 5,
+              "TR_V_gene": 16,
+              "IG_V_pseudogene": 13,
+              "TEC": 164,
+              "scRNA": 1,
+              "IG_C_pseudogene": 1,
+              "translated_processed_pseudogene": 2,
+              "artifact": 8
+            }
+          },
+          "gene_name": {
+            "length": 27565,
+            "unique": 21849,
+            "empty": 5672,
+            "ensembl_valid_rows": 0,
+            "unique_stable_ids": 0,
+            "hwg_intersection": 0,
+            "v48_intersection": 0,
+            "triple_intersection": 0,
+            "sample": [
+              "TSPAN6",
+              "TNMD",
+              "DPM1",
+              "SCYL3",
+              "FIRRM"
+            ]
+          }
+        }
+      }
+    },
+    "matrices": {
+      "X": {
+        "keys": [
+          "data",
+          "indices",
+          "indptr"
+        ],
+        "shape": [
+          "27619",
+          "27565"
+        ],
+        "encoding": "csr_matrix"
+      },
+      "layers": {
+        "keys": [],
+        "shape": [],
+        "encoding": "dict"
+      },
+      "obsm": {
+        "keys": [],
+        "shape": [],
+        "encoding": "dict"
+      },
+      "uns": {
+        "keys": [
+          "hg38_harmonization"
+        ],
+        "shape": [],
+        "encoding": "dict"
+      }
+    }
+  },
+  "inventory_rows": 174,
+  "inventory_partial": true
+}

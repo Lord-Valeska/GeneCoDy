@@ -1,0 +1,12 @@
+2026-11-16T22:30:42 torch=2.6.0+cu124 cuda=True numpy=1.26.4
+2026-11-16T22:30:42 device_count=1 opt_einsum_target=/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps
+2026-11-16T22:30:42 numpy.load allow_pickle fallback is a 1.26 compatibility adapter
+2026-11-16T22:30:42 construct FastHigashi off_diag=100 filter=False do_conv=False do_rwr=True do_col=False no_col=False
+2026-11-16T22:31:00 torch=2.6.0+cu124 cuda=True numpy=1.26.4
+2026-11-16T22:31:00 device_count=8 opt_einsum_target=/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps
+2026-11-16T22:31:00 numpy.load allow_pickle fallback is a 1.26 compatibility adapter
+2026-11-16T22:31:00 construct FastHigashi off_diag=100 filter=False do_conv=False do_rwr=True do_col=False no_col=False
+2026-11-16T22:31:01 selected_device=cuda gpu_id=4
+2026-11-16T22:31:13 final_do_col=False good_qc_num=837
+2026-11-16T22:32:08 peak_allocated_bytes=616060416
+2026-11-16T22:32:08 embedding (837, 64) seconds=68.3

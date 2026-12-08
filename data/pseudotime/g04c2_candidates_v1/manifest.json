@@ -1,0 +1,32 @@
+{
+  "status": "CANDIDATE_EVIDENCE_ONLY",
+  "archive": "/data/projects/VirtualGenome/GeneCoDy/data/pseudotime/cd34_v1",
+  "archive_manifest_sha256": "efca1ab531715e7b3f4fd63280569eeae401c45b747c8ee454e31af32e6fe09e",
+  "files": {
+    "primary.json": {
+      "source": "results/analysis/primary.json",
+      "bytes": 93066,
+      "sha256": "4ff12d703e50aefee3a1b734cd04e3fb5d2052432df4a3f1fd96b9c0f1834e5a"
+    },
+    "coordinates.tsv": {
+      "source": "results/analysis/coordinates.tsv",
+      "bytes": 219513,
+      "sha256": "162ff67072663b8bf16cff00ac27c08287cd609e273cc6e8b8205d235f646fb9"
+    },
+    "topology_837.json": {
+      "source": "results/analysis/topology_837.json",
+      "bytes": 9632,
+      "sha256": "0debae7f0dffa88af044d9a67cdaab6c9ca06edd8c534bb68bf9198ad1570b86"
+    },
+    "refits.json": {
+      "source": "results/analysis/refits.json",
+      "bytes": 1822,
+      "sha256": "eb8c6dbf9c8759b105e712fc1a853e6544ae155f2313cd24da3c11cec588d9a1"
+    },
+    "summary.json": {
+      "source": "results/analysis/summary.json",
+      "bytes": 227,
+      "sha256": "7de8076253c2fa26f829fdfe37ef1806e042e5ce857b2e1547a99ddc026d26f5"
+    }
+  }
+}

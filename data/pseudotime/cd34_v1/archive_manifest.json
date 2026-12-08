@@ -1,0 +1,686 @@
+{
+  "status": "G04C2_R1_LOCAL_ARCHIVE_READY",
+  "historical_fit_commit": "71182a9bdee2b96cd1676e1448285c5705a354e7",
+  "source_note": "original cache/source bytes, not newly trained; historical scripts with old paths are evidence only",
+  "missing_optional": [],
+  "bytes": 858804147,
+  "files": {
+    "compare.py": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/compare.py",
+      "bytes": 7858,
+      "sha256": "0f7bcc097320a9faf461c3af1e51c37a2ae9957742fbb45abb22dc07e11fe7ba"
+    },
+    "pilot.py": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/pilot.py",
+      "bytes": 13051,
+      "sha256": "0dd5fc2270bd23758b2673bf99012b9c66058eb1db7cb8bd3c96f10223fca641"
+    },
+    "previous_audit.py": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/previous_audit.py",
+      "bytes": 11865,
+      "sha256": "3ddf066ce86009901470137dbbbdf7896953bd93cf94414134a38dde93b42471"
+    },
+    "snapshot.py": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/snapshot.py",
+      "bytes": 397,
+      "sha256": "dbce0d10a289af2957949f1bdcede526e8287af03cec2da70fca71876261cde4"
+    },
+    "test_compare.py": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/test_compare.py",
+      "bytes": 1183,
+      "sha256": "578b45a65c9a65053701e3bfc262c594fd5cd9b7bb20786bcc0b6c61223c0a96"
+    },
+    "cohort.tsv": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/cohort.tsv",
+      "bytes": 108682,
+      "sha256": "f8ab80158d3ff582d6472b604f2aa2850398275fd5f9a65aa2d8426ca339c07d"
+    },
+    "membership.tsv": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/membership.tsv",
+      "bytes": 634026,
+      "sha256": "1199de9458cd55cf1eff6a7356b706ed61adb44a28f5371fb00ed1bd36217cc5"
+    },
+    "CD-0722-1_cells.tsv": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/CD-0722-1_cells.tsv",
+      "bytes": 26415,
+      "sha256": "c290938f25a8c65681e0e51510f81fca424a5588aa973caf25abd763ad265bc9"
+    },
+    "CD-0722-2_cells.tsv": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/CD-0722-2_cells.tsv",
+      "bytes": 26555,
+      "sha256": "cb32ffc9448fc226f08d5b2e67133a5114f274f403dc21088ec132dae164dd08"
+    },
+    "CD-0722-4_cells.tsv": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/CD-0722-4_cells.tsv",
+      "bytes": 30826,
+      "sha256": "18b8b91192ed78de1cfe13ac82e51cfebfc7b767f47289f4c9f27ab179078d78"
+    },
+    "fh.npz": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh.npz",
+      "bytes": 554747,
+      "sha256": "fde959bcec414f2145c9933d54abb8af60983a27c1b8276c049a49cf0ceffb9d"
+    },
+    "fh_manifest.tsv": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_manifest.tsv",
+      "bytes": 31901,
+      "sha256": "b2532d164769d2ddfb4dd977477cdfce7b6f4dcaf64d7b423270a92afd72c54d"
+    },
+    "rna_r2.tsv": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/rna_r2.tsv",
+      "bytes": 34789,
+      "sha256": "37c13d56c78e41ed95c4252f7848ec9c6b61de1a5c956b4f4f3e9a9d9bdf8708"
+    },
+    "rna_r2_panel.txt": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/rna_r2_panel.txt",
+      "bytes": 48096,
+      "sha256": "a9b2d3cb00f0c0091f5cf424e3accc8f4c366eee672b4889881a2677353e03e9"
+    },
+    "shared_data_sources.json": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/shared_data_sources.json",
+      "bytes": 1324,
+      "sha256": "838acc5cf20257aed567b4f321130e0536cb2af0d75c6a45b1fc7676a802e52e"
+    },
+    "G04C2_original_TASK.md": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/G04C2_original_TASK.md",
+      "bytes": 6896,
+      "sha256": "6ec44c756193283c66df44b9df0a0968ef15e4cc0de9919caa5686ef619fa39c"
+    },
+    "TASK.md": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/TASK.md",
+      "bytes": 7397,
+      "sha256": "300f5d53fad1011309fa5e04009c151ad8b8857de0f2e770267dbc796ed297d0"
+    },
+    "replay_fh.py": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/replay_fh.py",
+      "bytes": 1697,
+      "sha256": "5268b7e2a135d5f632e88e7b46553d69f19e3d6954a52749ae8a9f0be0f2f5b2"
+    },
+    "run_fh_local.py": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/run_fh_local.py",
+      "bytes": 6407,
+      "sha256": "f8e13814bfa8e0dc7eb8f4c4534be0ad403a2f467fc0133609dd5a6eb848c6d7"
+    },
+    "archive.py": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/archive.py",
+      "bytes": 8368,
+      "sha256": "4badc9a7724c98ee2753650150639d69b8b71d01c498fd00e4be9314ae64f852"
+    },
+    "run.sh": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/run.sh",
+      "bytes": 2199,
+      "sha256": "afc3d92b9915a3fa49ad559b5fd8ea930b98cc716dc758f4f0d7a01c9e39f552"
+    },
+    "package_return.py": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/package_return.py",
+      "bytes": 930,
+      "sha256": "d9e7eaaa933a9886196a3bb011b70f59e7dc535ec017340b6c1b52d117425482"
+    },
+    "test_archive.py": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/test_archive.py",
+      "bytes": 1175,
+      "sha256": "5558f7eda98341d8ede98255e49fee9dfa0ea8bb330910913963ee3e82da35fe"
+    },
+    "publish_candidates.py": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/publish_candidates.py",
+      "bytes": 1375,
+      "sha256": "349e709a03ac8de34c2e2090141c7f596a9bfddecfe8351d37a740881eadbdab"
+    },
+    "fast_higashi/history/fh_provenance.json": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/fh_provenance.json",
+      "bytes": 85996,
+      "sha256": "231afb50c716738336d1c35ee98f4b37d0a02151643c9148379fabc70c8e49f3"
+    },
+    "fast_higashi/history/rna_environment.json": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/rna_environment.json",
+      "bytes": 204,
+      "sha256": "fd66da566493f2712084f78b2150d0178876533af3de153a04bac93cc80c110a"
+    },
+    "fast_higashi/history/configs/fasthigashi_837.json": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/configs/fasthigashi_837.json",
+      "bytes": 789,
+      "sha256": "0f8a54641250ce936cb1a296d746593ef489e676b2455415e480952d1f567b9e"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/final_report.md": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/final_report.md",
+      "bytes": 22108,
+      "sha256": "4f6f040c7151273fab63df69f5ce4162fbe9c8a88b4b6373ca44778b31143916"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/configs/author_pipeline.json": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/configs/author_pipeline.json",
+      "bytes": 4836,
+      "sha256": "9aa5c6511810838dac3f7fc80d54129d82894d86750f00e0feadfe82845b5c27"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/configs/fasthigashi_837.json": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/configs/fasthigashi_837.json",
+      "bytes": 789,
+      "sha256": "0f8a54641250ce936cb1a296d746593ef489e676b2455415e480952d1f567b9e"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/logs/build_sparse.log": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/logs/build_sparse.log",
+      "bytes": 928,
+      "sha256": "8d197b0da1d81708a597a86276c878345a69dd400a5cfd0bed84f36dd656514a"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/logs/errors.log": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/logs/errors.log",
+      "bytes": 1352,
+      "sha256": "dded7a470d831ff53ab5d3ee532b9946b46260cbe3803db0505be175663f4ee0"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/logs/fast_higashi.log": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/logs/fast_higashi.log",
+      "bytes": 1085,
+      "sha256": "a48c528265bc71dee811b9013cb80d447a5d40570a2913d6c31042ad08a8d3e3"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/logs/git_after.txt": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/logs/git_after.txt",
+      "bytes": 1274,
+      "sha256": "30c89decd8858d310f3b752ed8ab49f52cfb98c18d400421ff00789ef9a30fe4"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/logs/git_before.txt": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/logs/git_before.txt",
+      "bytes": 6911,
+      "sha256": "e5039307ec8bef4d91ea2785043559641a9b76434376038e7568fe9f34e9e01c"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/logs/plot_fh.log": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/logs/plot_fh.log",
+      "bytes": 11189,
+      "sha256": "41335e04b01f9d38331feb205e8c47826d296ece55d7a7ba3ccf5a625877aed5"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/results/figure_metrics.json": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/results/figure_metrics.json",
+      "bytes": 5114,
+      "sha256": "9e440885980ee52e846239e25e4b6f19c6565c579559234474820ee081337bd1"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/results/fit_error.txt": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/results/fit_error.txt",
+      "bytes": 1352,
+      "sha256": "dded7a470d831ff53ab5d3ee532b9946b46260cbe3803db0505be175663f4ee0"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/results/gates.json": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/results/gates.json",
+      "bytes": 560,
+      "sha256": "79d0277dfe23ae4120d3133f4c372bd172231342632f9cebf3f94cd8640492a3"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/results/verdict.json": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/results/verdict.json",
+      "bytes": 841,
+      "sha256": "1e3242d72688aced21d6c7b650c0dc2af03b339ebc2c15a46b42401a2230d687"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/PFC tutorial.ipynb": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/PFC tutorial.ipynb",
+      "bytes": 188365,
+      "sha256": "d5316f44ab01ce0a1ca34d9bf32eda63ebd0d87f3eeff55c8909ae4139a9a885"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/README.md": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/README.md",
+      "bytes": 2031,
+      "sha256": "3851485141a5cde2f211499d10490226b653ce0713bb6d1fb953cf70f0603f3d"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/setup.py": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/setup.py",
+      "bytes": 497,
+      "sha256": "bb1761202a7931ec296cf48b488150fd7121cd0417db5ad7b793b67419dc480c"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/FastHigashi_Wrapper.py": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/FastHigashi_Wrapper.py",
+      "bytes": 34900,
+      "sha256": "0b0d640278f27f93edd48cb495704209749ec7659fb101eb2389746ce8f8108e"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/Fast_process.py": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/Fast_process.py",
+      "bytes": 10939,
+      "sha256": "17715b3b74f1181230b36fb937c8e3383e041118271a692c46a15ab0a1addc61"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/parafac2_intergrative.py": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/parafac2_intergrative.py",
+      "bytes": 36060,
+      "sha256": "7a38e38b9d6854a5b06b2af4ac7f47432fd6187ffc8261fe62c3c4d7f108eb5c"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/parafac_integrative.py": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/parafac_integrative.py",
+      "bytes": 2694,
+      "sha256": "604fdb9a95d9a472dd41cb38752e21672ac76e11a8290c0bb62f93ecc16fc183"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/preprocessing.py": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/preprocessing.py",
+      "bytes": 16216,
+      "sha256": "b08c2a817f70c55e03c5423b6d17d3b791b17284ba66d3e133fc89809bacd506"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/project2orthogonal.py": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/project2orthogonal.py",
+      "bytes": 4939,
+      "sha256": "a748c35100c7ff7411e394e8762f9caa2bdf70933baeb7d3540c175de8b001c7"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/sparse_for_schic.py": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/sparse_for_schic.py",
+      "bytes": 24143,
+      "sha256": "7a6c7a5e98ade8ce9c39bf65d4b499dc71204ecfce721b619cb6718987ad2148"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/contract.py": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/contract.py",
+      "bytes": 40341,
+      "sha256": "a42ad5ed83e0903ee9458d0a8973986c6bb2c12098f9c60ccb28f9ec7af9f0f2"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/tests/test_edge_cases.py": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/tests/test_edge_cases.py",
+      "bytes": 5283,
+      "sha256": "db330d30add8a8e84463142ef77eea93f72c2b1502644cc45de5bf7dd7227994"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/src/build_sparse.py": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/src/build_sparse.py",
+      "bytes": 11868,
+      "sha256": "1a5c8e88b3e6198a53680483289e81d393b6c511563504e1368787d1db6948b0"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/src/check_sparse.py": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/src/check_sparse.py",
+      "bytes": 5798,
+      "sha256": "5a2d64b4c7933b2c85f772f3c5b9ed26de048644e0c9653bc317ea62c9e2d7f1"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/src/plot_fh.py": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/src/plot_fh.py",
+      "bytes": 13131,
+      "sha256": "e250714a2355741d3ce74c37180ee31b2d0b12b3712d0d21bad49cc3b6c7084d"
+    },
+    "fast_higashi/history/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/src/run_fh.py": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/historical/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/src/run_fh.py",
+      "bytes": 6690,
+      "sha256": "eb6649a139e53ffbdacd91c88a167c74cc7f8fbf4a857b25e7b8fa7f77c79398"
+    },
+    "fast_higashi/history/results/fh_fig6a_coords.tsv": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/results/fh_fig6a_coords.tsv",
+      "bytes": 54588,
+      "sha256": "7acbb289837b1fee4efc054d905dae6d0eeb84cb78917ef789bdfff3aacafedb"
+    },
+    "fast_higashi/history/results/fh_fig6c_coords.tsv": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/fh_evidence/results/fh_fig6c_coords.tsv",
+      "bytes": 55476,
+      "sha256": "588d06eb0e0c82498549f6a0887a3d3311f8b97c62cdb1455fec55e5b5ae52f1"
+    },
+    "fast_higashi/sandbox/Fast-Higashi/fasthigashi/FastHigashi_Wrapper.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/FastHigashi_Wrapper.py",
+      "bytes": 34900,
+      "sha256": "0b0d640278f27f93edd48cb495704209749ec7659fb101eb2389746ce8f8108e"
+    },
+    "fast_higashi/sandbox/Fast-Higashi/fasthigashi/Fast_process.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/Fast_process.py",
+      "bytes": 10939,
+      "sha256": "17715b3b74f1181230b36fb937c8e3383e041118271a692c46a15ab0a1addc61"
+    },
+    "fast_higashi/sandbox/Fast-Higashi/fasthigashi/__init__.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fast_higashi/sandbox/Fast-Higashi/fasthigashi/parafac2_intergrative.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/parafac2_intergrative.py",
+      "bytes": 36060,
+      "sha256": "7a38e38b9d6854a5b06b2af4ac7f47432fd6187ffc8261fe62c3c4d7f108eb5c"
+    },
+    "fast_higashi/sandbox/Fast-Higashi/fasthigashi/parafac_integrative.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/parafac_integrative.py",
+      "bytes": 2694,
+      "sha256": "604fdb9a95d9a472dd41cb38752e21672ac76e11a8290c0bb62f93ecc16fc183"
+    },
+    "fast_higashi/sandbox/Fast-Higashi/fasthigashi/partial_rwr.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/partial_rwr.py",
+      "bytes": 6751,
+      "sha256": "feb9a78849adc5d5a6b7ab17e3be8877365a100d54e2a3f7b6b4d8cefc12846c"
+    },
+    "fast_higashi/sandbox/Fast-Higashi/fasthigashi/preprocessing.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/preprocessing.py",
+      "bytes": 16216,
+      "sha256": "b08c2a817f70c55e03c5423b6d17d3b791b17284ba66d3e133fc89809bacd506"
+    },
+    "fast_higashi/sandbox/Fast-Higashi/fasthigashi/project2orthogonal.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/project2orthogonal.py",
+      "bytes": 4939,
+      "sha256": "a748c35100c7ff7411e394e8762f9caa2bdf70933baeb7d3540c175de8b001c7"
+    },
+    "fast_higashi/sandbox/Fast-Higashi/fasthigashi/sparse_for_schic.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/sparse_for_schic.py",
+      "bytes": 24143,
+      "sha256": "7a6c7a5e98ade8ce9c39bf65d4b499dc71204ecfce721b619cb6718987ad2148"
+    },
+    "fast_higashi/sandbox/Fast-Higashi/fasthigashi/util.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/util.py",
+      "bytes": 3061,
+      "sha256": "b232e099ff70cb5aa726abef6cff6a6e06520b29362cfbfc6ab0a21ba7c10481"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum/__init__.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/__init__.py",
+      "bytes": 834,
+      "sha256": "2cf20f5a8f5882526953bb28124f167bf00f76cbd95f8a790df0f35e66c2ddff"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum/_version.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/_version.py",
+      "bytes": 411,
+      "sha256": "6161aa418bde8e39729a68f38388e77320600c2efad239519b2a27fd177edae4"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum/blas.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/blas.py",
+      "bytes": 3500,
+      "sha256": "b27de47af75380deb1614c4ba3440142a5d9e3bb5460042030478726dd0637f7"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum/contract.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/contract.py",
+      "bytes": 40341,
+      "sha256": "a42ad5ed83e0903ee9458d0a8973986c6bb2c12098f9c60ccb28f9ec7af9f0f2"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum/helpers.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/helpers.py",
+      "bytes": 4270,
+      "sha256": "6353c7c4112ee3d0444ad9729b7bbc6a4f31537c9cc0156ee0250567baa2c000"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum/parser.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/parser.py",
+      "bytes": 13269,
+      "sha256": "3e850917962d6254be0b9dc21fbe1ec1727aa656bb2968a79d2aa33a7050b585"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum/path_random.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/path_random.py",
+      "bytes": 14356,
+      "sha256": "daf904da8b215171e55ba82dabc6dc9df95f55f1d56b105262f900f704c3bd42"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum/paths.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/paths.py",
+      "bytes": 51711,
+      "sha256": "c6abee06b5d7ed7c1edb60fb2f53a6854b7c5949a087864576f4913f05cccccc"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum/sharing.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/sharing.py",
+      "bytes": 6914,
+      "sha256": "3ef5a1379f5796fb4a6d023ace260ae6585ad874c8bcfcf2a735319318b9907c"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum/testing.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/testing.py",
+      "bytes": 6352,
+      "sha256": "31825c475aab132a889174527486a5a6ee41e77712011e7d51edbe24c9ec7c98"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum/typing.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/typing.py",
+      "bytes": 937,
+      "sha256": "06c73e98209e829811491b8c011b781777cf96109186f820e5119a20d62e551d"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum/backends/__init__.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/backends/__init__.py",
+      "bytes": 614,
+      "sha256": "6c402c204448e00813c042b1c3319014369b36722a8aa1a92647a71a6e26490c"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum/backends/cupy.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/backends/cupy.py",
+      "bytes": 950,
+      "sha256": "85af65d646712fce333ad00082fe22748e7042ff5ad473a59da74c55ccbce798"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum/backends/dispatch.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/backends/dispatch.py",
+      "bytes": 4887,
+      "sha256": "311ffca734f48bd1ddc0a9fe7a4948938dec78b5106e7bd633da2d178253bada"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum/backends/jax.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/backends/jax.py",
+      "bytes": 1085,
+      "sha256": "e1816e706e77b51f90af36ca3bf378ef29f629cd713e9ffd8cb8d9214fe54547"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum/backends/object_arrays.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/backends/object_arrays.py",
+      "bytes": 2016,
+      "sha256": "5bdd60e877f00c01c5006f2722c2ec8c9032ef952e067a3d00c7926fcc1817ed"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum/backends/tensorflow.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/backends/tensorflow.py",
+      "bytes": 3891,
+      "sha256": "3a06cba631b20f178551c623254a1515bf1b4b28a10e33ccd24515eae1278890"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum/backends/theano.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/backends/theano.py",
+      "bytes": 1698,
+      "sha256": "7c125a2f614e9f1f7f07b8ece28d205f2de0e9dcce76bfdf4fd92a5e44820893"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum/backends/torch.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/backends/torch.py",
+      "bytes": 3583,
+      "sha256": "defd74df75bc5f28c8e0e22a08cbc9299b123f5c4a1d1fbcfbf44945755402f2"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum/tests/__init__.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/tests/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum/tests/test_backends.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/tests/test_backends.py",
+      "bytes": 15562,
+      "sha256": "5dc2fa89f5789b153354072a83461ac62ddf63e2e1bc35c7d9c6a23d54e690a4"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum/tests/test_blas.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/tests/test_blas.py",
+      "bytes": 3590,
+      "sha256": "af9f7c42d902c6a5c893ddde650befa160cc336aa0b16638853f7f880af253ba"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum/tests/test_contract.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/tests/test_contract.py",
+      "bytes": 8589,
+      "sha256": "1ad8b41ab11675483e0d20abd814d936060c1c3720e457579a98e9b3de486261"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum/tests/test_edge_cases.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/tests/test_edge_cases.py",
+      "bytes": 5283,
+      "sha256": "db330d30add8a8e84463142ef77eea93f72c2b1502644cc45de5bf7dd7227994"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum/tests/test_input.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/tests/test_input.py",
+      "bytes": 8275,
+      "sha256": "2a55a8ed249f16cab299e4d5a544363ec3ea6c8b9d71c9a416c39210b34daa62"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum/tests/test_parser.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/tests/test_parser.py",
+      "bytes": 2085,
+      "sha256": "b74a2a05f3c41ee5448901dc8c924361e4f08b0994545f95b37a608bd32ef13f"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum/tests/test_paths.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/tests/test_paths.py",
+      "bytes": 19461,
+      "sha256": "69228f2600010a37346d7efa746c15a08c0f1ca32bfbf8890f76f2df08857441"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum/tests/test_sharing.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum/tests/test_sharing.py",
+      "bytes": 13125,
+      "sha256": "863dcf0716ea5bc4d8ceec4d82876981b3ef8f79b007db82c9c4f2c506dd79fe"
+    },
+    "fast_higashi/sandbox/Fast-Higashi/LICENSE": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/LICENSE",
+      "bytes": 1070,
+      "sha256": "44e288e9768ebdc944ac2383beaa28768aa045ed5e5260ecc02e237efbc2da82"
+    },
+    "fast_higashi/sandbox/Fast-Higashi/README.md": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/README.md",
+      "bytes": 2031,
+      "sha256": "3851485141a5cde2f211499d10490226b653ce0713bb6d1fb953cf70f0603f3d"
+    },
+    "fast_higashi/sandbox/Fast-Higashi/setup.py": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/setup.py",
+      "bytes": 497,
+      "sha256": "bb1761202a7931ec296cf48b488150fd7121cd0417db5ad7b793b67419dc480c"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum-3.4.0.dist-info/INSTALLER": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum-3.4.0.dist-info/INSTALLER",
+      "bytes": 4,
+      "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum-3.4.0.dist-info/METADATA": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum-3.4.0.dist-info/METADATA",
+      "bytes": 6345,
+      "sha256": "9f6791140c5e1be4f1b189365e6312d711a1eaaeb399b5dd6741f7a4bd99d03b"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum-3.4.0.dist-info/RECORD": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum-3.4.0.dist-info/RECORD",
+      "bytes": 4442,
+      "sha256": "f42fa4596bcc72c832e9ce8c302de85029ecdacbd3c8fea4b4a5a12fb0173ad3"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum-3.4.0.dist-info/REQUESTED": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum-3.4.0.dist-info/REQUESTED",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum-3.4.0.dist-info/WHEEL": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum-3.4.0.dist-info/WHEEL",
+      "bytes": 87,
+      "sha256": "d7215d7625cc9af60aed0613aad44db57eba589d0ccfc3d8122114a0e514c516"
+    },
+    "fast_higashi/sandbox/pydeps/opt_einsum-3.4.0.dist-info/licenses/LICENSE": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/pydeps/opt_einsum-3.4.0.dist-info/licenses/LICENSE",
+      "bytes": 1080,
+      "sha256": "7b26691a7c8ee48af425a53cbaeaabc9aa3a84ea2e93fe47a1ecc550c1de76db"
+    },
+    "fast_higashi/cache/fh_raw/chr1_sparse_adj.npy": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_raw/chr1_sparse_adj.npy",
+      "bytes": 45965311,
+      "sha256": "3ddcb506ea6bd69b965bff6f4687f3bda0343581e0141c33fefc61c4bee62841"
+    },
+    "fast_higashi/cache/fh_raw/chr2_sparse_adj.npy": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_raw/chr2_sparse_adj.npy",
+      "bytes": 57915179,
+      "sha256": "263043d265e50d7016efc7bc0b4e835b3b3443829009c95d6a5ca86069038d8f"
+    },
+    "fast_higashi/cache/fh_raw/chr3_sparse_adj.npy": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_raw/chr3_sparse_adj.npy",
+      "bytes": 47410779,
+      "sha256": "1138c7a4526acdc523a9d1fbae123e28157159c7b77b83f7062a9a69112b1db7"
+    },
+    "fast_higashi/cache/fh_raw/chr4_sparse_adj.npy": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_raw/chr4_sparse_adj.npy",
+      "bytes": 48232267,
+      "sha256": "33cf55c2f11aab8d1f36ba583e1054fd5bfc708fb426c2c38a90ae478b5664be"
+    },
+    "fast_higashi/cache/fh_raw/chr5_sparse_adj.npy": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_raw/chr5_sparse_adj.npy",
+      "bytes": 41657279,
+      "sha256": "72ecc2c8e06bb8dc87dc8e836e3d9ab73295b8b571f568ad03b01de81dbcfa49"
+    },
+    "fast_higashi/cache/fh_raw/chr6_sparse_adj.npy": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_raw/chr6_sparse_adj.npy",
+      "bytes": 39827527,
+      "sha256": "e8949558d8b7ae9628ffebc19403b032a99ed0450ace1a73ddac3cbe8a9e4617"
+    },
+    "fast_higashi/cache/fh_raw/chr7_sparse_adj.npy": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_raw/chr7_sparse_adj.npy",
+      "bytes": 32985955,
+      "sha256": "b15b89d8d8639c5bd982b97583abf77c793a73bc56bd401f8436c98ad70a1291"
+    },
+    "fast_higashi/cache/fh_raw/chr8_sparse_adj.npy": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_raw/chr8_sparse_adj.npy",
+      "bytes": 32013059,
+      "sha256": "57a72811c809fa5dfa8e1ee7ab97c703b13342a6287941343fb1c6681f423095"
+    },
+    "fast_higashi/cache/fh_raw/chr9_sparse_adj.npy": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_raw/chr9_sparse_adj.npy",
+      "bytes": 20662339,
+      "sha256": "aa0c5661f099b42f6c622cd5f3478a19a053ca6dcdd4a436b47dbb9bfff1cfc7"
+    },
+    "fast_higashi/cache/fh_raw/chr10_sparse_adj.npy": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_raw/chr10_sparse_adj.npy",
+      "bytes": 25847959,
+      "sha256": "64439b138ad4756a3417efbbb4a3807529ff7c958b80089551ee973f65fe2e75"
+    },
+    "fast_higashi/cache/fh_raw/chr11_sparse_adj.npy": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_raw/chr11_sparse_adj.npy",
+      "bytes": 25957955,
+      "sha256": "48552e69654a33ce2a8469c962eb5ea15591381469550db7dedbb7eb8187bb6b"
+    },
+    "fast_higashi/cache/fh_raw/chr12_sparse_adj.npy": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_raw/chr12_sparse_adj.npy",
+      "bytes": 26152539,
+      "sha256": "0df5bfe9d2ffda17f44f6d948ba83d7c0806a37eb1337616f93b58dc78df3cf9"
+    },
+    "fast_higashi/cache/fh_raw/chr13_sparse_adj.npy": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_raw/chr13_sparse_adj.npy",
+      "bytes": 21768068,
+      "sha256": "275b7837953d76db5344be7692428244adfb53ab1ed5f94638c1c9c3e8d1c2a4"
+    },
+    "fast_higashi/cache/fh_raw/chr14_sparse_adj.npy": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_raw/chr14_sparse_adj.npy",
+      "bytes": 16507828,
+      "sha256": "24c56a20a9c773bfc369dccbbb04fb16005899f6332d3931a839f3cc6b46c212"
+    },
+    "fast_higashi/cache/fh_raw/chr15_sparse_adj.npy": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_raw/chr15_sparse_adj.npy",
+      "bytes": 12993576,
+      "sha256": "f59acd8b590d6b4481cec2afa8fb581e2b8e31b19544cc853f2bd4918728785e"
+    },
+    "fast_higashi/cache/fh_raw/chr16_sparse_adj.npy": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_raw/chr16_sparse_adj.npy",
+      "bytes": 11117196,
+      "sha256": "68eb60d53029ad6d64d6571652bda5161eb8c45799087e14faa49a135634081f"
+    },
+    "fast_higashi/cache/fh_raw/chr17_sparse_adj.npy": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_raw/chr17_sparse_adj.npy",
+      "bytes": 9722420,
+      "sha256": "5c27ee635e7b13aab2cdd92d488106eb900dcb8333e0b210fce53c5286f3dbdf"
+    },
+    "fast_higashi/cache/fh_raw/chr18_sparse_adj.npy": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_raw/chr18_sparse_adj.npy",
+      "bytes": 14898556,
+      "sha256": "2c8fb71756d4173b329f933f091535e52ff5ff00f90404cdb7175a3a1652ee53"
+    },
+    "fast_higashi/cache/fh_raw/chr19_sparse_adj.npy": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_raw/chr19_sparse_adj.npy",
+      "bytes": 5813616,
+      "sha256": "4ad23a3f849074a1c3b1d4b01adfb281770860ed3b8d8bd965575e61419d5851"
+    },
+    "fast_higashi/cache/fh_raw/chr20_sparse_adj.npy": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_raw/chr20_sparse_adj.npy",
+      "bytes": 8830340,
+      "sha256": "f42666142066843d06a6949388e5f4d687f1b1dac3906087a279d407ce53c499"
+    },
+    "fast_higashi/cache/fh_raw/chr21_sparse_adj.npy": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_raw/chr21_sparse_adj.npy",
+      "bytes": 5130384,
+      "sha256": "9014e6c8ea1ed64effab6116684356b6096a6a87ebe7dca751444052fe4407c7"
+    },
+    "fast_higashi/cache/fh_raw/chr22_sparse_adj.npy": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_raw/chr22_sparse_adj.npy",
+      "bytes": 3606222,
+      "sha256": "707e82afbd3e2abc49b9f980ddfd788ed24301c8ca4abd0aa0dba7b647a92a6e"
+    },
+    "fast_higashi/cache/hg38.chrom.sizes": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/hg38.chrom.sizes",
+      "bytes": 336,
+      "sha256": "413fdb11f44bb45c4e8eee19fe39800b6e09e6e8a95c4e526d9b4f6828dd8a58"
+    },
+    "fast_higashi/manifests/cohort837.tsv": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/manifests/cohort837.tsv",
+      "bytes": 59260,
+      "sha256": "87545e6f0967e7a728f210ab24f882fc8690b19817776bb22031827b1d25f25a"
+    },
+    "fast_higashi/manifests/contacts_500kb_qc.tsv": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/manifests/contacts_500kb_qc.tsv",
+      "bytes": 78720,
+      "sha256": "00491056911b257c55e5754cee139ec8738e643d5979929a39342792e7c0c7a6"
+    },
+    "fast_higashi/cache/fh_work/qc.npy": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_work/qc.npy",
+      "bytes": 3476,
+      "sha256": "8fa8504c2c98f2b9118748c04ea049a6df3bc54074adcc988152719ef2a742c3"
+    },
+    "fast_higashi/cache/fh_work/reorder.npy": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_work/reorder.npy",
+      "bytes": 6824,
+      "sha256": "0c9a738907aa02b7e8b553022da09c0d9e4ad26438948170d43d9aef7e10c2cc"
+    },
+    "fast_higashi/cache/fh_meta/label_info.pickle": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/cache/fh_meta/label_info.pickle",
+      "bytes": 22937,
+      "sha256": "b448993f9c0e65ea58dd13659fbebc2166586bc9a43fc28996224dc16d751d99"
+    },
+    "fast_higashi/results/fh_fit/results_alldim1_0.6_rank_64_niterp_1_r52b837.pkl": {
+      "source": "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/results/fh_fit/results_alldim1_0.6_rank_64_niterp_1_r52b837.pkl",
+      "bytes": 300989539,
+      "sha256": "b6241200e6ec3db5636d6c5a7e09efd3814d775a8772f112574006bfa2aee7f7"
+    },
+    "fast_higashi/src/run_fh.py": {
+      "source": "/data/projects/GeneCoDy_G04C2_R1_work/package/run_fh_local.py",
+      "bytes": 6407,
+      "sha256": "f8e13814bfa8e0dc7eb8f4c4534be0ad403a2f467fc0133609dd5a6eb848c6d7"
+    }
+  },
+  "shared_data_note": "raw pairs size/existence only checked here; G02C pinned SHA retained; RNA/E113 hash checked by comparison; no external repo runtime input",
+  "publication": "local only; no add/commit/push"
+}

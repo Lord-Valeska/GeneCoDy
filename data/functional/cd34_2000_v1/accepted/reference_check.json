@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "exact_ordered_gene_ids": true,
+    "unique_2000": true,
+    "final_counts": true,
+    "all_relation_counts": true,
+    "final_coverage": true,
+    "coverage_floor": true,
+    "objective": true,
+    "scale": true
+  },
+  "only_actual": [],
+  "only_reference": [],
+  "actual_counts": [
+    233367,
+    98296,
+    145074,
+    681
+  ],
+  "expected_counts": [
+    233367,
+    98296,
+    145074,
+    681
+  ],
+  "actual_coverage": 0.8064577515212881,
+  "expected_coverage": 0.8064577515212881
+}

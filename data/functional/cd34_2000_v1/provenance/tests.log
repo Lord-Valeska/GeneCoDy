@@ -1,0 +1,12 @@
+test_delta (test_joint.TestJoint.test_delta) ... ok
+test_evidence (test_joint.TestJoint.test_evidence) ... ok
+test_hard_floor (test_joint.TestJoint.test_hard_floor) ... ok
+test_objective (test_joint.TestJoint.test_objective) ... ok
+test_pins_and_contract (test_joint.TestJoint.test_pins_and_contract) ... ok
+test_refinement (test_joint.TestJoint.test_refinement) ... ok
+test_scope_and_reference (test_joint.TestJoint.test_scope_and_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.361s
+
+OK

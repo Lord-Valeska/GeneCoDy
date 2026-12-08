@@ -1,0 +1,88 @@
+{
+  "annotation": "Ensembl 113",
+  "assembly": "GRCh38.p14",
+  "coordinate_convention": "0-based half-open in normalized table, original source files unchanged",
+  "primary_chromosomes": [
+    "chr1",
+    "chr2",
+    "chr3",
+    "chr4",
+    "chr5",
+    "chr6",
+    "chr7",
+    "chr8",
+    "chr9",
+    "chr10",
+    "chr11",
+    "chr12",
+    "chr13",
+    "chr14",
+    "chr15",
+    "chr16",
+    "chr17",
+    "chr18",
+    "chr19",
+    "chr20",
+    "chr21",
+    "chr22",
+    "chrX",
+    "chrY",
+    "chrM"
+  ],
+  "unique_primary_genes": 78724,
+  "source_paths": {
+    "Homo_sapiens.GRCh38.113.gtf.gz": "/data/data/pipelines/hic_pipeline/references/GRCh38_ensembl113/Homo_sapiens.GRCh38.113.gtf.gz",
+    "genes_e113.tsv.gz": "/data/data/pipelines/rna_h5ad_hg38/reference/genes_e113.tsv.gz",
+    "chrom.sizes": "/data/projects/VirtualGenome/GeneCoDy/data/reference/GRCh38.p14/gencode_v48/chrom.sizes"
+  },
+  "gtf_details": {
+    "headers": [
+      "#!genome-build GRCh38.p14",
+      "#!genome-version GRCh38",
+      "#!genome-date 2013-12",
+      "#!genome-build-accession GCA_000001405.29",
+      "#!genebuild-last-updated 2024-07"
+    ],
+    "counts": {
+      "gene_rows": 78932,
+      "nonreference_rows": 208
+    },
+    "PAR_Y_excluded": [],
+    "other_id_excluded": [],
+    "conflict_ids": []
+  },
+  "files": {
+    "Homo_sapiens.GRCh38.113.gtf.gz": {
+      "sha256": "62f1709b40e083ce9d4cdc64a86b5ffec2c5d5371434bb7095c74dc89079c466",
+      "bytes": 64141785
+    },
+    "archive_annotation.py": {
+      "sha256": "a638c52cd95f33f4315f67f404bdef970342e11bf0b751a52704ba7304c3bc65",
+      "bytes": 3161
+    },
+    "build_subgraph.py": {
+      "sha256": "1c8fc80bc7ce8b1e57ba61d3914b3f0b5ffd5fb10603b0c38fb0d741044610d9",
+      "bytes": 4446
+    },
+    "chrom.sizes": {
+      "sha256": "4dbf90ea764f59b59aea0ab218efe35df77431325dc2fae2a3f85fe92791a71f",
+      "bytes": 418
+    },
+    "g01_reference.py": {
+      "sha256": "d13f5e2fe3f6ae6b38dc4c35c601ec36fa4457ee64b5a2fa685e67bd14b7ffab",
+      "bytes": 13812
+    },
+    "g02.py": {
+      "sha256": "e8e92414b93e6c3fd79dd229a4036662cc2234db42f65afc7783d1983ab7b2ca",
+      "bytes": 12758
+    },
+    "genes_e113.tsv.gz": {
+      "sha256": "bc58d7aed9f89f7ebc08251237e04e8e860f1a12658100f0e413733e273f19fb",
+      "bytes": 1370868
+    },
+    "genes_e113_primary_0based.tsv": {
+      "sha256": "eaa4bc00939fb92db7b22ccb5bb9ae1e47d4371bfc007ffd22834810390cf105",
+      "bytes": 4874061
+    }
+  }
+}

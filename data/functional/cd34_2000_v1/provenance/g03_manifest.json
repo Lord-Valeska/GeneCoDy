@@ -1,0 +1,33 @@
+{
+  "status": "G03_UNIFIED_HWG_PASS",
+  "source_sha256": "4b08a94d9fa49a659b0b947a4e188664e3c158795267603c84a39d8a26fe2cbd",
+  "statistics": {
+    "nodes": 19626,
+    "edges": 7013088,
+    "ppi_edges": 3491199,
+    "regulatory_edges": 3604044,
+    "overlap": 82155,
+    "self_loops": 1632,
+    "trrust_edges": 3468,
+    "string_positive_on_union": 3599459,
+    "string_le300_positive_on_union": 224993
+  },
+  "feature_names": [
+    "canonical_ppi",
+    "HI-Union",
+    "HuRI",
+    "Lit-BM",
+    "STRING_raw",
+    "TFLink",
+    "TRRUST_present",
+    "TRRUST_sign"
+  ],
+  "string_feature_encoding": "raw integer, 0 absent; divide by 1000 for model input",
+  "self_loops": "source-native only, retained for provenance; no synthetic loops",
+  "graph_sha256": "f80328a9fdafd43049c43d5cae5207e4e6e6371530b3cdb81f1953e5cc63d5e0",
+  "build_sha256": "40111d31979441608e1390d16d70b7de11a6428720f1173414f320607c1cc5cf",
+  "graph_bytes": 24120172,
+  "verification": "all rows and features exactly reloaded and compared to HWG",
+  "numpy": "2.5.4",
+  "h5py": "3.16.0"
+}

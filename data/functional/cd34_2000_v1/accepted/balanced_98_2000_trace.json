@@ -1,0 +1,5682 @@
+[
+  {
+    "sweep": 0,
+    "stratum": "0/0/0/0",
+    "removed": 7962,
+    "added": 4385,
+    "coverage": 0.8206098877128346,
+    "counts": [
+      133197,
+      64958,
+      70023,
+      55
+    ],
+    "objective": 1.9889118955398155,
+    "removed_gene_id": "ENSG00000218739",
+    "added_gene_id": "ENSG00000143418"
+  },
+  {
+    "sweep": 0,
+    "stratum": "0/0/0/1",
+    "removed": 6728,
+    "added": 4492,
+    "coverage": 0.8205525377833693,
+    "counts": [
+      133230,
+      64972,
+      70044,
+      55
+    ],
+    "objective": 1.989157201777406,
+    "removed_gene_id": "ENSG00000176293",
+    "added_gene_id": "ENSG00000144655"
+  },
+  {
+    "sweep": 0,
+    "stratum": "0/0/1/0",
+    "removed": 7515,
+    "added": 5316,
+    "coverage": 0.8205274724908802,
+    "counts": [
+      133276,
+      64978,
+      70087,
+      57
+    ],
+    "objective": 2.0074929546508598,
+    "removed_gene_id": "ENSG00000196735",
+    "added_gene_id": "ENSG00000159346"
+  },
+  {
+    "sweep": 0,
+    "stratum": "0/0/2/0",
+    "removed": 7331,
+    "added": 8101,
+    "coverage": 0.8204974260520888,
+    "counts": [
+      133331,
+      65044,
+      70083,
+      59
+    ],
+    "objective": 2.02564124647363,
+    "removed_gene_id": "ENSG00000187514",
+    "added_gene_id": "ENSG00000265972"
+  },
+  {
+    "sweep": 0,
+    "stratum": "0/0/2/1",
+    "removed": 6538,
+    "added": 4267,
+    "coverage": 0.8204137362136233,
+    "counts": [
+      135329,
+      65948,
+      71645,
+      73
+    ],
+    "objective": 2.1585162113823397,
+    "removed_gene_id": "ENSG00000173276",
+    "added_gene_id": "ENSG00000141510"
+  },
+  {
+    "sweep": 0,
+    "stratum": "0/1/0/0",
+    "removed": 93,
+    "added": 3847,
+    "coverage": 0.8203928852175685,
+    "counts": [
+      135396,
+      65970,
+      71690,
+      73
+    ],
+    "objective": 2.1589778191401017,
+    "removed_gene_id": "ENSG00000007202",
+    "added_gene_id": "ENSG00000136636"
+  },
+  {
+    "sweep": 0,
+    "stratum": "0/1/0/1",
+    "removed": 1801,
+    "added": 2354,
+    "coverage": 0.8203666346462277,
+    "counts": [
+      135452,
+      65984,
+      71732,
+      73
+    ],
+    "objective": 2.1593602728836157,
+    "removed_gene_id": "ENSG00000105856",
+    "added_gene_id": "ENSG00000113761"
+  },
+  {
+    "sweep": 0,
+    "stratum": "0/1/1/0",
+    "removed": 3892,
+    "added": 666,
+    "coverage": 0.8203596223968752,
+    "counts": [
+      135497,
+      66030,
+      71733,
+      74
+    ],
+    "objective": 2.167482854282275,
+    "removed_gene_id": "ENSG00000136940",
+    "added_gene_id": "ENSG00000070501"
+  },
+  {
+    "sweep": 0,
+    "stratum": "0/1/1/1",
+    "removed": 3066,
+    "added": 4344,
+    "coverage": 0.8203565714269822,
+    "counts": [
+      135531,
+      66032,
+      71766,
+      74
+    ],
+    "objective": 2.1677167844610365,
+    "removed_gene_id": "ENSG00000125482",
+    "added_gene_id": "ENSG00000143033"
+  },
+  {
+    "sweep": 0,
+    "stratum": "0/1/2/0",
+    "removed": 530,
+    "added": 6111,
+    "coverage": 0.8203440078986738,
+    "counts": [
+      136054,
+      66576,
+      71768,
+      75
+    ],
+    "objective": 2.1794564611214815,
+    "removed_gene_id": "ENSG00000065135",
+    "added_gene_id": "ENSG00000168036"
+  },
+  {
+    "sweep": 0,
+    "stratum": "0/1/2/1",
+    "removed": 2072,
+    "added": 7235,
+    "coverage": 0.8203284533553035,
+    "counts": [
+      137793,
+      66700,
+      73465,
+      102
+    ],
+    "objective": 2.380153053426609,
+    "removed_gene_id": "ENSG00000109787",
+    "added_gene_id": "ENSG00000185591"
+  },
+  {
+    "sweep": 0,
+    "stratum": "0/2/0/0",
+    "removed": 7842,
+    "added": 7716,
+    "coverage": 0.820308572463144,
+    "counts": [
+      137845,
+      66742,
+      73475,
+      103
+    ],
+    "objective": 2.386872583358556,
+    "removed_gene_id": "ENSG00000204677",
+    "added_gene_id": "ENSG00000198648"
+  },
+  {
+    "sweep": 0,
+    "stratum": "0/2/0/1",
+    "removed": 6274,
+    "added": 1557,
+    "coverage": 0.820221028079118,
+    "counts": [
+      137902,
+      66746,
+      73529,
+      104
+    ],
+    "objective": 2.393561660906829,
+    "removed_gene_id": "ENSG00000169926",
+    "added_gene_id": "ENSG00000102804"
+  },
+  {
+    "sweep": 0,
+    "stratum": "0/2/1/0",
+    "removed": 6258,
+    "added": 7196,
+    "coverage": 0.8202042206855106,
+    "counts": [
+      137973,
+      66800,
+      73548,
+      105
+    ],
+    "objective": 2.4003487550957283,
+    "removed_gene_id": "ENSG00000169783",
+    "added_gene_id": "ENSG00000185104"
+  },
+  {
+    "sweep": 0,
+    "stratum": "0/2/1/1",
+    "removed": 2976,
+    "added": 7000,
+    "coverage": 0.820182107603052,
+    "counts": [
+      138037,
+      66790,
+      73622,
+      105
+    ],
+    "objective": 2.4007608260150772,
+    "removed_gene_id": "ENSG00000123636",
+    "added_gene_id": "ENSG00000181827"
+  },
+  {
+    "sweep": 0,
+    "stratum": "0/2/2/0",
+    "removed": 490,
+    "added": 1793,
+    "coverage": 0.8201732518411307,
+    "counts": [
+      138170,
+      66930,
+      73624,
+      107
+    ],
+    "objective": 2.4142166041788373,
+    "removed_gene_id": "ENSG00000062725",
+    "added_gene_id": "ENSG00000105810"
+  },
+  {
+    "sweep": 0,
+    "stratum": "0/2/2/1",
+    "removed": 7458,
+    "added": 2044,
+    "coverage": 0.8201270073914452,
+    "counts": [
+      139962,
+      67274,
+      75253,
+      121
+    ],
+    "objective": 2.5102049546953573,
+    "removed_gene_id": "ENSG00000196323",
+    "added_gene_id": "ENSG00000109320"
+  },
+  {
+    "sweep": 0,
+    "stratum": "1/0/0/0",
+    "removed": 6530,
+    "added": 3692,
+    "coverage": 0.8200698190182903,
+    "counts": [
+      140021,
+      67298,
+      75288,
+      122
+    ],
+    "objective": 2.516270265420736,
+    "removed_gene_id": "ENSG00000173209",
+    "added_gene_id": "ENSG00000135124"
+  },
+  {
+    "sweep": 0,
+    "stratum": "1/0/0/1",
+    "removed": 1865,
+    "added": 7198,
+    "coverage": 0.8200152544423281,
+    "counts": [
+      140079,
+      67376,
+      75267,
+      122
+    ],
+    "objective": 2.516704655889387,
+    "removed_gene_id": "ENSG00000106624",
+    "added_gene_id": "ENSG00000185122"
+  },
+  {
+    "sweep": 0,
+    "stratum": "1/0/1/0",
+    "removed": 7183,
+    "added": 4284,
+    "coverage": 0.8199701095925532,
+    "counts": [
+      140124,
+      67422,
+      75273,
+      124
+    ],
+    "objective": 2.5283097475870777,
+    "removed_gene_id": "ENSG00000184922",
+    "added_gene_id": "ENSG00000141682"
+  },
+  {
+    "sweep": 0,
+    "stratum": "1/0/1/1",
+    "removed": 6021,
+    "added": 7737,
+    "coverage": 0.8198593622456547,
+    "counts": [
+      140175,
+      67452,
+      75295,
+      124
+    ],
+    "objective": 2.5286718257272547,
+    "removed_gene_id": "ENSG00000166987",
+    "added_gene_id": "ENSG00000198783"
+  },
+  {
+    "sweep": 0,
+    "stratum": "1/0/2/0",
+    "removed": 3498,
+    "added": 3072,
+    "coverage": 0.819811619114874,
+    "counts": [
+      140403,
+      67712,
+      75275,
+      129
+    ],
+    "objective": 2.557975630124347,
+    "removed_gene_id": "ENSG00000132591",
+    "added_gene_id": "ENSG00000125538"
+  },
+  {
+    "sweep": 0,
+    "stratum": "1/0/2/1",
+    "removed": 5879,
+    "added": 3896,
+    "coverage": 0.8196693827289828,
+    "counts": [
+      142556,
+      68466,
+      77102,
+      138
+    ],
+    "objective": 2.62297695237529,
+    "removed_gene_id": "ENSG00000165684",
+    "added_gene_id": "ENSG00000136997"
+  },
+  {
+    "sweep": 0,
+    "stratum": "1/1/0/0",
+    "removed": 6662,
+    "added": 985,
+    "coverage": 0.8196062812686532,
+    "counts": [
+      142636,
+      68546,
+      77102,
+      138
+    ],
+    "objective": 2.6235572823962343,
+    "removed_gene_id": "ENSG00000175164",
+    "added_gene_id": "ENSG00000085721"
+  },
+  {
+    "sweep": 0,
+    "stratum": "1/1/0/1",
+    "removed": 7663,
+    "added": 4242,
+    "coverage": 0.8195126473545719,
+    "counts": [
+      142709,
+      68572,
+      77149,
+      138
+    ],
+    "objective": 2.6240471896279054,
+    "removed_gene_id": "ENSG00000198169",
+    "added_gene_id": "ENSG00000141258"
+  },
+  {
+    "sweep": 0,
+    "stratum": "1/1/1/0",
+    "removed": 6641,
+    "added": 1667,
+    "coverage": 0.8194568014173623,
+    "counts": [
+      142741,
+      68610,
+      77145,
+      140
+    ],
+    "objective": 2.6346010895263037,
+    "removed_gene_id": "ENSG00000174898",
+    "added_gene_id": "ENSG00000104419"
+  },
+  {
+    "sweep": 0,
+    "stratum": "1/1/1/1",
+    "removed": 6759,
+    "added": 5153,
+    "coverage": 0.819315448037441,
+    "counts": [
+      142788,
+      68656,
+      77148,
+      140
+    ],
+    "objective": 2.6349537060956036,
+    "removed_gene_id": "ENSG00000176946",
+    "added_gene_id": "ENSG00000156374"
+  },
+  {
+    "sweep": 0,
+    "stratum": "1/1/2/0",
+    "removed": 1463,
+    "added": 3744,
+    "coverage": 0.8192888451275054,
+    "counts": [
+      143125,
+      69008,
+      77153,
+      143
+    ],
+    "objective": 2.6527928970595935,
+    "removed_gene_id": "ENSG00000101391",
+    "added_gene_id": "ENSG00000135679"
+  },
+  {
+    "sweep": 0,
+    "stratum": "1/1/2/1",
+    "removed": 5406,
+    "added": 214,
+    "coverage": 0.819229897392305,
+    "counts": [
+      144339,
+      69098,
+      78333,
+      151
+    ],
+    "objective": 2.7005692892639868,
+    "removed_gene_id": "ENSG00000160908",
+    "added_gene_id": "ENSG00000020633"
+  },
+  {
+    "sweep": 0,
+    "stratum": "1/2/0/0",
+    "removed": 5694,
+    "added": 6265,
+    "coverage": 0.8191931634801674,
+    "counts": [
+      144407,
+      69144,
+      78356,
+      153
+    ],
+    "objective": 2.7107050787607703,
+    "removed_gene_id": "ENSG00000164123",
+    "added_gene_id": "ENSG00000169891"
+  },
+  {
+    "sweep": 0,
+    "stratum": "1/2/0/1",
+    "removed": 6314,
+    "added": 4289,
+    "coverage": 0.8190583146249047,
+    "counts": [
+      144426,
+      69146,
+      78374,
+      153
+    ],
+    "objective": 2.7108340292043014,
+    "removed_gene_id": "ENSG00000170396",
+    "added_gene_id": "ENSG00000141956"
+  },
+  {
+    "sweep": 0,
+    "stratum": "1/2/1/0",
+    "removed": 3015,
+    "added": 4912,
+    "coverage": 0.8190191548037248,
+    "counts": [
+      144480,
+      69156,
+      78417,
+      154
+    ],
+    "objective": 2.7159736021905987,
+    "removed_gene_id": "ENSG00000124491",
+    "added_gene_id": "ENSG00000151914"
+  },
+  {
+    "sweep": 0,
+    "stratum": "1/2/1/1",
+    "removed": 7421,
+    "added": 4621,
+    "coverage": 0.8189961576647372,
+    "counts": [
+      144487,
+      69174,
+      78407,
+      155
+    ],
+    "objective": 2.720810959451458,
+    "removed_gene_id": "ENSG00000189308",
+    "added_gene_id": "ENSG00000146592"
+  },
+  {
+    "sweep": 0,
+    "stratum": "1/2/2/0",
+    "removed": 7713,
+    "added": 5806,
+    "coverage": 0.8189423668074035,
+    "counts": [
+      144528,
+      69216,
+      78411,
+      160
+    ],
+    "objective": 2.7446589852706627,
+    "removed_gene_id": "ENSG00000198626",
+    "added_gene_id": "ENSG00000165029"
+  },
+  {
+    "sweep": 0,
+    "stratum": "1/2/2/1",
+    "removed": 4923,
+    "added": 2333,
+    "coverage": 0.8184591973542419,
+    "counts": [
+      146363,
+      69340,
+      80217,
+      169
+    ],
+    "objective": 2.7979630938761026,
+    "removed_gene_id": "ENSG00000152217",
+    "added_gene_id": "ENSG00000113580"
+  },
+  {
+    "sweep": 0,
+    "stratum": "2/0/0/0",
+    "removed": 7032,
+    "added": 7203,
+    "coverage": 0.8183985576459926,
+    "counts": [
+      146417,
+      69366,
+      80247,
+      170
+    ],
+    "objective": 2.8027915248904964,
+    "removed_gene_id": "ENSG00000182324",
+    "added_gene_id": "ENSG00000185187"
+  },
+  {
+    "sweep": 0,
+    "stratum": "2/0/0/1",
+    "removed": 7503,
+    "added": 2592,
+    "coverage": 0.818218152543058,
+    "counts": [
+      146481,
+      69384,
+      80299,
+      173
+    ],
+    "objective": 2.8164874995884706,
+    "removed_gene_id": "ENSG00000196653",
+    "added_gene_id": "ENSG00000117036"
+  },
+  {
+    "sweep": 0,
+    "stratum": "2/0/1/0",
+    "removed": 6440,
+    "added": 3438,
+    "coverage": 0.8181677807234182,
+    "counts": [
+      146524,
+      69434,
+      80297,
+      174
+    ],
+    "objective": 2.8212097368981706,
+    "removed_gene_id": "ENSG00000172037",
+    "added_gene_id": "ENSG00000131788"
+  },
+  {
+    "sweep": 0,
+    "stratum": "2/0/1/1",
+    "removed": 5894,
+    "added": 7199,
+    "coverage": 0.817973869133198,
+    "counts": [
+      146555,
+      69464,
+      80298,
+      175
+    ],
+    "objective": 2.825787574021014,
+    "removed_gene_id": "ENSG00000165804",
+    "added_gene_id": "ENSG00000185129"
+  },
+  {
+    "sweep": 0,
+    "stratum": "2/0/2/0",
+    "removed": 2139,
+    "added": 737,
+    "coverage": 0.8178977993436641,
+    "counts": [
+      146686,
+      69610,
+      80297,
+      181
+    ],
+    "objective": 2.852573976839455,
+    "removed_gene_id": "ENSG00000110876",
+    "added_gene_id": "ENSG00000073756"
+  },
+  {
+    "sweep": 0,
+    "stratum": "2/0/2/1",
+    "removed": 7003,
+    "added": 3871,
+    "coverage": 0.8178643581850712,
+    "counts": [
+      148459,
+      69758,
+      82025,
+      188
+    ],
+    "objective": 2.8936567958297688,
+    "removed_gene_id": "ENSG00000181894",
+    "added_gene_id": "ENSG00000136826"
+  },
+  {
+    "sweep": 0,
+    "stratum": "2/1/0/0",
+    "removed": 7937,
+    "added": 6560,
+    "coverage": 0.8178283455949208,
+    "counts": [
+      148522,
+      69778,
+      82069,
+      190
+    ],
+    "objective": 2.9022674761896563,
+    "removed_gene_id": "ENSG00000214212",
+    "added_gene_id": "ENSG00000173638"
+  },
+  {
+    "sweep": 0,
+    "stratum": "2/1/0/1",
+    "removed": 8000,
+    "added": 7502,
+    "coverage": 0.817708431343654,
+    "counts": [
+      148612,
+      69814,
+      82123,
+      190
+    ],
+    "objective": 2.9028617663260476,
+    "removed_gene_id": "ENSG00000233757",
+    "added_gene_id": "ENSG00000196652"
+  },
+  {
+    "sweep": 0,
+    "stratum": "2/1/1/0",
+    "removed": 568,
+    "added": 3306,
+    "coverage": 0.8176577532495232,
+    "counts": [
+      148666,
+      69830,
+      82160,
+      193
+    ],
+    "objective": 2.91537219259095,
+    "removed_gene_id": "ENSG00000066294",
+    "added_gene_id": "ENSG00000130164"
+  },
+  {
+    "sweep": 0,
+    "stratum": "2/1/1/1",
+    "removed": 6634,
+    "added": 7394,
+    "coverage": 0.8175259526575046,
+    "counts": [
+      148666,
+      69830,
+      82161,
+      194
+    ],
+    "objective": 2.919400935796716,
+    "removed_gene_id": "ENSG00000174796",
+    "added_gene_id": "ENSG00000188786"
+  },
+  {
+    "sweep": 0,
+    "stratum": "2/1/2/0",
+    "removed": 5952,
+    "added": 2828,
+    "coverage": 0.8174695892104448,
+    "counts": [
+      148736,
+      69894,
+      82173,
+      199
+    ],
+    "objective": 2.9398086821893723,
+    "removed_gene_id": "ENSG00000166347",
+    "added_gene_id": "ENSG00000120889"
+  },
+  {
+    "sweep": 0,
+    "stratum": "2/1/2/1",
+    "removed": 5673,
+    "added": 1914,
+    "coverage": 0.8173944703593959,
+    "counts": [
+      150437,
+      70060,
+      83812,
+      201
+    ],
+    "objective": 2.9589688679540336,
+    "removed_gene_id": "ENSG00000164048",
+    "added_gene_id": "ENSG00000107485"
+  },
+  {
+    "sweep": 0,
+    "stratum": "2/2/0/0",
+    "removed": 8158,
+    "added": 4532,
+    "coverage": 0.817321396301497,
+    "counts": [
+      150497,
+      70094,
+      83839,
+      202
+    ],
+    "objective": 2.963275847525014,
+    "removed_gene_id": "ENSG00000282278",
+    "added_gene_id": "ENSG00000145284"
+  },
+  {
+    "sweep": 0,
+    "stratum": "2/2/0/1",
+    "removed": 7412,
+    "added": 753,
+    "coverage": 0.81726572612777,
+    "counts": [
+      150514,
+      70104,
+      83846,
+      202
+    ],
+    "objective": 2.9633905919303674,
+    "removed_gene_id": "ENSG00000189144",
+    "added_gene_id": "ENSG00000074657"
+  },
+  {
+    "sweep": 0,
+    "stratum": "2/2/1/0",
+    "removed": 7033,
+    "added": 466,
+    "coverage": 0.81720846680539,
+    "counts": [
+      150563,
+      70152,
+      83851,
+      203
+    ],
+    "objective": 2.9676474689737864,
+    "removed_gene_id": "ENSG00000182326",
+    "added_gene_id": "ENSG00000059804"
+  },
+  {
+    "sweep": 0,
+    "stratum": "2/2/1/1",
+    "removed": 5430,
+    "added": 4326,
+    "coverage": 0.8171677825119842,
+    "counts": [
+      150571,
+      70208,
+      83806,
+      203
+    ],
+    "objective": 2.9677721689924175,
+    "removed_gene_id": "ENSG00000161551",
+    "added_gene_id": "ENSG00000142611"
+  },
+  {
+    "sweep": 0,
+    "stratum": "2/2/2/0",
+    "removed": 5930,
+    "added": 982,
+    "coverage": 0.817163048217917,
+    "counts": [
+      150604,
+      70254,
+      83796,
+      207
+    ],
+    "objective": 2.983419248614123,
+    "removed_gene_id": "ENSG00000166147",
+    "added_gene_id": "ENSG00000085563"
+  },
+  {
+    "sweep": 0,
+    "stratum": "2/2/2/1",
+    "removed": 4885,
+    "added": 6202,
+    "coverage": 0.8170146499775339,
+    "counts": [
+      152495,
+      70442,
+      85635,
+      220
+    ],
+    "objective": 3.044418453136416,
+    "removed_gene_id": "ENSG00000151623",
+    "added_gene_id": "ENSG00000169083"
+  },
+  {
+    "sweep": 1,
+    "stratum": "0/0/0/0",
+    "removed": 3360,
+    "added": 216,
+    "coverage": 0.8169698947466151,
+    "counts": [
+      152521,
+      70420,
+      85683,
+      222
+    ],
+    "objective": 3.0517966610963567,
+    "removed_gene_id": "ENSG00000130755",
+    "added_gene_id": "ENSG00000021355"
+  },
+  {
+    "sweep": 1,
+    "stratum": "0/0/1/0",
+    "removed": 7915,
+    "added": 2239,
+    "coverage": 0.8169632758076671,
+    "counts": [
+      152555,
+      70426,
+      85716,
+      224
+    ],
+    "objective": 3.0592318522979074,
+    "removed_gene_id": "ENSG00000213654",
+    "added_gene_id": "ENSG00000112149"
+  },
+  {
+    "sweep": 1,
+    "stratum": "0/0/2/0",
+    "removed": 2003,
+    "added": 612,
+    "coverage": 0.8169441530107155,
+    "counts": [
+      152571,
+      70468,
+      85689,
+      226
+    ],
+    "objective": 3.0665085289973675,
+    "removed_gene_id": "ENSG00000108604",
+    "added_gene_id": "ENSG00000068028"
+  },
+  {
+    "sweep": 1,
+    "stratum": "0/0/2/1",
+    "removed": 6622,
+    "added": 6800,
+    "coverage": 0.8169261161199268,
+    "counts": [
+      154310,
+      70958,
+      87208,
+      244
+    ],
+    "objective": 3.141265271589077,
+    "removed_gene_id": "ENSG00000174652",
+    "added_gene_id": "ENSG00000177606"
+  },
+  {
+    "sweep": 1,
+    "stratum": "0/1/0/0",
+    "removed": 8042,
+    "added": 3964,
+    "coverage": 0.8169082135475122,
+    "counts": [
+      154379,
+      70992,
+      87243,
+      244
+    ],
+    "objective": 3.1417183479585877,
+    "removed_gene_id": "ENSG00000248643",
+    "added_gene_id": "ENSG00000137822"
+  },
+  {
+    "sweep": 1,
+    "stratum": "0/1/0/1",
+    "removed": 6990,
+    "added": 2554,
+    "coverage": 0.8169087787921472,
+    "counts": [
+      154420,
+      71074,
+      87202,
+      244
+    ],
+    "objective": 3.1420555651487936,
+    "removed_gene_id": "ENSG00000181666",
+    "added_gene_id": "ENSG00000116604"
+  },
+  {
+    "sweep": 1,
+    "stratum": "0/1/1/0",
+    "removed": 2696,
+    "added": 970,
+    "coverage": 0.8168888617578323,
+    "counts": [
+      154445,
+      71112,
+      87191,
+      246
+    ],
+    "objective": 3.1489243585543996,
+    "removed_gene_id": "ENSG00000119004",
+    "added_gene_id": "ENSG00000085117"
+  },
+  {
+    "sweep": 1,
+    "stratum": "0/1/1/1",
+    "removed": 7414,
+    "added": 2589,
+    "coverage": 0.8168437538673144,
+    "counts": [
+      154476,
+      71122,
+      87213,
+      246
+    ],
+    "objective": 3.149128057789118,
+    "removed_gene_id": "ENSG00000189180",
+    "added_gene_id": "ENSG00000117000"
+  },
+  {
+    "sweep": 1,
+    "stratum": "0/1/2/0",
+    "removed": 3254,
+    "added": 2163,
+    "coverage": 0.8168275772907467,
+    "counts": [
+      154610,
+      71264,
+      87220,
+      249
+    ],
+    "objective": 3.1600947658975915,
+    "removed_gene_id": "ENSG00000128928",
+    "added_gene_id": "ENSG00000111276"
+  },
+  {
+    "sweep": 1,
+    "stratum": "0/1/2/1",
+    "removed": 1707,
+    "added": 6164,
+    "coverage": 0.8168244092710469,
+    "counts": [
+      156456,
+      71590,
+      88971,
+      264
+    ],
+    "objective": 3.2210484308579757,
+    "removed_gene_id": "ENSG00000104885",
+    "added_gene_id": "ENSG00000168610"
+  },
+  {
+    "sweep": 1,
+    "stratum": "0/2/0/0",
+    "removed": 6362,
+    "added": 213,
+    "coverage": 0.8168111696641056,
+    "counts": [
+      156513,
+      71598,
+      89020,
+      265
+    ],
+    "objective": 3.224526079987103,
+    "removed_gene_id": "ENSG00000171044",
+    "added_gene_id": "ENSG00000020577"
+  },
+  {
+    "sweep": 1,
+    "stratum": "0/2/0/1",
+    "removed": 6040,
+    "added": 7780,
+    "coverage": 0.8168218018851945,
+    "counts": [
+      156542,
+      71630,
+      89017,
+      265
+    ],
+    "objective": 3.2247352202721205,
+    "removed_gene_id": "ENSG00000167232",
+    "added_gene_id": "ENSG00000198945"
+  },
+  {
+    "sweep": 1,
+    "stratum": "0/2/1/0",
+    "removed": 5558,
+    "added": 509,
+    "coverage": 0.8168171922283061,
+    "counts": [
+      156607,
+      71708,
+      89009,
+      266
+    ],
+    "objective": 3.2283598404542966,
+    "removed_gene_id": "ENSG00000163297",
+    "added_gene_id": "ENSG00000064393"
+  },
+  {
+    "sweep": 1,
+    "stratum": "0/2/1/1",
+    "removed": 4407,
+    "added": 1425,
+    "coverage": 0.816812730700268,
+    "counts": [
+      156663,
+      71738,
+      89052,
+      267
+    ],
+    "objective": 3.231938125281998,
+    "removed_gene_id": "ENSG00000143614",
+    "added_gene_id": "ENSG00000101096"
+  },
+  {
+    "sweep": 1,
+    "stratum": "0/2/2/0",
+    "removed": 7048,
+    "added": 1221,
+    "coverage": 0.8168063994905227,
+    "counts": [
+      156843,
+      71934,
+      89053,
+      269
+    ],
+    "objective": 3.2395224090030554,
+    "removed_gene_id": "ENSG00000182621",
+    "added_gene_id": "ENSG00000096968"
+  },
+  {
+    "sweep": 1,
+    "stratum": "0/2/2/1",
+    "removed": 2659,
+    "added": 5219,
+    "coverage": 0.8167890090365467,
+    "counts": [
+      158572,
+      71952,
+      90781,
+      275
+    ],
+    "objective": 3.268233746736958,
+    "removed_gene_id": "ENSG00000118263",
+    "added_gene_id": "ENSG00000157554"
+  },
+  {
+    "sweep": 1,
+    "stratum": "1/0/0/0",
+    "removed": 7368,
+    "added": 3570,
+    "coverage": 0.81677259848439,
+    "counts": [
+      158630,
+      71960,
+      90831,
+      276
+    ],
+    "objective": 3.2716099212706213,
+    "removed_gene_id": "ENSG00000188234",
+    "added_gene_id": "ENSG00000133639"
+  },
+  {
+    "sweep": 1,
+    "stratum": "1/0/0/1",
+    "removed": 3452,
+    "added": 7546,
+    "coverage": 0.8167152919926304,
+    "counts": [
+      158676,
+      71944,
+      90893,
+      276
+    ],
+    "objective": 3.2718620586944347,
+    "removed_gene_id": "ENSG00000132024",
+    "added_gene_id": "ENSG00000197037"
+  },
+  {
+    "sweep": 1,
+    "stratum": "1/0/1/0",
+    "removed": 5472,
+    "added": 7980,
+    "coverage": 0.8166269966192624,
+    "counts": [
+      158725,
+      71998,
+      90889,
+      277
+    ],
+    "objective": 3.2752362921273948,
+    "removed_gene_id": "ENSG00000162441",
+    "added_gene_id": "ENSG00000225921"
+  },
+  {
+    "sweep": 1,
+    "stratum": "1/0/1/1",
+    "removed": 3939,
+    "added": 3094,
+    "coverage": 0.8165776121447269,
+    "counts": [
+      158761,
+      72038,
+      90885,
+      277
+    ],
+    "objective": 3.275495679433769,
+    "removed_gene_id": "ENSG00000137504",
+    "added_gene_id": "ENSG00000125826"
+  },
+  {
+    "sweep": 1,
+    "stratum": "1/0/2/0",
+    "removed": 2884,
+    "added": 2878,
+    "coverage": 0.8165297130788571,
+    "counts": [
+      158884,
+      72190,
+      90874,
+      284
+    ],
+    "objective": 3.297364286902567,
+    "removed_gene_id": "ENSG00000122033",
+    "added_gene_id": "ENSG00000121966"
+  },
+  {
+    "sweep": 1,
+    "stratum": "1/0/2/1",
+    "removed": 6389,
+    "added": 2816,
+    "coverage": 0.8164484441884599,
+    "counts": [
+      160627,
+      72396,
+      92541,
+      298
+    ],
+    "objective": 3.349050122334374,
+    "removed_gene_id": "ENSG00000171469",
+    "added_gene_id": "ENSG00000120738"
+  },
+  {
+    "sweep": 1,
+    "stratum": "1/1/0/0",
+    "removed": 8059,
+    "added": 1548,
+    "coverage": 0.816437190868004,
+    "counts": [
+      160714,
+      72438,
+      92587,
+      298
+    ],
+    "objective": 3.3496147812692305,
+    "removed_gene_id": "ENSG00000254469",
+    "added_gene_id": "ENSG00000102710"
+  },
+  {
+    "sweep": 1,
+    "stratum": "1/1/0/1",
+    "removed": 6699,
+    "added": 6345,
+    "coverage": 0.8163432906918764,
+    "counts": [
+      160778,
+      72442,
+      92648,
+      298
+    ],
+    "objective": 3.349998791504503,
+    "removed_gene_id": "ENSG00000175727",
+    "added_gene_id": "ENSG00000170802"
+  },
+  {
+    "sweep": 1,
+    "stratum": "1/1/1/0",
+    "removed": 6652,
+    "added": 6863,
+    "coverage": 0.8163138790534951,
+    "counts": [
+      160847,
+      72508,
+      92656,
+      299
+    ],
+    "objective": 3.353338873847603,
+    "removed_gene_id": "ENSG00000175066",
+    "added_gene_id": "ENSG00000178913"
+  },
+  {
+    "sweep": 1,
+    "stratum": "1/1/1/1",
+    "removed": 7559,
+    "added": 3809,
+    "coverage": 0.8163755060831381,
+    "counts": [
+      160862,
+      72560,
+      92623,
+      299
+    ],
+    "objective": 3.3535129225753284,
+    "removed_gene_id": "ENSG00000197134",
+    "added_gene_id": "ENSG00000136169"
+  },
+  {
+    "sweep": 1,
+    "stratum": "1/1/2/0",
+    "removed": 5152,
+    "added": 1747,
+    "coverage": 0.8163450771897208,
+    "counts": [
+      161068,
+      72782,
+      92634,
+      302
+    ],
+    "objective": 3.3635767612376375,
+    "removed_gene_id": "ENSG00000156313",
+    "added_gene_id": "ENSG00000105329"
+  },
+  {
+    "sweep": 1,
+    "stratum": "1/1/2/1",
+    "removed": 5989,
+    "added": 3436,
+    "coverage": 0.816272461434635,
+    "counts": [
+      162613,
+      72910,
+      94163,
+      308
+    ],
+    "objective": 3.3900172903874606,
+    "removed_gene_id": "ENSG00000166716",
+    "added_gene_id": "ENSG00000131759"
+  },
+  {
+    "sweep": 1,
+    "stratum": "1/2/0/0",
+    "removed": 5340,
+    "added": 910,
+    "coverage": 0.8162326993876763,
+    "counts": [
+      162665,
+      72938,
+      94190,
+      309
+    ],
+    "objective": 3.393120440779307,
+    "removed_gene_id": "ENSG00000159842",
+    "added_gene_id": "ENSG00000081985"
+  },
+  {
+    "sweep": 1,
+    "stratum": "1/2/1/0",
+    "removed": 878,
+    "added": 7985,
+    "coverage": 0.8162092205782285,
+    "counts": [
+      162706,
+      72970,
+      94200,
+      310
+    ],
+    "objective": 3.3961458462172622,
+    "removed_gene_id": "ENSG00000080493",
+    "added_gene_id": "ENSG00000227345"
+  },
+  {
+    "sweep": 1,
+    "stratum": "1/2/2/0",
+    "removed": 8048,
+    "added": 167,
+    "coverage": 0.8161794612922912,
+    "counts": [
+      163122,
+      73392,
+      94221,
+      315
+    ],
+    "objective": 3.412829989639409,
+    "removed_gene_id": "ENSG00000250722",
+    "added_gene_id": "ENSG00000012048"
+  },
+  {
+    "sweep": 1,
+    "stratum": "1/2/2/1",
+    "removed": 4009,
+    "added": 1148,
+    "coverage": 0.8165327615482003,
+    "counts": [
+      164907,
+      73754,
+      95865,
+      325
+    ],
+    "objective": 3.451479392790796,
+    "removed_gene_id": "ENSG00000138336",
+    "added_gene_id": "ENSG00000091831"
+  },
+  {
+    "sweep": 1,
+    "stratum": "2/0/0/0",
+    "removed": 1313,
+    "added": 179,
+    "coverage": 0.8165132240794735,
+    "counts": [
+      164973,
+      73784,
+      95905,
+      326
+    ],
+    "objective": 3.4545453927259224,
+    "removed_gene_id": "ENSG00000100312",
+    "added_gene_id": "ENSG00000013364"
+  },
+  {
+    "sweep": 1,
+    "stratum": "2/0/0/1",
+    "removed": 7451,
+    "added": 2915,
+    "coverage": 0.8163127556773865,
+    "counts": [
+      165009,
+      73804,
+      95926,
+      327
+    ],
+    "objective": 3.4574258384116394,
+    "removed_gene_id": "ENSG00000196263",
+    "added_gene_id": "ENSG00000122592"
+  },
+  {
+    "sweep": 1,
+    "stratum": "2/0/1/0",
+    "removed": 1760,
+    "added": 2010,
+    "coverage": 0.8162806836582764,
+    "counts": [
+      165042,
+      73838,
+      95926,
+      329
+    ],
+    "objective": 3.462883903211749,
+    "removed_gene_id": "ENSG00000105443",
+    "added_gene_id": "ENSG00000108679"
+  },
+  {
+    "sweep": 1,
+    "stratum": "2/0/1/1",
+    "removed": 7004,
+    "added": 7600,
+    "coverage": 0.8162398171525707,
+    "counts": [
+      165039,
+      73906,
+      95856,
+      329
+    ],
+    "objective": 3.462958057873106,
+    "removed_gene_id": "ENSG00000181896",
+    "added_gene_id": "ENSG00000197579"
+  },
+  {
+    "sweep": 1,
+    "stratum": "2/0/2/0",
+    "removed": 5852,
+    "added": 3725,
+    "coverage": 0.8161841968010676,
+    "counts": [
+      165280,
+      74162,
+      95865,
+      335
+    ],
+    "objective": 3.4802952175999864,
+    "removed_gene_id": "ENSG00000165501",
+    "added_gene_id": "ENSG00000135446"
+  },
+  {
+    "sweep": 1,
+    "stratum": "2/0/2/1",
+    "removed": 4653,
+    "added": 3628,
+    "coverage": 0.8160777614261647,
+    "counts": [
+      166943,
+      74326,
+      97476,
+      339
+    ],
+    "objective": 3.500818567247028,
+    "removed_gene_id": "ENSG00000147180",
+    "added_gene_id": "ENSG00000134323"
+  },
+  {
+    "sweep": 1,
+    "stratum": "2/1/0/0",
+    "removed": 8110,
+    "added": 4059,
+    "coverage": 0.8160296905063155,
+    "counts": [
+      166991,
+      74348,
+      97502,
+      340
+    ],
+    "objective": 3.5036533565927375,
+    "removed_gene_id": "ENSG00000268163",
+    "added_gene_id": "ENSG00000138722"
+  },
+  {
+    "sweep": 1,
+    "stratum": "2/1/0/1",
+    "removed": 6723,
+    "added": 7370,
+    "coverage": 0.8159915070540845,
+    "counts": [
+      167036,
+      74360,
+      97535,
+      341
+    ],
+    "objective": 3.506451802665116,
+    "removed_gene_id": "ENSG00000176160",
+    "added_gene_id": "ENSG00000188283"
+  },
+  {
+    "sweep": 1,
+    "stratum": "2/1/1/0",
+    "removed": 1787,
+    "added": 1996,
+    "coverage": 0.8159185271744427,
+    "counts": [
+      167055,
+      74360,
+      97554,
+      343
+    ],
+    "objective": 3.5115960547715286,
+    "removed_gene_id": "ENSG00000105737",
+    "added_gene_id": "ENSG00000108578"
+  },
+  {
+    "sweep": 1,
+    "stratum": "2/1/1/1",
+    "removed": 4887,
+    "added": 6790,
+    "coverage": 0.8159884214513029,
+    "counts": [
+      167043,
+      74342,
+      97567,
+      344
+    ],
+    "objective": 3.514053274842647,
+    "removed_gene_id": "ENSG00000151657",
+    "added_gene_id": "ENSG00000177426"
+  },
+  {
+    "sweep": 1,
+    "stratum": "2/1/2/0",
+    "removed": 1103,
+    "added": 4791,
+    "coverage": 0.8157646027964816,
+    "counts": [
+      167306,
+      74626,
+      97557,
+      346
+    ],
+    "objective": 3.5209698886078824,
+    "removed_gene_id": "ENSG00000090020",
+    "added_gene_id": "ENSG00000149554"
+  },
+  {
+    "sweep": 1,
+    "stratum": "2/1/2/1",
+    "removed": 7545,
+    "added": 691,
+    "coverage": 0.8157392482919692,
+    "counts": [
+      168750,
+      74718,
+      98987,
+      348
+    ],
+    "objective": 3.534657184063565,
+    "removed_gene_id": "ENSG00000197024",
+    "added_gene_id": "ENSG00000071564"
+  },
+  {
+    "sweep": 1,
+    "stratum": "2/2/0/0",
+    "removed": 8083,
+    "added": 2923,
+    "coverage": 0.8156486055388608,
+    "counts": [
+      168816,
+      74750,
+      99022,
+      349
+    ],
+    "objective": 3.5375537986855927,
+    "removed_gene_id": "ENSG00000258989",
+    "added_gene_id": "ENSG00000122707"
+  },
+  {
+    "sweep": 1,
+    "stratum": "2/2/0/1",
+    "removed": 4698,
+    "added": 4862,
+    "coverage": 0.8156384935254939,
+    "counts": [
+      168821,
+      74752,
+      99025,
+      349
+    ],
+    "objective": 3.5375845462007804,
+    "removed_gene_id": "ENSG00000148143",
+    "added_gene_id": "ENSG00000151322"
+  },
+  {
+    "sweep": 1,
+    "stratum": "2/2/1/0",
+    "removed": 18,
+    "added": 3383,
+    "coverage": 0.8155921369103725,
+    "counts": [
+      168846,
+      74776,
+      99026,
+      350
+    ],
+    "objective": 3.540228285695638,
+    "removed_gene_id": "ENSG00000003436",
+    "added_gene_id": "ENSG00000131016"
+  },
+  {
+    "sweep": 1,
+    "stratum": "2/2/2/0",
+    "removed": 2092,
+    "added": 4121,
+    "coverage": 0.8155156741597085,
+    "counts": [
+      169059,
+      74998,
+      99031,
+      353
+    ],
+    "objective": 3.549173860592676,
+    "removed_gene_id": "ENSG00000110076",
+    "added_gene_id": "ENSG00000139618"
+  },
+  {
+    "sweep": 1,
+    "stratum": "2/2/2/1",
+    "removed": 4807,
+    "added": 7428,
+    "coverage": 0.8154207039479753,
+    "counts": [
+      170760,
+      75030,
+      100772,
+      357
+    ],
+    "objective": 3.568890394320212,
+    "removed_gene_id": "ENSG00000149948",
+    "added_gene_id": "ENSG00000196092"
+  },
+  {
+    "sweep": 2,
+    "stratum": "0/0/0/0",
+    "removed": 7374,
+    "added": 2950,
+    "coverage": 0.8153983953009992,
+    "counts": [
+      170780,
+      75034,
+      100788,
+      358
+    ],
+    "objective": 3.571430838355528,
+    "removed_gene_id": "ENSG00000188315",
+    "added_gene_id": "ENSG00000123146"
+  },
+  {
+    "sweep": 2,
+    "stratum": "0/0/1/0",
+    "removed": 6897,
+    "added": 1828,
+    "coverage": 0.8153844176397264,
+    "counts": [
+      170869,
+      75072,
+      100846,
+      359
+    ],
+    "objective": 3.5744346526433857,
+    "removed_gene_id": "ENSG00000179344",
+    "added_gene_id": "ENSG00000106144"
+  },
+  {
+    "sweep": 2,
+    "stratum": "0/0/2/0",
+    "removed": 4448,
+    "added": 2184,
+    "coverage": 0.8153711051283523,
+    "counts": [
+      171710,
+      75946,
+      100851,
+      359
+    ],
+    "objective": 3.580496093619634,
+    "removed_gene_id": "ENSG00000144021",
+    "added_gene_id": "ENSG00000111640"
+  },
+  {
+    "sweep": 2,
+    "stratum": "0/0/2/1",
+    "removed": 5446,
+    "added": 560,
+    "coverage": 0.8152687503689586,
+    "counts": [
+      172070,
+      76246,
+      100982,
+      366
+    ],
+    "objective": 3.600050421899044,
+    "removed_gene_id": "ENSG00000162086",
+    "added_gene_id": "ENSG00000065978"
+  },
+  {
+    "sweep": 2,
+    "stratum": "0/1/0/0",
+    "removed": 7244,
+    "added": 2702,
+    "coverage": 0.8152717952470673,
+    "counts": [
+      172147,
+      76264,
+      101041,
+      366
+    ],
+    "objective": 3.6005021177716614,
+    "removed_gene_id": "ENSG00000185716",
+    "added_gene_id": "ENSG00000119231"
+  },
+  {
+    "sweep": 2,
+    "stratum": "0/1/0/1",
+    "removed": 6402,
+    "added": 6739,
+    "coverage": 0.8151999357414151,
+    "counts": [
+      172151,
+      76264,
+      101043,
+      366
+    ],
+    "objective": 3.600513236931809,
+    "removed_gene_id": "ENSG00000171604",
+    "added_gene_id": "ENSG00000176542"
+  },
+  {
+    "sweep": 2,
+    "stratum": "0/1/1/0",
+    "removed": 6626,
+    "added": 2606,
+    "coverage": 0.8151931840453409,
+    "counts": [
+      172165,
+      76290,
+      101033,
+      367
+    ],
+    "objective": 3.60300810000471,
+    "removed_gene_id": "ENSG00000174718",
+    "added_gene_id": "ENSG00000117335"
+  },
+  {
+    "sweep": 2,
+    "stratum": "0/1/1/1",
+    "removed": 3726,
+    "added": 3154,
+    "coverage": 0.815173467189979,
+    "counts": [
+      172182,
+      76290,
+      101048,
+      367
+    ],
+    "objective": 3.6030914944013217,
+    "removed_gene_id": "ENSG00000135457",
+    "added_gene_id": "ENSG00000126804"
+  },
+  {
+    "sweep": 2,
+    "stratum": "0/1/2/0",
+    "removed": 561,
+    "added": 1796,
+    "coverage": 0.8151672543067615,
+    "counts": [
+      172239,
+      76360,
+      101042,
+      370
+    ],
+    "objective": 3.6106208529875086,
+    "removed_gene_id": "ENSG00000066027",
+    "added_gene_id": "ENSG00000105835"
+  },
+  {
+    "sweep": 2,
+    "stratum": "0/1/2/1",
+    "removed": 8011,
+    "added": 1380,
+    "coverage": 0.8151465249494145,
+    "counts": [
+      174083,
+      76816,
+      102677,
+      381
+    ],
+    "objective": 3.6483415311929948,
+    "removed_gene_id": "ENSG00000236287",
+    "added_gene_id": "ENSG00000100644"
+  },
+  {
+    "sweep": 2,
+    "stratum": "0/2/0/0",
+    "removed": 8127,
+    "added": 5767,
+    "coverage": 0.8151287581617793,
+    "counts": [
+      174152,
+      76828,
+      102736,
+      382
+    ],
+    "objective": 3.6510390628215506,
+    "removed_gene_id": "ENSG00000273136",
+    "added_gene_id": "ENSG00000164715"
+  },
+  {
+    "sweep": 2,
+    "stratum": "0/2/0/1",
+    "removed": 365,
+    "added": 7446,
+    "coverage": 0.8151052559627977,
+    "counts": [
+      174164,
+      76842,
+      102739,
+      382
+    ],
+    "objective": 3.651151357098933,
+    "removed_gene_id": "ENSG00000048405",
+    "added_gene_id": "ENSG00000196233"
+  },
+  {
+    "sweep": 2,
+    "stratum": "0/2/1/0",
+    "removed": 655,
+    "added": 6780,
+    "coverage": 0.8150946035111483,
+    "counts": [
+      174215,
+      76916,
+      102725,
+      383
+    ],
+    "objective": 3.6538655077744306,
+    "removed_gene_id": "ENSG00000070081",
+    "added_gene_id": "ENSG00000177189"
+  },
+  {
+    "sweep": 2,
+    "stratum": "0/2/1/1",
+    "removed": 5560,
+    "added": 2369,
+    "coverage": 0.8150420535539407,
+    "counts": [
+      174255,
+      76970,
+      102714,
+      383
+    ],
+    "objective": 3.6541740482947773,
+    "removed_gene_id": "ENSG00000163320",
+    "added_gene_id": "ENSG00000114126"
+  },
+  {
+    "sweep": 2,
+    "stratum": "0/2/2/0",
+    "removed": 4337,
+    "added": 1335,
+    "coverage": 0.8150276674221101,
+    "counts": [
+      174637,
+      77406,
+      102705,
+      385
+    ],
+    "objective": 3.661654659362405,
+    "removed_gene_id": "ENSG00000142856",
+    "added_gene_id": "ENSG00000100393"
+  },
+  {
+    "sweep": 2,
+    "stratum": "0/2/2/1",
+    "removed": 997,
+    "added": 6499,
+    "coverage": 0.8150167631718426,
+    "counts": [
+      175399,
+      77336,
+      103564,
+      394
+    ],
+    "objective": 3.6861419280415566,
+    "removed_gene_id": "ENSG00000086102",
+    "added_gene_id": "ENSG00000172845"
+  },
+  {
+    "sweep": 2,
+    "stratum": "1/0/0/0",
+    "removed": 8058,
+    "added": 6032,
+    "coverage": 0.8149784212401995,
+    "counts": [
+      175499,
+      77376,
+      103624,
+      394
+    ],
+    "objective": 3.686743496755562,
+    "removed_gene_id": "ENSG00000254206",
+    "added_gene_id": "ENSG00000167118"
+  },
+  {
+    "sweep": 2,
+    "stratum": "1/0/0/1",
+    "removed": 7689,
+    "added": 3090,
+    "coverage": 0.8149732153836567,
+    "counts": [
+      175538,
+      77386,
+      103655,
+      394
+    ],
+    "objective": 3.686981543807487,
+    "removed_gene_id": "ENSG00000198429",
+    "added_gene_id": "ENSG00000125812"
+  },
+  {
+    "sweep": 2,
+    "stratum": "1/0/1/0",
+    "removed": 1095,
+    "added": 3435,
+    "coverage": 0.8149423398493634,
+    "counts": [
+      175565,
+      77416,
+      103655,
+      395
+    ],
+    "objective": 3.6894101766582885,
+    "removed_gene_id": "ENSG00000089693",
+    "added_gene_id": "ENSG00000131748"
+  },
+  {
+    "sweep": 2,
+    "stratum": "1/0/1/1",
+    "removed": 1565,
+    "added": 1236,
+    "coverage": 0.8149127012464167,
+    "counts": [
+      175586,
+      77438,
+      103655,
+      395
+    ],
+    "objective": 3.689560067374611,
+    "removed_gene_id": "ENSG00000102901",
+    "added_gene_id": "ENSG00000099364"
+  },
+  {
+    "sweep": 2,
+    "stratum": "1/0/2/0",
+    "removed": 1770,
+    "added": 4310,
+    "coverage": 0.8148909304419893,
+    "counts": [
+      176274,
+      78110,
+      103708,
+      398
+    ],
+    "objective": 3.7010612242206724,
+    "removed_gene_id": "ENSG00000105618",
+    "added_gene_id": "ENSG00000142208"
+  },
+  {
+    "sweep": 2,
+    "stratum": "1/0/2/1",
+    "removed": 6072,
+    "added": 6309,
+    "coverage": 0.8148297489588898,
+    "counts": [
+      178051,
+      78474,
+      105332,
+      407
+    ],
+    "objective": 3.732052717191012,
+    "removed_gene_id": "ENSG00000167635",
+    "added_gene_id": "ENSG00000170345"
+  },
+  {
+    "sweep": 2,
+    "stratum": "1/1/0/0",
+    "removed": 6491,
+    "added": 197,
+    "coverage": 0.8148085250070155,
+    "counts": [
+      178129,
+      78512,
+      105374,
+      408
+    ],
+    "objective": 3.7346994850538127,
+    "removed_gene_id": "ENSG00000172785",
+    "added_gene_id": "ENSG00000015475"
+  },
+  {
+    "sweep": 2,
+    "stratum": "1/1/0/1",
+    "removed": 2854,
+    "added": 3695,
+    "coverage": 0.8147584247350481,
+    "counts": [
+      178160,
+      78534,
+      105386,
+      408
+    ],
+    "objective": 3.734913408646405,
+    "removed_gene_id": "ENSG00000121413",
+    "added_gene_id": "ENSG00000135164"
+  },
+  {
+    "sweep": 2,
+    "stratum": "1/1/1/0",
+    "removed": 6744,
+    "added": 6896,
+    "coverage": 0.8146637317697238,
+    "counts": [
+      178196,
+      78562,
+      105395,
+      409
+    ],
+    "objective": 3.7373086205336885,
+    "removed_gene_id": "ENSG00000176623",
+    "added_gene_id": "ENSG00000179335"
+  },
+  {
+    "sweep": 2,
+    "stratum": "1/1/2/0",
+    "removed": 7437,
+    "added": 7264,
+    "coverage": 0.8146424153540469,
+    "counts": [
+      178254,
+      78634,
+      105392,
+      412
+    ],
+    "objective": 3.7442223256919296,
+    "removed_gene_id": "ENSG00000196177",
+    "added_gene_id": "ENSG00000185950"
+  },
+  {
+    "sweep": 2,
+    "stratum": "1/1/2/1",
+    "removed": 6065,
+    "added": 7773,
+    "coverage": 0.8145562858325404,
+    "counts": [
+      179481,
+      78764,
+      106562,
+      415
+    ],
+    "objective": 3.75783353305846,
+    "removed_gene_id": "ENSG00000167562",
+    "added_gene_id": "ENSG00000198911"
+  },
+  {
+    "sweep": 2,
+    "stratum": "1/2/0/0",
+    "removed": 8117,
+    "added": 5789,
+    "coverage": 0.8144763144265562,
+    "counts": [
+      179531,
+      78772,
+      106608,
+      416
+    ],
+    "objective": 3.7602605881619304,
+    "removed_gene_id": "ENSG00000271425",
+    "added_gene_id": "ENSG00000164929"
+  },
+  {
+    "sweep": 2,
+    "stratum": "1/2/1/0",
+    "removed": 7964,
+    "added": 5602,
+    "coverage": 0.8144567135740896,
+    "counts": [
+      179561,
+      78816,
+      106596,
+      417
+    ],
+    "objective": 3.762613330591059,
+    "removed_gene_id": "ENSG00000219626",
+    "added_gene_id": "ENSG00000163629"
+  },
+  {
+    "sweep": 2,
+    "stratum": "1/2/2/0",
+    "removed": 1213,
+    "added": 6416,
+    "coverage": 0.8143457253846654,
+    "counts": [
+      179939,
+      79230,
+      106592,
+      421
+    ],
+    "objective": 3.7738191776178214,
+    "removed_gene_id": "ENSG00000096093",
+    "added_gene_id": "ENSG00000171791"
+  },
+  {
+    "sweep": 2,
+    "stratum": "1/2/2/1",
+    "removed": 580,
+    "added": 3039,
+    "coverage": 0.8143311625327234,
+    "counts": [
+      181384,
+      79434,
+      107956,
+      423
+    ],
+    "objective": 3.7867126230956547,
+    "removed_gene_id": "ENSG00000066827",
+    "added_gene_id": "ENSG00000124813"
+  },
+  {
+    "sweep": 2,
+    "stratum": "2/0/0/0",
+    "removed": 5237,
+    "added": 5792,
+    "coverage": 0.8142488339235405,
+    "counts": [
+      181482,
+      79476,
+      108015,
+      424
+    ],
+    "objective": 3.7894001298938074,
+    "removed_gene_id": "ENSG00000157895",
+    "added_gene_id": "ENSG00000164938"
+  },
+  {
+    "sweep": 2,
+    "stratum": "2/0/0/1",
+    "removed": 6253,
+    "added": 4353,
+    "coverage": 0.8141304989582548,
+    "counts": [
+      181511,
+      79494,
+      108027,
+      424
+    ],
+    "objective": 3.7895852950372895,
+    "removed_gene_id": "ENSG00000169740",
+    "added_gene_id": "ENSG00000143157"
+  },
+  {
+    "sweep": 2,
+    "stratum": "2/0/1/0",
+    "removed": 7833,
+    "added": 6807,
+    "coverage": 0.8140836049602045,
+    "counts": [
+      181566,
+      79496,
+      108081,
+      425
+    ],
+    "objective": 3.791972756641645,
+    "removed_gene_id": "ENSG00000204568",
+    "added_gene_id": "ENSG00000177697"
+  },
+  {
+    "sweep": 2,
+    "stratum": "2/0/1/1",
+    "removed": 3414,
+    "added": 101,
+    "coverage": 0.8141660312230621,
+    "counts": [
+      181561,
+      79554,
+      108016,
+      425
+    ],
+    "objective": 3.79201453026826,
+    "removed_gene_id": "ENSG00000131381",
+    "added_gene_id": "ENSG00000007968"
+  },
+  {
+    "sweep": 2,
+    "stratum": "2/0/2/0",
+    "removed": 4479,
+    "added": 6231,
+    "coverage": 0.8141478385029699,
+    "counts": [
+      181716,
+      79758,
+      107993,
+      430
+    ],
+    "objective": 3.803621168704765,
+    "removed_gene_id": "ENSG00000144524",
+    "added_gene_id": "ENSG00000169429"
+  },
+  {
+    "sweep": 2,
+    "stratum": "2/0/2/1",
+    "removed": 4131,
+    "added": 5460,
+    "coverage": 0.8141248931222629,
+    "counts": [
+      183316,
+      79838,
+      109577,
+      433
+    ],
+    "objective": 3.8187657839514886,
+    "removed_gene_id": "ENSG00000139651",
+    "added_gene_id": "ENSG00000162367"
+  },
+  {
+    "sweep": 2,
+    "stratum": "2/1/0/0",
+    "removed": 2703,
+    "added": 1799,
+    "coverage": 0.8140117863999156,
+    "counts": [
+      183368,
+      79836,
+      109632,
+      434
+    ],
+    "objective": 3.8210909244794227,
+    "removed_gene_id": "ENSG00000119242",
+    "added_gene_id": "ENSG00000105854"
+  },
+  {
+    "sweep": 2,
+    "stratum": "2/1/0/1",
+    "removed": 7927,
+    "added": 1815,
+    "coverage": 0.8139436095803728,
+    "counts": [
+      183415,
+      79876,
+      109643,
+      434
+    ],
+    "objective": 3.821417382536915,
+    "removed_gene_id": "ENSG00000213967",
+    "added_gene_id": "ENSG00000105997"
+  },
+  {
+    "sweep": 2,
+    "stratum": "2/1/1/0",
+    "removed": 5775,
+    "added": 2762,
+    "coverage": 0.8138714077857462,
+    "counts": [
+      183466,
+      79950,
+      109626,
+      435
+    ],
+    "objective": 3.8238654436581108,
+    "removed_gene_id": "ENSG00000164818",
+    "added_gene_id": "ENSG00000119917"
+  },
+  {
+    "sweep": 2,
+    "stratum": "2/1/1/1",
+    "removed": 3376,
+    "added": 7475,
+    "coverage": 0.8138693967062454,
+    "counts": [
+      183482,
+      80004,
+      109592,
+      435
+    ],
+    "objective": 3.824046642431534,
+    "removed_gene_id": "ENSG00000130844",
+    "added_gene_id": "ENSG00000196437"
+  },
+  {
+    "sweep": 2,
+    "stratum": "2/1/2/0",
+    "removed": 5427,
+    "added": 4976,
+    "coverage": 0.8138745659646607,
+    "counts": [
+      183610,
+      80166,
+      109583,
+      437
+    ],
+    "objective": 3.829155479694056,
+    "removed_gene_id": "ENSG00000161542",
+    "added_gene_id": "ENSG00000153094"
+  },
+  {
+    "sweep": 2,
+    "stratum": "2/1/2/1",
+    "removed": 7415,
+    "added": 4389,
+    "coverage": 0.8138252121606181,
+    "counts": [
+      184982,
+      80290,
+      110909,
+      440
+    ],
+    "objective": 3.843075479005825,
+    "removed_gene_id": "ENSG00000189190",
+    "added_gene_id": "ENSG00000143437"
+  },
+  {
+    "sweep": 2,
+    "stratum": "2/2/0/0",
+    "removed": 7400,
+    "added": 4549,
+    "coverage": 0.8137975123756599,
+    "counts": [
+      185058,
+      80312,
+      110965,
+      441
+    ],
+    "objective": 3.845535350297837,
+    "removed_gene_id": "ENSG00000188897",
+    "added_gene_id": "ENSG00000145431"
+  },
+  {
+    "sweep": 2,
+    "stratum": "2/2/1/0",
+    "removed": 722,
+    "added": 6496,
+    "coverage": 0.8137517710927731,
+    "counts": [
+      185069,
+      80334,
+      110953,
+      442
+    ],
+    "objective": 3.8476328056518363,
+    "removed_gene_id": "ENSG00000072832",
+    "added_gene_id": "ENSG00000172817"
+  },
+  {
+    "sweep": 2,
+    "stratum": "2/2/2/0",
+    "removed": 4336,
+    "added": 2477,
+    "coverage": 0.8137073202978667,
+    "counts": [
+      185116,
+      80394,
+      110956,
+      444
+    ],
+    "objective": 3.852064649851459,
+    "removed_gene_id": "ENSG00000142798",
+    "added_gene_id": "ENSG00000115641"
+  },
+  {
+    "sweep": 2,
+    "stratum": "2/2/2/1",
+    "removed": 1570,
+    "added": 1207,
+    "coverage": 0.8137248727568295,
+    "counts": [
+      186716,
+      80426,
+      112564,
+      450
+    ],
+    "objective": 3.8726653936984614,
+    "removed_gene_id": "ENSG00000102935",
+    "added_gene_id": "ENSG00000095794"
+  },
+  {
+    "sweep": 3,
+    "stratum": "0/0/0/0",
+    "removed": 7999,
+    "added": 4305,
+    "coverage": 0.8137138444311405,
+    "counts": [
+      186749,
+      80468,
+      112555,
+      450
+    ],
+    "objective": 3.872898754422758,
+    "removed_gene_id": "ENSG00000233276",
+    "added_gene_id": "ENSG00000142186"
+  },
+  {
+    "sweep": 3,
+    "stratum": "0/0/1/0",
+    "removed": 3731,
+    "added": 4458,
+    "coverage": 0.8137029874268558,
+    "counts": [
+      186755,
+      80480,
+      112550,
+      451
+    ],
+    "objective": 3.87493057295872,
+    "removed_gene_id": "ENSG00000135535",
+    "added_gene_id": "ENSG00000144136"
+  },
+  {
+    "sweep": 3,
+    "stratum": "0/0/2/0",
+    "removed": 2015,
+    "added": 2081,
+    "coverage": 0.8136852715475695,
+    "counts": [
+      187228,
+      80972,
+      112548,
+      452
+    ],
+    "objective": 3.8801724831310245,
+    "removed_gene_id": "ENSG00000108829",
+    "added_gene_id": "ENSG00000109971"
+  },
+  {
+    "sweep": 3,
+    "stratum": "0/0/2/1",
+    "removed": 1833,
+    "added": 1291,
+    "coverage": 0.813750516294624,
+    "counts": [
+      187357,
+      81194,
+      112559,
+      456
+    ],
+    "objective": 3.8895627766671255,
+    "removed_gene_id": "ENSG00000106261",
+    "added_gene_id": "ENSG00000100219"
+  },
+  {
+    "sweep": 3,
+    "stratum": "0/1/0/0",
+    "removed": 7540,
+    "added": 1007,
+    "coverage": 0.8137386999619715,
+    "counts": [
+      187438,
+      81216,
+      112619,
+      456
+    ],
+    "objective": 3.890022358245011,
+    "removed_gene_id": "ENSG00000197006",
+    "added_gene_id": "ENSG00000086619"
+  },
+  {
+    "sweep": 3,
+    "stratum": "0/1/1/0",
+    "removed": 5157,
+    "added": 3461,
+    "coverage": 0.8137260877212747,
+    "counts": [
+      187443,
+      81250,
+      112591,
+      457
+    ],
+    "objective": 3.892056539635682,
+    "removed_gene_id": "ENSG00000156471",
+    "added_gene_id": "ENSG00000132274"
+  },
+  {
+    "sweep": 3,
+    "stratum": "0/1/2/0",
+    "removed": 863,
+    "added": 1165,
+    "coverage": 0.8137225741697285,
+    "counts": [
+      187577,
+      81322,
+      112659,
+      460
+    ],
+    "objective": 3.8987308410450554,
+    "removed_gene_id": "ENSG00000079459",
+    "added_gene_id": "ENSG00000092820"
+  },
+  {
+    "sweep": 3,
+    "stratum": "0/1/2/1",
+    "removed": 1429,
+    "added": 3055,
+    "coverage": 0.8137037452010594,
+    "counts": [
+      189173,
+      81460,
+      114232,
+      470
+    ],
+    "objective": 3.927055116358014,
+    "removed_gene_id": "ENSG00000101126",
+    "added_gene_id": "ENSG00000125347"
+  },
+  {
+    "sweep": 3,
+    "stratum": "0/2/0/0",
+    "removed": 1510,
+    "added": 5918,
+    "coverage": 0.813669944691024,
+    "counts": [
+      189264,
+      81512,
+      114274,
+      470
+    ],
+    "objective": 3.927617395044945,
+    "removed_gene_id": "ENSG00000102053",
+    "added_gene_id": "ENSG00000166025"
+  },
+  {
+    "sweep": 3,
+    "stratum": "0/2/0/1",
+    "removed": 7446,
+    "added": 6732,
+    "coverage": 0.8137021588128601,
+    "counts": [
+      189269,
+      81514,
+      114272,
+      470
+    ],
+    "objective": 3.927620295114505,
+    "removed_gene_id": "ENSG00000196233",
+    "added_gene_id": "ENSG00000176407"
+  },
+  {
+    "sweep": 3,
+    "stratum": "0/2/1/0",
+    "removed": 6883,
+    "added": 4962,
+    "coverage": 0.8136878065104955,
+    "counts": [
+      189307,
+      81552,
+      114273,
+      472
+    ],
+    "objective": 3.9316788934388525,
+    "removed_gene_id": "ENSG00000179104",
+    "added_gene_id": "ENSG00000152818"
+  },
+  {
+    "sweep": 3,
+    "stratum": "0/2/1/1",
+    "removed": 6943,
+    "added": 2568,
+    "coverage": 0.8136986358719408,
+    "counts": [
+      189334,
+      81586,
+      114272,
+      472
+    ],
+    "objective": 3.9318990062686914,
+    "removed_gene_id": "ENSG00000180357",
+    "added_gene_id": "ENSG00000116731"
+  },
+  {
+    "sweep": 3,
+    "stratum": "0/2/2/0",
+    "removed": 2480,
+    "added": 5840,
+    "coverage": 0.8136972999472739,
+    "counts": [
+      189457,
+      81722,
+      114259,
+      474
+    ],
+    "objective": 3.9365195060497484,
+    "removed_gene_id": "ENSG00000115677",
+    "added_gene_id": "ENSG00000165392"
+  },
+  {
+    "sweep": 3,
+    "stratum": "0/2/2/1",
+    "removed": 4094,
+    "added": 6016,
+    "coverage": 0.8136723439567173,
+    "counts": [
+      191178,
+      81968,
+      115913,
+      478
+    ],
+    "objective": 3.954207774095342,
+    "removed_gene_id": "ENSG00000139154",
+    "added_gene_id": "ENSG00000166949"
+  },
+  {
+    "sweep": 3,
+    "stratum": "1/0/0/0",
+    "removed": 7276,
+    "added": 3923,
+    "coverage": 0.8136414483012965,
+    "counts": [
+      191260,
+      82050,
+      115913,
+      478
+    ],
+    "objective": 3.954749544614607,
+    "removed_gene_id": "ENSG00000186166",
+    "added_gene_id": "ENSG00000137312"
+  },
+  {
+    "sweep": 3,
+    "stratum": "1/0/0/1",
+    "removed": 4940,
+    "added": 6581,
+    "coverage": 0.8136110775898917,
+    "counts": [
+      191282,
+      82080,
+      115907,
+      478
+    ],
+    "objective": 3.954916869353842,
+    "removed_gene_id": "ENSG00000152443",
+    "added_gene_id": "ENSG00000173917"
+  },
+  {
+    "sweep": 3,
+    "stratum": "1/0/1/0",
+    "removed": 7604,
+    "added": 801,
+    "coverage": 0.8135280582124855,
+    "counts": [
+      191296,
+      82120,
+      115883,
+      479
+    ],
+    "objective": 3.9569318001764393,
+    "removed_gene_id": "ENSG00000197622",
+    "added_gene_id": "ENSG00000076662"
+  },
+  {
+    "sweep": 3,
+    "stratum": "1/0/2/0",
+    "removed": 8053,
+    "added": 5937,
+    "coverage": 0.8134508950497931,
+    "counts": [
+      191413,
+      82174,
+      115948,
+      482
+    ],
+    "objective": 3.9632232333370987,
+    "removed_gene_id": "ENSG00000253626",
+    "added_gene_id": "ENSG00000166197"
+  },
+  {
+    "sweep": 3,
+    "stratum": "1/0/2/1",
+    "removed": 7442,
+    "added": 2360,
+    "coverage": 0.813386901657388,
+    "counts": [
+      193134,
+      82390,
+      117590,
+      490
+    ],
+    "objective": 3.9878276080615636,
+    "removed_gene_id": "ENSG00000196214",
+    "added_gene_id": "ENSG00000113916"
+  },
+  {
+    "sweep": 3,
+    "stratum": "1/1/0/0",
+    "removed": 7571,
+    "added": 4005,
+    "coverage": 0.8133208762208068,
+    "counts": [
+      193234,
+      82434,
+      117648,
+      490
+    ],
+    "objective": 3.988412787689951,
+    "removed_gene_id": "ENSG00000197226",
+    "added_gene_id": "ENSG00000138279"
+  },
+  {
+    "sweep": 3,
+    "stratum": "1/1/0/1",
+    "removed": 7851,
+    "added": 385,
+    "coverage": 0.8133683096554836,
+    "counts": [
+      193253,
+      82456,
+      117650,
+      490
+    ],
+    "objective": 3.988567902570648,
+    "removed_gene_id": "ENSG00000204920",
+    "added_gene_id": "ENSG00000050344"
+  },
+  {
+    "sweep": 3,
+    "stratum": "1/1/1/0",
+    "removed": 7459,
+    "added": 3283,
+    "coverage": 0.8133525501436316,
+    "counts": [
+      193291,
+      82456,
+      117690,
+      491
+    ],
+    "objective": 3.9906043123828825,
+    "removed_gene_id": "ENSG00000196338",
+    "added_gene_id": "ENSG00000129625"
+  },
+  {
+    "sweep": 3,
+    "stratum": "1/1/2/0",
+    "removed": 6169,
+    "added": 6911,
+    "coverage": 0.8132849352911979,
+    "counts": [
+      193308,
+      82504,
+      117673,
+      495
+    ],
+    "objective": 3.998131923298623,
+    "removed_gene_id": "ENSG00000168710",
+    "added_gene_id": "ENSG00000179583"
+  },
+  {
+    "sweep": 3,
+    "stratum": "1/1/2/1",
+    "removed": 2819,
+    "added": 5063,
+    "coverage": 0.8133377962175833,
+    "counts": [
+      194622,
+      82542,
+      118997,
+      496
+    ],
+    "objective": 4.006913630323865,
+    "removed_gene_id": "ENSG00000120798",
+    "added_gene_id": "ENSG00000154727"
+  },
+  {
+    "sweep": 3,
+    "stratum": "1/2/0/0",
+    "removed": 2185,
+    "added": 5822,
+    "coverage": 0.8132766237371927,
+    "counts": [
+      194718,
+      82578,
+      119057,
+      496
+    ],
+    "objective": 4.007453870896889,
+    "removed_gene_id": "ENSG00000111647",
+    "added_gene_id": "ENSG00000165209"
+  },
+  {
+    "sweep": 3,
+    "stratum": "1/2/1/0",
+    "removed": 4951,
+    "added": 7409,
+    "coverage": 0.8132011734310614,
+    "counts": [
+      194755,
+      82608,
+      119068,
+      497
+    ],
+    "objective": 4.009519812559292,
+    "removed_gene_id": "ENSG00000152582",
+    "added_gene_id": "ENSG00000189067"
+  },
+  {
+    "sweep": 3,
+    "stratum": "1/2/2/0",
+    "removed": 5867,
+    "added": 253,
+    "coverage": 0.8131808881064312,
+    "counts": [
+      194955,
+      82854,
+      119056,
+      500
+    ],
+    "objective": 4.016495856704522,
+    "removed_gene_id": "ENSG00000165630",
+    "added_gene_id": "ENSG00000026508"
+  },
+  {
+    "sweep": 3,
+    "stratum": "1/2/2/1",
+    "removed": 272,
+    "added": 3400,
+    "coverage": 0.8129398921973199,
+    "counts": [
+      196327,
+      82984,
+      120391,
+      502
+    ],
+    "objective": 4.027669839252765,
+    "removed_gene_id": "ENSG00000030419",
+    "added_gene_id": "ENSG00000131196"
+  },
+  {
+    "sweep": 3,
+    "stratum": "2/0/0/0",
+    "removed": 4958,
+    "added": 7186,
+    "coverage": 0.8129058018642591,
+    "counts": [
+      196406,
+      82996,
+      120459,
+      503
+    ],
+    "objective": 4.029883288126271,
+    "removed_gene_id": "ENSG00000152760",
+    "added_gene_id": "ENSG00000184990"
+  },
+  {
+    "sweep": 3,
+    "stratum": "2/0/0/1",
+    "removed": 5184,
+    "added": 7565,
+    "coverage": 0.8127253225482525,
+    "counts": [
+      196428,
+      83004,
+      120473,
+      503
+    ],
+    "objective": 4.030006048045548,
+    "removed_gene_id": "ENSG00000156853",
+    "added_gene_id": "ENSG00000197162"
+  },
+  {
+    "sweep": 3,
+    "stratum": "2/0/1/0",
+    "removed": 7006,
+    "added": 2186,
+    "coverage": 0.8126244559096452,
+    "counts": [
+      196460,
+      83044,
+      120471,
+      504
+    ],
+    "objective": 4.032048720982036,
+    "removed_gene_id": "ENSG00000181924",
+    "added_gene_id": "ENSG00000111653"
+  },
+  {
+    "sweep": 3,
+    "stratum": "2/0/1/1",
+    "removed": 6093,
+    "added": 3414,
+    "coverage": 0.8124710373622704,
+    "counts": [
+      196476,
+      82990,
+      120543,
+      504
+    ],
+    "objective": 4.032055507160117,
+    "removed_gene_id": "ENSG00000167962",
+    "added_gene_id": "ENSG00000131381"
+  },
+  {
+    "sweep": 3,
+    "stratum": "2/0/2/0",
+    "removed": 4705,
+    "added": 4303,
+    "coverage": 0.8124432119224041,
+    "counts": [
+      196649,
+      83188,
+      120531,
+      508
+    ],
+    "objective": 4.040423109552052,
+    "removed_gene_id": "ENSG00000148218",
+    "added_gene_id": "ENSG00000142168"
+  },
+  {
+    "sweep": 3,
+    "stratum": "2/0/2/1",
+    "removed": 1277,
+    "added": 3919,
+    "coverage": 0.8124105531495532,
+    "counts": [
+      197622,
+      83336,
+      121454,
+      512
+    ],
+    "objective": 4.053090494396428,
+    "removed_gene_id": "ENSG00000100105",
+    "added_gene_id": "ENSG00000137265"
+  },
+  {
+    "sweep": 3,
+    "stratum": "2/1/0/0",
+    "removed": 5160,
+    "added": 6945,
+    "coverage": 0.8123118355009671,
+    "counts": [
+      197734,
+      83380,
+      121523,
+      512
+    ],
+    "objective": 4.053723087830684,
+    "removed_gene_id": "ENSG00000156500",
+    "added_gene_id": "ENSG00000180376"
+  },
+  {
+    "sweep": 3,
+    "stratum": "2/1/0/1",
+    "removed": 6970,
+    "added": 437,
+    "coverage": 0.8122702800035047,
+    "counts": [
+      197761,
+      83396,
+      121534,
+      512
+    ],
+    "objective": 4.053882746928867,
+    "removed_gene_id": "ENSG00000181007",
+    "added_gene_id": "ENSG00000056277"
+  },
+  {
+    "sweep": 3,
+    "stratum": "2/1/1/0",
+    "removed": 4110,
+    "added": 5423,
+    "coverage": 0.8122586237571092,
+    "counts": [
+      197811,
+      83446,
+      121535,
+      513
+    ],
+    "objective": 4.055976836967296,
+    "removed_gene_id": "ENSG00000139370",
+    "added_gene_id": "ENSG00000161217"
+  },
+  {
+    "sweep": 3,
+    "stratum": "2/1/1/1",
+    "removed": 7475,
+    "added": 7373,
+    "coverage": 0.8122993084485857,
+    "counts": [
+      197813,
+      83456,
+      121528,
+      513
+    ],
+    "objective": 4.056007345768748,
+    "removed_gene_id": "ENSG00000196437",
+    "added_gene_id": "ENSG00000188313"
+  },
+  {
+    "sweep": 3,
+    "stratum": "2/1/2/0",
+    "removed": 4001,
+    "added": 4187,
+    "coverage": 0.8122341367044538,
+    "counts": [
+      197920,
+      83588,
+      121527,
+      515
+    ],
+    "objective": 4.0603801658418295,
+    "removed_gene_id": "ENSG00000138175",
+    "added_gene_id": "ENSG00000140464"
+  },
+  {
+    "sweep": 3,
+    "stratum": "2/1/2/1",
+    "removed": 3501,
+    "added": 2961,
+    "coverage": 0.812229096726835,
+    "counts": [
+      198839,
+      83622,
+      122472,
+      518
+    ],
+    "objective": 4.070556442482946,
+    "removed_gene_id": "ENSG00000132604",
+    "added_gene_id": "ENSG00000123358"
+  },
+  {
+    "sweep": 3,
+    "stratum": "2/2/0/0",
+    "removed": 3979,
+    "added": 3531,
+    "coverage": 0.8121943139475745,
+    "counts": [
+      198888,
+      83634,
+      122509,
+      519
+    ],
+    "objective": 4.072562051143763,
+    "removed_gene_id": "ENSG00000137968",
+    "added_gene_id": "ENSG00000132970"
+  },
+  {
+    "sweep": 3,
+    "stratum": "2/2/1/0",
+    "removed": 4644,
+    "added": 2093,
+    "coverage": 0.8121553695603428,
+    "counts": [
+      198902,
+      83630,
+      122527,
+      520
+    ],
+    "objective": 4.074365643724175,
+    "removed_gene_id": "ENSG00000147100",
+    "added_gene_id": "ENSG00000110080"
+  },
+  {
+    "sweep": 3,
+    "stratum": "2/2/2/0",
+    "removed": 2326,
+    "added": 2963,
+    "coverage": 0.8121379988481255,
+    "counts": [
+      198905,
+      83640,
+      122521,
+      522
+    ],
+    "objective": 4.077872835453582,
+    "removed_gene_id": "ENSG00000113448",
+    "added_gene_id": "ENSG00000123384"
+  },
+  {
+    "sweep": 3,
+    "stratum": "2/2/2/1",
+    "removed": 5954,
+    "added": 7287,
+    "coverage": 0.812214531668901,
+    "counts": [
+      200461,
+      83660,
+      124137,
+      524
+    ],
+    "objective": 4.08945701126559,
+    "removed_gene_id": "ENSG00000166349",
+    "added_gene_id": "ENSG00000186350"
+  },
+  {
+    "sweep": 4,
+    "stratum": "0/0/0/0",
+    "removed": 8130,
+    "added": 3003,
+    "coverage": 0.8121793792350573,
+    "counts": [
+      200505,
+      83640,
+      124203,
+      524
+    ],
+    "objective": 4.089651416245502,
+    "removed_gene_id": "ENSG00000273802",
+    "added_gene_id": "ENSG00000124226"
+  },
+  {
+    "sweep": 4,
+    "stratum": "0/0/1/0",
+    "removed": 4133,
+    "added": 7750,
+    "coverage": 0.8121628229615818,
+    "counts": [
+      200563,
+      83706,
+      124197,
+      524
+    ],
+    "objective": 4.0900531809297895,
+    "removed_gene_id": "ENSG00000139684",
+    "added_gene_id": "ENSG00000198833"
+  },
+  {
+    "sweep": 4,
+    "stratum": "0/0/2/0",
+    "removed": 7990,
+    "added": 343,
+    "coverage": 0.8121440531014601,
+    "counts": [
+      200949,
+      84112,
+      124201,
+      525
+    ],
+    "objective": 4.094447381662091,
+    "removed_gene_id": "ENSG00000229117",
+    "added_gene_id": "ENSG00000044574"
+  },
+  {
+    "sweep": 4,
+    "stratum": "0/0/2/1",
+    "removed": 1615,
+    "added": 3141,
+    "coverage": 0.8120993772060014,
+    "counts": [
+      200835,
+      84310,
+      123997,
+      527
+    ],
+    "objective": 4.0981732628930345,
+    "removed_gene_id": "ENSG00000103495",
+    "added_gene_id": "ENSG00000126561"
+  },
+  {
+    "sweep": 4,
+    "stratum": "0/1/0/0",
+    "removed": 7254,
+    "added": 1299,
+    "coverage": 0.812091135393808,
+    "counts": [
+      200912,
+      84328,
+      124056,
+      527
+    ],
+    "objective": 4.098581249657542,
+    "removed_gene_id": "ENSG00000185829",
+    "added_gene_id": "ENSG00000100241"
+  },
+  {
+    "sweep": 4,
+    "stratum": "0/1/0/1",
+    "removed": 6739,
+    "added": 6402,
+    "coverage": 0.8121629948994601,
+    "counts": [
+      200910,
+      84330,
+      124054,
+      527
+    ],
+    "objective": 4.098584406172366,
+    "removed_gene_id": "ENSG00000176542",
+    "added_gene_id": "ENSG00000171604"
+  },
+  {
+    "sweep": 4,
+    "stratum": "0/1/1/0",
+    "removed": 6489,
+    "added": 290,
+    "coverage": 0.8121379395581014,
+    "counts": [
+      200997,
+      84424,
+      124059,
+      527
+    ],
+    "objective": 4.099220537902273,
+    "removed_gene_id": "ENSG00000172766",
+    "added_gene_id": "ENSG00000034152"
+  },
+  {
+    "sweep": 4,
+    "stratum": "0/1/2/0",
+    "removed": 5370,
+    "added": 886,
+    "coverage": 0.8121348006549423,
+    "counts": [
+      201614,
+      85074,
+      124064,
+      528
+    ],
+    "objective": 4.105179792774309,
+    "removed_gene_id": "ENSG00000160294",
+    "added_gene_id": "ENSG00000080824"
+  },
+  {
+    "sweep": 4,
+    "stratum": "0/1/2/1",
+    "removed": 1215,
+    "added": 1396,
+    "coverage": 0.8120951651201188,
+    "counts": [
+      203242,
+      85020,
+      125905,
+      538
+    ],
+    "objective": 4.130867244691569,
+    "removed_gene_id": "ENSG00000096401",
+    "added_gene_id": "ENSG00000100811"
+  },
+  {
+    "sweep": 4,
+    "stratum": "0/2/0/0",
+    "removed": 7975,
+    "added": 980,
+    "coverage": 0.8120763296802967,
+    "counts": [
+      203336,
+      85052,
+      125971,
+      538
+    ],
+    "objective": 4.131396841547314,
+    "removed_gene_id": "ENSG00000224578",
+    "added_gene_id": "ENSG00000085511"
+  },
+  {
+    "sweep": 4,
+    "stratum": "0/2/0/1",
+    "removed": 6732,
+    "added": 1475,
+    "coverage": 0.8120432279964198,
+    "counts": [
+      203337,
+      85056,
+      125968,
+      538
+    ],
+    "objective": 4.131408099544619,
+    "removed_gene_id": "ENSG00000176407",
+    "added_gene_id": "ENSG00000101493"
+  },
+  {
+    "sweep": 4,
+    "stratum": "0/2/1/0",
+    "removed": 6704,
+    "added": 5243,
+    "coverage": 0.8120291454835001,
+    "counts": [
+      203409,
+      85062,
+      126036,
+      539
+    ],
+    "objective": 4.133463577864898,
+    "removed_gene_id": "ENSG00000175806",
+    "added_gene_id": "ENSG00000158019"
+  },
+  {
+    "sweep": 4,
+    "stratum": "0/2/1/1",
+    "removed": 7018,
+    "added": 543,
+    "coverage": 0.8120044506006835,
+    "counts": [
+      203428,
+      85096,
+      126022,
+      539
+    ],
+    "objective": 4.133615408160081,
+    "removed_gene_id": "ENSG00000182158",
+    "added_gene_id": "ENSG00000065526"
+  },
+  {
+    "sweep": 4,
+    "stratum": "0/2/2/0",
+    "removed": 7250,
+    "added": 7512,
+    "coverage": 0.811980168981601,
+    "counts": [
+      203602,
+      85276,
+      126044,
+      541
+    ],
+    "objective": 4.138248383968618,
+    "removed_gene_id": "ENSG00000185760",
+    "added_gene_id": "ENSG00000196712"
+  },
+  {
+    "sweep": 4,
+    "stratum": "0/2/2/1",
+    "removed": 716,
+    "added": 7499,
+    "coverage": 0.8119757081174581,
+    "counts": [
+      204537,
+      85370,
+      126949,
+      546
+    ],
+    "objective": 4.151616673624489,
+    "removed_gene_id": "ENSG00000072736",
+    "added_gene_id": "ENSG00000196628"
+  },
+  {
+    "sweep": 4,
+    "stratum": "1/0/0/0",
+    "removed": 7838,
+    "added": 2097,
+    "coverage": 0.8119684837791671,
+    "counts": [
+      204630,
+      85408,
+      127004,
+      546
+    ],
+    "objective": 4.152129498133011,
+    "removed_gene_id": "ENSG00000204619",
+    "added_gene_id": "ENSG00000110108"
+  },
+  {
+    "sweep": 4,
+    "stratum": "1/0/0/1",
+    "removed": 497,
+    "added": 7505,
+    "coverage": 0.8118450009606102,
+    "counts": [
+      204658,
+      85416,
+      127024,
+      546
+    ],
+    "objective": 4.152278353587127,
+    "removed_gene_id": "ENSG00000063587",
+    "added_gene_id": "ENSG00000196670"
+  },
+  {
+    "sweep": 4,
+    "stratum": "1/0/1/0",
+    "removed": 1329,
+    "added": 1719,
+    "coverage": 0.8118196211131805,
+    "counts": [
+      204753,
+      85448,
+      127091,
+      546
+    ],
+    "objective": 4.15281052458956,
+    "removed_gene_id": "ENSG00000100365",
+    "added_gene_id": "ENSG00000104973"
+  },
+  {
+    "sweep": 4,
+    "stratum": "1/0/2/0",
+    "removed": 5388,
+    "added": 1214,
+    "coverage": 0.8117534598188644,
+    "counts": [
+      205343,
+      86062,
+      127099,
+      547
+    ],
+    "objective": 4.158470309175693,
+    "removed_gene_id": "ENSG00000160688",
+    "added_gene_id": "ENSG00000096384"
+  },
+  {
+    "sweep": 4,
+    "stratum": "1/0/2/1",
+    "removed": 4627,
+    "added": 5285,
+    "coverage": 0.8117973390128876,
+    "counts": [
+      207002,
+      86196,
+      128733,
+      555
+    ],
+    "objective": 4.1804350612764685,
+    "removed_gene_id": "ENSG00000146757",
+    "added_gene_id": "ENSG00000158773"
+  },
+  {
+    "sweep": 4,
+    "stratum": "1/1/0/0",
+    "removed": 6751,
+    "added": 5433,
+    "coverage": 0.8117867285325383,
+    "counts": [
+      207099,
+      86240,
+      128786,
+      555
+    ],
+    "objective": 4.180973216370612,
+    "removed_gene_id": "ENSG00000176809",
+    "added_gene_id": "ENSG00000161654"
+  },
+  {
+    "sweep": 4,
+    "stratum": "1/1/0/1",
+    "removed": 7224,
+    "added": 7270,
+    "coverage": 0.811809768404299,
+    "counts": [
+      207111,
+      86244,
+      128794,
+      555
+    ],
+    "objective": 4.1810374575552425,
+    "removed_gene_id": "ENSG00000185404",
+    "added_gene_id": "ENSG00000186020"
+  },
+  {
+    "sweep": 4,
+    "stratum": "1/1/1/0",
+    "removed": 5747,
+    "added": 995,
+    "coverage": 0.8117810351061712,
+    "counts": [
+      207138,
+      86280,
+      128785,
+      556
+    ],
+    "objective": 4.182863191970899,
+    "removed_gene_id": "ENSG00000164535",
+    "added_gene_id": "ENSG00000086062"
+  },
+  {
+    "sweep": 4,
+    "stratum": "1/1/2/0",
+    "removed": 1178,
+    "added": 1486,
+    "coverage": 0.811754597790633,
+    "counts": [
+      207211,
+      86372,
+      128790,
+      559
+    ],
+    "objective": 4.188375428335958,
+    "removed_gene_id": "ENSG00000093144",
+    "added_gene_id": "ENSG00000101665"
+  },
+  {
+    "sweep": 4,
+    "stratum": "1/1/2/1",
+    "removed": 3416,
+    "added": 2957,
+    "coverage": 0.8117061249698689,
+    "counts": [
+      208057,
+      86396,
+      129627,
+      559
+    ],
+    "objective": 4.192552884303372,
+    "removed_gene_id": "ENSG00000131408",
+    "added_gene_id": "ENSG00000123268"
+  },
+  {
+    "sweep": 4,
+    "stratum": "1/2/0/0",
+    "removed": 1688,
+    "added": 4819,
+    "coverage": 0.8116735530669577,
+    "counts": [
+      208152,
+      86418,
+      129703,
+      559
+    ],
+    "objective": 4.193058654205141,
+    "removed_gene_id": "ENSG00000104714",
+    "added_gene_id": "ENSG00000150527"
+  },
+  {
+    "sweep": 4,
+    "stratum": "1/2/1/0",
+    "removed": 657,
+    "added": 200,
+    "coverage": 0.8116592515124401,
+    "counts": [
+      208172,
+      86446,
+      129698,
+      561
+    ],
+    "objective": 4.196465925593713,
+    "removed_gene_id": "ENSG00000070214",
+    "added_gene_id": "ENSG00000017260"
+  },
+  {
+    "sweep": 4,
+    "stratum": "1/2/2/0",
+    "removed": 2434,
+    "added": 3677,
+    "coverage": 0.8115542378752009,
+    "counts": [
+      208188,
+      86452,
+      129714,
+      564
+    ],
+    "objective": 4.2014386863052735,
+    "removed_gene_id": "ENSG00000115159",
+    "added_gene_id": "ENSG00000134982"
+  },
+  {
+    "sweep": 4,
+    "stratum": "1/2/2/1",
+    "removed": 3400,
+    "added": 1802,
+    "coverage": 0.8115942325371285,
+    "counts": [
+      208053,
+      86288,
+      129641,
+      565
+    ],
+    "objective": 4.201649324506525,
+    "removed_gene_id": "ENSG00000131196",
+    "added_gene_id": "ENSG00000105866"
+  },
+  {
+    "sweep": 4,
+    "stratum": "2/0/0/0",
+    "removed": 5629,
+    "added": 5502,
+    "coverage": 0.8114922052968679,
+    "counts": [
+      208117,
+      86294,
+      129701,
+      566
+    ],
+    "objective": 4.203586991391995,
+    "removed_gene_id": "ENSG00000163807",
+    "added_gene_id": "ENSG00000162734"
+  },
+  {
+    "sweep": 4,
+    "stratum": "2/0/0/1",
+    "removed": 6810,
+    "added": 7693,
+    "coverage": 0.8116101810620938,
+    "counts": [
+      208127,
+      86318,
+      129688,
+      566
+    ],
+    "objective": 4.203678837432438,
+    "removed_gene_id": "ENSG00000177732",
+    "added_gene_id": "ENSG00000198466"
+  },
+  {
+    "sweep": 4,
+    "stratum": "2/0/1/0",
+    "removed": 7789,
+    "added": 1256,
+    "coverage": 0.811559406374879,
+    "counts": [
+      208147,
+      86380,
+      129655,
+      567
+    ],
+    "objective": 4.205527528327671,
+    "removed_gene_id": "ENSG00000203705",
+    "added_gene_id": "ENSG00000099985"
+  },
+  {
+    "sweep": 4,
+    "stratum": "2/0/2/0",
+    "removed": 7965,
+    "added": 1830,
+    "coverage": 0.811523132490952,
+    "counts": [
+      208341,
+      86600,
+      129647,
+      569
+    ],
+    "objective": 4.210110650868746,
+    "removed_gene_id": "ENSG00000221838",
+    "added_gene_id": "ENSG00000106211"
+  },
+  {
+    "sweep": 4,
+    "stratum": "2/0/2/1",
+    "removed": 693,
+    "added": 6898,
+    "coverage": 0.811407051974689,
+    "counts": [
+      209317,
+      86728,
+      130601,
+      571
+    ],
+    "objective": 4.218696255153508,
+    "removed_gene_id": "ENSG00000071655",
+    "added_gene_id": "ENSG00000179348"
+  },
+  {
+    "sweep": 4,
+    "stratum": "2/1/0/0",
+    "removed": 4306,
+    "added": 16,
+    "coverage": 0.8113927730473202,
+    "counts": [
+      209414,
+      86774,
+      130655,
+      571
+    ],
+    "objective": 4.219248753662303,
+    "removed_gene_id": "ENSG00000142188",
+    "added_gene_id": "ENSG00000003400"
+  },
+  {
+    "sweep": 4,
+    "stratum": "2/1/0/1",
+    "removed": 8069,
+    "added": 6817,
+    "coverage": 0.8113410025667539,
+    "counts": [
+      209430,
+      86786,
+      130659,
+      571
+    ],
+    "objective": 4.219344708837097,
+    "removed_gene_id": "ENSG00000256087",
+    "added_gene_id": "ENSG00000177888"
+  },
+  {
+    "sweep": 4,
+    "stratum": "2/1/1/0",
+    "removed": 7146,
+    "added": 4699,
+    "coverage": 0.8112876473668454,
+    "counts": [
+      209472,
+      86842,
+      130647,
+      572
+    ],
+    "objective": 4.221241944304612,
+    "removed_gene_id": "ENSG00000184277",
+    "added_gene_id": "ENSG00000148154"
+  },
+  {
+    "sweep": 4,
+    "stratum": "2/1/2/0",
+    "removed": 4845,
+    "added": 5367,
+    "coverage": 0.8112335167703321,
+    "counts": [
+      209557,
+      86942,
+      130645,
+      574
+    ],
+    "objective": 4.225056652313304,
+    "removed_gene_id": "ENSG00000151116",
+    "added_gene_id": "ENSG00000160255"
+  },
+  {
+    "sweep": 4,
+    "stratum": "2/1/2/1",
+    "removed": 5358,
+    "added": 7665,
+    "coverage": 0.8110639641265543,
+    "counts": [
+      209564,
+      87028,
+      130605,
+      577
+    ],
+    "objective": 4.2301731740331565,
+    "removed_gene_id": "ENSG00000160199",
+    "added_gene_id": "ENSG00000198176"
+  },
+  {
+    "sweep": 4,
+    "stratum": "2/2/0/0",
+    "removed": 8045,
+    "added": 8167,
+    "coverage": 0.8110350020107915,
+    "counts": [
+      209648,
+      87112,
+      130605,
+      577
+    ],
+    "objective": 4.2307102014459685,
+    "removed_gene_id": "ENSG00000249884",
+    "added_gene_id": "ENSG00000285708"
+  },
+  {
+    "sweep": 4,
+    "stratum": "2/2/1/0",
+    "removed": 1541,
+    "added": 4956,
+    "coverage": 0.8108589362263103,
+    "counts": [
+      209647,
+      87118,
+      130597,
+      578
+    ],
+    "objective": 4.232291128427314,
+    "removed_gene_id": "ENSG00000102547",
+    "added_gene_id": "ENSG00000152689"
+  },
+  {
+    "sweep": 4,
+    "stratum": "2/2/1/1",
+    "removed": 4326,
+    "added": 3579,
+    "coverage": 0.8108179208594563,
+    "counts": [
+      209643,
+      87152,
+      130552,
+      578
+    ],
+    "objective": 4.232293508913576,
+    "removed_gene_id": "ENSG00000142611",
+    "added_gene_id": "ENSG00000133794"
+  },
+  {
+    "sweep": 4,
+    "stratum": "2/2/2/0",
+    "removed": 5201,
+    "added": 3698,
+    "coverage": 0.8107662724763055,
+    "counts": [
+      209790,
+      87332,
+      130534,
+      579
+    ],
+    "objective": 4.234935329249206,
+    "removed_gene_id": "ENSG00000157110",
+    "added_gene_id": "ENSG00000135218"
+  },
+  {
+    "sweep": 4,
+    "stratum": "2/2/2/1",
+    "removed": 2242,
+    "added": 2121,
+    "coverage": 0.8106757732585866,
+    "counts": [
+      210398,
+      87276,
+      131189,
+      582
+    ],
+    "objective": 4.242421477383777,
+    "removed_gene_id": "ENSG00000112182",
+    "added_gene_id": "ENSG00000110693"
+  },
+  {
+    "sweep": 5,
+    "stratum": "0/0/0/0",
+    "removed": 650,
+    "added": 7909,
+    "coverage": 0.8106657950033181,
+    "counts": [
+      210422,
+      87298,
+      131193,
+      582
+    ],
+    "objective": 4.242580978483984,
+    "removed_gene_id": "ENSG00000069998",
+    "added_gene_id": "ENSG00000213445"
+  },
+  {
+    "sweep": 5,
+    "stratum": "0/0/1/0",
+    "removed": 4786,
+    "added": 4947,
+    "coverage": 0.8106633867130294,
+    "counts": [
+      210476,
+      87350,
+      131198,
+      582
+    ],
+    "objective": 4.242936691941391,
+    "removed_gene_id": "ENSG00000149499",
+    "added_gene_id": "ENSG00000152518"
+  },
+  {
+    "sweep": 5,
+    "stratum": "0/0/2/0",
+    "removed": 4622,
+    "added": 2775,
+    "coverage": 0.8106317434461064,
+    "counts": [
+      210537,
+      87436,
+      131201,
+      584
+    ],
+    "objective": 4.246633964094951,
+    "removed_gene_id": "ENSG00000146670",
+    "added_gene_id": "ENSG00000120129"
+  },
+  {
+    "sweep": 5,
+    "stratum": "0/1/0/0",
+    "removed": 7976,
+    "added": 2264,
+    "coverage": 0.8106175972357383,
+    "counts": [
+      210568,
+      87396,
+      131272,
+      585
+    ],
+    "objective": 4.24828027059527,
+    "removed_gene_id": "ENSG00000225190",
+    "added_gene_id": "ENSG00000112406"
+  },
+  {
+    "sweep": 5,
+    "stratum": "0/1/1/0",
+    "removed": 637,
+    "added": 861,
+    "coverage": 0.8106043495599184,
+    "counts": [
+      210650,
+      87480,
+      131276,
+      585
+    ],
+    "objective": 4.248835075912787,
+    "removed_gene_id": "ENSG00000069275",
+    "added_gene_id": "ENSG00000079387"
+  },
+  {
+    "sweep": 5,
+    "stratum": "0/1/1/1",
+    "removed": 4344,
+    "added": 792,
+    "coverage": 0.8106043495599184,
+    "counts": [
+      210652,
+      87490,
+      131268,
+      585
+    ],
+    "objective": 4.24886076141237,
+    "removed_gene_id": "ENSG00000143033",
+    "added_gene_id": "ENSG00000076108"
+  },
+  {
+    "sweep": 5,
+    "stratum": "0/1/2/0",
+    "removed": 3382,
+    "added": 1512,
+    "coverage": 0.8105965077627401,
+    "counts": [
+      210774,
+      87630,
+      131260,
+      588
+    ],
+    "objective": 4.2543907524030375,
+    "removed_gene_id": "ENSG00000131013",
+    "added_gene_id": "ENSG00000102081"
+  },
+  {
+    "sweep": 5,
+    "stratum": "0/1/2/1",
+    "removed": 4677,
+    "added": 2674,
+    "coverage": 0.8104843313616531,
+    "counts": [
+      212180,
+      87680,
+      132710,
+      598
+    ],
+    "objective": 4.277017414871644,
+    "removed_gene_id": "ENSG00000147601",
+    "added_gene_id": "ENSG00000118513"
+  },
+  {
+    "sweep": 5,
+    "stratum": "0/2/0/0",
+    "removed": 5536,
+    "added": 6246,
+    "coverage": 0.8104575252414634,
+    "counts": [
+      212266,
+      87708,
+      132771,
+      598
+    ],
+    "objective": 4.277484035818941,
+    "removed_gene_id": "ENSG00000163046",
+    "added_gene_id": "ENSG00000169641"
+  },
+  {
+    "sweep": 5,
+    "stratum": "0/2/0/1",
+    "removed": 1475,
+    "added": 6732,
+    "coverage": 0.8104906269253404,
+    "counts": [
+      212272,
+      87708,
+      132777,
+      598
+    ],
+    "objective": 4.277512390978661,
+    "removed_gene_id": "ENSG00000101493",
+    "added_gene_id": "ENSG00000176407"
+  },
+  {
+    "sweep": 5,
+    "stratum": "0/2/1/0",
+    "removed": 2202,
+    "added": 6949,
+    "coverage": 0.8104777778273122,
+    "counts": [
+      212290,
+      87754,
+      132760,
+      599
+    ],
+    "objective": 4.279254886216688,
+    "removed_gene_id": "ENSG00000111731",
+    "added_gene_id": "ENSG00000180530"
+  },
+  {
+    "sweep": 5,
+    "stratum": "0/2/1/1",
+    "removed": 7000,
+    "added": 7226,
+    "coverage": 0.8104299076226388,
+    "counts": [
+      212274,
+      87808,
+      132696,
+      599
+    ],
+    "objective": 4.279296035146757,
+    "removed_gene_id": "ENSG00000181827",
+    "added_gene_id": "ENSG00000185420"
+  },
+  {
+    "sweep": 5,
+    "stratum": "0/2/2/0",
+    "removed": 289,
+    "added": 1264,
+    "coverage": 0.8104211782634194,
+    "counts": [
+      212603,
+      88170,
+      132697,
+      600
+    ],
+    "objective": 4.28312922883417,
+    "removed_gene_id": "ENSG00000033867",
+    "added_gene_id": "ENSG00000100030"
+  },
+  {
+    "sweep": 5,
+    "stratum": "0/2/2/1",
+    "removed": 2691,
+    "added": 1850,
+    "coverage": 0.8104067356932129,
+    "counts": [
+      213637,
+      88254,
+      133702,
+      605
+    ],
+    "objective": 4.296005773543657,
+    "removed_gene_id": "ENSG00000118922",
+    "added_gene_id": "ENSG00000106459"
+  },
+  {
+    "sweep": 5,
+    "stratum": "1/0/0/0",
+    "removed": 6302,
+    "added": 5714,
+    "coverage": 0.8103723747244235,
+    "counts": [
+      213732,
+      88282,
+      133769,
+      605
+    ],
+    "objective": 4.296498622437413,
+    "removed_gene_id": "ENSG00000170291",
+    "added_gene_id": "ENSG00000164209"
+  },
+  {
+    "sweep": 5,
+    "stratum": "1/0/0/1",
+    "removed": 2835,
+    "added": 7347,
+    "coverage": 0.8103524141612085,
+    "counts": [
+      213744,
+      88298,
+      133765,
+      605
+    ],
+    "objective": 4.296581306564111,
+    "removed_gene_id": "ENSG00000120963",
+    "added_gene_id": "ENSG00000187792"
+  },
+  {
+    "sweep": 5,
+    "stratum": "1/0/1/0",
+    "removed": 771,
+    "added": 6017,
+    "coverage": 0.8103671730664699,
+    "counts": [
+      213812,
+      88378,
+      133761,
+      605
+    ],
+    "objective": 4.29706983294753,
+    "removed_gene_id": "ENSG00000075399",
+    "added_gene_id": "ENSG00000166963"
+  },
+  {
+    "sweep": 5,
+    "stratum": "1/0/2/0",
+    "removed": 280,
+    "added": 640,
+    "coverage": 0.8103601421623957,
+    "counts": [
+      213834,
+      88434,
+      133752,
+      608
+    ],
+    "objective": 4.301916952690521,
+    "removed_gene_id": "ENSG00000032444",
+    "added_gene_id": "ENSG00000069399"
+  },
+  {
+    "sweep": 5,
+    "stratum": "1/0/2/1",
+    "removed": 4405,
+    "added": 2276,
+    "coverage": 0.8103547126625869,
+    "counts": [
+      215623,
+      88768,
+      135416,
+      613
+    ],
+    "objective": 4.319340808665601,
+    "removed_gene_id": "ENSG00000143578",
+    "added_gene_id": "ENSG00000112592"
+  },
+  {
+    "sweep": 5,
+    "stratum": "1/1/0/0",
+    "removed": 5523,
+    "added": 2690,
+    "coverage": 0.8102885269755987,
+    "counts": [
+      215724,
+      88800,
+      135491,
+      613
+    ],
+    "objective": 4.319893180418116,
+    "removed_gene_id": "ENSG00000162929",
+    "added_gene_id": "ENSG00000118900"
+  },
+  {
+    "sweep": 5,
+    "stratum": "1/1/0/1",
+    "removed": 7015,
+    "added": 3392,
+    "coverage": 0.8102473206103368,
+    "counts": [
+      215731,
+      88810,
+      135488,
+      613
+    ],
+    "objective": 4.319942412944906,
+    "removed_gene_id": "ENSG00000182141",
+    "added_gene_id": "ENSG00000131115"
+  },
+  {
+    "sweep": 5,
+    "stratum": "1/1/1/0",
+    "removed": 5420,
+    "added": 2402,
+    "coverage": 0.8102196429053611,
+    "counts": [
+      215759,
+      88836,
+      135492,
+      614
+    ],
+    "objective": 4.321621120196458,
+    "removed_gene_id": "ENSG00000161091",
+    "added_gene_id": "ENSG00000114738"
+  },
+  {
+    "sweep": 5,
+    "stratum": "1/1/2/0",
+    "removed": 1303,
+    "added": 7496,
+    "coverage": 0.8102221802612276,
+    "counts": [
+      216032,
+      89152,
+      135500,
+      616
+    ],
+    "objective": 4.326638776832464,
+    "removed_gene_id": "ENSG00000100280",
+    "added_gene_id": "ENSG00000196591"
+  },
+  {
+    "sweep": 5,
+    "stratum": "1/2/0/0",
+    "removed": 8114,
+    "added": 2615,
+    "coverage": 0.8101700222939299,
+    "counts": [
+      216120,
+      89172,
+      135568,
+      616
+    ],
+    "objective": 4.327082173801264,
+    "removed_gene_id": "ENSG00000269964",
+    "added_gene_id": "ENSG00000117419"
+  },
+  {
+    "sweep": 5,
+    "stratum": "1/2/1/0",
+    "removed": 1315,
+    "added": 4350,
+    "coverage": 0.8101180183429914,
+    "counts": [
+      216150,
+      89134,
+      135636,
+      617
+    ],
+    "objective": 4.328648527625054,
+    "removed_gene_id": "ENSG00000100320",
+    "added_gene_id": "ENSG00000143153"
+  },
+  {
+    "sweep": 5,
+    "stratum": "1/2/2/0",
+    "removed": 649,
+    "added": 611,
+    "coverage": 0.8100826129578328,
+    "counts": [
+      216295,
+      89308,
+      135639,
+      619
+    ],
+    "objective": 4.332731168693291,
+    "removed_gene_id": "ENSG00000069974",
+    "added_gene_id": "ENSG00000068024"
+  },
+  {
+    "sweep": 5,
+    "stratum": "2/0/0/0",
+    "removed": 7898,
+    "added": 4559,
+    "coverage": 0.8100588822366859,
+    "counts": [
+      216308,
+      89300,
+      135662,
+      620
+    ],
+    "objective": 4.334270340613564,
+    "removed_gene_id": "ENSG00000211898",
+    "added_gene_id": "ENSG00000145708"
+  },
+  {
+    "sweep": 5,
+    "stratum": "2/0/0/1",
+    "removed": 1089,
+    "added": 7213,
+    "coverage": 0.8100622827290914,
+    "counts": [
+      216321,
+      89310,
+      135665,
+      620
+    ],
+    "objective": 4.33434735839678,
+    "removed_gene_id": "ENSG00000089335",
+    "added_gene_id": "ENSG00000185252"
+  },
+  {
+    "sweep": 5,
+    "stratum": "2/0/1/0",
+    "removed": 7113,
+    "added": 6974,
+    "coverage": 0.8100068297411567,
+    "counts": [
+      216349,
+      89354,
+      135651,
+      621
+    ],
+    "objective": 4.336039542099938,
+    "removed_gene_id": "ENSG00000183718",
+    "added_gene_id": "ENSG00000181104"
+  },
+  {
+    "sweep": 5,
+    "stratum": "2/0/1/1",
+    "removed": 3414,
+    "added": 6093,
+    "coverage": 0.8101602482885314,
+    "counts": [
+      216333,
+      89418,
+      135570,
+      621
+    ],
+    "objective": 4.336065004693316,
+    "removed_gene_id": "ENSG00000131381",
+    "added_gene_id": "ENSG00000167962"
+  },
+  {
+    "sweep": 5,
+    "stratum": "2/0/2/0",
+    "removed": 1769,
+    "added": 5726,
+    "coverage": 0.81001948274574,
+    "counts": [
+      216733,
+      89860,
+      135568,
+      622
+    ],
+    "objective": 4.340313782375983,
+    "removed_gene_id": "ENSG00000105607",
+    "added_gene_id": "ENSG00000164305"
+  },
+  {
+    "sweep": 5,
+    "stratum": "2/0/2/1",
+    "removed": 7907,
+    "added": 775,
+    "coverage": 0.8100420354635226,
+    "counts": [
+      217166,
+      90008,
+      135957,
+      626
+    ],
+    "objective": 4.348945884036409,
+    "removed_gene_id": "ENSG00000213347",
+    "added_gene_id": "ENSG00000075426"
+  },
+  {
+    "sweep": 5,
+    "stratum": "2/1/0/0",
+    "removed": 5059,
+    "added": 2145,
+    "coverage": 0.8099651389130628,
+    "counts": [
+      217260,
+      90048,
+      136013,
+      626
+    ],
+    "objective": 4.349457557282915,
+    "removed_gene_id": "ENSG00000154642",
+    "added_gene_id": "ENSG00000110934"
+  },
+  {
+    "sweep": 5,
+    "stratum": "2/1/0/1",
+    "removed": 7498,
+    "added": 3911,
+    "coverage": 0.8099764617108666,
+    "counts": [
+      217272,
+      90062,
+      136012,
+      626
+    ],
+    "objective": 4.349540731139115,
+    "removed_gene_id": "ENSG00000196605",
+    "added_gene_id": "ENSG00000137166"
+  },
+  {
+    "sweep": 5,
+    "stratum": "2/1/1/0",
+    "removed": 7930,
+    "added": 7667,
+    "coverage": 0.8099201134786767,
+    "counts": [
+      217323,
+      90040,
+      136086,
+      627
+    ],
+    "objective": 4.351214231458212,
+    "removed_gene_id": "ENSG00000214026",
+    "added_gene_id": "ENSG00000198189"
+  },
+  {
+    "sweep": 5,
+    "stratum": "2/1/2/0",
+    "removed": 953,
+    "added": 2956,
+    "coverage": 0.8098158847696787,
+    "counts": [
+      217406,
+      90136,
+      136072,
+      629
+    ],
+    "objective": 4.3546790458028894,
+    "removed_gene_id": "ENSG00000084073",
+    "added_gene_id": "ENSG00000123240"
+  },
+  {
+    "sweep": 5,
+    "stratum": "2/1/2/1",
+    "removed": 1508,
+    "added": 6034,
+    "coverage": 0.809909652433993,
+    "counts": [
+      218281,
+      90114,
+      136965,
+      628
+    ],
+    "objective": 4.357225063159509,
+    "removed_gene_id": "ENSG00000102034",
+    "added_gene_id": "ENSG00000167182"
+  },
+  {
+    "sweep": 5,
+    "stratum": "2/2/0/0",
+    "removed": 3591,
+    "added": 4586,
+    "coverage": 0.8098828021647817,
+    "counts": [
+      218358,
+      90136,
+      137020,
+      628
+    ],
+    "objective": 4.3576178605212705,
+    "removed_gene_id": "ENSG00000133958",
+    "added_gene_id": "ENSG00000146021"
+  },
+  {
+    "sweep": 5,
+    "stratum": "2/2/0/1",
+    "removed": 753,
+    "added": 4722,
+    "coverage": 0.8098545860400397,
+    "counts": [
+      218358,
+      90144,
+      137013,
+      628
+    ],
+    "objective": 4.357635590675616,
+    "removed_gene_id": "ENSG00000074657",
+    "added_gene_id": "ENSG00000148411"
+  },
+  {
+    "sweep": 5,
+    "stratum": "2/2/1/0",
+    "removed": 7054,
+    "added": 3415,
+    "coverage": 0.8097919093649418,
+    "counts": [
+      218371,
+      90076,
+      137094,
+      629
+    ],
+    "objective": 4.35904719274108,
+    "removed_gene_id": "ENSG00000182871",
+    "added_gene_id": "ENSG00000131389"
+  },
+  {
+    "sweep": 5,
+    "stratum": "2/2/1/1",
+    "removed": 3579,
+    "added": 4326,
+    "coverage": 0.8098329247317959,
+    "counts": [
+      218383,
+      90048,
+      137142,
+      629
+    ],
+    "objective": 4.359093821598494,
+    "removed_gene_id": "ENSG00000133794",
+    "added_gene_id": "ENSG00000142611"
+  },
+  {
+    "sweep": 5,
+    "stratum": "2/2/2/0",
+    "removed": 2560,
+    "added": 7576,
+    "coverage": 0.8096934478585691,
+    "counts": [
+      218473,
+      90132,
+      137150,
+      630
+    ],
+    "objective": 4.361118425588608,
+    "removed_gene_id": "ENSG00000116675",
+    "added_gene_id": "ENSG00000197299"
+  },
+  {
+    "sweep": 5,
+    "stratum": "2/2/2/1",
+    "removed": 973,
+    "added": 4155,
+    "coverage": 0.8092978652911144,
+    "counts": [
+      217510,
+      90250,
+      136081,
+      634
+    ],
+    "objective": 4.3627177736904645,
+    "removed_gene_id": "ENSG00000085276",
+    "added_gene_id": "ENSG00000140009"
+  },
+  {
+    "sweep": 6,
+    "stratum": "0/0/0/0",
+    "removed": 2970,
+    "added": 7298,
+    "coverage": 0.8092766926269577,
+    "counts": [
+      217524,
+      90288,
+      136059,
+      634
+    ],
+    "objective": 4.36285347136689,
+    "removed_gene_id": "ENSG00000123505",
+    "added_gene_id": "ENSG00000186517"
+  },
+  {
+    "sweep": 6,
+    "stratum": "0/0/1/0",
+    "removed": 6667,
+    "added": 3129,
+    "coverage": 0.809267762056465,
+    "counts": [
+      217544,
+      90302,
+      136063,
+      635
+    ],
+    "objective": 4.364409898357669,
+    "removed_gene_id": "ENSG00000175215",
+    "added_gene_id": "ENSG00000126247"
+  },
+  {
+    "sweep": 6,
+    "stratum": "0/0/2/0",
+    "removed": 1721,
+    "added": 4441,
+    "coverage": 0.809251448279781,
+    "counts": [
+      218102,
+      90888,
+      136055,
+      635
+    ],
+    "objective": 4.368036510835709,
+    "removed_gene_id": "ENSG00000104980",
+    "added_gene_id": "ENSG00000143947"
+  },
+  {
+    "sweep": 6,
+    "stratum": "0/1/0/0",
+    "removed": 8109,
+    "added": 6261,
+    "coverage": 0.8092305550424909,
+    "counts": [
+      218152,
+      90928,
+      136065,
+      635
+    ],
+    "objective": 4.368332649591343,
+    "removed_gene_id": "ENSG00000268043",
+    "added_gene_id": "ENSG00000169826"
+  },
+  {
+    "sweep": 6,
+    "stratum": "0/1/1/0",
+    "removed": 1862,
+    "added": 1195,
+    "coverage": 0.8092152561643802,
+    "counts": [
+      218232,
+      91014,
+      136059,
+      635
+    ],
+    "objective": 4.36884116347936,
+    "removed_gene_id": "ENSG00000106609",
+    "added_gene_id": "ENSG00000095319"
+  },
+  {
+    "sweep": 6,
+    "stratum": "0/1/2/0",
+    "removed": 5015,
+    "added": 779,
+    "coverage": 0.8092058820973935,
+    "counts": [
+      219017,
+      91854,
+      136066,
+      635
+    ],
+    "objective": 4.374098261055979,
+    "removed_gene_id": "ENSG00000153914",
+    "added_gene_id": "ENSG00000075624"
+  },
+  {
+    "sweep": 6,
+    "stratum": "0/1/2/1",
+    "removed": 5280,
+    "added": 1571,
+    "coverage": 0.8091708815496086,
+    "counts": [
+      220096,
+      92102,
+      137061,
+      638
+    ],
+    "objective": 4.384592818802123,
+    "removed_gene_id": "ENSG00000158711",
+    "added_gene_id": "ENSG00000102974"
+  },
+  {
+    "sweep": 6,
+    "stratum": "0/2/0/0",
+    "removed": 7886,
+    "added": 1547,
+    "coverage": 0.8091468307909153,
+    "counts": [
+      220183,
+      92130,
+      137122,
+      638
+    ],
+    "objective": 4.385048746664879,
+    "removed_gene_id": "ENSG00000206384",
+    "added_gene_id": "ENSG00000102699"
+  },
+  {
+    "sweep": 6,
+    "stratum": "0/2/0/1",
+    "removed": 7780,
+    "added": 1475,
+    "coverage": 0.809161832521268,
+    "counts": [
+      220188,
+      92122,
+      137134,
+      638
+    ],
+    "objective": 4.385054769607484,
+    "removed_gene_id": "ENSG00000198945",
+    "added_gene_id": "ENSG00000101493"
+  },
+  {
+    "sweep": 6,
+    "stratum": "0/2/1/0",
+    "removed": 1683,
+    "added": 115,
+    "coverage": 0.8091436099806145,
+    "counts": [
+      220209,
+      92134,
+      137143,
+      639
+    ],
+    "objective": 4.386612511310392,
+    "removed_gene_id": "ENSG00000104660",
+    "added_gene_id": "ENSG00000008513"
+  },
+  {
+    "sweep": 6,
+    "stratum": "0/2/2/0",
+    "removed": 419,
+    "added": 2748,
+    "coverage": 0.8091339003402074,
+    "counts": [
+      220364,
+      92326,
+      137145,
+      641
+    ],
+    "objective": 4.390687348630607,
+    "removed_gene_id": "ENSG00000054523",
+    "added_gene_id": "ENSG00000119772"
+  },
+  {
+    "sweep": 6,
+    "stratum": "0/2/2/1",
+    "removed": 8080,
+    "added": 4894,
+    "coverage": 0.8091345608574319,
+    "counts": [
+      221157,
+      92282,
+      137986,
+      645
+    ],
+    "objective": 4.400031459081529,
+    "removed_gene_id": "ENSG00000257923",
+    "added_gene_id": "ENSG00000151702"
+  },
+  {
+    "sweep": 6,
+    "stratum": "1/0/0/0",
+    "removed": 392,
+    "added": 1898,
+    "coverage": 0.8090918353032831,
+    "counts": [
+      221252,
+      92308,
+      138055,
+      645
+    ],
+    "objective": 4.400510503706876,
+    "removed_gene_id": "ENSG00000051009",
+    "added_gene_id": "ENSG00000107185"
+  },
+  {
+    "sweep": 6,
+    "stratum": "1/0/0/1",
+    "removed": 1440,
+    "added": 2476,
+    "coverage": 0.8091613434677111,
+    "counts": [
+      221257,
+      92312,
+      138054,
+      645
+    ],
+    "objective": 4.400530636717731,
+    "removed_gene_id": "ENSG00000101190",
+    "added_gene_id": "ENSG00000115568"
+  },
+  {
+    "sweep": 6,
+    "stratum": "1/0/1/0",
+    "removed": 6674,
+    "added": 1954,
+    "coverage": 0.809111258939541,
+    "counts": [
+      221323,
+      92384,
+      138062,
+      645
+    ],
+    "objective": 4.401012806400352,
+    "removed_gene_id": "ENSG00000175309",
+    "added_gene_id": "ENSG00000107968"
+  },
+  {
+    "sweep": 6,
+    "stratum": "1/0/2/0",
+    "removed": 6561,
+    "added": 5974,
+    "coverage": 0.8090883925331644,
+    "counts": [
+      221502,
+      92570,
+      138065,
+      647
+    ],
+    "objective": 4.405028700103499,
+    "removed_gene_id": "ENSG00000173660",
+    "added_gene_id": "ENSG00000166508"
+  },
+  {
+    "sweep": 6,
+    "stratum": "1/0/2/1",
+    "removed": 6178,
+    "added": 6868,
+    "coverage": 0.8090748475490847,
+    "counts": [
+      223203,
+      92668,
+      139739,
+      650
+    ],
+    "objective": 4.417586029485139,
+    "removed_gene_id": "ENSG00000168795",
+    "added_gene_id": "ENSG00000178951"
+  },
+  {
+    "sweep": 6,
+    "stratum": "1/1/0/0",
+    "removed": 8125,
+    "added": 2991,
+    "coverage": 0.8090704096002648,
+    "counts": [
+      223304,
+      92694,
+      139815,
+      650
+    ],
+    "objective": 4.4180941554742095,
+    "removed_gene_id": "ENSG00000272822",
+    "added_gene_id": "ENSG00000124155"
+  },
+  {
+    "sweep": 6,
+    "stratum": "1/1/0/1",
+    "removed": 7541,
+    "added": 3146,
+    "coverage": 0.8089948999694554,
+    "counts": [
+      223308,
+      92700,
+      139814,
+      650
+    ],
+    "objective": 4.418126608863458,
+    "removed_gene_id": "ENSG00000197008",
+    "added_gene_id": "ENSG00000126705"
+  },
+  {
+    "sweep": 6,
+    "stratum": "1/1/1/0",
+    "removed": 2980,
+    "added": 2349,
+    "coverage": 0.8089563773124439,
+    "counts": [
+      223318,
+      92714,
+      139810,
+      651
+    ],
+    "objective": 4.419611938891043,
+    "removed_gene_id": "ENSG00000123815",
+    "added_gene_id": "ENSG00000113732"
+  },
+  {
+    "sweep": 6,
+    "stratum": "1/1/2/0",
+    "removed": 2857,
+    "added": 1218,
+    "coverage": 0.8088797739774403,
+    "counts": [
+      223713,
+      93156,
+      139813,
+      652
+    ],
+    "objective": 4.423764550498252,
+    "removed_gene_id": "ENSG00000121542",
+    "added_gene_id": "ENSG00000096717"
+  },
+  {
+    "sweep": 6,
+    "stratum": "1/2/0/0",
+    "removed": 7988,
+    "added": 323,
+    "coverage": 0.8088644989120054,
+    "counts": [
+      223798,
+      93178,
+      139878,
+      652
+    ],
+    "objective": 4.4241971710027235,
+    "removed_gene_id": "ENSG00000228696",
+    "added_gene_id": "ENSG00000040199"
+  },
+  {
+    "sweep": 6,
+    "stratum": "1/2/1/0",
+    "removed": 5713,
+    "added": 918,
+    "coverage": 0.8088308644450439,
+    "counts": [
+      223791,
+      93192,
+      139859,
+      653
+    ],
+    "objective": 4.42560965763605,
+    "removed_gene_id": "ENSG00000164199",
+    "added_gene_id": "ENSG00000082397"
+  },
+  {
+    "sweep": 6,
+    "stratum": "1/2/2/0",
+    "removed": 889,
+    "added": 7653,
+    "coverage": 0.808708577830425,
+    "counts": [
+      223775,
+      93184,
+      139852,
+      655
+    ],
+    "objective": 4.428348906102391,
+    "removed_gene_id": "ENSG00000081014",
+    "added_gene_id": "ENSG00000198087"
+  },
+  {
+    "sweep": 6,
+    "stratum": "1/2/2/1",
+    "removed": 1802,
+    "added": 3400,
+    "coverage": 0.8086685831684974,
+    "counts": [
+      223933,
+      93362,
+      139940,
+      654
+    ],
+    "objective": 4.428436574430582,
+    "removed_gene_id": "ENSG00000105866",
+    "added_gene_id": "ENSG00000131196"
+  },
+  {
+    "sweep": 6,
+    "stratum": "2/0/0/0",
+    "removed": 4099,
+    "added": 2612,
+    "coverage": 0.8086199574694798,
+    "counts": [
+      223991,
+      93404,
+      139961,
+      655
+    ],
+    "objective": 4.43019990380345,
+    "removed_gene_id": "ENSG00000139182",
+    "added_gene_id": "ENSG00000117400"
+  },
+  {
+    "sweep": 6,
+    "stratum": "2/0/0/1",
+    "removed": 4941,
+    "added": 5432,
+    "coverage": 0.8086534399281822,
+    "counts": [
+      224004,
+      93418,
+      139961,
+      655
+    ],
+    "objective": 4.4302859212920875,
+    "removed_gene_id": "ENSG00000152454",
+    "added_gene_id": "ENSG00000161642"
+  },
+  {
+    "sweep": 6,
+    "stratum": "2/0/1/0",
+    "removed": 7297,
+    "added": 6550,
+    "coverage": 0.8085861912612975,
+    "counts": [
+      224030,
+      93466,
+      139943,
+      656
+    ],
+    "objective": 4.4319057693941994,
+    "removed_gene_id": "ENSG00000186501",
+    "added_gene_id": "ENSG00000173511"
+  },
+  {
+    "sweep": 6,
+    "stratum": "2/0/2/0",
+    "removed": 1648,
+    "added": 1964,
+    "coverage": 0.8085133580441004,
+    "counts": [
+      224159,
+      93600,
+      139944,
+      658
+    ],
+    "objective": 4.435541630143394,
+    "removed_gene_id": "ENSG00000104142",
+    "added_gene_id": "ENSG00000108106"
+  },
+  {
+    "sweep": 6,
+    "stratum": "2/0/2/1",
+    "removed": 2375,
+    "added": 1542,
+    "coverage": 0.8084692806719288,
+    "counts": [
+      225450,
+      93654,
+      141240,
+      659
+    ],
+    "objective": 4.443180823645033,
+    "removed_gene_id": "ENSG00000114315",
+    "added_gene_id": "ENSG00000102554"
+  },
+  {
+    "sweep": 6,
+    "stratum": "2/1/0/0",
+    "removed": 1682,
+    "added": 2630,
+    "coverage": 0.8084067138295146,
+    "counts": [
+      225548,
+      93682,
+      141313,
+      659
+    ],
+    "objective": 4.443684248499689,
+    "removed_gene_id": "ENSG00000104643",
+    "added_gene_id": "ENSG00000117602"
+  },
+  {
+    "sweep": 6,
+    "stratum": "2/1/0/1",
+    "removed": 7685,
+    "added": 6702,
+    "coverage": 0.8083308806747977,
+    "counts": [
+      225562,
+      93690,
+      141319,
+      659
+    ],
+    "objective": 4.443760573365164,
+    "removed_gene_id": "ENSG00000198393",
+    "added_gene_id": "ENSG00000175787"
+  },
+  {
+    "sweep": 6,
+    "stratum": "2/1/1/0",
+    "removed": 4855,
+    "added": 7432,
+    "coverage": 0.8083405098051611,
+    "counts": [
+      225567,
+      93726,
+      141292,
+      660
+    ],
+    "objective": 4.445258089792813,
+    "removed_gene_id": "ENSG00000151233",
+    "added_gene_id": "ENSG00000196139"
+  },
+  {
+    "sweep": 6,
+    "stratum": "2/1/2/0",
+    "removed": 6395,
+    "added": 7558,
+    "coverage": 0.8082817971088763,
+    "counts": [
+      226044,
+      94284,
+      141211,
+      660
+    ],
+    "objective": 4.4483059882924,
+    "removed_gene_id": "ENSG00000171503",
+    "added_gene_id": "ENSG00000197122"
+  },
+  {
+    "sweep": 6,
+    "stratum": "2/1/2/1",
+    "removed": 8036,
+    "added": 2699,
+    "coverage": 0.8081876926819667,
+    "counts": [
+      226113,
+      94260,
+      141285,
+      660
+    ],
+    "objective": 4.448495553641934,
+    "removed_gene_id": "ENSG00000244405",
+    "added_gene_id": "ENSG00000119138"
+  },
+  {
+    "sweep": 6,
+    "stratum": "2/2/0/0",
+    "removed": 6144,
+    "added": 6350,
+    "coverage": 0.8081036851478264,
+    "counts": [
+      226189,
+      94290,
+      141333,
+      660
+    ],
+    "objective": 4.448896949850998,
+    "removed_gene_id": "ENSG00000168356",
+    "added_gene_id": "ENSG00000170873"
+  },
+  {
+    "sweep": 6,
+    "stratum": "2/2/0/1",
+    "removed": 4862,
+    "added": 753,
+    "coverage": 0.8080728742657437,
+    "counts": [
+      226195,
+      94282,
+      141346,
+      660
+    ],
+    "objective": 4.4489071058717515,
+    "removed_gene_id": "ENSG00000151322",
+    "added_gene_id": "ENSG00000074657"
+  },
+  {
+    "sweep": 6,
+    "stratum": "2/2/1/0",
+    "removed": 7753,
+    "added": 5121,
+    "coverage": 0.8079612324570378,
+    "counts": [
+      226270,
+      94362,
+      141357,
+      660
+    ],
+    "objective": 4.449445857784116,
+    "removed_gene_id": "ENSG00000198838",
+    "added_gene_id": "ENSG00000155846"
+  },
+  {
+    "sweep": 6,
+    "stratum": "2/2/2/0",
+    "removed": 7155,
+    "added": 7553,
+    "coverage": 0.8079258557105613,
+    "counts": [
+      226309,
+      94408,
+      141354,
+      661
+    ],
+    "objective": 4.451110609326403,
+    "removed_gene_id": "ENSG00000184445",
+    "added_gene_id": "ENSG00000197081"
+  },
+  {
+    "sweep": 7,
+    "stratum": "0/0/0/0",
+    "removed": 7699,
+    "added": 2441,
+    "coverage": 0.807915264950084,
+    "counts": [
+      226347,
+      94386,
+      141413,
+      661
+    ],
+    "objective": 4.45124417754214,
+    "removed_gene_id": "ENSG00000198502",
+    "added_gene_id": "ENSG00000115216"
+  },
+  {
+    "sweep": 7,
+    "stratum": "0/0/1/0",
+    "removed": 3480,
+    "added": 5279,
+    "coverage": 0.8078943275090554,
+    "counts": [
+      226390,
+      94432,
+      141411,
+      661
+    ],
+    "objective": 4.451516002953038,
+    "removed_gene_id": "ENSG00000132424",
+    "added_gene_id": "ENSG00000158710"
+  },
+  {
+    "sweep": 7,
+    "stratum": "0/0/2/0",
+    "removed": 1116,
+    "added": 4840,
+    "coverage": 0.807837869033807,
+    "counts": [
+      226918,
+      94964,
+      141422,
+      661
+    ],
+    "objective": 4.454808970852522,
+    "removed_gene_id": "ENSG00000090487",
+    "added_gene_id": "ENSG00000150991"
+  },
+  {
+    "sweep": 7,
+    "stratum": "0/1/0/0",
+    "removed": 8132,
+    "added": 221,
+    "coverage": 0.807842609675003,
+    "counts": [
+      226967,
+      94956,
+      141488,
+      661
+    ],
+    "objective": 4.455059896387223,
+    "removed_gene_id": "ENSG00000274211",
+    "added_gene_id": "ENSG00000022267"
+  },
+  {
+    "sweep": 7,
+    "stratum": "0/1/1/0",
+    "removed": 7598,
+    "added": 6347,
+    "coverage": 0.8078581757818202,
+    "counts": [
+      227041,
+      95036,
+      141487,
+      661
+    ],
+    "objective": 4.455542145411485,
+    "removed_gene_id": "ENSG00000197562",
+    "added_gene_id": "ENSG00000170836"
+  },
+  {
+    "sweep": 7,
+    "stratum": "0/1/2/0",
+    "removed": 2380,
+    "added": 6333,
+    "coverage": 0.8078329842690178,
+    "counts": [
+      227568,
+      95588,
+      141485,
+      662
+    ],
+    "objective": 4.460280940409135,
+    "removed_gene_id": "ENSG00000114354",
+    "added_gene_id": "ENSG00000170606"
+  },
+  {
+    "sweep": 7,
+    "stratum": "0/1/2/1",
+    "removed": 6007,
+    "added": 4282,
+    "coverage": 0.8078386406476693,
+    "counts": [
+      228519,
+      95724,
+      142409,
+      662
+    ],
+    "objective": 4.465290438171417,
+    "removed_gene_id": "ENSG00000166888",
+    "added_gene_id": "ENSG00000141646"
+  },
+  {
+    "sweep": 7,
+    "stratum": "0/2/0/0",
+    "removed": 4212,
+    "added": 2383,
+    "coverage": 0.8078254536635312,
+    "counts": [
+      228611,
+      95746,
+      142480,
+      662
+    ],
+    "objective": 4.465744577359757,
+    "removed_gene_id": "ENSG00000140750",
+    "added_gene_id": "ENSG00000114423"
+  },
+  {
+    "sweep": 7,
+    "stratum": "0/2/1/0",
+    "removed": 3285,
+    "added": 360,
+    "coverage": 0.8078097724767058,
+    "counts": [
+      228627,
+      95766,
+      142477,
+      663
+    ],
+    "objective": 4.467245692505109,
+    "removed_gene_id": "ENSG00000129657",
+    "added_gene_id": "ENSG00000047849"
+  },
+  {
+    "sweep": 7,
+    "stratum": "0/2/2/0",
+    "removed": 5991,
+    "added": 4287,
+    "coverage": 0.8077673996879415,
+    "counts": [
+      229215,
+      96394,
+      142475,
+      663
+    ],
+    "objective": 4.471032905295353,
+    "removed_gene_id": "ENSG00000166747",
+    "added_gene_id": "ENSG00000141867"
+  },
+  {
+    "sweep": 7,
+    "stratum": "0/2/2/1",
+    "removed": 2756,
+    "added": 4730,
+    "coverage": 0.8077549854849537,
+    "counts": [
+      229616,
+      96504,
+      142834,
+      666
+    ],
+    "objective": 4.477486259779404,
+    "removed_gene_id": "ENSG00000119866",
+    "added_gene_id": "ENSG00000148516"
+  },
+  {
+    "sweep": 7,
+    "stratum": "1/0/0/0",
+    "removed": 5415,
+    "added": 3587,
+    "coverage": 0.8077092979192028,
+    "counts": [
+      229701,
+      96526,
+      142902,
+      666
+    ],
+    "objective": 4.477925627232686,
+    "removed_gene_id": "ENSG00000161013",
+    "added_gene_id": "ENSG00000133884"
+  },
+  {
+    "sweep": 7,
+    "stratum": "1/0/1/0",
+    "removed": 5385,
+    "added": 3333,
+    "coverage": 0.8076779918088347,
+    "counts": [
+      229770,
+      96598,
+      142901,
+      666
+    ],
+    "objective": 4.4783550911204255,
+    "removed_gene_id": "ENSG00000160613",
+    "added_gene_id": "ENSG00000130479"
+  },
+  {
+    "sweep": 7,
+    "stratum": "1/0/2/0",
+    "removed": 3783,
+    "added": 7970,
+    "coverage": 0.8075855251608917,
+    "counts": [
+      230322,
+      97160,
+      142904,
+      666
+    ],
+    "objective": 4.481749571636725,
+    "removed_gene_id": "ENSG00000136003",
+    "added_gene_id": "ENSG00000221983"
+  },
+  {
+    "sweep": 7,
+    "stratum": "1/0/2/1",
+    "removed": 4281,
+    "added": 810,
+    "coverage": 0.807471007951531,
+    "counts": [
+      231583,
+      97340,
+      144100,
+      668
+    ],
+    "objective": 4.4909791384494575,
+    "removed_gene_id": "ENSG00000141644",
+    "added_gene_id": "ENSG00000077150"
+  },
+  {
+    "sweep": 7,
+    "stratum": "1/1/0/0",
+    "removed": 5537,
+    "added": 1305,
+    "coverage": 0.8074241043817189,
+    "counts": [
+      231687,
+      97368,
+      144177,
+      668
+    ],
+    "objective": 4.491492448078861,
+    "removed_gene_id": "ENSG00000163072",
+    "added_gene_id": "ENSG00000100284"
+  },
+  {
+    "sweep": 7,
+    "stratum": "1/1/1/0",
+    "removed": 7650,
+    "added": 7924,
+    "coverage": 0.8073853302470935,
+    "counts": [
+      231686,
+      97370,
+      144173,
+      669
+    ],
+    "objective": 4.492868486768007,
+    "removed_gene_id": "ENSG00000198055",
+    "added_gene_id": "ENSG00000213918"
+  },
+  {
+    "sweep": 7,
+    "stratum": "1/1/1/1",
+    "removed": 3809,
+    "added": 245,
+    "coverage": 0.8074559285892291,
+    "counts": [
+      231679,
+      97334,
+      144204,
+      670
+    ],
+    "objective": 4.494171603482749,
+    "removed_gene_id": "ENSG00000136169",
+    "added_gene_id": "ENSG00000025156"
+  },
+  {
+    "sweep": 7,
+    "stratum": "1/1/2/0",
+    "removed": 2654,
+    "added": 1503,
+    "coverage": 0.8073426663184569,
+    "counts": [
+      231880,
+      97570,
+      144185,
+      672
+    ],
+    "objective": 4.49825573366561,
+    "removed_gene_id": "ENSG00000118197",
+    "added_gene_id": "ENSG00000101966"
+  },
+  {
+    "sweep": 7,
+    "stratum": "1/2/0/0",
+    "removed": 7338,
+    "added": 870,
+    "coverage": 0.8072451854170049,
+    "counts": [
+      231968,
+      97586,
+      144258,
+      672
+    ],
+    "objective": 4.4986788673811455,
+    "removed_gene_id": "ENSG00000187627",
+    "added_gene_id": "ENSG00000079819"
+  },
+  {
+    "sweep": 7,
+    "stratum": "1/2/0/1",
+    "removed": 7754,
+    "added": 7741,
+    "coverage": 0.80732797195328,
+    "counts": [
+      231966,
+      97594,
+      144251,
+      672
+    ],
+    "objective": 4.4986954111979784,
+    "removed_gene_id": "ENSG00000198839",
+    "added_gene_id": "ENSG00000198795"
+  },
+  {
+    "sweep": 7,
+    "stratum": "1/2/1/0",
+    "removed": 3390,
+    "added": 4608,
+    "coverage": 0.8072316027477607,
+    "counts": [
+      232061,
+      97680,
+      144260,
+      672
+    ],
+    "objective": 4.499250775538523,
+    "removed_gene_id": "ENSG00000131089",
+    "added_gene_id": "ENSG00000146414"
+  },
+  {
+    "sweep": 7,
+    "stratum": "1/2/2/0",
+    "removed": 835,
+    "added": 1164,
+    "coverage": 0.8071741836966055,
+    "counts": [
+      232225,
+      97864,
+      144254,
+      673
+    ],
+    "objective": 4.501699276269424,
+    "removed_gene_id": "ENSG00000078269",
+    "added_gene_id": "ENSG00000092621"
+  },
+  {
+    "sweep": 7,
+    "stratum": "2/0/0/0",
+    "removed": 5397,
+    "added": 1341,
+    "coverage": 0.8070534409079464,
+    "counts": [
+      232342,
+      97900,
+      144335,
+      673
+    ],
+    "objective": 4.502277580221563,
+    "removed_gene_id": "ENSG00000160767",
+    "added_gene_id": "ENSG00000100418"
+  },
+  {
+    "sweep": 7,
+    "stratum": "2/0/0/1",
+    "removed": 4959,
+    "added": 6355,
+    "coverage": 0.8069947413340763,
+    "counts": [
+      232347,
+      97904,
+      144336,
+      673
+    ],
+    "objective": 4.502305977740281,
+    "removed_gene_id": "ENSG00000152784",
+    "added_gene_id": "ENSG00000170903"
+  },
+  {
+    "sweep": 7,
+    "stratum": "2/0/1/0",
+    "removed": 7942,
+    "added": 697,
+    "coverage": 0.8069475970548823,
+    "counts": [
+      232370,
+      97928,
+      144337,
+      674
+    ],
+    "objective": 4.503826441105781,
+    "removed_gene_id": "ENSG00000214413",
+    "added_gene_id": "ENSG00000071994"
+  },
+  {
+    "sweep": 7,
+    "stratum": "2/0/1/1",
+    "removed": 6093,
+    "added": 5583,
+    "coverage": 0.8068050949495514,
+    "counts": [
+      232392,
+      97868,
+      144419,
+      674
+    ],
+    "objective": 4.503835059258972,
+    "removed_gene_id": "ENSG00000167962",
+    "added_gene_id": "ENSG00000163516"
+  },
+  {
+    "sweep": 7,
+    "stratum": "2/0/2/0",
+    "removed": 6801,
+    "added": 4831,
+    "coverage": 0.8066936278182029,
+    "counts": [
+      232475,
+      98006,
+      144382,
+      676
+    ],
+    "objective": 4.507233608502919,
+    "removed_gene_id": "ENSG00000177613",
+    "added_gene_id": "ENSG00000150782"
+  },
+  {
+    "sweep": 7,
+    "stratum": "2/0/2/1",
+    "removed": 5071,
+    "added": 4,
+    "coverage": 0.8066863468463799,
+    "counts": [
+      232968,
+      98046,
+      144888,
+      678
+    ],
+    "objective": 4.512468826148162,
+    "removed_gene_id": "ENSG00000154832",
+    "added_gene_id": "ENSG00000001167"
+  },
+  {
+    "sweep": 7,
+    "stratum": "2/1/0/0",
+    "removed": 5992,
+    "added": 21,
+    "coverage": 0.8066324669505043,
+    "counts": [
+      233055,
+      98080,
+      144946,
+      678
+    ],
+    "objective": 4.512931144852816,
+    "removed_gene_id": "ENSG00000166762",
+    "added_gene_id": "ENSG00000004139"
+  },
+  {
+    "sweep": 7,
+    "stratum": "2/1/0/1",
+    "removed": 3450,
+    "added": 6813,
+    "coverage": 0.8065458438412564,
+    "counts": [
+      233079,
+      98028,
+      145022,
+      678
+    ],
+    "objective": 4.512960083919396,
+    "removed_gene_id": "ENSG00000132005",
+    "added_gene_id": "ENSG00000177842"
+  },
+  {
+    "sweep": 7,
+    "stratum": "2/1/1/0",
+    "removed": 646,
+    "added": 6841,
+    "coverage": 0.8064870440561653,
+    "counts": [
+      233165,
+      98114,
+      145022,
+      678
+    ],
+    "objective": 4.51347376946913,
+    "removed_gene_id": "ENSG00000069943",
+    "added_gene_id": "ENSG00000178295"
+  },
+  {
+    "sweep": 7,
+    "stratum": "2/1/2/0",
+    "removed": 4349,
+    "added": 2362,
+    "coverage": 0.8064938223481676,
+    "counts": [
+      233220,
+      98170,
+      145031,
+      680
+    ],
+    "objective": 4.516572751477204,
+    "removed_gene_id": "ENSG00000143149",
+    "added_gene_id": "ENSG00000114026"
+  },
+  {
+    "sweep": 7,
+    "stratum": "2/2/0/0",
+    "removed": 5956,
+    "added": 6463,
+    "coverage": 0.8064304725363673,
+    "counts": [
+      233295,
+      98204,
+      145072,
+      680
+    ],
+    "objective": 4.516958830319098,
+    "removed_gene_id": "ENSG00000166398",
+    "added_gene_id": "ENSG00000172296"
+  },
+  {
+    "sweep": 7,
+    "stratum": "2/2/1/0",
+    "removed": 7111,
+    "added": 5224,
+    "coverage": 0.8064351969084864,
+    "counts": [
+      233379,
+      98270,
+      145098,
+      680
+    ],
+    "objective": 4.517468780294084,
+    "removed_gene_id": "ENSG00000183690",
+    "added_gene_id": "ENSG00000157625"
+  },
+  {
+    "sweep": 7,
+    "stratum": "2/2/2/0",
+    "removed": 2861,
+    "added": 7493,
+    "coverage": 0.8064577515212881,
+    "counts": [
+      233367,
+      98296,
+      145074,
+      681
+    ],
+    "objective": 4.518876134699029,
+    "removed_gene_id": "ENSG00000121621",
+    "added_gene_id": "ENSG00000196549"
+  }
+]

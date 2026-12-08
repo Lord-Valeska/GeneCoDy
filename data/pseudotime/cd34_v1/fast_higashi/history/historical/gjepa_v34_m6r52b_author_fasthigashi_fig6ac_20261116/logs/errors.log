@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/src/run_fh.py", line 171, in <module>
+    main()
+  File "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/src/run_fh.py", line 106, in main
+    model = FastHigashi(
+            ^^^^^^^^^^^^
+  File "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/FastHigashi_Wrapper.py", line 157, in __init__
+    _, self.gpu_id, self.avail_mem = get_free_gpu()
+                                     ^^^^^^^^^^^^^^
+  File "/data/projects/VirtualGenome/Virtual-Genome/reports/gjepa_v34_m6r52b_author_fasthigashi_fig6ac_20261116/sandbox/Fast-Higashi/fasthigashi/FastHigashi_Wrapper.py", line 69, in get_free_gpu
+    torch.cuda.set_device(chosen_id)
+  File "/data/envs/gjepa/lib/python3.11/site-packages/torch/cuda/__init__.py", line 476, in set_device
+    torch._C._cuda_setDevice(device)
+RuntimeError: CUDA error: invalid device ordinal
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
