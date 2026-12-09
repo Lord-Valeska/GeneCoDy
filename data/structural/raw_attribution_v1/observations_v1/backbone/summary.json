@@ -1,0 +1,38 @@
+{
+  "1Mb": {
+    "boundaries": 6891,
+    "components": 24,
+    "edges": 6840,
+    "edges_with_overlap_transition": 51,
+    "multiple_boundary_edges": 51,
+    "nodes": 6864,
+    "relation_edges": {
+      "G-G": 51,
+      "G-R": 3898,
+      "R-R": 2891
+    },
+    "segments": 6915,
+    "transfer_mass4": 27360
+  },
+  "500k": {
+    "boundaries": 9783,
+    "components": 24,
+    "edges": 9732,
+    "edges_with_overlap_transition": 51,
+    "multiple_boundary_edges": 51,
+    "nodes": 9756,
+    "relation_edges": {
+      "G-G": 51,
+      "G-R": 3898,
+      "R-R": 5783
+    },
+    "segments": 9807,
+    "transfer_mass4": 38928
+  },
+  "coarse_projection_exact": true,
+  "final_resolution_selected": false,
+  "homolog_agnostic": true,
+  "model_edge_weight_defined": false,
+  "no_contacts_read": true,
+  "status": "G05C1_R1_BACKBONE_CANDIDATES_PASS"
+}

@@ -1,0 +1,115 @@
+#!/usr/bin/env python3
+"""Read only installed cache; fresh work only, no raw sources, no repo writes."""
+import json, re, shutil, subprocess, sys, zipfile, traceback
+from pathlib import Path
+import numpy as np
+import h5py
+import build_cache as b
+import backbone as bb
+P=Path(__file__).resolve().parent
+REPO=Path('/data/projects/VirtualGenome/GeneCoDy')
+ARCH=REPO/'data/structural/raw_attribution_v1'
+WORK=Path('/data/projects/GeneCoDy_G05C1_R1_work')
+RET=Path('/data/projects/GeneCoDy_G05C1_R1_return.zip')
+def load(p):return json.loads(p.read_text())
+def verify(p,h,n=None):
+    bb.verify(p,h); b.need(n is None or p.stat().st_size==n,'bytes mismatch '+str(p))
+def git(*a):return subprocess.check_output(['git','-C',str(REPO),*a],text=True).strip()
+def verify_package():
+    actual={}
+    for line in (P/'SHA256SUMS').read_text().splitlines():
+        h,n=line.split('  ',1);b.need(not Path(n).is_absolute() and '..' not in Path(n).parts and n not in actual,'bad package manifest');verify(P/n,h);actual[n]=h
+    b.need(set(actual)=={f.name for f in P.iterdir() if f.is_file() and f.name!='SHA256SUMS'},'package file set mismatch')
+    validate_pins()
+    return actual
+def validate_pins():
+    pins=load(P/'protected.json');a=load(P/'archive_pin.json');m=load(P/'accepted_cache_manifest.json');s=load(P/'accepted_summary.json')
+    b.need(len(pins)==10 and all(re.fullmatch('[0-9a-f]{64}',h) for h in pins.values()),'protected pins malformed')
+    b.need(re.fullmatch('[0-9a-f]{64}',a['archive_manifest']) and a['head']==s['git_head'],'archive pin/head')
+    verify(P/'accepted_cache_manifest.json',s['cache_manifest_sha256'])
+    for f in ('genes.tsv','chrom.sizes','GeneCoDy_Official_Functional_Network_Contract_v1.0.md','GeneCoDy_Official_Pseudotime_Contract_v1.0.md'):
+        k=[k for k in pins if Path(k).name==f];b.need(len(k)==1,'pin key '+f);verify(P/f,pins[k[0]])
+    k='data/reference/GRCh38.p14/ensembl_113/genes_e113_primary_0based.tsv';b.need(pins[k] in (P/'GeneCoDy_Official_Functional_Network_Contract_v1.0.md').read_text(),'annotation pin contract')
+    b.need(len(m['spool_files'])==621 and sum(r['bytes'] for r in m['spool_files'].values())==8*143543810,'spool manifest')
+    b.need(len(m['files'])==13,'observation manifest count')
+    for r in list(m['files'].values())+list(m['spool_files'].values()):b.need(re.fullmatch('[0-9a-f]{64}',r['sha256']) and r['bytes']>0,'source manifest malformed')
+    return pins,a,m
+def validate_archive():
+    pins,a,m=validate_pins(); b.need(git('rev-parse','HEAD')==a['head'] and git('branch','--show-current')=='main','baseline mismatch')
+    for n,h in pins.items():verify(REPO/n,h)
+    verify(ARCH/'archive_manifest.json',a['archive_manifest']);am=load(ARCH/'archive_manifest.json');files=am['files'];b.need(len(files)==687 and am['cells']==621 and am['nuclear_rows']==143543810,'archive metadata')
+    actual=set()
+    for f in ARCH.rglob('*'):
+        b.need(not f.is_symlink(),'symlink in archive '+str(f));
+        if f.is_file():actual.add(f.relative_to(ARCH).as_posix())
+    b.need(actual==set(files)|{'archive_manifest.json'},'archive file set mismatch')
+    for n,r in files.items():
+        b.need(not Path(n).is_absolute() and '..' not in Path(n).parts,'archive path');verify(ARCH/n,r['sha256'],r['bytes'])
+    for sub,key in [('observations_v1','files'),('raw_endpoints_v1/spool','spool_files')]:
+        for n,r in m[key].items():b.need(files[sub+'/'+n]==r,'accepted source record mismatch '+n)
+    return {'head':a['head'],'archive_manifest':a['archive_manifest'],'archive_files':len(actual),'protected':pins}
+def make_geometry():
+    genes=b.rows(P/'genes.tsv');lengths={r['chrom']:int(r['length_bp']) for r in b.rows(P/'chrom.sizes') if r['chrom'] in b.CHRS}
+    b.need(len(genes)==2000 and [g['gene_id'] for g in genes]==sorted({g['gene_id'] for g in genes}),'gene axis')
+    g=b.Geometry(genes,{c:lengths[c] for c in b.CHRS})
+    b.need((g.n,len(g.coarse),g.s,len(g.atom_rows))==(9756,6864,9807,10188),'geometry counts')
+    b.need(dict(g.cover)=={0:2898561474,1:188745421,2:962937},'genomic coverage')
+    for r in g.nodes+g.coarse:b.need(len(r['fragments'])==1,'discontinuous support')
+    return g
+def write_geometry(g,o):
+    masks=b.read_masks()
+    for res,coarse in [('500k',False),('1Mb',True)]:b.write_tsv(o/f'nodes_{res}.tsv',g.node_table(coarse,masks))
+    b.write_tsv(o/'atoms.tsv',[{'chrom':c,'start0':a,'end0':e,'signature_id':int(s)} for (c,a,e),s in zip(g.atom_rows,g.atom_sig)])
+    b.write_tsv(o/'signatures.tsv',[{'signature_id':i,'members':','.join(map(str,m))} for i,m in enumerate(g.signatures)])
+    b.write_tsv(o/'parent.tsv',[{'node500':i,'node1M':int(v)} for i,v in enumerate(g.parent)])
+def old_signature_map(g,obs):
+    oldnodes=b.rows(obs/'nodes_500k.tsv');oldsign=b.rows(obs/'signatures.tsv')
+    b.need(len(oldnodes)==8146 and len(oldsign)==8197,'old axis')
+    rmap={(r['chrom'],int(r['grid_index'])):r for r in oldnodes if r['kind']=='region'}
+    nm=list(range(g.ng))
+    for r in g.nodes[g.ng:]:
+        q=rmap[r['chrom'],r['grid_index']];a,e=r['fragments'][0];b.need(any(x<=a<e<=y for x,y in json.loads(q['fragments_json'])),'new region not contained in old support');nm.append(int(q['node_idx']))
+    for i in range(g.ng):b.need(oldnodes[i]['gene_id']==g.genes[i]['gene_id'],'old gene identity')
+    lookup={tuple(map(int,r['members'].split(','))):int(r['signature_id']) for r in oldsign}
+    mp=np.array([lookup[tuple(sorted(nm[i] for i in m))] for m in g.signatures],np.int64)
+    b.need(set(mp)==set(range(len(oldsign))),'old signatures not fully represented')
+    return mp
+
+def run():
+    receipt=validate_archive();before=git('status','--porcelain','--untracked-files=all');b.dump(WORK/'protected_before.json',receipt)
+    b.need(shutil.disk_usage(WORK).free>=6*1024**3,'require 6 GiB available working storage')
+    g=make_geometry();write_geometry(g,WORK);back=WORK/'backbone';back.mkdir();bs=bb.geometry(WORK,P/'chrom.sizes',P/'genes.tsv',back)
+    b.need(bs['500k']['edges']==9732 and bs['1Mb']['edges']==6840,'backbone count');b.need(bs['500k']['components']==bs['1Mb']['components']==24,'backbone connectivity')
+    obs=ARCH/'observations_v1';sp=ARCH/'raw_endpoints_v1/spool';oldmap=old_signature_map(g,obs)
+    b.write_tsv(WORK/'old_signature_projection.tsv',[{'new_signature':i,'old_signature':int(j)} for i,j in enumerate(oldmap)])
+    official=b.rows(obs/'cell_axis.tsv');b.need(len(official)==621,'cell axis length');shutil.copyfile(obs/'cell_axis.tsv',WORK/'cell_axis.tsv');verify(WORK/'cell_axis.tsv',load(P/'protected.json')['data/pseudotime/official_v1/cells.tsv'])
+    with h5py.File(obs/'observations.h5','r') as old:
+        b.need([x.decode() for x in old['cell_ids'][:]]==[r['author_cell_id'] for r in official],'HDF5 cell order')
+        b.need(np.array_equal(old['chrom_offsets'][:],g.offset),'coordinate offset mismatch');acc=old['accounting'][:]
+        b.need(acc.shape==(621,5) and acc[:,1].sum()==143543810,'accounting')
+        for i,v in enumerate(acc[:,1]):b.need((sp/f'{i:04d}.bin').stat().st_size==8*int(v),'spool count '+str(i))
+        result=b.build(g,official,acc,WORK,sp,old,oldmap)
+    b.need(result['cells']==621 and result['gene_marginals_exact'],'regression')
+    receipt2=validate_archive();b.dump(WORK/'protected_after.json',receipt2);b.need(receipt==receipt2 and git('status','--porcelain','--untracked-files=all')==before,'repo changed')
+    h=WORK/'observations.h5';result.update(status='G05C1_R1_CONTIGUOUS_OBSERVATIONS_PASS',nodes500=g.n,nodes1M=len(g.coarse),nuclear_rows=int(acc[:,1].sum()),old_partition_exact_regression=True,backbone=bs,cache_path=str(h),cache_bytes=h.stat().st_size,cache_sha256=b.sha(h),head=receipt['head'],final_resolution='NOT_SELECTED',normalization='NOT_DEFINED')
+    b.dump(WORK/'summary.json',result)
+    # Full cache stays on Brev; return all small files and a manifest of the large cache.
+    records={f.relative_to(WORK).as_posix():{'bytes':f.stat().st_size,'sha256':b.sha(f)} for f in WORK.rglob('*') if f.is_file()}
+    b.dump(WORK/'cache_manifest.json',records)
+    print('G05C1_R1_CONTIGUOUS_OBSERVATIONS_PASS 621 143543810 9756 6864',flush=True)
+def main():
+    b.need(not WORK.exists() and not RET.exists(),'task artifacts already exist');WORK.mkdir()
+    status=1
+    try:
+        b.dump(WORK/'package_checks.json',verify_package());run();status=0
+    except Exception:
+        traceback.print_exc();(WORK/'error.txt').write_text(traceback.format_exc());b.dump(WORK/'summary.json',{'status':'G05C1_R1_BLOCKED','error':str(sys.exc_info()[1])})
+    finally:
+        (WORK/'exit_status.txt').write_text(str(status)+'\n')
+        fs=[f for f in sorted(WORK.rglob('*')) if f.is_file() and f.name!='observations.h5' and f.name!='SHA256SUMS']
+        (WORK/'SHA256SUMS').write_text(''.join(f'{b.sha(f)}  {f.relative_to(WORK).as_posix()}\n' for f in fs));fs.append(WORK/'SHA256SUMS')
+        with zipfile.ZipFile(RET,'x',compression=zipfile.ZIP_DEFLATED,compresslevel=6) as z:
+            for f in fs:z.write(f,f.relative_to(WORK).as_posix())
+        print(str(RET),RET.stat().st_size,b.sha(RET))
+    sys.exit(status)
+if __name__=='__main__':main()

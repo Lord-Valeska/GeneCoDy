@@ -1,0 +1,12 @@
+{
+  "data/functional/cd34_2000_v1/genes.tsv": "498946a670ad4d7363e81c64fcd7bfa5f61c5f0b9e3d8cb20b7bd824c6b68bbc",
+  "data/reference/GRCh38.p14/ensembl_113/chrom.sizes": "4dbf90ea764f59b59aea0ab218efe35df77431325dc2fae2a3f85fe92791a71f",
+  "docs/GeneCoDy_Official_Functional_Network_Contract_v1.0.md": "1076db2ec6dad6613756f7ecc5db98466c348b5fa03dc5b7b2876666a6112429",
+  "docs/GeneCoDy_Official_Pseudotime_Contract_v1.0.md": "dcdf43b5a870085f61cb2cdacc940a5bab53797c5c69c6a319c6c6595b543a10",
+  "data/pseudotime/official_v1/cells.tsv": "5ad861aedff575fb06eee5df4cf378e3598f09e71d5bb8e6f748a936349018d4",
+  "data/pseudotime/official_v1/manifest.json": "4b11cfe2a8236cc3009246418f9ec49001c7366160c9ab0ed0f1dab7373f071f",
+  "data/functional/cd34_2000_v1/graph.h5": "2051b20580972ad6904e0b8e56c7a7df6ead73603ca20c22099c06d0a865b3c7",
+  "data/functional/hwg_unified_v1/graph.h5": "f80328a9fdafd43049c43d5cae5207e4e6e6371530b3cdb81f1953e5cc63d5e0",
+  "data/HWG.h5ad": "4b08a94d9fa49a659b0b947a4e188664e3c158795267603c84a39d8a26fe2cbd",
+  "data/reference/GRCh38.p14/ensembl_113/genes_e113_primary_0based.tsv": "eaa4bc00939fb92db7b22ccb5bb9ae1e47d4371bfc007ffd22834810390cf105"
+}

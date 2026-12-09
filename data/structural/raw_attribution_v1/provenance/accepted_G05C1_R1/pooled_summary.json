@@ -1,0 +1,362 @@
+[
+  {
+    "width": 500000,
+    "relation": "GG",
+    "contact_class": "cis",
+    "geometry_pairs": 110247,
+    "positive_pairs": 35951,
+    "zero_count_pairs": 74296,
+    "mass": 4124134.0,
+    "positive_mass_quantiles": {
+      "min": 0.25,
+      "q25": 1.0,
+      "median": 3.0,
+      "q75": 7.0,
+      "max": 61184.0
+    },
+    "positive_effective_row_count_quantiles": {
+      "min": 1.0,
+      "q25": 1.0,
+      "median": 3.0,
+      "q75": 8.0,
+      "max": 61184.0
+    },
+    "positive_cells_quantiles": {
+      "min": 1.0,
+      "q25": 1.0,
+      "median": 2.0,
+      "q75": 5.0,
+      "max": 621.0
+    }
+  },
+  {
+    "width": 500000,
+    "relation": "GG",
+    "contact_class": "trans",
+    "geometry_pairs": 1890753,
+    "positive_pairs": 112649,
+    "zero_count_pairs": 1778104,
+    "mass": 197490.0,
+    "positive_mass_quantiles": {
+      "min": 0.25,
+      "q25": 1.0,
+      "median": 1.0,
+      "q75": 2.0,
+      "max": 63.0
+    },
+    "positive_effective_row_count_quantiles": {
+      "min": 1.0,
+      "q25": 1.0,
+      "median": 1.0,
+      "q75": 2.0,
+      "max": 63.0
+    },
+    "positive_cells_quantiles": {
+      "min": 1.0,
+      "q25": 1.0,
+      "median": 1.0,
+      "q75": 1.0,
+      "max": 27.0
+    }
+  },
+  {
+    "width": 500000,
+    "relation": "GR",
+    "contact_class": "cis",
+    "geometry_pairs": 784483,
+    "positive_pairs": 406184,
+    "zero_count_pairs": 378299,
+    "mass": 8510503.0,
+    "positive_mass_quantiles": {
+      "min": 0.5,
+      "q25": 2.0,
+      "median": 4.0,
+      "q75": 10.0,
+      "max": 7035.0
+    },
+    "positive_effective_row_count_quantiles": {
+      "min": 1.0,
+      "q25": 2.0,
+      "median": 4.0,
+      "q75": 10.0,
+      "max": 7035.0
+    },
+    "positive_cells_quantiles": {
+      "min": 1.0,
+      "q25": 1.0,
+      "median": 3.0,
+      "q75": 7.0,
+      "max": 603.0
+    }
+  },
+  {
+    "width": 500000,
+    "relation": "GR",
+    "contact_class": "trans",
+    "geometry_pairs": 14727517,
+    "positive_pairs": 2150683,
+    "zero_count_pairs": 12576834,
+    "mass": 4414856.0,
+    "positive_mass_quantiles": {
+      "min": 0.5,
+      "q25": 1.0,
+      "median": 1.0,
+      "q75": 2.0,
+      "max": 1276.0
+    },
+    "positive_effective_row_count_quantiles": {
+      "min": 1.0,
+      "q25": 1.0,
+      "median": 1.0,
+      "q75": 2.0,
+      "max": 1276.0
+    },
+    "positive_cells_quantiles": {
+      "min": 1.0,
+      "q25": 1.0,
+      "median": 1.0,
+      "q75": 1.0,
+      "max": 502.0
+    }
+  },
+  {
+    "width": 500000,
+    "relation": "RR",
+    "contact_class": "cis",
+    "geometry_pairs": 1499355,
+    "positive_pairs": 1135605,
+    "zero_count_pairs": 363750,
+    "mass": 98403457.0,
+    "positive_mass_quantiles": {
+      "min": 1.0,
+      "q25": 4.0,
+      "median": 11.0,
+      "q75": 30.0,
+      "max": 25236.0
+    },
+    "positive_effective_row_count_quantiles": {
+      "min": 1.0,
+      "q25": 4.0,
+      "median": 11.0,
+      "q75": 30.0,
+      "max": 25236.0
+    },
+    "positive_cells_quantiles": {
+      "min": 1.0,
+      "q25": 3.0,
+      "median": 7.0,
+      "q75": 18.0,
+      "max": 621.0
+    }
+  },
+  {
+    "width": 500000,
+    "relation": "RR",
+    "contact_class": "trans",
+    "geometry_pairs": 28582291,
+    "positive_pairs": 10789984,
+    "zero_count_pairs": 17792307,
+    "mass": 27893370.0,
+    "positive_mass_quantiles": {
+      "min": 1.0,
+      "q25": 1.0,
+      "median": 2.0,
+      "q75": 3.0,
+      "max": 3113.0
+    },
+    "positive_effective_row_count_quantiles": {
+      "min": 1.0,
+      "q25": 1.0,
+      "median": 2.0,
+      "q75": 3.0,
+      "max": 3113.0
+    },
+    "positive_cells_quantiles": {
+      "min": 1.0,
+      "q25": 1.0,
+      "median": 1.0,
+      "q75": 2.0,
+      "max": 609.0
+    }
+  },
+  {
+    "width": 1000000,
+    "relation": "GG",
+    "contact_class": "cis",
+    "geometry_pairs": 110247,
+    "positive_pairs": 35951,
+    "zero_count_pairs": 74296,
+    "mass": 4124134.0,
+    "positive_mass_quantiles": {
+      "min": 0.25,
+      "q25": 1.0,
+      "median": 3.0,
+      "q75": 7.0,
+      "max": 61184.0
+    },
+    "positive_effective_row_count_quantiles": {
+      "min": 1.0,
+      "q25": 1.0,
+      "median": 3.0,
+      "q75": 8.0,
+      "max": 61184.0
+    },
+    "positive_cells_quantiles": {
+      "min": 1.0,
+      "q25": 1.0,
+      "median": 2.0,
+      "q75": 5.0,
+      "max": 621.0
+    }
+  },
+  {
+    "width": 1000000,
+    "relation": "GG",
+    "contact_class": "trans",
+    "geometry_pairs": 1890753,
+    "positive_pairs": 112649,
+    "zero_count_pairs": 1778104,
+    "mass": 197490.0,
+    "positive_mass_quantiles": {
+      "min": 0.25,
+      "q25": 1.0,
+      "median": 1.0,
+      "q75": 2.0,
+      "max": 63.0
+    },
+    "positive_effective_row_count_quantiles": {
+      "min": 1.0,
+      "q25": 1.0,
+      "median": 1.0,
+      "q75": 2.0,
+      "max": 63.0
+    },
+    "positive_cells_quantiles": {
+      "min": 1.0,
+      "q25": 1.0,
+      "median": 1.0,
+      "q75": 1.0,
+      "max": 27.0
+    }
+  },
+  {
+    "width": 1000000,
+    "relation": "GR",
+    "contact_class": "cis",
+    "geometry_pairs": 499817,
+    "positive_pairs": 284565,
+    "zero_count_pairs": 215252,
+    "mass": 8510503.0,
+    "positive_mass_quantiles": {
+      "min": 0.5,
+      "q25": 2.0,
+      "median": 4.0,
+      "q75": 13.0,
+      "max": 11415.0
+    },
+    "positive_effective_row_count_quantiles": {
+      "min": 1.0,
+      "q25": 2.0,
+      "median": 5.0,
+      "q75": 14.0,
+      "max": 11415.0
+    },
+    "positive_cells_quantiles": {
+      "min": 1.0,
+      "q25": 1.0,
+      "median": 3.0,
+      "q75": 9.0,
+      "max": 617.0
+    }
+  },
+  {
+    "width": 1000000,
+    "relation": "GR",
+    "contact_class": "trans",
+    "geometry_pairs": 9228183,
+    "positive_pairs": 1810507,
+    "zero_count_pairs": 7417676,
+    "mass": 4414856.0,
+    "positive_mass_quantiles": {
+      "min": 0.5,
+      "q25": 1.0,
+      "median": 1.0,
+      "q75": 3.0,
+      "max": 1312.0
+    },
+    "positive_effective_row_count_quantiles": {
+      "min": 1.0,
+      "q25": 1.0,
+      "median": 1.0,
+      "q75": 3.0,
+      "max": 1312.0
+    },
+    "positive_cells_quantiles": {
+      "min": 1.0,
+      "q25": 1.0,
+      "median": 1.0,
+      "q75": 2.0,
+      "max": 505.0
+    }
+  },
+  {
+    "width": 1000000,
+    "relation": "RR",
+    "contact_class": "cis",
+    "geometry_pairs": 595723,
+    "positive_pairs": 471516,
+    "zero_count_pairs": 124207,
+    "mass": 98403457.0,
+    "positive_mass_quantiles": {
+      "min": 1.0,
+      "q25": 5.0,
+      "median": 19.0,
+      "q75": 66.0,
+      "max": 43008.0
+    },
+    "positive_effective_row_count_quantiles": {
+      "min": 1.0,
+      "q25": 5.0,
+      "median": 19.0,
+      "q75": 66.0,
+      "max": 43008.0
+    },
+    "positive_cells_quantiles": {
+      "min": 1.0,
+      "q25": 4.0,
+      "median": 12.0,
+      "q75": 33.0,
+      "max": 621.0
+    }
+  },
+  {
+    "width": 1000000,
+    "relation": "RR",
+    "contact_class": "trans",
+    "geometry_pairs": 11235957,
+    "positive_pairs": 5689955,
+    "zero_count_pairs": 5546002,
+    "mass": 27893370.0,
+    "positive_mass_quantiles": {
+      "min": 1.0,
+      "q25": 1.0,
+      "median": 3.0,
+      "q75": 6.0,
+      "max": 3408.0
+    },
+    "positive_effective_row_count_quantiles": {
+      "min": 1.0,
+      "q25": 1.0,
+      "median": 3.0,
+      "q75": 6.0,
+      "max": 3408.0
+    },
+    "positive_cells_quantiles": {
+      "min": 1.0,
+      "q25": 1.0,
+      "median": 2.0,
+      "q75": 4.0,
+      "max": 612.0
+    }
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "paths": [
+      "raw_attribution_v1/provenance/accepted_G05C1_R1/protected_after.json",
+      "raw_attribution_v1/provenance/accepted_G05C1_R1/protected_before.json"
+    ],
+    "sha256": "0aa0f10250ca57b701a4669ed928e6168116b01bde33614eeae59ce16e5fd757"
+  },
+  {
+    "paths": [
+      "observation_interface_v1/TASK.md",
+      "official_v1/diagnostics/TASK.md.G05C2B.historical.txt"
+    ],
+    "sha256": "f65755fcdab04d78e6e849b00e6c862e4aa72792ab13b3a9d5d44adcb929c668"
+  },
+  {
+    "paths": [
+      "observation_interface_v1/exposure.py",
+      "official_v1/audit/exposure.py.historical.txt"
+    ],
+    "sha256": "2acbf85da904436d6945908b079bac71fc302eed5d34d988d4bd0816c2a07626"
+  },
+  {
+    "paths": [
+      "observation_interface_v1/observation.py",
+      "official_v1/audit/observation.py.historical.txt"
+    ],
+    "sha256": "e85b00a9608691f821e4c252a9d7a14b1bb6e0ac8bae172c24c57a2ad8de698a"
+  },
+  {
+    "paths": [
+      "observation_interface_v1/run.py",
+      "official_v1/diagnostics/run.py.G05C2B.historical.txt"
+    ],
+    "sha256": "d70733f8caeeb75d87a0e5f0aed5f166434db041d6644220de7f0404c93a6999"
+  },
+  {
+    "paths": [
+      "observation_interface_v1/test_observation.py",
+      "official_v1/diagnostics/test_observation.py.G05C2B.historical.txt"
+    ],
+    "sha256": "6590a706a9bb37352ebd3b1f3601b22cfef55c4dad5be6ade7791471af8510b3"
+  }
+]

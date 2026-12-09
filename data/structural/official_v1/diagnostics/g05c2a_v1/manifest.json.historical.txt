@@ -1,0 +1,47 @@
+{
+  "accepted_return_zip_bytes": 3719,
+  "accepted_return_zip_sha256": "ce75685da5a56f0570c67770bed508e1479cb679b43fa083605abe8675067218",
+  "assumption": "uniform reference bp visibility, including annotated gaps; nominal C1; diagnostic only",
+  "contact_filtering": "NONE",
+  "files": {
+    "SHA256SUMS": {
+      "bytes": 79,
+      "sha256": "71c0141b6181b4ea21642a21f1e822d874b2843f66f882fc53f23d26b26d47f8"
+    },
+    "source/SHA256SUMS": {
+      "bytes": 311,
+      "sha256": "0147f85254d3b40b0425182ffb0fb3b178b8088fe80c72123bbbda3d3a927fda"
+    },
+    "source/TASK.md": {
+      "bytes": 4661,
+      "sha256": "5de4ac8b50de12fccc5b3509dfde078b7dabf09957209d262693f34986238fc6"
+    },
+    "source/diagnose.py": {
+      "bytes": 10247,
+      "sha256": "152c8ddd6ef36772cf822ec3d750f91ff03de79fbb4e4f14eef0d9b6936f5399"
+    },
+    "source/pins.json": {
+      "bytes": 2265,
+      "sha256": "4660fa5ccddb7c380903683e389e35411e5b79f35beb250296ac18da0d6171e2"
+    },
+    "source/test_diagnose.py": {
+      "bytes": 1225,
+      "sha256": "274a95754593e4d9266d730758a680f9f0e56c23131d9fc2d9da3084058a0006"
+    },
+    "summary.json": {
+      "bytes": 17838,
+      "sha256": "6b301160da03e000bce462de14603611a50f0a024cd50043368509d9e2bb1719"
+    }
+  },
+  "final_resolution": "NOT_SELECTED",
+  "model_input": false,
+  "model_topology": "NOT_DEFINED",
+  "normalization": "NOT_DEFINED",
+  "not_part_of_raw_attribution_archive": true,
+  "observations_sha256": "e802cdf99400b034d046d9612c59f424c4163ca2fb678b06bc66121275ebf6ee",
+  "raw_attribution_archive_manifest_sha256": "4eaf843de111c87be33086e811c100d2cccc5fddc28973e659160342134662c9",
+  "role": "diagnostic_only",
+  "source_head": "7d571e2b9b2b13e416d124105f3a67fff262b0a9",
+  "status": "G05C2A_DIAGNOSTICS_ACCEPTED",
+  "summary_sha256": "6b301160da03e000bce462de14603611a50f0a024cd50043368509d9e2bb1719"
+}

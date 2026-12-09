@@ -1,0 +1,95 @@
+#!/usr/bin/env python3
+"""Read-only audit of all fixed 500 kb backbone pairs; no raw inputs, no edge edits."""
+import csv,json,subprocess,sys,traceback,zipfile
+from pathlib import Path
+import numpy as np
+import h5py
+import exposure as e
+import observation as o
+P=Path(__file__).resolve().parent
+REPO=Path('/data/projects/VirtualGenome/GeneCoDy'); ROOT=REPO/'data/structural/raw_attribution_v1'; OBS=ROOT/'observations_v1'
+WORK=Path('/data/projects/GeneCoDy_G05C3_work'); OUT=Path('/data/projects/GeneCoDy_G05C3_return.zip')
+HEAD='7d571e2b9b2b13e416d124105f3a67fff262b0a9'; N=9756; NG=2000; NB=9732; D=e.D
+
+def select(keys, values, query):
+    keys=np.asarray(keys,dtype=np.int64); values=np.asarray(values,dtype=np.int64); query=np.asarray(query,dtype=np.int64)
+    idx=np.searchsorted(keys,query); ok=idx<len(keys); ok[ok]=keys[idx[ok]]==query[ok]
+    out=np.zeros(len(query),np.int64); out[ok]=values[idx[ok]]; return out
+
+def marginal(p,m,n):
+    u,v=o.unpair(p); e.need(np.all(v<n),'pair axis bounds'); a=np.zeros(n,np.int64); np.add.at(a,u,m);np.add.at(a,v,m);return a
+
+def signed_delta(k,d,members):
+    # Fractional projection is linear. Never treat signed deltas as independent observations.
+    if not len(k):return np.empty(0,np.int64),np.empty(0,np.int64)
+    e.need(np.all(k>=0) and np.all(k[1:]>k[:-1]) and np.all(d!=0) and d.sum()==0,'invalid C2 delta')
+    bk,bm,bs=o.fractional(k,d,members);p,m,_=o.unband(bk,bm,bs);e.need(m.sum()==0,'delta mass closure');return p,m
+
+def make_rows(nodes,edges,g,p,m,ep,ep2,delta):
+    u,v=o.unpair(p); exposure,cs,_=e.expected(g,0,p);e.need(np.all(cs),'interchromosomal backbone')
+    result=[]
+    for k,(i,j) in enumerate(zip(u,v)):
+        a,b=nodes[i],nodes[j]; x,y=[json.loads(z['fragments_json']) for z in (a,b)]; e.need(len(x)==len(y)==1,'noncontiguous support'); x,y=x[0],y[0]
+        r={'node_i':int(i),'node_j':int(j),'pair_id':int(p[k]),'chrom':a['chrom'],'relation':('GG' if j<NG else 'RR' if i>=NG else 'GR'), 'boundary_count':int(edges[k]['boundary_count']),'overlap_boundary_count':int(edges[k]['overlap_boundary_count']),'mass4_C1':int(m[k]),'mass4_C2':int(m[k]+delta[k]),'expected_rows_geometry':float(D*exposure[k]),'genomic_gap_bp':max(0,max(x[0],y[0])-min(x[1],y[1])),'shared_support_bp':max(0,min(x[1],y[1])-max(x[0],y[0]))}
+        for suffix,z,interval,idx in [('i',a,x,i),('j',b,y,j)]:
+            r.update({f'{name}_{suffix}':val for name,val in {'gene_id':z['gene_id'],'start0':interval[0],'end0':interval[1],'support_bp':int(z['support_bp']),'effective_bp':float(g['L'][0][idx]),'gap_bp':int(z['gap_bp']),'centromere_bp':int(z['centromere_bp']),'blacklist_bp':int(z['blacklist_bp']),'endpoint_mass4_C1':int(ep[idx]),'endpoint_mass4_C2':int(ep2[idx])}.items()})
+        e.need(r['genomic_gap_bp']==0,'nonadjacent supports in backbone'); e.need(r['mass4_C2']>=0,'negative C2 edge')
+        r['min_support_bp']=min(r['support_bp_i'],r['support_bp_j']);r['min_endpoint_mass4_C1']=min(r['endpoint_mass4_C1_i'],r['endpoint_mass4_C1_j']);r['any_gap']=int(r['gap_bp_i']+r['gap_bp_j']>0);r['any_centromere']=int(r['centromere_bp_i']+r['centromere_bp_j']>0);r['any_blacklist']=int(r['blacklist_bp_i']+r['blacklist_bp_j']>0)
+        # Descriptive review flag ONLY; not a threshold, test, or filter.
+        r['review_long_covered_unflagged']=int(r['min_support_bp']>=100000 and r['min_endpoint_mass4_C1']>0 and not (r['any_gap'] or r['any_centromere'] or r['any_blacklist'] or r['overlap_boundary_count']))
+        result.append(r)
+    return result
+
+def stats(rr):
+    return {'edges':len(rr),'by_relation':{x:sum(r['relation']==x for r in rr) for x in ('GG','GR','RR')},'by_chromosome':{x:sum(r['chrom']==x for r in rr) for x in [f'chr{i}' for i in range(1,23)]+['chrX','chrY']},'min_support_bp_quantiles':e.quant([r['min_support_bp'] for r in rr]),'min_endpoint_mass4_C1_quantiles':e.quant([r['min_endpoint_mass4_C1'] for r in rr]),'expected_rows_geometry_quantiles':e.quant([r['expected_rows_geometry'] for r in rr]),'min_support_lt_1kb':sum(r['min_support_bp']<1000 for r in rr),'min_support_lt_10kb':sum(r['min_support_bp']<10000 for r in rr),'min_support_lt_100kb':sum(r['min_support_bp']<100000 for r in rr),'zero_endpoint_mass':sum(r['min_endpoint_mass4_C1']==0 for r in rr),'zero_exposure':sum(r['expected_rows_geometry']==0 for r in rr),'any_gap':sum(r['any_gap'] for r in rr),'any_centromere':sum(r['any_centromere'] for r in rr),'any_blacklist':sum(r['any_blacklist'] for r in rr),'overlap_transition':sum(r['overlap_boundary_count']>0 for r in rr),'review_long_covered_unflagged':sum(r['review_long_covered_unflagged'] for r in rr)}
+
+def run(obs,chromfile):
+    g=e.geometry(obs,chromfile);nodes=g['nodes'][0]; e.need(len(nodes)==N and [int(r['node_idx']) for r in nodes]==list(range(N)),'node axis'); e.need(abs(e.domain(g,0).sum()-1)<1e-10,'geometry closure')
+    edges=e.rows(obs/'backbone/edges_500k.tsv');edges.sort(key=lambda r:int(r['node_j'])*(int(r['node_j'])+1)//2+int(r['node_i']));u=np.array([int(r['node_i']) for r in edges]);v=np.array([int(r['node_j']) for r in edges]);p=o.pair_id(u,v);e.need(len(p)==NB and np.all(u<v) and np.all(p[1:]>p[:-1]),'backbone identity')
+    # Independently verify edge counts against the accepted ordered boundary table.
+    moves={}; bounds=e.rows(obs/'backbone/boundaries_500k.tsv');e.need(len(bounds)==9783,'boundary axis')
+    for r in bounds:
+        for i,j,q in json.loads(r['transfers_mass4_json']):
+            a,b=sorted((i,j));e.need(nodes[a]['chrom']==nodes[b]['chrom']==r['chrom'],'boundary chromosome'); key=b*(b+1)//2+a; old=moves.setdefault(key,[0,0,0]);old[0]+=1;old[1]+=q;old[2]+=int(r['overlap_transition'])
+    e.need(set(moves)==set(p) and all(moves[int(k)]==[int(r[n]) for n in ('boundary_count','transfer_mass4','overlap_boundary_count')] for k,r in zip(p,edges)),'boundary edge regression')
+    with h5py.File(obs/'observations.h5','r') as h:
+        e.need(h.attrs['schema']=='GeneCoDy_G05C1_R1_contiguous_signature_counts_v1','schema');axis=e.rows(obs/'cell_axis.tsv');e.need(len(axis)==621 and [x.decode() for x in h['cell_ids'][:]]==[r['author_cell_id'] for r in axis],'cell axis'); acc=h['accounting'][:];e.need(acc.shape==(621,5) and acc[:,1].sum()==D,'depth identity')
+        ref=h['pooled_C1_500000'];pk=ref['pair_id'][:].astype(np.int64);pm=ref['mass4'][:].astype(np.int64);e.need(len(pk)==14631056 and np.all(pk[1:]>pk[:-1]) and np.all(pm>0) and pm.sum()==4*D,'pooled identity')
+        m=select(pk,pm,p); e.need(np.count_nonzero(m)==9321,'backbone C1 positive regression'); pooled_ep=marginal(pk,pm,N); del pk,pm
+        ep=np.zeros(N,np.int64);ep2=ep.copy();delta=np.zeros(NB,np.int64);dep=ep.copy();members=h['signature_members'][:].astype(np.int64)
+        for i in range(621):
+            cell=h[f'cells/{i:04d}'];a=cell['endpoint_mass4_C1'][:].astype(np.int64);b=cell['endpoint_mass4_C2'][:].astype(np.int64);e.need(a.shape==b.shape==(N,) and np.all(a>=0) and np.all(b>=0) and a.sum()==b.sum()==8*acc[i,1],'cell endpoint closure');ep+=a;ep2+=b
+            k=cell['delta_keys_C2_minus_C1'][:].astype(np.int64);d=cell['delta_counts_C2_minus_C1'][:].astype(np.int64);q,z=signed_delta(k,d,members);dx=marginal(q,z,N);e.need(np.array_equal(dx,b-a),'C2 marginal delta regression '+str(i));dep+=dx;delta+=select(q,z,p)
+        e.need(np.array_equal(ep,pooled_ep) and np.array_equal(dep,ep2-ep),'pooled endpoint regression')
+    rr=make_rows(nodes,edges,g,p,m,ep,ep2,delta);zero=[r for r in rr if r['mass4_C1']==0];pos=[r for r in rr if r['mass4_C1']>0];e.need(len(zero)==411 and len(pos)==9321,'zero/positive count');e.need(all(r['expected_rows_geometry']>0 for r in pos),'positive edge with zero exposure')
+    return rr,zero,{'status':'G05C3_BACKBONE_AUDIT_PASS','scope':'read-only diagnostic; PASS means arithmetic and geometry gates only, not explanation of all zeros','cells':621,'rows':D,'backbone_edges':NB,'C1_zero':stats(zero),'C1_positive':stats(pos),'C2_zero_count':sum(r['mass4_C2']==0 for r in rr),'C1_zero_C2_positive':sum(r['mass4_C2']>0 for r in zero),'C1_positive_C2_zero':sum(r['mass4_C2']==0 for r in pos),'changed_backbone_pairs_C2':int(np.count_nonzero(delta)),'pooled_marginal_exact':True,'C2_delta_marginal_exact_per_cell':True,'boundary_regression_exact':True,'no_filtering':True,'geometry_reference_not_calibrated':True}
+
+def main():
+    global owned
+    for line in (P/'SHA256SUMS').read_text().splitlines():
+        h,n=line.split('  ',1);e.need(Path(n).name==n,'unsafe package path');e.verify(P/n,h)
+    e.need(not WORK.exists() and not OUT.exists(),'fresh output required');WORK.mkdir();owned=True
+    pins=json.loads((P/'pins.json').read_text());e.need(len(pins)==22,'pin count')
+    def verify():
+        for n,h in pins.items():e.verify(REPO/n,h)
+    def git(*a):return subprocess.check_output(['git','-C',str(REPO),*a])
+    verify();e.need(git('rev-parse','HEAD').decode().strip()==HEAD,'HEAD'); status=git('status','--porcelain=v1','-z','--untracked-files=all')
+    rr,zero,summary=run(OBS,REPO/'data/reference/GRCh38.p14/ensembl_113/chrom.sizes')
+    for name,rows in [('all_backbone.tsv',rr),('zero_backbone_C1.tsv',zero)]:
+        with (WORK/name).open('w',newline='') as f:
+            w=csv.DictWriter(f,fieldnames=list(rr[0]),delimiter='\t',lineterminator='\n');w.writeheader();w.writerows(rows)
+    verify();e.need(status==git('status','--porcelain=v1','-z','--untracked-files=all') and git('rev-parse','HEAD').decode().strip()==HEAD,'git changed');e.dump(WORK/'summary.json',summary);print(json.dumps(summary,indent=2));print(summary['status'])
+
+owned=False
+if __name__=='__main__':
+    try:main()
+    except Exception:
+        traceback.print_exc()
+        if owned:e.dump(WORK/'summary.json',{'status':'G05C3_BLOCKED','traceback':traceback.format_exc()})
+        sys.exit(1)
+    finally:
+        if owned and not OUT.exists():
+            files=sorted(WORK.glob('*'));(WORK/'SHA256SUMS').write_text(''.join(e.sha(f)+'  '+f.name+'\n' for f in files if f.is_file()))
+            with zipfile.ZipFile(OUT,'x',compression=zipfile.ZIP_DEFLATED) as z:
+                for f in sorted(WORK.iterdir()):z.write(f,f.name)
+            print(OUT,OUT.stat().st_size,e.sha(OUT),flush=True)

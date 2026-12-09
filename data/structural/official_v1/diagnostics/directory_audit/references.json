@@ -1,0 +1,954 @@
+{
+  "large_text_skipped": [],
+  "matches": [
+    {
+      "excerpt": "2026-12-09: GeneCoDy has no training run, entrypoint, or `ACTIVE_MANIFEST`. Published `main` is `7d571e2b9b2b13e416d124105f3a67fff262b0a9` and matches `origin/main`; the official-asset commit remains `898a1c4a8941403c4c9f955bba0262efedc99aec`. `README.md` is still only `# RePair` and is not a specification. Both official contracts are tracked: pseudotime SHA256 `dcdf43b5a870085f61cb2cdacc940a5bab53797c5c69c6a319c6c6595b543a10`, functional network SHA256 `1076db2ec6dad6613756f7ecc5db98466c348b5fa",
+      "line": 5,
+      "path": ".cursor/rules/handoff.mdc",
+      "terms": [
+        "observation_interface_v1",
+        "official_v1.api",
+        "raw_attribution_v1",
+        "G05C2A",
+        "G05C2B"
+      ]
+    },
+    {
+      "excerpt": "  \"status\": \"G05C2A_DIAGNOSTICS_ACCEPTED\",",
+      "line": 45,
+      "path": "data/structural/diagnostics/g05c2a_v1/manifest.json",
+      "terms": [
+        "G05C2A"
+      ]
+    },
+    {
+      "excerpt": "# G05C2A — Geometry-only reference exposure diagnostic",
+      "line": 1,
+      "path": "data/structural/diagnostics/g05c2a_v1/source/TASK.md",
+      "terms": [
+        "G05C2A"
+      ]
+    },
+    {
+      "excerpt": "Read the accepted contiguous archive in `/data/projects/VirtualGenome/GeneCoDy/data/structural/raw_attribution_v1/`. Compare the depth-normalized observed pooled contact rate C/D with a fixed reference geometry-only expected probability, for both 500 kb and 1 Mb. This is a diagnostic; NOT a choice of final normalization, model edge weight, computational topology, region resolution or pseudobulk parameters. No new uncertainty model, no statistical significance tests, no minimum support threshold,",
+      "line": 4,
+      "path": "data/structural/diagnostics/g05c2a_v1/source/TASK.md",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "Extract into fresh `/data/projects/GeneCoDy_G05C2A_package`. Use existing `/data/envs/gjepa/bin/python`. Run:",
+      "line": 10,
+      "path": "data/structural/diagnostics/g05c2a_v1/source/TASK.md",
+      "terms": [
+        "G05C2A"
+      ]
+    },
+    {
+      "excerpt": "cd /data/projects/GeneCoDy_G05C2A_package",
+      "line": 12,
+      "path": "data/structural/diagnostics/g05c2a_v1/source/TASK.md",
+      "terms": [
+        "G05C2A"
+      ]
+    },
+    {
+      "excerpt": "`G05C2A_DIAGNOSTICS_PASS` only after exact accepted band counts, total mass, positive pair counts, cell IDs, base coverage, cis and entire probability closure, fine-to-coarse reference exposure regression, protected hashes and Git status pass. Return `/data/projects/GeneCoDy_G05C2A_return.zip` (summary.json and internal SHA256SUMS) with diagnostics by width and relation / cis-trans class, depth summary, reference opportunity and rate / O/E quantiles. Quantiles of positive observed pairs are cond",
+      "line": 19,
+      "path": "data/structural/diagnostics/g05c2a_v1/source/TASK.md",
+      "terms": [
+        "G05C2A"
+      ]
+    },
+    {
+      "excerpt": "ROOT=REPO/'data/structural/raw_attribution_v1'",
+      "line": 8,
+      "path": "data/structural/diagnostics/g05c2a_v1/source/diagnose.py",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "WORK=Path('/data/projects/GeneCoDy_G05C2A_work')",
+      "line": 9,
+      "path": "data/structural/diagnostics/g05c2a_v1/source/diagnose.py",
+      "terms": [
+        "G05C2A"
+      ]
+    },
+    {
+      "excerpt": "OUT=Path('/data/projects/GeneCoDy_G05C2A_return.zip')",
+      "line": 10,
+      "path": "data/structural/diagnostics/g05c2a_v1/source/diagnose.py",
+      "terms": [
+        "G05C2A"
+      ]
+    },
+    {
+      "excerpt": "    nodes=[rows(obs/'nodes_500k.tsv'),rows(obs/'nodes_1Mb.tsv')]; ns=[len(n) for n in nodes];ng=sum(r['kind']=='gene' for r in nodes[0]);need(all([r['kind'] for r in n]==['gene']*ng+['region']*(len(n)-ng) for n in nodes),'node ordering');ch=[np.array([names.index(r['chrom']) for r in n]) for n in nodes]",
+      "line": 42,
+      "path": "data/structural/diagnostics/g05c2a_v1/source/diagnose.py",
+      "terms": [
+        "nodes_1Mb.tsv"
+      ]
+    },
+    {
+      "excerpt": "    result={'status':'G05C2A_DIAGNOSTICS_PASS','assumption':'uniform reference bp visibility, including annotated gaps; nominal C1; diagnostic only','total_rows':D,'bands_bp':BANDS.tolist(),'band_opportunity':g['opportunities'].tolist(),'band_probability_per_opportunity':g['coef'].tolist(),'trans_opportunity':g['trans_opportunity'],'trans_probability_per_opportunity':g['trans_coef'],'widths':{}}",
+      "line": 87,
+      "path": "data/structural/diagnostics/g05c2a_v1/source/diagnose.py",
+      "terms": [
+        "G05C2A"
+      ]
+    },
+    {
+      "excerpt": "    print('G05C2A_DIAGNOSTICS_PASS',OUT,OUT.stat().st_size,sha(OUT))",
+      "line": 105,
+      "path": "data/structural/diagnostics/g05c2a_v1/source/diagnose.py",
+      "terms": [
+        "G05C2A"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/archive_manifest.json\": \"4eaf843de111c87be33086e811c100d2cccc5fddc28973e659160342134662c9\",",
+      "line": 12,
+      "path": "data/structural/diagnostics/g05c2a_v1/source/pins.json",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/observations_v1/observations.h5\": \"e802cdf99400b034d046d9612c59f424c4163ca2fb678b06bc66121275ebf6ee\",",
+      "line": 13,
+      "path": "data/structural/diagnostics/g05c2a_v1/source/pins.json",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/observations_v1/atoms.tsv\": \"3cdbef8146db76e6535c8b9e8fa7576c84183259a065ea1c2f4630ffb9bab620\",",
+      "line": 14,
+      "path": "data/structural/diagnostics/g05c2a_v1/source/pins.json",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/observations_v1/signatures.tsv\": \"669767a7343d29d29486a04636184c727de0e0f068bd34c223e0b4b4dc3f0bd5\",",
+      "line": 15,
+      "path": "data/structural/diagnostics/g05c2a_v1/source/pins.json",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/observations_v1/nodes_500k.tsv\": \"ed3ccb2c877a5a901d3c6e4fbc7cc677d72b9d75cc9617f39591adc71b6f84f8\",",
+      "line": 16,
+      "path": "data/structural/diagnostics/g05c2a_v1/source/pins.json",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/observations_v1/nodes_1Mb.tsv\": \"80d13350714cf70cd14165ffe156aa01eeb203b8c1916976891b7624faf67b3e\",",
+      "line": 17,
+      "path": "data/structural/diagnostics/g05c2a_v1/source/pins.json",
+      "terms": [
+        "raw_attribution_v1",
+        "nodes_1Mb.tsv"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/observations_v1/parent.tsv\": \"d58f366f429038a6462f3a5398294f6cada890bb7e7ebbe9ce1a8ad5760b25ac\",",
+      "line": 18,
+      "path": "data/structural/diagnostics/g05c2a_v1/source/pins.json",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/observations_v1/cell_axis.tsv\": \"5ad861aedff575fb06eee5df4cf378e3598f09e71d5bb8e6f748a936349018d4\"",
+      "line": 19,
+      "path": "data/structural/diagnostics/g05c2a_v1/source/pins.json",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "  \"status\": \"G05C2A_DIAGNOSTICS_PASS\",",
+      "line": 2,
+      "path": "data/structural/diagnostics/g05c2a_v1/summary.json",
+      "terms": [
+        "G05C2A"
+      ]
+    },
+    {
+      "excerpt": "# G05C2B — Structural observation API and resolution diagnostic",
+      "line": 1,
+      "path": "data/structural/observation_interface_v1/TASK.md",
+      "terms": [
+        "G05C2B"
+      ]
+    },
+    {
+      "excerpt": "For cell c, decode `keys_C1`, `counts_C1` using existing exact signature membership rules. For optional C2, apply signed C2−C1 delta before decoding. Return sorted upper triangular pair IDs j(j+1)/2+i and integer `mass4`=4*C. Coalesce contact contributions; preserve diagonal once. For arbitrary nonnegative supplied weights w_c (not selected here), C_w=Σw_c C_c, D_w=Σw_c D_c, p_pool=C_w/D_w. Compare p_equal=Σw_c(C_c/D_c)/Σw_c, a separate cell-weighted alternative. Neither is physical contact prob",
+      "line": 7,
+      "path": "data/structural/observation_interface_v1/TASK.md",
+      "terms": [
+        "G05C2A"
+      ]
+    },
+    {
+      "excerpt": "Extract into fresh `/data/projects/GeneCoDy_G05C2B_package`; existing `/data/envs/gjepa/bin/python` only. Verify SHA256SUMS, all 20 fixed pins (18 from G05C2A plus two active backbone tables from G05C1-R1 manifest). No edits, stop on failure. Run:",
+      "line": 10,
+      "path": "data/structural/observation_interface_v1/TASK.md",
+      "terms": [
+        "G05C2A",
+        "G05C2B"
+      ]
+    },
+    {
+      "excerpt": "cd /data/projects/GeneCoDy_G05C2B_package",
+      "line": 12,
+      "path": "data/structural/observation_interface_v1/TASK.md",
+      "terms": [
+        "G05C2B"
+      ]
+    },
+    {
+      "excerpt": "Success `G05C2B_OBSERVATION_API_PASS` only after all nine tests and full run gates pass. Return `/data/projects/GeneCoDy_G05C2B_return.zip` (summary.json, SHA256SUMS) with pooled and group diagnostics, exact regression, coordinate and scope statement. Include test/run exit status, ZIP bytes/SHA, actual temp paths including package, work, upload, and logs. On failure report exact traceback, keep evidence; do not rerun or alter inputs. No installation or commit in this task. Once ChatGPT accepts, ",
+      "line": 19,
+      "path": "data/structural/observation_interface_v1/TASK.md",
+      "terms": [
+        "G05C2B"
+      ]
+    },
+    {
+      "excerpt": "\"\"\"Geometry-only exposure functions from accepted G05C2A (no executable entrypoint).\"\"\"",
+      "line": 1,
+      "path": "data/structural/observation_interface_v1/exposure.py",
+      "terms": [
+        "G05C2A"
+      ]
+    },
+    {
+      "excerpt": "    nodes=[rows(obs/'nodes_500k.tsv'),rows(obs/'nodes_1Mb.tsv')]; ns=[len(n) for n in nodes];ng=sum(r['kind']=='gene' for r in nodes[0]);need(all([r['kind'] for r in n]==['gene']*ng+['region']*(len(n)-ng) for n in nodes),'node ordering');ch=[np.array([names.index(r['chrom']) for r in n]) for n in nodes]",
+      "line": 35,
+      "path": "data/structural/observation_interface_v1/exposure.py",
+      "terms": [
+        "nodes_1Mb.tsv"
+      ]
+    },
+    {
+      "excerpt": "  \"status\": \"G05C2B_OBSERVATION_API_ACCEPTED\",",
+      "line": 52,
+      "path": "data/structural/observation_interface_v1/manifest.json",
+      "terms": [
+        "G05C2B"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/archive_manifest.json\": \"4eaf843de111c87be33086e811c100d2cccc5fddc28973e659160342134662c9\",",
+      "line": 12,
+      "path": "data/structural/observation_interface_v1/pins.json",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/observations_v1/observations.h5\": \"e802cdf99400b034d046d9612c59f424c4163ca2fb678b06bc66121275ebf6ee\",",
+      "line": 13,
+      "path": "data/structural/observation_interface_v1/pins.json",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/observations_v1/atoms.tsv\": \"3cdbef8146db76e6535c8b9e8fa7576c84183259a065ea1c2f4630ffb9bab620\",",
+      "line": 14,
+      "path": "data/structural/observation_interface_v1/pins.json",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/observations_v1/signatures.tsv\": \"669767a7343d29d29486a04636184c727de0e0f068bd34c223e0b4b4dc3f0bd5\",",
+      "line": 15,
+      "path": "data/structural/observation_interface_v1/pins.json",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/observations_v1/nodes_500k.tsv\": \"ed3ccb2c877a5a901d3c6e4fbc7cc677d72b9d75cc9617f39591adc71b6f84f8\",",
+      "line": 16,
+      "path": "data/structural/observation_interface_v1/pins.json",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/observations_v1/nodes_1Mb.tsv\": \"80d13350714cf70cd14165ffe156aa01eeb203b8c1916976891b7624faf67b3e\",",
+      "line": 17,
+      "path": "data/structural/observation_interface_v1/pins.json",
+      "terms": [
+        "raw_attribution_v1",
+        "nodes_1Mb.tsv"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/observations_v1/parent.tsv\": \"d58f366f429038a6462f3a5398294f6cada890bb7e7ebbe9ce1a8ad5760b25ac\",",
+      "line": 18,
+      "path": "data/structural/observation_interface_v1/pins.json",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/observations_v1/cell_axis.tsv\": \"5ad861aedff575fb06eee5df4cf378e3598f09e71d5bb8e6f748a936349018d4\",",
+      "line": 19,
+      "path": "data/structural/observation_interface_v1/pins.json",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/observations_v1/backbone/edges_500k.tsv\": \"fea8c589bfaa51bfaaa9031e1d5ff268a1d54544b536ac7a88491c50aad9b815\",",
+      "line": 20,
+      "path": "data/structural/observation_interface_v1/pins.json",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/observations_v1/backbone/edges_1Mb.tsv\": \"03c62944aa93237bc15a36dee67aa6424bb1bf2a83e8abbb945016fa7be9e47b\"",
+      "line": 21,
+      "path": "data/structural/observation_interface_v1/pins.json",
+      "terms": [
+        "raw_attribution_v1",
+        "edges_1Mb.tsv"
+      ]
+    },
+    {
+      "excerpt": "P=Path(__file__).resolve().parent; REPO=Path('/data/projects/VirtualGenome/GeneCoDy'); ROOT=REPO/'data/structural/raw_attribution_v1'; WORK=Path('/data/projects/GeneCoDy_G05C2B_work'); OUT=Path('/data/projects/GeneCoDy_G05C2B_return.zip'); HEAD='7d571e2b9b2b13e416d124105f3a67fff262b0a9'; OWN_WORK=False",
+      "line": 8,
+      "path": "data/structural/observation_interface_v1/run.py",
+      "terms": [
+        "raw_attribution_v1",
+        "G05C2B"
+      ]
+    },
+    {
+      "excerpt": "    result={'status':'G05C2B_OBSERVATION_API_PASS','scope':'diagnostic only; no final resolution, topology, pseudobulk or model edge weight','coordinate':'C1 nominal; C2 optional exact decoder, not revalidated on cohort here','blocks':[],'pooled':{},'depth_weighting':'p_pool and equal-cell alternatives; no final population weighting'}",
+      "line": 31,
+      "path": "data/structural/observation_interface_v1/run.py",
+      "terms": [
+        "G05C2B"
+      ]
+    },
+    {
+      "excerpt": "            result['blocks'].append(item); print('G05C2B_BLOCK',bi+1,flush=True)",
+      "line": 43,
+      "path": "data/structural/observation_interface_v1/run.py",
+      "terms": [
+        "G05C2B"
+      ]
+    },
+    {
+      "excerpt": "        if OWN_WORK and WORK.is_dir() and not (WORK/'summary.json').exists():e.dump(WORK/'summary.json',{'status':'G05C2B_BLOCKED','traceback':traceback.format_exc()})",
+      "line": 53,
+      "path": "data/structural/observation_interface_v1/run.py",
+      "terms": [
+        "G05C2B"
+      ]
+    },
+    {
+      "excerpt": "  \"status\": \"G05C2B_OBSERVATION_API_PASS\",",
+      "line": 2,
+      "path": "data/structural/observation_interface_v1/summary.json",
+      "terms": [
+        "G05C2B"
+      ]
+    },
+    {
+      "excerpt": "The verified `../raw_attribution_v1` archive is immutable upstream evidence. Its internal 1 Mb derived arrays/tables and replay provenance are retained ONLY to preserve the accepted cache and exact regression history; do not use them as model inputs, do not generate a second active graph, and do not use the old diagnostic/replay scripts as model API. The discontinuous partition is retired. The only active entry point is `official_v1.api.StructuralObservations(repo)` when the parent `data/structu",
+      "line": 5,
+      "path": "data/structural/official_v1/README.md",
+      "terms": [
+        "official_v1.api",
+        "raw_attribution_v1",
+        "discontinuous"
+      ]
+    },
+    {
+      "excerpt": "        self.repo=Path(repo);self.obs=self.repo/'data/structural/raw_attribution_v1/observations_v1'",
+      "line": 10,
+      "path": "data/structural/official_v1/api.py",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "    \"diagnostics/TASK.md.G05C2B.historical.txt\": {",
+      "line": 59,
+      "path": "data/structural/official_v1/archive_manifest.json",
+      "terms": [
+        "G05C2B"
+      ]
+    },
+    {
+      "excerpt": "    \"diagnostics/run.py.G05C2B.historical.txt\": {",
+      "line": 67,
+      "path": "data/structural/official_v1/archive_manifest.json",
+      "terms": [
+        "G05C2B"
+      ]
+    },
+    {
+      "excerpt": "    \"diagnostics/test_observation.py.G05C2B.historical.txt\": {",
+      "line": 71,
+      "path": "data/structural/official_v1/archive_manifest.json",
+      "terms": [
+        "G05C2B"
+      ]
+    },
+    {
+      "excerpt": "    \"data/structural/raw_attribution_v1/archive_manifest.json\": \"4eaf843de111c87be33086e811c100d2cccc5fddc28973e659160342134662c9\",",
+      "line": 114,
+      "path": "data/structural/official_v1/archive_manifest.json",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "    \"data/structural/raw_attribution_v1/observations_v1/atoms.tsv\": \"3cdbef8146db76e6535c8b9e8fa7576c84183259a065ea1c2f4630ffb9bab620\",",
+      "line": 115,
+      "path": "data/structural/official_v1/archive_manifest.json",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "    \"data/structural/raw_attribution_v1/observations_v1/backbone/boundaries_500k.tsv\": \"73371c319ed6f9e243d14a6d2708423b9f22cc547cf3384ee9f67fda5b1a5a93\",",
+      "line": 116,
+      "path": "data/structural/official_v1/archive_manifest.json",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "    \"data/structural/raw_attribution_v1/observations_v1/backbone/edges_1Mb.tsv\": \"03c62944aa93237bc15a36dee67aa6424bb1bf2a83e8abbb945016fa7be9e47b\",",
+      "line": 117,
+      "path": "data/structural/official_v1/archive_manifest.json",
+      "terms": [
+        "raw_attribution_v1",
+        "edges_1Mb.tsv"
+      ]
+    },
+    {
+      "excerpt": "    \"data/structural/raw_attribution_v1/observations_v1/backbone/edges_500k.tsv\": \"fea8c589bfaa51bfaaa9031e1d5ff268a1d54544b536ac7a88491c50aad9b815\",",
+      "line": 118,
+      "path": "data/structural/official_v1/archive_manifest.json",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "    \"data/structural/raw_attribution_v1/observations_v1/backbone/segments_500k.tsv\": \"ef40c56aeb61e13666e98dc6093354f90ae9a04a9e811b9fa8f3f79daded9159\",",
+      "line": 119,
+      "path": "data/structural/official_v1/archive_manifest.json",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "    \"data/structural/raw_attribution_v1/observations_v1/cell_axis.tsv\": \"5ad861aedff575fb06eee5df4cf378e3598f09e71d5bb8e6f748a936349018d4\",",
+      "line": 120,
+      "path": "data/structural/official_v1/archive_manifest.json",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "    \"data/structural/raw_attribution_v1/observations_v1/nodes_1Mb.tsv\": \"80d13350714cf70cd14165ffe156aa01eeb203b8c1916976891b7624faf67b3e\",",
+      "line": 121,
+      "path": "data/structural/official_v1/archive_manifest.json",
+      "terms": [
+        "raw_attribution_v1",
+        "nodes_1Mb.tsv"
+      ]
+    },
+    {
+      "excerpt": "    \"data/structural/raw_attribution_v1/observations_v1/nodes_500k.tsv\": \"ed3ccb2c877a5a901d3c6e4fbc7cc677d72b9d75cc9617f39591adc71b6f84f8\",",
+      "line": 122,
+      "path": "data/structural/official_v1/archive_manifest.json",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "    \"data/structural/raw_attribution_v1/observations_v1/observations.h5\": \"e802cdf99400b034d046d9612c59f424c4163ca2fb678b06bc66121275ebf6ee\",",
+      "line": 123,
+      "path": "data/structural/official_v1/archive_manifest.json",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "    \"data/structural/raw_attribution_v1/observations_v1/parent.tsv\": \"d58f366f429038a6462f3a5398294f6cada890bb7e7ebbe9ce1a8ad5760b25ac\",",
+      "line": 124,
+      "path": "data/structural/official_v1/archive_manifest.json",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "    \"data/structural/raw_attribution_v1/observations_v1/signatures.tsv\": \"669767a7343d29d29486a04636184c727de0e0f068bd34c223e0b4b4dc3f0bd5\",",
+      "line": 125,
+      "path": "data/structural/official_v1/archive_manifest.json",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "  \"source_archive\": \"data/structural/raw_attribution_v1\",",
+      "line": 130,
+      "path": "data/structural/official_v1/archive_manifest.json",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "Repository `/data/projects/VirtualGenome/GeneCoDy`, HEAD `7d571e2b9b2b13e416d124105f3a67fff262b0a9`; existing interpreter `/data/envs/gjepa/bin/python`. Read only `data/structural/raw_attribution_v1/observations_v1/` geometry and HDF5 and archived `chrom.sizes`; pins.json contains the 20 previously verified G05C2B pins plus the two boundary/segment SHA256 copied from the accepted G05C1-R1 return manifest and verified against actual returned bytes. Verify all 22 pins before and after. No automati",
+      "line": 7,
+      "path": "data/structural/official_v1/audit/TASK.md.historical.txt",
+      "terms": [
+        "raw_attribution_v1",
+        "G05C2B"
+      ]
+    },
+    {
+      "excerpt": "For every backbone pair output relation GG/GR/RR, chromosome, both node supports/coordinates, gene IDs, effective lengths (fractional support), gap/centromere/blacklist annotation lengths from archived nodes, C1 and C2 endpoint mass, C1 and C2 pair mass, shared support and boundary/overlap metadata. Fixed geometry-only expected row count = 143543810 * Psi0, using unmodified G05C2B exposure.py. Uniform visibility model includes reference gaps and excludes cis distances <1 kb per deposited data co",
+      "line": 13,
+      "path": "data/structural/official_v1/audit/TASK.md.historical.txt",
+      "terms": [
+        "G05C2B"
+      ]
+    },
+    {
+      "excerpt": "REPO=Path('/data/projects/VirtualGenome/GeneCoDy'); ROOT=REPO/'data/structural/raw_attribution_v1'; OBS=ROOT/'observations_v1'",
+      "line": 10,
+      "path": "data/structural/official_v1/audit/audit.py.historical.txt",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "\"\"\"Geometry-only exposure functions from accepted G05C2A (no executable entrypoint).\"\"\"",
+      "line": 1,
+      "path": "data/structural/official_v1/audit/exposure.py.historical.txt",
+      "terms": [
+        "G05C2A"
+      ]
+    },
+    {
+      "excerpt": "    nodes=[rows(obs/'nodes_500k.tsv'),rows(obs/'nodes_1Mb.tsv')]; ns=[len(n) for n in nodes];ng=sum(r['kind']=='gene' for r in nodes[0]);need(all([r['kind'] for r in n]==['gene']*ng+['region']*(len(n)-ng) for n in nodes),'node ordering');ch=[np.array([names.index(r['chrom']) for r in n]) for n in nodes]",
+      "line": 35,
+      "path": "data/structural/official_v1/audit/exposure.py.historical.txt",
+      "terms": [
+        "nodes_1Mb.tsv"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/archive_manifest.json\": \"4eaf843de111c87be33086e811c100d2cccc5fddc28973e659160342134662c9\",",
+      "line": 12,
+      "path": "data/structural/official_v1/audit/pins.json.historical.txt",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/observations_v1/observations.h5\": \"e802cdf99400b034d046d9612c59f424c4163ca2fb678b06bc66121275ebf6ee\",",
+      "line": 13,
+      "path": "data/structural/official_v1/audit/pins.json.historical.txt",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/observations_v1/atoms.tsv\": \"3cdbef8146db76e6535c8b9e8fa7576c84183259a065ea1c2f4630ffb9bab620\",",
+      "line": 14,
+      "path": "data/structural/official_v1/audit/pins.json.historical.txt",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/observations_v1/signatures.tsv\": \"669767a7343d29d29486a04636184c727de0e0f068bd34c223e0b4b4dc3f0bd5\",",
+      "line": 15,
+      "path": "data/structural/official_v1/audit/pins.json.historical.txt",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/observations_v1/nodes_500k.tsv\": \"ed3ccb2c877a5a901d3c6e4fbc7cc677d72b9d75cc9617f39591adc71b6f84f8\",",
+      "line": 16,
+      "path": "data/structural/official_v1/audit/pins.json.historical.txt",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/observations_v1/nodes_1Mb.tsv\": \"80d13350714cf70cd14165ffe156aa01eeb203b8c1916976891b7624faf67b3e\",",
+      "line": 17,
+      "path": "data/structural/official_v1/audit/pins.json.historical.txt",
+      "terms": [
+        "raw_attribution_v1",
+        "nodes_1Mb.tsv"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/observations_v1/parent.tsv\": \"d58f366f429038a6462f3a5398294f6cada890bb7e7ebbe9ce1a8ad5760b25ac\",",
+      "line": 18,
+      "path": "data/structural/official_v1/audit/pins.json.historical.txt",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/observations_v1/cell_axis.tsv\": \"5ad861aedff575fb06eee5df4cf378e3598f09e71d5bb8e6f748a936349018d4\",",
+      "line": 19,
+      "path": "data/structural/official_v1/audit/pins.json.historical.txt",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/observations_v1/backbone/edges_500k.tsv\": \"fea8c589bfaa51bfaaa9031e1d5ff268a1d54544b536ac7a88491c50aad9b815\",",
+      "line": 20,
+      "path": "data/structural/official_v1/audit/pins.json.historical.txt",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/observations_v1/backbone/edges_1Mb.tsv\": \"03c62944aa93237bc15a36dee67aa6424bb1bf2a83e8abbb945016fa7be9e47b\",",
+      "line": 21,
+      "path": "data/structural/official_v1/audit/pins.json.historical.txt",
+      "terms": [
+        "raw_attribution_v1",
+        "edges_1Mb.tsv"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/observations_v1/backbone/boundaries_500k.tsv\": \"73371c319ed6f9e243d14a6d2708423b9f22cc547cf3384ee9f67fda5b1a5a93\",",
+      "line": 22,
+      "path": "data/structural/official_v1/audit/pins.json.historical.txt",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "  \"data/structural/raw_attribution_v1/observations_v1/backbone/segments_500k.tsv\": \"ef40c56aeb61e13666e98dc6093354f90ae9a04a9e811b9fa8f3f79daded9159\"",
+      "line": 23,
+      "path": "data/structural/official_v1/audit/pins.json.historical.txt",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "# G05C2B — Structural observation API and resolution diagnostic",
+      "line": 1,
+      "path": "data/structural/official_v1/diagnostics/TASK.md.G05C2B.historical.txt",
+      "terms": [
+        "G05C2B"
+      ]
+    },
+    {
+      "excerpt": "For cell c, decode `keys_C1`, `counts_C1` using existing exact signature membership rules. For optional C2, apply signed C2−C1 delta before decoding. Return sorted upper triangular pair IDs j(j+1)/2+i and integer `mass4`=4*C. Coalesce contact contributions; preserve diagonal once. For arbitrary nonnegative supplied weights w_c (not selected here), C_w=Σw_c C_c, D_w=Σw_c D_c, p_pool=C_w/D_w. Compare p_equal=Σw_c(C_c/D_c)/Σw_c, a separate cell-weighted alternative. Neither is physical contact prob",
+      "line": 7,
+      "path": "data/structural/official_v1/diagnostics/TASK.md.G05C2B.historical.txt",
+      "terms": [
+        "G05C2A"
+      ]
+    },
+    {
+      "excerpt": "Extract into fresh `/data/projects/GeneCoDy_G05C2B_package`; existing `/data/envs/gjepa/bin/python` only. Verify SHA256SUMS, all 20 fixed pins (18 from G05C2A plus two active backbone tables from G05C1-R1 manifest). No edits, stop on failure. Run:",
+      "line": 10,
+      "path": "data/structural/official_v1/diagnostics/TASK.md.G05C2B.historical.txt",
+      "terms": [
+        "G05C2A",
+        "G05C2B"
+      ]
+    },
+    {
+      "excerpt": "cd /data/projects/GeneCoDy_G05C2B_package",
+      "line": 12,
+      "path": "data/structural/official_v1/diagnostics/TASK.md.G05C2B.historical.txt",
+      "terms": [
+        "G05C2B"
+      ]
+    },
+    {
+      "excerpt": "Success `G05C2B_OBSERVATION_API_PASS` only after all nine tests and full run gates pass. Return `/data/projects/GeneCoDy_G05C2B_return.zip` (summary.json, SHA256SUMS) with pooled and group diagnostics, exact regression, coordinate and scope statement. Include test/run exit status, ZIP bytes/SHA, actual temp paths including package, work, upload, and logs. On failure report exact traceback, keep evidence; do not rerun or alter inputs. No installation or commit in this task. Once ChatGPT accepts, ",
+      "line": 19,
+      "path": "data/structural/official_v1/diagnostics/TASK.md.G05C2B.historical.txt",
+      "terms": [
+        "G05C2B"
+      ]
+    },
+    {
+      "excerpt": "  \"G05C2A\": {",
+      "line": 2,
+      "path": "data/structural/official_v1/diagnostics/accepted_receipts.json",
+      "terms": [
+        "G05C2A"
+      ]
+    },
+    {
+      "excerpt": "    \"status\": \"G05C2A_DIAGNOSTICS_PASS\",",
+      "line": 3,
+      "path": "data/structural/official_v1/diagnostics/accepted_receipts.json",
+      "terms": [
+        "G05C2A"
+      ]
+    },
+    {
+      "excerpt": "  \"G05C2B\": {",
+      "line": 7,
+      "path": "data/structural/official_v1/diagnostics/accepted_receipts.json",
+      "terms": [
+        "G05C2B"
+      ]
+    },
+    {
+      "excerpt": "    \"status\": \"G05C2B_OBSERVATION_API_PASS\",",
+      "line": 8,
+      "path": "data/structural/official_v1/diagnostics/accepted_receipts.json",
+      "terms": [
+        "G05C2B"
+      ]
+    },
+    {
+      "excerpt": "P=Path(__file__).resolve().parent; REPO=Path('/data/projects/VirtualGenome/GeneCoDy'); ROOT=REPO/'data/structural/raw_attribution_v1'; WORK=Path('/data/projects/GeneCoDy_G05C2B_work'); OUT=Path('/data/projects/GeneCoDy_G05C2B_return.zip'); HEAD='7d571e2b9b2b13e416d124105f3a67fff262b0a9'; OWN_WORK=False",
+      "line": 8,
+      "path": "data/structural/official_v1/diagnostics/run.py.G05C2B.historical.txt",
+      "terms": [
+        "raw_attribution_v1",
+        "G05C2B"
+      ]
+    },
+    {
+      "excerpt": "    result={'status':'G05C2B_OBSERVATION_API_PASS','scope':'diagnostic only; no final resolution, topology, pseudobulk or model edge weight','coordinate':'C1 nominal; C2 optional exact decoder, not revalidated on cohort here','blocks':[],'pooled':{},'depth_weighting':'p_pool and equal-cell alternatives; no final population weighting'}",
+      "line": 31,
+      "path": "data/structural/official_v1/diagnostics/run.py.G05C2B.historical.txt",
+      "terms": [
+        "G05C2B"
+      ]
+    },
+    {
+      "excerpt": "            result['blocks'].append(item); print('G05C2B_BLOCK',bi+1,flush=True)",
+      "line": 43,
+      "path": "data/structural/official_v1/diagnostics/run.py.G05C2B.historical.txt",
+      "terms": [
+        "G05C2B"
+      ]
+    },
+    {
+      "excerpt": "        if OWN_WORK and WORK.is_dir() and not (WORK/'summary.json').exists():e.dump(WORK/'summary.json',{'status':'G05C2B_BLOCKED','traceback':traceback.format_exc()})",
+      "line": 53,
+      "path": "data/structural/official_v1/diagnostics/run.py.G05C2B.historical.txt",
+      "terms": [
+        "G05C2B"
+      ]
+    },
+    {
+      "excerpt": "\"\"\"Geometry-only exposure functions from accepted G05C2A (no executable entrypoint).\"\"\"",
+      "line": 1,
+      "path": "data/structural/official_v1/exposure.py",
+      "terms": [
+        "G05C2A"
+      ]
+    },
+    {
+      "excerpt": "    \"observations_v1/backbone/edges_1Mb.tsv\": {",
+      "line": 29,
+      "path": "data/structural/raw_attribution_v1/archive_manifest.json",
+      "terms": [
+        "edges_1Mb.tsv"
+      ]
+    },
+    {
+      "excerpt": "    \"observations_v1/nodes_1Mb.tsv\": {",
+      "line": 53,
+      "path": "data/structural/raw_attribution_v1/archive_manifest.json",
+      "terms": [
+        "nodes_1Mb.tsv"
+      ]
+    },
+    {
+      "excerpt": "  \"nodes_1Mb.tsv\": {",
+      "line": 14,
+      "path": "data/structural/raw_attribution_v1/provenance/accepted_G05C1_R1/cache_manifest.json",
+      "terms": [
+        "nodes_1Mb.tsv"
+      ]
+    },
+    {
+      "excerpt": "  \"backbone/edges_1Mb.tsv\": {",
+      "line": 90,
+      "path": "data/structural/raw_attribution_v1/provenance/accepted_G05C1_R1/cache_manifest.json",
+      "terms": [
+        "edges_1Mb.tsv"
+      ]
+    },
+    {
+      "excerpt": "    \"observations_v1/nodes_1Mb.tsv\": {",
+      "line": 26,
+      "path": "data/structural/raw_attribution_v1/provenance/historical_not_model_input/G05B2_retired_archive_manifest.json",
+      "terms": [
+        "nodes_1Mb.tsv"
+      ]
+    },
+    {
+      "excerpt": "    \"provenance/evidence/nodes_1Mb.tsv\": {",
+      "line": 102,
+      "path": "data/structural/raw_attribution_v1/provenance/historical_not_model_input/G05B2_retired_archive_manifest.json",
+      "terms": [
+        "nodes_1Mb.tsv"
+      ]
+    },
+    {
+      "excerpt": "This supersedes G05C1 (do not run original G05C1). User approved separating disconnected non-gene pieces; all 2,000 gene identities/order, both Official Contracts and the 621-cell axis remain frozen. Start from approved main HEAD in `archive_pin.json`. Existing `data/structural/raw_attribution_v1/` is accepted and must stay intact, including its endpoint spool and prior observations. No source `.pairs.gz` reads, no scan of original 14 GB inputs, no new coordinate filtering, no imputation, no nor",
+      "line": 4,
+      "path": "data/structural/raw_attribution_v1/provenance/historical_not_model_input/G05C1_R1_TASK_historical.txt",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "Expected `G05C1_R1_CONTIGUOUS_OBSERVATIONS_PASS 621 143543810 9756 6864`. Return `/data/projects/GeneCoDy_G05C1_R1_return.zip`: diagnostics, both node tables, atoms, signatures, parent mapping, old signature projection, cell axis, both backbone tables and summary, per-cell diagnostics, pooled summary, overlap bounds, gene marginal regression, protected checks, package checks, cache manifest and SHA256SUMS. Large observations.h5 stays under fresh work directory, not in ZIP. Report its exact path,",
+      "line": 23,
+      "path": "data/structural/raw_attribution_v1/provenance/historical_not_model_input/G05C1_R1_TASK_historical.txt",
+      "terms": [
+        "discontinuous"
+      ]
+    },
+    {
+      "excerpt": "    \"nodes_1Mb.tsv\": {",
+      "line": 13,
+      "path": "data/structural/raw_attribution_v1/provenance/historical_not_model_input/accepted_cache_manifest.json",
+      "terms": [
+        "nodes_1Mb.tsv"
+      ]
+    },
+    {
+      "excerpt": "ARCH=REPO/'data/structural/raw_attribution_v1'",
+      "line": 11,
+      "path": "data/structural/raw_attribution_v1/provenance/historical_not_model_input/run.py.historical.txt",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "    for r in g.nodes+g.coarse:b.need(len(r['fragments'])==1,'discontinuous support')",
+      "line": 57,
+      "path": "data/structural/raw_attribution_v1/provenance/historical_not_model_input/run.py.historical.txt",
+      "terms": [
+        "discontinuous"
+      ]
+    },
+    {
+      "excerpt": "            with h5py.File(w/'observations.h5','r') as h:self.assertEqual(h['cells/0000/counts_C1'][:].sum(),len(x));self.assertEqual(h['pooled_C1_500000/mass4'][:].sum(),4*len(x));self.assertEqual(h['pooled_C1_1000000/mass4'][:].sum(),4*len(x))",
+      "line": 60,
+      "path": "data/structural/raw_attribution_v1/provenance/historical_not_model_input/test_revision.py.historical.txt",
+      "terms": [
+        "pooled_C1_1000000"
+      ]
+    },
+    {
+      "excerpt": "# G05C1-R2 — Promote contiguous observations and retire discontinuous assets",
+      "line": 1,
+      "path": "data/structural/raw_attribution_v1/provenance/promotion/TASK.md",
+      "terms": [
+        "discontinuous"
+      ]
+    },
+    {
+      "excerpt": "The user approved the contiguous partition and explicitly requested removal of the obsolete discontinuous partition after acceptance. G05C1-R1 PASS is accepted; new HDF5 remains in `/data/projects/GeneCoDy_G05C1_R1_work/observations.h5`. This task only replaces the archive; do not rerun attribution, read original raw `.pairs.gz`, choose resolution, normalize, filter any contact, change gene or cell axes, alter either Official Contract, commit, or push. No homolog assignment. Existing main HEAD a",
+      "line": 4,
+      "path": "data/structural/raw_attribution_v1/provenance/promotion/TASK.md",
+      "terms": [
+        "discontinuous"
+      ]
+    },
+    {
+      "excerpt": "Stop on any failure. No pin changes, alternate implementation, rerun, or manual deletion. Report exact error and all preserved stage/backup paths. Verify every embedded file SHA256, actual old 688-file archive, accepted spool manifest, all 10 protected files and new cache records, new HDF5 schema and axes. Require >=3 GiB free; backup location must be same filesystem. The existing archive path `data/structural/raw_attribution_v1/` stays canonical. No separate active old/new roots. Build independ",
+      "line": 13,
+      "path": "data/structural/raw_attribution_v1/provenance/promotion/TASK.md",
+      "terms": [
+        "raw_attribution_v1",
+        "discontinuous"
+      ]
+    },
+    {
+      "excerpt": "DEST=REPO/'data/structural/raw_attribution_v1'",
+      "line": 8,
+      "path": "data/structural/raw_attribution_v1/provenance/promotion/install.py",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "STAGE=DEST.with_name('.raw_attribution_v1_G05C1_R2_stage')",
+      "line": 9,
+      "path": "data/structural/raw_attribution_v1/provenance/promotion/install.py",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "    return subprocess.check_output(['git','-C',str(REPO),'status','--porcelain=v1','-z','--untracked-files=all','--','.',':(exclude)data/structural/raw_attribution_v1',':(exclude)data/structural/.raw_attribution_v1_G05C1_R2_stage'],text=False)",
+      "line": 53,
+      "path": "data/structural/raw_attribution_v1/provenance/promotion/install.py",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "    active={'observations.h5','nodes_500k.tsv','nodes_1Mb.tsv','atoms.tsv','signatures.tsv','parent.tsv','cell_axis.tsv'}|{n for n in m if n.startswith('backbone/')}",
+      "line": 90,
+      "path": "data/structural/raw_attribution_v1/provenance/promotion/install.py",
+      "terms": [
+        "nodes_1Mb.tsv"
+      ]
+    },
+    {
+      "excerpt": "        p=Path(d);subprocess.run(['git','init','-q',str(p)],check=True);dest=p/'data/structural/raw_attribution_v1';stage=dest.with_name('.raw_attribution_v1_G05C1_R2_stage');dest.mkdir(parents=True);stage.mkdir();(dest/'old.py').write_text('old');(stage/'new.py').write_text('new');",
+      "line": 29,
+      "path": "data/structural/raw_attribution_v1/provenance/promotion/test_install.py",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "            self.assertEqual(a.status_external(),b'');a.reference_audit({'old.py':{}},{'new.py':{}});(p/'external.py').write_text('data/structural/raw_attribution_v1/old.py');self.assertNotEqual(a.status_external(),b'')",
+      "line": 31,
+      "path": "data/structural/raw_attribution_v1/provenance/promotion/test_install.py",
+      "terms": [
+        "raw_attribution_v1"
+      ]
+    },
+    {
+      "excerpt": "`build_cache.py` and `backbone.py` are the exact accepted G05C1-R1 scientific functions. `replay.py` is a new optional wrapper (not yet full-data tested), which reuses only this archive and writes to an external fresh directory; it compares scientific datasets to the installed HDF5. Do not execute the historical text under provenance or any old package. Historical receipts contain obsolete filenames/hashes for audit only; they are not inputs. No discontinuous geometry tables, observation files, ",
+      "line": 4,
+      "path": "data/structural/raw_attribution_v1/scripts/README.md",
+      "terms": [
+        "discontinuous"
+      ]
+    }
+  ],
+  "scope": "tracked/nonignored untracked text plus all structural text; binary files inventoried but not searched for references",
+  "text_files_scanned": 286
+}

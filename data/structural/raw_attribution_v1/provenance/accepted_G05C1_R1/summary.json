@@ -1,0 +1,69 @@
+{
+  "distance_band_counts": [
+    32505716,
+    0,
+    25556941,
+    20461190,
+    22935494,
+    22519568,
+    19564901
+  ],
+  "cells": 621,
+  "gene_marginals_exact": true,
+  "ambiguous_C1_rows": 107821,
+  "ambiguous_C2_rows": 107822,
+  "changed_rows": 895,
+  "changed_endpoints": 895,
+  "C2_minus_C1_500k_pair_l1_mass4": 6988,
+  "exact_ordered_duplicate_rows": 29982,
+  "cis_lt1000": 0,
+  "status": "G05C1_R1_CONTIGUOUS_OBSERVATIONS_PASS",
+  "nodes500": 9756,
+  "nodes1M": 6864,
+  "nuclear_rows": 143543810,
+  "old_partition_exact_regression": true,
+  "backbone": {
+    "500k": {
+      "nodes": 9756,
+      "segments": 9807,
+      "boundaries": 9783,
+      "edges": 9732,
+      "components": 24,
+      "relation_edges": {
+        "R-R": 5783,
+        "G-R": 3898,
+        "G-G": 51
+      },
+      "edges_with_overlap_transition": 51,
+      "multiple_boundary_edges": 51,
+      "transfer_mass4": 38928
+    },
+    "1Mb": {
+      "nodes": 6864,
+      "segments": 6915,
+      "boundaries": 6891,
+      "edges": 6840,
+      "components": 24,
+      "relation_edges": {
+        "R-R": 2891,
+        "G-R": 3898,
+        "G-G": 51
+      },
+      "edges_with_overlap_transition": 51,
+      "multiple_boundary_edges": 51,
+      "transfer_mass4": 27360
+    },
+    "status": "G05C1_R1_BACKBONE_CANDIDATES_PASS",
+    "homolog_agnostic": true,
+    "no_contacts_read": true,
+    "coarse_projection_exact": true,
+    "final_resolution_selected": false,
+    "model_edge_weight_defined": false
+  },
+  "cache_path": "/data/projects/GeneCoDy_G05C1_R1_work/observations.h5",
+  "cache_bytes": 255436366,
+  "cache_sha256": "e802cdf99400b034d046d9612c59f424c4163ca2fb678b06bc66121275ebf6ee",
+  "head": "7d571e2b9b2b13e416d124105f3a67fff262b0a9",
+  "final_resolution": "NOT_SELECTED",
+  "normalization": "NOT_DEFINED"
+}

@@ -1,0 +1,1379 @@
+{
+  "status": "G05C2B_OBSERVATION_API_PASS",
+  "scope": "diagnostic only; no final resolution, topology, pseudobulk or model edge weight",
+  "coordinate": "C1 nominal; C2 optional exact decoder, not revalidated on cohort here",
+  "blocks": [
+    {
+      "block": 0,
+      "cells": 63,
+      "depth": 13425420,
+      "rho_min": 0.0,
+      "rho_max": 0.1,
+      "widths": {
+        "500000": {
+          "positive_pairs": 2606002,
+          "mass": 13425420.0,
+          "depth_vs_equal_TV": 0.04049536173336515,
+          "diagonal_rate": 0.37073208882850595,
+          "backbone_pairs": 9732,
+          "backbone_positive_pairs": 9155,
+          "by_class": [
+            {
+              "relation": "GG",
+              "cis": true,
+              "positive_pairs": 10395,
+              "rate": 0.030250673721939424,
+              "equal_cell_rate": 0.030277102403253577,
+              "mass": 406128.0
+            },
+            {
+              "relation": "GR",
+              "cis": true,
+              "positive_pairs": 132321,
+              "rate": 0.05587460206086662,
+              "equal_cell_rate": 0.05579899377800425,
+              "mass": 750140.0
+            },
+            {
+              "relation": "RR",
+              "cis": true,
+              "positive_pairs": 588141,
+              "rate": 0.6837131352315233,
+              "equal_cell_rate": 0.6829984573247176,
+              "mass": 9179136.0
+            },
+            {
+              "relation": "GG",
+              "cis": false,
+              "positive_pairs": 12825,
+              "rate": 0.0014201417907223758,
+              "equal_cell_rate": 0.0014285499906726805,
+              "mass": 19066.0
+            },
+            {
+              "relation": "GR",
+              "cis": false,
+              "positive_pairs": 269176,
+              "rate": 0.03128654448054512,
+              "equal_cell_rate": 0.0313981132267689,
+              "mass": 420035.0
+            },
+            {
+              "relation": "RR",
+              "cis": false,
+              "positive_pairs": 1593144,
+              "rate": 0.1974549027144031,
+              "equal_cell_rate": 0.19809878327658276,
+              "mass": 2650915.0
+            }
+          ]
+        },
+        "1000000": {
+          "positive_pairs": 1967337,
+          "mass": 13425420.0,
+          "depth_vs_equal_TV": 0.03513951007936875,
+          "diagonal_rate": 0.4104247017970387,
+          "backbone_pairs": 6840,
+          "backbone_positive_pairs": 6517,
+          "by_class": [
+            {
+              "relation": "GG",
+              "cis": true,
+              "positive_pairs": 10395,
+              "rate": 0.030250673721939424,
+              "equal_cell_rate": 0.030277102403253577,
+              "mass": 406128.0
+            },
+            {
+              "relation": "GR",
+              "cis": true,
+              "positive_pairs": 105007,
+              "rate": 0.05587460206086663,
+              "equal_cell_rate": 0.055798993778004256,
+              "mass": 750140.0
+            },
+            {
+              "relation": "RR",
+              "cis": true,
+              "positive_pairs": 289347,
+              "rate": 0.6837131352315235,
+              "equal_cell_rate": 0.682998457324718,
+              "mass": 9179136.0
+            },
+            {
+              "relation": "GG",
+              "cis": false,
+              "positive_pairs": 12825,
+              "rate": 0.0014201417907223758,
+              "equal_cell_rate": 0.0014285499906726805,
+              "mass": 19066.0
+            },
+            {
+              "relation": "GR",
+              "cis": false,
+              "positive_pairs": 253098,
+              "rate": 0.03128654448054512,
+              "equal_cell_rate": 0.0313981132267689,
+              "mass": 420035.0
+            },
+            {
+              "relation": "RR",
+              "cis": false,
+              "positive_pairs": 1296665,
+              "rate": 0.1974549027144031,
+              "equal_cell_rate": 0.19809878327658273,
+              "mass": 2650915.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "block": 1,
+      "cells": 62,
+      "depth": 15881570,
+      "rho_min": 0.10161290322580645,
+      "rho_max": 0.2,
+      "widths": {
+        "500000": {
+          "positive_pairs": 3117442,
+          "mass": 15881570.0,
+          "depth_vs_equal_TV": 0.061689828339777215,
+          "diagonal_rate": 0.35713194602296877,
+          "backbone_pairs": 9732,
+          "backbone_positive_pairs": 9173,
+          "by_class": [
+            {
+              "relation": "GG",
+              "cis": true,
+              "positive_pairs": 11624,
+              "rate": 0.028962438852078227,
+              "equal_cell_rate": 0.029705022156252765,
+              "mass": 459969.0
+            },
+            {
+              "relation": "GR",
+              "cis": true,
+              "positive_pairs": 150521,
+              "rate": 0.05593999837547548,
+              "equal_cell_rate": 0.056093764661782,
+              "mass": 888415.0
+            },
+            {
+              "relation": "RR",
+              "cis": true,
+              "positive_pairs": 650559,
+              "rate": 0.675069782143705,
+              "equal_cell_rate": 0.6813706245248886,
+              "mass": 10721168.0
+            },
+            {
+              "relation": "GG",
+              "cis": false,
+              "positive_pairs": 15341,
+              "rate": 0.00142127006335016,
+              "equal_cell_rate": 0.0013854806778031401,
+              "mass": 22572.0
+            },
+            {
+              "relation": "GR",
+              "cis": false,
+              "positive_pairs": 327890,
+              "rate": 0.03217641580775704,
+              "equal_cell_rate": 0.03130306043097426,
+              "mass": 511012.0
+            },
+            {
+              "relation": "RR",
+              "cis": false,
+              "positive_pairs": 1961507,
+              "rate": 0.20643009475763424,
+              "equal_cell_rate": 0.20014204754829915,
+              "mass": 3278434.0
+            }
+          ]
+        },
+        "1000000": {
+          "positive_pairs": 2329043,
+          "mass": 15881570.0,
+          "depth_vs_equal_TV": 0.053915062212379856,
+          "diagonal_rate": 0.3959367996992741,
+          "backbone_pairs": 6840,
+          "backbone_positive_pairs": 6525,
+          "by_class": [
+            {
+              "relation": "GG",
+              "cis": true,
+              "positive_pairs": 11624,
+              "rate": 0.028962438852078227,
+              "equal_cell_rate": 0.029705022156252765,
+              "mass": 459969.0
+            },
+            {
+              "relation": "GR",
+              "cis": true,
+              "positive_pairs": 118478,
+              "rate": 0.055939998375475475,
+              "equal_cell_rate": 0.056093764661782,
+              "mass": 888415.0
+            },
+            {
+              "relation": "RR",
+              "cis": true,
+              "positive_pairs": 312107,
+              "rate": 0.6750697821437049,
+              "equal_cell_rate": 0.6813706245248886,
+              "mass": 10721168.0
+            },
+            {
+              "relation": "GG",
+              "cis": false,
+              "positive_pairs": 15341,
+              "rate": 0.00142127006335016,
+              "equal_cell_rate": 0.0013854806778031401,
+              "mass": 22572.0
+            },
+            {
+              "relation": "GR",
+              "cis": false,
+              "positive_pairs": 306853,
+              "rate": 0.03217641580775704,
+              "equal_cell_rate": 0.03130306043097426,
+              "mass": 511012.0
+            },
+            {
+              "relation": "RR",
+              "cis": false,
+              "positive_pairs": 1564640,
+              "rate": 0.2064300947576341,
+              "equal_cell_rate": 0.20014204754829917,
+              "mass": 3278434.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "block": 2,
+      "cells": 62,
+      "depth": 12939060,
+      "rho_min": 0.20161290322580644,
+      "rho_max": 0.3,
+      "widths": {
+        "500000": {
+          "positive_pairs": 2580931,
+          "mass": 12939060.0,
+          "depth_vs_equal_TV": 0.04758902303216238,
+          "diagonal_rate": 0.3674061330575792,
+          "backbone_pairs": 9732,
+          "backbone_positive_pairs": 9144,
+          "by_class": [
+            {
+              "relation": "GG",
+              "cis": true,
+              "positive_pairs": 10284,
+              "rate": 0.029993137059415444,
+              "equal_cell_rate": 0.030128680325687753,
+              "mass": 388083.0
+            },
+            {
+              "relation": "GR",
+              "cis": true,
+              "positive_pairs": 130797,
+              "rate": 0.0559999721772679,
+              "equal_cell_rate": 0.055958168174773046,
+              "mass": 724587.0
+            },
+            {
+              "relation": "RR",
+              "cis": true,
+              "positive_pairs": 584315,
+              "rate": 0.680137815266333,
+              "equal_cell_rate": 0.6811949812563054,
+              "mass": 8800344.0
+            },
+            {
+              "relation": "GG",
+              "cis": false,
+              "positive_pairs": 12691,
+              "rate": 0.0014386671056475508,
+              "equal_cell_rate": 0.0014365075753210404,
+              "mass": 18615.0
+            },
+            {
+              "relation": "GR",
+              "cis": false,
+              "positive_pairs": 266309,
+              "rate": 0.031896984788694085,
+              "equal_cell_rate": 0.03171370727190906,
+              "mass": 412717.0
+            },
+            {
+              "relation": "RR",
+              "cis": false,
+              "positive_pairs": 1576535,
+              "rate": 0.20053342360264204,
+              "equal_cell_rate": 0.19956795539600355,
+              "mass": 2594714.0
+            }
+          ]
+        },
+        "1000000": {
+          "positive_pairs": 1952545,
+          "mass": 12939060.0,
+          "depth_vs_equal_TV": 0.04132984133466522,
+          "diagonal_rate": 0.40681919706686576,
+          "backbone_pairs": 6840,
+          "backbone_positive_pairs": 6504,
+          "by_class": [
+            {
+              "relation": "GG",
+              "cis": true,
+              "positive_pairs": 10284,
+              "rate": 0.029993137059415444,
+              "equal_cell_rate": 0.030128680325687753,
+              "mass": 388083.0
+            },
+            {
+              "relation": "GR",
+              "cis": true,
+              "positive_pairs": 103759,
+              "rate": 0.0559999721772679,
+              "equal_cell_rate": 0.05595816817477305,
+              "mass": 724587.0
+            },
+            {
+              "relation": "RR",
+              "cis": true,
+              "positive_pairs": 287712,
+              "rate": 0.6801378152663329,
+              "equal_cell_rate": 0.6811949812563055,
+              "mass": 8800344.0
+            },
+            {
+              "relation": "GG",
+              "cis": false,
+              "positive_pairs": 12691,
+              "rate": 0.0014386671056475508,
+              "equal_cell_rate": 0.0014365075753210404,
+              "mass": 18615.0
+            },
+            {
+              "relation": "GR",
+              "cis": false,
+              "positive_pairs": 250500,
+              "rate": 0.03189698478869408,
+              "equal_cell_rate": 0.03171370727190906,
+              "mass": 412717.0
+            },
+            {
+              "relation": "RR",
+              "cis": false,
+              "positive_pairs": 1287599,
+              "rate": 0.200533423602642,
+              "equal_cell_rate": 0.19956795539600358,
+              "mass": 2594714.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "block": 3,
+      "cells": 62,
+      "depth": 17453398,
+      "rho_min": 0.3016129032258065,
+      "rho_max": 0.4,
+      "widths": {
+        "500000": {
+          "positive_pairs": 3151796,
+          "mass": 17453398.0,
+          "depth_vs_equal_TV": 0.07612975911907346,
+          "diagonal_rate": 0.3701119117320307,
+          "backbone_pairs": 9732,
+          "backbone_positive_pairs": 9196,
+          "by_class": [
+            {
+              "relation": "GG",
+              "cis": true,
+              "positive_pairs": 12047,
+              "rate": 0.03008846758665562,
+              "equal_cell_rate": 0.03016798742700065,
+              "mass": 525146.0
+            },
+            {
+              "relation": "GR",
+              "cis": true,
+              "positive_pairs": 154171,
+              "rate": 0.056425058318156716,
+              "equal_cell_rate": 0.05680794915140204,
+              "mass": 984809.0
+            },
+            {
+              "relation": "RR",
+              "cis": true,
+              "positive_pairs": 652488,
+              "rate": 0.6871842377054599,
+              "equal_cell_rate": 0.6893434067959607,
+              "mass": 11993700.0
+            },
+            {
+              "relation": "GG",
+              "cis": false,
+              "positive_pairs": 16021,
+              "rate": 0.0013907320511455704,
+              "equal_cell_rate": 0.0013782115221746812,
+              "mass": 24273.0
+            },
+            {
+              "relation": "GR",
+              "cis": false,
+              "positive_pairs": 336734,
+              "rate": 0.030697747223778434,
+              "equal_cell_rate": 0.03039919684744981,
+              "mass": 535780.0
+            },
+            {
+              "relation": "RR",
+              "cis": false,
+              "positive_pairs": 1980335,
+              "rate": 0.1942137571148035,
+              "equal_cell_rate": 0.19190324825601185,
+              "mass": 3389690.0
+            }
+          ]
+        },
+        "1000000": {
+          "positive_pairs": 2356451,
+          "mass": 17453398.0,
+          "depth_vs_equal_TV": 0.06564578458902472,
+          "diagonal_rate": 0.4095985492337939,
+          "backbone_pairs": 6840,
+          "backbone_positive_pairs": 6545,
+          "by_class": [
+            {
+              "relation": "GG",
+              "cis": true,
+              "positive_pairs": 12047,
+              "rate": 0.03008846758665562,
+              "equal_cell_rate": 0.03016798742700065,
+              "mass": 525146.0
+            },
+            {
+              "relation": "GR",
+              "cis": true,
+              "positive_pairs": 120716,
+              "rate": 0.05642505831815672,
+              "equal_cell_rate": 0.05680794915140202,
+              "mass": 984809.0
+            },
+            {
+              "relation": "RR",
+              "cis": true,
+              "positive_pairs": 312079,
+              "rate": 0.68718423770546,
+              "equal_cell_rate": 0.689343406795961,
+              "mass": 11993700.0
+            },
+            {
+              "relation": "GG",
+              "cis": false,
+              "positive_pairs": 16021,
+              "rate": 0.0013907320511455704,
+              "equal_cell_rate": 0.0013782115221746812,
+              "mass": 24273.0
+            },
+            {
+              "relation": "GR",
+              "cis": false,
+              "positive_pairs": 314995,
+              "rate": 0.030697747223778424,
+              "equal_cell_rate": 0.03039919684744981,
+              "mass": 535780.0
+            },
+            {
+              "relation": "RR",
+              "cis": false,
+              "positive_pairs": 1580593,
+              "rate": 0.1942137571148038,
+              "equal_cell_rate": 0.19190324825601182,
+              "mass": 3389690.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "block": 4,
+      "cells": 62,
+      "depth": 14946354,
+      "rho_min": 0.40161290322580645,
+      "rho_max": 0.5,
+      "widths": {
+        "500000": {
+          "positive_pairs": 2652952,
+          "mass": 14946354.0,
+          "depth_vs_equal_TV": 0.04425557790636164,
+          "diagonal_rate": 0.37709293517335396,
+          "backbone_pairs": 9732,
+          "backbone_positive_pairs": 9180,
+          "by_class": [
+            {
+              "relation": "GG",
+              "cis": true,
+              "positive_pairs": 11248,
+              "rate": 0.0309167707388705,
+              "equal_cell_rate": 0.030903481537822616,
+              "mass": 462093.0
+            },
+            {
+              "relation": "GR",
+              "cis": true,
+              "positive_pairs": 142140,
+              "rate": 0.05788575595091618,
+              "equal_cell_rate": 0.05763768396925056,
+              "mass": 865181.0
+            },
+            {
+              "relation": "RR",
+              "cis": true,
+              "positive_pairs": 617627,
+              "rate": 0.7026191805707269,
+              "equal_cell_rate": 0.7015376488559474,
+              "mass": 10501595.0
+            },
+            {
+              "relation": "GG",
+              "cis": false,
+              "positive_pairs": 12688,
+              "rate": 0.0012532822385981223,
+              "equal_cell_rate": 0.0012530818613757334,
+              "mass": 18732.0
+            },
+            {
+              "relation": "GR",
+              "cis": false,
+              "positive_pairs": 270076,
+              "rate": 0.028323362339738513,
+              "equal_cell_rate": 0.02850386087311677,
+              "mass": 423331.0
+            },
+            {
+              "relation": "RR",
+              "cis": false,
+              "positive_pairs": 1599173,
+              "rate": 0.17900164816115016,
+              "equal_cell_rate": 0.18016424290248717,
+              "mass": 2675422.0
+            }
+          ]
+        },
+        "1000000": {
+          "positive_pairs": 1998167,
+          "mass": 14946354.0,
+          "depth_vs_equal_TV": 0.03809888892082346,
+          "diagonal_rate": 0.41736703814187726,
+          "backbone_pairs": 6840,
+          "backbone_positive_pairs": 6528,
+          "by_class": [
+            {
+              "relation": "GG",
+              "cis": true,
+              "positive_pairs": 11248,
+              "rate": 0.0309167707388705,
+              "equal_cell_rate": 0.030903481537822616,
+              "mass": 462093.0
+            },
+            {
+              "relation": "GR",
+              "cis": true,
+              "positive_pairs": 111764,
+              "rate": 0.0578857559509162,
+              "equal_cell_rate": 0.05763768396925056,
+              "mass": 865181.0
+            },
+            {
+              "relation": "RR",
+              "cis": true,
+              "positive_pairs": 299580,
+              "rate": 0.7026191805707265,
+              "equal_cell_rate": 0.7015376488559473,
+              "mass": 10501595.0
+            },
+            {
+              "relation": "GG",
+              "cis": false,
+              "positive_pairs": 12688,
+              "rate": 0.0012532822385981223,
+              "equal_cell_rate": 0.0012530818613757334,
+              "mass": 18732.0
+            },
+            {
+              "relation": "GR",
+              "cis": false,
+              "positive_pairs": 254150,
+              "rate": 0.028323362339738506,
+              "equal_cell_rate": 0.028503860873116765,
+              "mass": 423331.0
+            },
+            {
+              "relation": "RR",
+              "cis": false,
+              "positive_pairs": 1308737,
+              "rate": 0.17900164816115022,
+              "equal_cell_rate": 0.1801642429024871,
+              "mass": 2675422.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "block": 5,
+      "cells": 62,
+      "depth": 15538635,
+      "rho_min": 0.5016129032258064,
+      "rho_max": 0.6,
+      "widths": {
+        "500000": {
+          "positive_pairs": 2820530,
+          "mass": 15538635.0,
+          "depth_vs_equal_TV": 0.0463847710324712,
+          "diagonal_rate": 0.37412822941011226,
+          "backbone_pairs": 9732,
+          "backbone_positive_pairs": 9191,
+          "by_class": [
+            {
+              "relation": "GG",
+              "cis": true,
+              "positive_pairs": 11269,
+              "rate": 0.03019814803552564,
+              "equal_cell_rate": 0.030240038684388765,
+              "mass": 469238.0
+            },
+            {
+              "relation": "GR",
+              "cis": true,
+              "positive_pairs": 144879,
+              "rate": 0.05635501445268519,
+              "equal_cell_rate": 0.05627949716730598,
+              "mass": 875680.0
+            },
+            {
+              "relation": "RR",
+              "cis": true,
+              "positive_pairs": 626695,
+              "rate": 0.6949381975958637,
+              "equal_cell_rate": 0.6933157699167016,
+              "mass": 10798391.0
+            },
+            {
+              "relation": "GG",
+              "cis": false,
+              "positive_pairs": 14009,
+              "rate": 0.0013271436004513907,
+              "equal_cell_rate": 0.0013399450837700833,
+              "mass": 20622.0
+            },
+            {
+              "relation": "GR",
+              "cis": false,
+              "positive_pairs": 291740,
+              "rate": 0.029485923313083796,
+              "equal_cell_rate": 0.029731689844538025,
+              "mass": 458171.0
+            },
+            {
+              "relation": "RR",
+              "cis": false,
+              "positive_pairs": 1731938,
+              "rate": 0.1876955730023906,
+              "equal_cell_rate": 0.1890930593032956,
+              "mass": 2916533.0
+            }
+          ]
+        },
+        "1000000": {
+          "positive_pairs": 2120023,
+          "mass": 15538635.0,
+          "depth_vs_equal_TV": 0.03998176656012101,
+          "diagonal_rate": 0.41342151353706424,
+          "backbone_pairs": 6840,
+          "backbone_positive_pairs": 6544,
+          "by_class": [
+            {
+              "relation": "GG",
+              "cis": true,
+              "positive_pairs": 11269,
+              "rate": 0.03019814803552564,
+              "equal_cell_rate": 0.030240038684388765,
+              "mass": 469238.0
+            },
+            {
+              "relation": "GR",
+              "cis": true,
+              "positive_pairs": 113996,
+              "rate": 0.0563550144526852,
+              "equal_cell_rate": 0.056279497167305986,
+              "mass": 875680.0
+            },
+            {
+              "relation": "RR",
+              "cis": true,
+              "positive_pairs": 302455,
+              "rate": 0.6949381975958636,
+              "equal_cell_rate": 0.6933157699167016,
+              "mass": 10798391.0
+            },
+            {
+              "relation": "GG",
+              "cis": false,
+              "positive_pairs": 14009,
+              "rate": 0.0013271436004513907,
+              "equal_cell_rate": 0.0013399450837700833,
+              "mass": 20622.0
+            },
+            {
+              "relation": "GR",
+              "cis": false,
+              "positive_pairs": 274115,
+              "rate": 0.029485923313083806,
+              "equal_cell_rate": 0.02973168984453802,
+              "mass": 458171.0
+            },
+            {
+              "relation": "RR",
+              "cis": false,
+              "positive_pairs": 1404179,
+              "rate": 0.1876955730023904,
+              "equal_cell_rate": 0.18909305930329562,
+              "mass": 2916533.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "block": 6,
+      "cells": 62,
+      "depth": 14017487,
+      "rho_min": 0.6016129032258064,
+      "rho_max": 0.7,
+      "widths": {
+        "500000": {
+          "positive_pairs": 2850401,
+          "mass": 14017487.0,
+          "depth_vs_equal_TV": 0.06132957915935046,
+          "diagonal_rate": 0.3414115525842828,
+          "backbone_pairs": 9732,
+          "backbone_positive_pairs": 9176,
+          "by_class": [
+            {
+              "relation": "GG",
+              "cis": true,
+              "positive_pairs": 11436,
+              "rate": 0.028068939889154168,
+              "equal_cell_rate": 0.02792318785518278,
+              "mass": 393456.0
+            },
+            {
+              "relation": "GR",
+              "cis": true,
+              "positive_pairs": 143103,
+              "rate": 0.05947535389189232,
+              "equal_cell_rate": 0.06034264639392283,
+              "mass": 833695.0
+            },
+            {
+              "relation": "RR",
+              "cis": true,
+              "positive_pairs": 611041,
+              "rate": 0.6763604631843069,
+              "equal_cell_rate": 0.6771071244885123,
+              "mass": 9480874.0
+            },
+            {
+              "relation": "GG",
+              "cis": false,
+              "positive_pairs": 13985,
+              "rate": 0.0014488331610366394,
+              "equal_cell_rate": 0.0014424215169184544,
+              "mass": 20309.0
+            },
+            {
+              "relation": "GR",
+              "cis": false,
+              "positive_pairs": 297387,
+              "rate": 0.0320339872617681,
+              "equal_cell_rate": 0.03193246456320482,
+              "mass": 449036.0
+            },
+            {
+              "relation": "RR",
+              "cis": false,
+              "positive_pairs": 1773449,
+              "rate": 0.20261242261184192,
+              "equal_cell_rate": 0.20125215518225878,
+              "mass": 2840117.0
+            }
+          ]
+        },
+        "1000000": {
+          "positive_pairs": 2167476,
+          "mass": 14017487.0,
+          "depth_vs_equal_TV": 0.05328860611630528,
+          "diagonal_rate": 0.3768982271929341,
+          "backbone_pairs": 6840,
+          "backbone_positive_pairs": 6529,
+          "by_class": [
+            {
+              "relation": "GG",
+              "cis": true,
+              "positive_pairs": 11436,
+              "rate": 0.028068939889154168,
+              "equal_cell_rate": 0.02792318785518278,
+              "mass": 393456.0
+            },
+            {
+              "relation": "GR",
+              "cis": true,
+              "positive_pairs": 112520,
+              "rate": 0.059475353891892326,
+              "equal_cell_rate": 0.06034264639392283,
+              "mass": 833695.0
+            },
+            {
+              "relation": "RR",
+              "cis": true,
+              "positive_pairs": 298996,
+              "rate": 0.6763604631843069,
+              "equal_cell_rate": 0.6771071244885126,
+              "mass": 9480874.0
+            },
+            {
+              "relation": "GG",
+              "cis": false,
+              "positive_pairs": 13985,
+              "rate": 0.0014488331610366394,
+              "equal_cell_rate": 0.0014424215169184544,
+              "mass": 20309.0
+            },
+            {
+              "relation": "GR",
+              "cis": false,
+              "positive_pairs": 280073,
+              "rate": 0.03203398726176809,
+              "equal_cell_rate": 0.03193246456320482,
+              "mass": 449036.0
+            },
+            {
+              "relation": "RR",
+              "cis": false,
+              "positive_pairs": 1450466,
+              "rate": 0.2026124226118418,
+              "equal_cell_rate": 0.20125215518225886,
+              "mass": 2840117.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "block": 7,
+      "cells": 62,
+      "depth": 13683394,
+      "rho_min": 0.7016129032258065,
+      "rho_max": 0.8,
+      "widths": {
+        "500000": {
+          "positive_pairs": 2798867,
+          "mass": 13683394.0,
+          "depth_vs_equal_TV": 0.07840595976581256,
+          "diagonal_rate": 0.3058577791445602,
+          "backbone_pairs": 9732,
+          "backbone_positive_pairs": 9131,
+          "by_class": [
+            {
+              "relation": "GG",
+              "cis": true,
+              "positive_pairs": 11767,
+              "rate": 0.025885025308779383,
+              "equal_cell_rate": 0.026503661647028033,
+              "mass": 354195.0
+            },
+            {
+              "relation": "GR",
+              "cis": true,
+              "positive_pairs": 144393,
+              "rate": 0.06558402104039393,
+              "equal_cell_rate": 0.06580747532956494,
+              "mass": 897412.0
+            },
+            {
+              "relation": "RR",
+              "cis": true,
+              "positive_pairs": 601600,
+              "rate": 0.6837901473859483,
+              "equal_cell_rate": 0.6875386800027624,
+              "mass": 9356570.0
+            },
+            {
+              "relation": "GG",
+              "cis": false,
+              "positive_pairs": 13512,
+              "rate": 0.001366912331838139,
+              "equal_cell_rate": 0.0013654516871572748,
+              "mass": 18704.0
+            },
+            {
+              "relation": "GR",
+              "cis": false,
+              "positive_pairs": 289557,
+              "rate": 0.030655990757848528,
+              "equal_cell_rate": 0.030213852781776494,
+              "mass": 419478.0
+            },
+            {
+              "relation": "RR",
+              "cis": false,
+              "positive_pairs": 1738038,
+              "rate": 0.19271790317519166,
+              "equal_cell_rate": 0.18857087855171065,
+              "mass": 2637035.0
+            }
+          ]
+        },
+        "1000000": {
+          "positive_pairs": 2145807,
+          "mass": 13683394.0,
+          "depth_vs_equal_TV": 0.06726055868571951,
+          "diagonal_rate": 0.3383413135659179,
+          "backbone_pairs": 6840,
+          "backbone_positive_pairs": 6496,
+          "by_class": [
+            {
+              "relation": "GG",
+              "cis": true,
+              "positive_pairs": 11767,
+              "rate": 0.025885025308779383,
+              "equal_cell_rate": 0.026503661647028033,
+              "mass": 354195.0
+            },
+            {
+              "relation": "GR",
+              "cis": true,
+              "positive_pairs": 112604,
+              "rate": 0.06558402104039393,
+              "equal_cell_rate": 0.06580747532956492,
+              "mass": 897412.0
+            },
+            {
+              "relation": "RR",
+              "cis": true,
+              "positive_pairs": 296043,
+              "rate": 0.6837901473859482,
+              "equal_cell_rate": 0.6875386800027626,
+              "mass": 9356570.0
+            },
+            {
+              "relation": "GG",
+              "cis": false,
+              "positive_pairs": 13512,
+              "rate": 0.001366912331838139,
+              "equal_cell_rate": 0.0013654516871572748,
+              "mass": 18704.0
+            },
+            {
+              "relation": "GR",
+              "cis": false,
+              "positive_pairs": 273347,
+              "rate": 0.03065599075784852,
+              "equal_cell_rate": 0.030213852781776504,
+              "mass": 419478.0
+            },
+            {
+              "relation": "RR",
+              "cis": false,
+              "positive_pairs": 1438534,
+              "rate": 0.19271790317519172,
+              "equal_cell_rate": 0.18857087855171056,
+              "mass": 2637035.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "block": 8,
+      "cells": 62,
+      "depth": 12635744,
+      "rho_min": 0.8016129032258065,
+      "rho_max": 0.9,
+      "widths": {
+        "500000": {
+          "positive_pairs": 2609878,
+          "mass": 12635744.0,
+          "depth_vs_equal_TV": 0.06310462268444385,
+          "diagonal_rate": 0.30906957279286446,
+          "backbone_pairs": 9732,
+          "backbone_positive_pairs": 9111,
+          "by_class": [
+            {
+              "relation": "GG",
+              "cis": true,
+              "positive_pairs": 11238,
+              "rate": 0.026430180921677426,
+              "equal_cell_rate": 0.02670946003347665,
+              "mass": 333965.0
+            },
+            {
+              "relation": "GR",
+              "cis": true,
+              "positive_pairs": 133671,
+              "rate": 0.06551549319137837,
+              "equal_cell_rate": 0.06614109461701055,
+              "mass": 827837.0
+            },
+            {
+              "relation": "RR",
+              "cis": true,
+              "positive_pairs": 556078,
+              "rate": 0.6826446468051269,
+              "equal_cell_rate": 0.6846698116489595,
+              "mass": 8625723.0
+            },
+            {
+              "relation": "GG",
+              "cis": false,
+              "positive_pairs": 12465,
+              "rate": 0.0013714269614832338,
+              "equal_cell_rate": 0.0013636343921136626,
+              "mass": 17329.0
+            },
+            {
+              "relation": "GR",
+              "cis": false,
+              "positive_pairs": 273568,
+              "rate": 0.031137462107494417,
+              "equal_cell_rate": 0.030863576592442765,
+              "mass": 393445.0
+            },
+            {
+              "relation": "RR",
+              "cis": false,
+              "positive_pairs": 1622858,
+              "rate": 0.19290079001283975,
+              "equal_cell_rate": 0.19025242271599682,
+              "mass": 2437445.0
+            }
+          ]
+        },
+        "1000000": {
+          "positive_pairs": 2025034,
+          "mass": 12635744.0,
+          "depth_vs_equal_TV": 0.05417496475575299,
+          "diagonal_rate": 0.3416044991098268,
+          "backbone_pairs": 6840,
+          "backbone_positive_pairs": 6470,
+          "by_class": [
+            {
+              "relation": "GG",
+              "cis": true,
+              "positive_pairs": 11238,
+              "rate": 0.026430180921677426,
+              "equal_cell_rate": 0.02670946003347665,
+              "mass": 333965.0
+            },
+            {
+              "relation": "GR",
+              "cis": true,
+              "positive_pairs": 104624,
+              "rate": 0.06551549319137838,
+              "equal_cell_rate": 0.06614109461701057,
+              "mass": 827837.0
+            },
+            {
+              "relation": "RR",
+              "cis": true,
+              "positive_pairs": 279828,
+              "rate": 0.6826446468051269,
+              "equal_cell_rate": 0.6846698116489595,
+              "mass": 8625723.0
+            },
+            {
+              "relation": "GG",
+              "cis": false,
+              "positive_pairs": 12465,
+              "rate": 0.0013714269614832338,
+              "equal_cell_rate": 0.0013636343921136626,
+              "mass": 17329.0
+            },
+            {
+              "relation": "GR",
+              "cis": false,
+              "positive_pairs": 258855,
+              "rate": 0.031137462107494424,
+              "equal_cell_rate": 0.03086357659244276,
+              "mass": 393445.0
+            },
+            {
+              "relation": "RR",
+              "cis": false,
+              "positive_pairs": 1358024,
+              "rate": 0.19290079001283983,
+              "equal_cell_rate": 0.19025242271599688,
+              "mass": 2437445.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "block": 9,
+      "cells": 62,
+      "depth": 13022748,
+      "rho_min": 0.9016129032258065,
+      "rho_max": 1.0,
+      "widths": {
+        "500000": {
+          "positive_pairs": 2634253,
+          "mass": 13022748.0,
+          "depth_vs_equal_TV": 0.05573396196981043,
+          "diagonal_rate": 0.3014781903174353,
+          "backbone_pairs": 9732,
+          "backbone_positive_pairs": 9123,
+          "by_class": [
+            {
+              "relation": "GG",
+              "cis": true,
+              "positive_pairs": 11335,
+              "rate": 0.02548317759047476,
+              "equal_cell_rate": 0.025633436469444784,
+              "mass": 331861.0
+            },
+            {
+              "relation": "GR",
+              "cis": true,
+              "positive_pairs": 135766,
+              "rate": 0.06624922788953606,
+              "equal_cell_rate": 0.06624425093746941,
+              "mass": 862747.0
+            },
+            {
+              "relation": "RR",
+              "cis": true,
+              "positive_pairs": 563036,
+              "rate": 0.6869484075096899,
+              "equal_cell_rate": 0.6855158681883399,
+              "mass": 8945956.0
+            },
+            {
+              "relation": "GG",
+              "cis": false,
+              "positive_pairs": 12429,
+              "rate": 0.0013259874183236902,
+              "equal_cell_rate": 0.0013500056534313648,
+              "mass": 17268.0
+            },
+            {
+              "relation": "GR",
+              "cis": false,
+              "positive_pairs": 271145,
+              "rate": 0.030089732213201086,
+              "equal_cell_rate": 0.03039503743254369,
+              "mass": 391851.0
+            },
+            {
+              "relation": "RR",
+              "cis": false,
+              "positive_pairs": 1640542,
+              "rate": 0.18990346737877437,
+              "equal_cell_rate": 0.19086140131877086,
+              "mass": 2473065.0
+            }
+          ]
+        },
+        "1000000": {
+          "positive_pairs": 2034875,
+          "mass": 13022748.0,
+          "depth_vs_equal_TV": 0.047402704384406455,
+          "diagonal_rate": 0.3331040038554075,
+          "backbone_pairs": 6840,
+          "backbone_positive_pairs": 6485,
+          "by_class": [
+            {
+              "relation": "GG",
+              "cis": true,
+              "positive_pairs": 11335,
+              "rate": 0.02548317759047476,
+              "equal_cell_rate": 0.025633436469444784,
+              "mass": 331861.0
+            },
+            {
+              "relation": "GR",
+              "cis": true,
+              "positive_pairs": 105692,
+              "rate": 0.06624922788953605,
+              "equal_cell_rate": 0.06624425093746941,
+              "mass": 862747.0
+            },
+            {
+              "relation": "RR",
+              "cis": true,
+              "positive_pairs": 281452,
+              "rate": 0.6869484075096899,
+              "equal_cell_rate": 0.6855158681883399,
+              "mass": 8945956.0
+            },
+            {
+              "relation": "GG",
+              "cis": false,
+              "positive_pairs": 12429,
+              "rate": 0.0013259874183236902,
+              "equal_cell_rate": 0.0013500056534313648,
+              "mass": 17268.0
+            },
+            {
+              "relation": "GR",
+              "cis": false,
+              "positive_pairs": 256608,
+              "rate": 0.030089732213201093,
+              "equal_cell_rate": 0.03039503743254368,
+              "mass": 391851.0
+            },
+            {
+              "relation": "RR",
+              "cis": false,
+              "positive_pairs": 1367359,
+              "rate": 0.18990346737877437,
+              "equal_cell_rate": 0.19086140131877086,
+              "mass": 2473065.0
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "pooled": {
+    "500000": {
+      "positive_pairs": 14631056,
+      "mass": 143543810.0,
+      "depth_vs_equal_TV": 0.038246995217526905,
+      "diagonal_rate": 0.3491237971181063,
+      "backbone_pairs": 9732,
+      "backbone_positive_pairs": 9321,
+      "by_class": [
+        {
+          "relation": "GG",
+          "cis": true,
+          "positive_pairs": 35951,
+          "rate": 0.028730838341270163,
+          "equal_cell_rate": 0.028821553513453516,
+          "mass": 4124134.0
+        },
+        {
+          "relation": "GR",
+          "cis": true,
+          "positive_pairs": 406184,
+          "rate": 0.05928854055079074,
+          "equal_cell_rate": 0.05970485264568134,
+          "mass": 8510503.0
+        },
+        {
+          "relation": "RR",
+          "cis": true,
+          "positive_pairs": 1135605,
+          "rate": 0.6855290869038521,
+          "equal_cell_rate": 0.686453664385695,
+          "mass": 98403457.0
+        },
+        {
+          "relation": "GG",
+          "cis": false,
+          "positive_pairs": 112649,
+          "rate": 0.0013758169021708426,
+          "equal_cell_rate": 0.0013744163084644702,
+          "mass": 197490.0
+        },
+        {
+          "relation": "GR",
+          "cis": false,
+          "positive_pairs": 2150683,
+          "rate": 0.030756157301384177,
+          "equal_cell_rate": 0.030646667994910934,
+          "mass": 4414856.0
+        },
+        {
+          "relation": "RR",
+          "cis": false,
+          "positive_pairs": 10789984,
+          "rate": 0.1943195600005323,
+          "equal_cell_rate": 0.19299884515179494,
+          "mass": 27893370.0
+        }
+      ]
+    },
+    "1000000": {
+      "positive_pairs": 8405143,
+      "mass": 143543810.0,
+      "depth_vs_equal_TV": 0.0298345057642196,
+      "diagonal_rate": 0.38622541787068354,
+      "backbone_pairs": 6840,
+      "backbone_positive_pairs": 6626,
+      "by_class": [
+        {
+          "relation": "GG",
+          "cis": true,
+          "positive_pairs": 35951,
+          "rate": 0.028730838341270163,
+          "equal_cell_rate": 0.028821553513453516,
+          "mass": 4124134.0
+        },
+        {
+          "relation": "GR",
+          "cis": true,
+          "positive_pairs": 284565,
+          "rate": 0.05928854055079073,
+          "equal_cell_rate": 0.05970485264568135,
+          "mass": 8510503.0
+        },
+        {
+          "relation": "RR",
+          "cis": true,
+          "positive_pairs": 471516,
+          "rate": 0.685529086903852,
+          "equal_cell_rate": 0.6864536643856952,
+          "mass": 98403457.0
+        },
+        {
+          "relation": "GG",
+          "cis": false,
+          "positive_pairs": 112649,
+          "rate": 0.0013758169021708426,
+          "equal_cell_rate": 0.0013744163084644702,
+          "mass": 197490.0
+        },
+        {
+          "relation": "GR",
+          "cis": false,
+          "positive_pairs": 1810507,
+          "rate": 0.030756157301384163,
+          "equal_cell_rate": 0.03064666799491093,
+          "mass": 4414856.0
+        },
+        {
+          "relation": "RR",
+          "cis": false,
+          "positive_pairs": 5689955,
+          "rate": 0.19431956000053227,
+          "equal_cell_rate": 0.19299884515179463,
+          "mass": 27893370.0
+        }
+      ]
+    }
+  },
+  "depth_weighting": "p_pool and equal-cell alternatives; no final population weighting",
+  "total_rows": 143543810,
+  "cells": 621,
+  "exact_pooled_regression": true
+}

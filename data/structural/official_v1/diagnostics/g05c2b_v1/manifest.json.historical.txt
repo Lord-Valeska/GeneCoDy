@@ -1,0 +1,54 @@
+{
+  "accepted_return_zip_bytes": 5306,
+  "accepted_return_zip_sha256": "204e56adec844ae1b0a43918b0bd934a71bdf4f1e0a7f7012bfa70be8f778a64",
+  "contact_filtering": "NONE",
+  "coordinate": "C1 nominal; C2 optional exact decoder, not revalidated on cohort here",
+  "files": {
+    "SHA256SUMS": {
+      "bytes": 468,
+      "sha256": "21aced7cae70f5ef15d3333289279fbef418cfa8d9e7a6615973b146fbe9ce5e"
+    },
+    "TASK.md": {
+      "bytes": 4396,
+      "sha256": "f65755fcdab04d78e6e849b00e6c862e4aa72792ab13b3a9d5d44adcb929c668"
+    },
+    "exposure.py": {
+      "bytes": 6068,
+      "sha256": "2acbf85da904436d6945908b079bac71fc302eed5d34d988d4bd0816c2a07626"
+    },
+    "observation.py": {
+      "bytes": 3880,
+      "sha256": "e85b00a9608691f821e4c252a9d7a14b1bb6e0ac8bae172c24c57a2ad8de698a"
+    },
+    "pins.json": {
+      "bytes": 2560,
+      "sha256": "e9786c13fa9e27d88152f885f12292a851064ff348de8109f95c8cccfd37e942"
+    },
+    "run.py": {
+      "bytes": 6204,
+      "sha256": "d70733f8caeeb75d87a0e5f0aed5f166434db041d6644220de7f0404c93a6999"
+    },
+    "summary.json": {
+      "bytes": 42314,
+      "sha256": "294b72f9fb813560dfafdb2f9211369dd27f8cef290d977a4eba3058ab303cd7"
+    },
+    "test_observation.py": {
+      "bytes": 2881,
+      "sha256": "6590a706a9bb37352ebd3b1f3601b22cfef55c4dad5be6ade7791471af8510b3"
+    }
+  },
+  "final_resolution": "NOT_SELECTED",
+  "model_edge_weight": false,
+  "model_topology": "NOT_DEFINED",
+  "normalization": "NOT_DEFINED",
+  "not_part_of_raw_attribution_archive": true,
+  "observations_sha256": "e802cdf99400b034d046d9612c59f424c4163ca2fb678b06bc66121275ebf6ee",
+  "oe_used_as_edge_weight": false,
+  "one_mb_retained": true,
+  "raw_attribution_archive_manifest_sha256": "4eaf843de111c87be33086e811c100d2cccc5fddc28973e659160342134662c9",
+  "role": "formal observation interface and accepted diagnostic evidence",
+  "scope": "diagnostic only; no final resolution, topology, pseudobulk or model edge weight",
+  "source_head": "7d571e2b9b2b13e416d124105f3a67fff262b0a9",
+  "status": "G05C2B_OBSERVATION_API_ACCEPTED",
+  "summary_sha256": "294b72f9fb813560dfafdb2f9211369dd27f8cef290d977a4eba3058ab303cd7"
+}

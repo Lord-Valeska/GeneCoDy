@@ -1,0 +1,34 @@
+import unittest, json, re, tempfile
+from pathlib import Path
+import h5py
+import numpy as np
+import exposure as e
+import observation as o
+from run import metrics, P
+class Tests(unittest.TestCase):
+    def test_pins(self):
+        pins=json.loads((P/'pins.json').read_text());self.assertEqual(len(pins),20);self.assertTrue(all(re.fullmatch('[0-9a-f]{64}',x) for x in pins.values()))
+    def test_opportunity(self):
+        for a,b,c,d in [(0,4,0,4),(0,4,4,10),(1,5,2,8)]:
+            for s in range(1,10):self.assertEqual(e.ge(a,b,c,d,s),sum(y-x>=s for x in range(a,b) for y in range(c,d)))
+    def test_decode_overlap_and_c2(self):
+        # signatures 0,1 singleton; 2 is shared support (0,1)
+        members=np.array([[0,-1],[1,-1],[0,1]])
+        k=7*o.pair_id(np.array([2]),np.array([2]))+2
+        k2=7*o.pair_id(np.array([0]),np.array([1]))+2
+        with tempfile.TemporaryDirectory() as tmp,h5py.File(Path(tmp)/'tiny.h5','w') as h:
+            h['keys_C1']=k;h['counts_C1']=np.array([1]);h['delta_keys_C2_minus_C1']=np.r_[k2,k];h['delta_counts_C2_minus_C1']=np.array([1,-1]);p,m=o.decode_cell(h,members);np.testing.assert_array_equal(p,[0,1,2]);np.testing.assert_array_equal(m,[1,2,1]);p,m=o.decode_cell(h,members,convention='C2');np.testing.assert_array_equal(p,[1]);np.testing.assert_array_equal(m,[4])
+    def test_aggregation(self):
+        p,m,r,q,d,w=o.aggregate([(np.array([0]),np.array([4]),1,1),(np.array([1]),np.array([36]),9,1)]);np.testing.assert_array_equal(p,[0,1]);np.testing.assert_allclose(r,[.1,.9]);np.testing.assert_allclose(q,[.5,.5]);self.assertEqual(d,10);self.assertEqual(w,2)
+    def test_fractional_weights_no_drop(self):
+        p,m,r,q,d,w=o.aggregate([(np.array([0,1]),np.array([1,3]),1,.5),(np.array([2]),np.array([4]),1,2.)]);np.testing.assert_array_equal(p,[0,1,2]);np.testing.assert_allclose(r,[.05,.15,.8]);np.testing.assert_allclose(q,r)
+    def test_invalid_weights(self):
+        for w in [-1.,float('nan'),0.]:
+            with self.assertRaises(ValueError):o.aggregate([(np.array([0]),np.array([4]),1,w)])
+    def test_zero_weight_exclusion(self):
+        p,m,r,q,d,w=o.aggregate([(np.array([0]),np.array([4]),1,0),(np.array([1]),np.array([4]),1,1)]);np.testing.assert_array_equal(p,[1]);np.testing.assert_array_equal(r,[1.])
+    def test_projection(self):
+        p=np.array([0,1,2]);m=np.array([1,2,1]);k,v=o.project(p,m,np.array([0,0]));np.testing.assert_array_equal(k,[0]);np.testing.assert_array_equal(v,[4])
+    def test_metrics_includes_backbone_without_contact(self):
+        g={'ch':[np.array([0,0,0])],'cis':[np.ones(6)/6],'L':[np.ones(3)],'ng':2000,'trans_coef':0.};r=metrics(np.array([1]),np.array([4]),np.array([1.]),np.array([1.]),g,0,np.array([1,3]));self.assertEqual(r['backbone_pairs'],2);self.assertEqual(r['backbone_positive_pairs'],1);self.assertEqual(r['positive_pairs'],1)
+if __name__=='__main__':unittest.main()

@@ -1,0 +1,42 @@
+{
+  "distance_band_counts": [
+    32505716,
+    0,
+    25556941,
+    20461190,
+    22935494,
+    22519568,
+    19564901
+  ],
+  "cells": 621,
+  "gene_marginals_exact": true,
+  "ambiguous_C1_rows": 107821,
+  "ambiguous_C2_rows": 107822,
+  "changed_rows": 895,
+  "changed_endpoints": 895,
+  "C2_minus_C1_500k_pair_l1_mass4": 6980,
+  "exact_ordered_duplicate_rows": 29982,
+  "cis_lt1000": 0,
+  "status": "G05B_RAW_ATTRIBUTION_PASS",
+  "nuclear_rows": 143543810,
+  "matched_rows": 143776862,
+  "rejected_rows": [
+    92777,
+    1823,
+    138452
+  ],
+  "cache_path": "/data/projects/GeneCoDy_G05B_R1_work/observations.h5",
+  "cache_bytes": 236243061,
+  "cache_sha256": "4de74a5cce78917ad9651bbb58860d24b10de05b966b16c80e9d4814cdf335d5",
+  "spool_path": "/data/projects/GeneCoDy_G05B_R1_work/spool",
+  "spool_bytes": 1148350480,
+  "git_head": "7d571e2b9b2b13e416d124105f3a67fff262b0a9",
+  "normalization": "NOT_DEFINED",
+  "model_topology": "NOT_DEFINED",
+  "final_resolution": "NOT_SELECTED",
+  "coordinate": "C1 nominal, C2 sensitivity, export unverified",
+  "motif_test": "NOT_RUN",
+  "mappability": "NOT_ESTIMATED",
+  "no_new_filters": true,
+  "cache_manifest_sha256": "fcde75aeb31004e112c914101a57fdd71fec0eacfbe187590af5311971abd172"
+}

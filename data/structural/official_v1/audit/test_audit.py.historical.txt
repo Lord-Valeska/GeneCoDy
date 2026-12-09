@@ -1,0 +1,31 @@
+import unittest,json,re
+import numpy as np
+import audit as a
+import observation as o
+
+class AuditTests(unittest.TestCase):
+    def test_select_sparse(self):
+        np.testing.assert_array_equal(a.select([1,4,9],[2,8,5],[0,1,3,4,9,10]),[0,2,0,8,5,0])
+        np.testing.assert_array_equal(a.select([],[],[0,7]),[0,0])
+    def test_endpoint_diagonal_twice(self):
+        p=o.pair_id(np.array([0,0,1]),np.array([0,1,2]));np.testing.assert_array_equal(a.marginal(p,np.array([4,8,12]),3),[16,20,12])
+    def test_signed_overlap_delta(self):
+        members=np.array([[0,-1],[1,-1],[2,-1],[0,1]])
+        k=7*o.pair_id(np.array([0,3]),np.array([2,2]))+2
+        p,m=a.signed_delta(k,np.array([-1,1]),members)
+        np.testing.assert_array_equal(a.select(p,m,o.pair_id(np.array([0,1]),np.array([2,2]))),[-2,2]);np.testing.assert_array_equal(a.marginal(p,m,3),[-2,2,0])
+    def test_signed_diagonal_delta(self):
+        members=np.array([[0,-1],[1,-1],[0,1]])
+        k=7*o.pair_id(np.array([0,2]),np.array([0,2]))+2
+        p,m=a.signed_delta(k,np.array([-1,1]),members)
+        np.testing.assert_array_equal(a.select(p,m,np.array([0,1,2])),[-3,2,1]);np.testing.assert_array_equal(a.marginal(p,m,2),[-4,4])
+    def test_bad_delta(self):
+        with self.assertRaises(ValueError):a.signed_delta(np.array([1]),np.array([1]),np.array([[0,-1]]))
+    def test_empty_delta(self):
+        p,m=a.signed_delta(np.array([],np.int64),np.array([],np.int64),np.array([[0,-1]]));self.assertEqual(len(p),0);self.assertEqual(len(m),0)
+    def test_real_package_pins(self):
+        pins=json.loads((a.P/'pins.json').read_text());self.assertEqual(len(pins),22);self.assertTrue(all(re.fullmatch('[0-9a-f]{64}',v) for v in pins.values()))
+    def test_geometry_row(self):
+        def node(s,t,gap=0):return {'gene_id':'g','chrom':'chr1','fragments_json':json.dumps([[s,t]]),'support_bp':str(t-s),'gap_bp':str(gap),'centromere_bp':'0','blacklist_bp':'0'}
+        nodes=[node(0,9),node(9,100009,1)];g={'ch':[np.zeros(2,int)],'L':[np.array([9.,100000.])],'cis':[np.array([0.,1e-9,0.])],'trans_coef':0.,'ng':2};rr=a.make_rows(nodes,[{'boundary_count':'1','overlap_boundary_count':'0'}],g,np.array([1]),np.array([0]),np.array([0,8]),np.array([0,8]),np.array([0]));self.assertEqual(rr[0]['min_support_bp'],9);self.assertEqual(rr[0]['any_gap'],1);self.assertEqual(a.stats(rr)['zero_endpoint_mass'],1)
+if __name__=='__main__':unittest.main(verbosity=2)

@@ -1,0 +1,57 @@
+{
+  "observation_interface_v1/SHA256SUMS": {
+    "bytes": 468,
+    "identical_elsewhere": [],
+    "sha256": "21aced7cae70f5ef15d3333289279fbef418cfa8d9e7a6615973b146fbe9ce5e"
+  },
+  "observation_interface_v1/TASK.md": {
+    "bytes": 4396,
+    "identical_elsewhere": [
+      "official_v1/diagnostics/TASK.md.G05C2B.historical.txt"
+    ],
+    "sha256": "f65755fcdab04d78e6e849b00e6c862e4aa72792ab13b3a9d5d44adcb929c668"
+  },
+  "observation_interface_v1/exposure.py": {
+    "bytes": 6068,
+    "identical_elsewhere": [
+      "official_v1/audit/exposure.py.historical.txt"
+    ],
+    "sha256": "2acbf85da904436d6945908b079bac71fc302eed5d34d988d4bd0816c2a07626"
+  },
+  "observation_interface_v1/manifest.json": {
+    "bytes": 2150,
+    "identical_elsewhere": [],
+    "sha256": "b358ff78914278badd678588029eb8be129a0a58a04d2843533baa1775301f7a"
+  },
+  "observation_interface_v1/observation.py": {
+    "bytes": 3880,
+    "identical_elsewhere": [
+      "official_v1/audit/observation.py.historical.txt"
+    ],
+    "sha256": "e85b00a9608691f821e4c252a9d7a14b1bb6e0ac8bae172c24c57a2ad8de698a"
+  },
+  "observation_interface_v1/pins.json": {
+    "bytes": 2560,
+    "identical_elsewhere": [],
+    "sha256": "e9786c13fa9e27d88152f885f12292a851064ff348de8109f95c8cccfd37e942"
+  },
+  "observation_interface_v1/run.py": {
+    "bytes": 6204,
+    "identical_elsewhere": [
+      "official_v1/diagnostics/run.py.G05C2B.historical.txt"
+    ],
+    "sha256": "d70733f8caeeb75d87a0e5f0aed5f166434db041d6644220de7f0404c93a6999"
+  },
+  "observation_interface_v1/summary.json": {
+    "bytes": 42314,
+    "identical_elsewhere": [],
+    "sha256": "294b72f9fb813560dfafdb2f9211369dd27f8cef290d977a4eba3058ab303cd7"
+  },
+  "observation_interface_v1/test_observation.py": {
+    "bytes": 2881,
+    "identical_elsewhere": [
+      "official_v1/diagnostics/test_observation.py.G05C2B.historical.txt"
+    ],
+    "sha256": "6590a706a9bb37352ebd3b1f3601b22cfef55c4dad5be6ade7791471af8510b3"
+  }
+}

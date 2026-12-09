@@ -1,0 +1,77 @@
+{
+  "accepted_diagnostic_evidence": {
+    "G05C2A": {
+      "matches": [
+        "diagnostics/g05c2a_v1/summary.json"
+      ],
+      "sha256": "6b301160da03e000bce462de14603611a50f0a024cd50043368509d9e2bb1719"
+    },
+    "G05C2B": {
+      "matches": [
+        "observation_interface_v1/summary.json"
+      ],
+      "sha256": "294b72f9fb813560dfafdb2f9211369dd27f8cef290d977a4eba3058ab303cd7"
+    },
+    "G05C3": {
+      "matches": [
+        "official_v1/audit/summary.json"
+      ],
+      "sha256": "a8418fc412eadc27345f8366004928a81dea0c1545dda87750839762df3a8249"
+    }
+  },
+  "duplicate_groups": 6,
+  "head": "7d571e2b9b2b13e416d124105f3a67fff262b0a9",
+  "no_changes": true,
+  "observation_interface_v1_files": 9,
+  "protected": {
+    "data/HWG.h5ad": "4b08a94d9fa49a659b0b947a4e188664e3c158795267603c84a39d8a26fe2cbd",
+    "data/functional/cd34_2000_v1/genes.tsv": "498946a670ad4d7363e81c64fcd7bfa5f61c5f0b9e3d8cb20b7bd824c6b68bbc",
+    "data/functional/cd34_2000_v1/graph.h5": "2051b20580972ad6904e0b8e56c7a7df6ead73603ca20c22099c06d0a865b3c7",
+    "data/functional/hwg_unified_v1/graph.h5": "f80328a9fdafd43049c43d5cae5207e4e6e6371530b3cdb81f1953e5cc63d5e0",
+    "data/pseudotime/official_v1/cells.tsv": "5ad861aedff575fb06eee5df4cf378e3598f09e71d5bb8e6f748a936349018d4",
+    "data/pseudotime/official_v1/manifest.json": "4b11cfe2a8236cc3009246418f9ec49001c7366160c9ab0ed0f1dab7373f071f",
+    "data/reference/GRCh38.p14/ensembl_113/chrom.sizes": "4dbf90ea764f59b59aea0ab218efe35df77431325dc2fae2a3f85fe92791a71f",
+    "data/reference/GRCh38.p14/ensembl_113/genes_e113_primary_0based.tsv": "eaa4bc00939fb92db7b22ccb5bb9ae1e47d4371bfc007ffd22834810390cf105",
+    "data/structural/official_v1/archive_manifest.json": "9afdaf58d8a156cdc996734fc4cef99b5d12f85dccb7c9afd02d8c999d63d811",
+    "data/structural/raw_attribution_v1/archive_manifest.json": "4eaf843de111c87be33086e811c100d2cccc5fddc28973e659160342134662c9",
+    "data/structural/raw_attribution_v1/observations_v1/atoms.tsv": "3cdbef8146db76e6535c8b9e8fa7576c84183259a065ea1c2f4630ffb9bab620",
+    "data/structural/raw_attribution_v1/observations_v1/backbone/boundaries_500k.tsv": "73371c319ed6f9e243d14a6d2708423b9f22cc547cf3384ee9f67fda5b1a5a93",
+    "data/structural/raw_attribution_v1/observations_v1/backbone/edges_1Mb.tsv": "03c62944aa93237bc15a36dee67aa6424bb1bf2a83e8abbb945016fa7be9e47b",
+    "data/structural/raw_attribution_v1/observations_v1/backbone/edges_500k.tsv": "fea8c589bfaa51bfaaa9031e1d5ff268a1d54544b536ac7a88491c50aad9b815",
+    "data/structural/raw_attribution_v1/observations_v1/backbone/segments_500k.tsv": "ef40c56aeb61e13666e98dc6093354f90ae9a04a9e811b9fa8f3f79daded9159",
+    "data/structural/raw_attribution_v1/observations_v1/cell_axis.tsv": "5ad861aedff575fb06eee5df4cf378e3598f09e71d5bb8e6f748a936349018d4",
+    "data/structural/raw_attribution_v1/observations_v1/nodes_1Mb.tsv": "80d13350714cf70cd14165ffe156aa01eeb203b8c1916976891b7624faf67b3e",
+    "data/structural/raw_attribution_v1/observations_v1/nodes_500k.tsv": "ed3ccb2c877a5a901d3c6e4fbc7cc677d72b9d75cc9617f39591adc71b6f84f8",
+    "data/structural/raw_attribution_v1/observations_v1/observations.h5": "e802cdf99400b034d046d9612c59f424c4163ca2fb678b06bc66121275ebf6ee",
+    "data/structural/raw_attribution_v1/observations_v1/parent.tsv": "d58f366f429038a6462f3a5398294f6cada890bb7e7ebbe9ce1a8ad5760b25ac",
+    "data/structural/raw_attribution_v1/observations_v1/signatures.tsv": "669767a7343d29d29486a04636184c727de0e0f068bd34c223e0b4b4dc3f0bd5",
+    "docs/GeneCoDy_Official_Functional_Network_Contract_v1.0.md": "1076db2ec6dad6613756f7ecc5db98466c348b5fa03dc5b7b2876666a6112429",
+    "docs/GeneCoDy_Official_Pseudotime_Contract_v1.0.md": "dcdf43b5a870085f61cb2cdacc940a5bab53797c5c69c6a319c6c6595b543a10"
+  },
+  "reference_hits": 116,
+  "status": "G05D2_STRUCTURAL_INVENTORY_PASS",
+  "top_level": {
+    "diagnostics": {
+      "bytes": 38481,
+      "files": 8
+    },
+    "observation_interface_v1": {
+      "bytes": 70921,
+      "files": 9
+    },
+    "official_v1": {
+      "bytes": 2067337,
+      "files": 20
+    },
+    "raw_attribution_v1": {
+      "bytes": 1408652430,
+      "files": 676
+    }
+  },
+  "total_bytes": 1410829169,
+  "total_files": 713,
+  "verified_archives": {
+    "official_v1": 20,
+    "raw_attribution_v1": 676
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "CD-0722-1": {
+    "path": "/data/data/hic/human/normal/single_cell/blood/GSE238001_CD34/raw/GSM7657704_contact_CD-HiC-0722-1.pairs.gz",
+    "bytes": 4707767058,
+    "sha256": "2d07d5181bb77d511a9c4972de5f3f7f32ed8ab3778e92a95292df37f36b3921",
+    "data_rows": 443383262,
+    "cohort_size": 264
+  },
+  "CD-0722-2": {
+    "path": "/data/data/hic/human/normal/single_cell/blood/GSE238001_CD34/raw/GSM7657706_contact_CD-HiC-0722-2.pairs.gz",
+    "bytes": 4239770625,
+    "sha256": "457b77a9873c65a17206e447873635213a3409fab3e1c34378fc294beb45cfb7",
+    "data_rows": 398313228,
+    "cohort_size": 266
+  },
+  "CD-0722-4": {
+    "path": "/data/data/hic/human/normal/single_cell/blood/GSE238001_CD34/raw/GSM7657708_contact_CD-HiC-0722-4.pairs.gz",
+    "bytes": 5188238519,
+    "sha256": "ce2174300f360962bc6f6cc67f9d740cdfa81a1f0bbaed352077ef7f0a96de6d",
+    "data_rows": 490083859,
+    "cohort_size": 307
+  }
+}

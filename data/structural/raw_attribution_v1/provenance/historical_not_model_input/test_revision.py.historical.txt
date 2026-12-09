@@ -1,0 +1,67 @@
+import tempfile, unittest, json, shutil
+from pathlib import Path
+from unittest.mock import patch
+import numpy as np
+import h5py
+import build_cache as b, backbone as bb, run
+
+def gene(g,c,a,e):return {'gene_id':g,'chrom':c,'start0':str(a),'end0':str(e)}
+def toy():return b.Geometry([gene('A','chr1',100,300),gene('B','chr1',200,400),gene('C','chr2',100,200)],{'chr1':1300000,'chr2':700000})
+class Tests(unittest.TestCase):
+    def test_actual_pins(self):
+        pins,a,m=run.validate_pins();self.assertEqual(len(pins),10);self.assertEqual(len(m['spool_files']),621)
+        for fn,old in [('old_nodes_500k.tsv','nodes_500k.tsv'),('old_signatures.tsv','signatures.tsv')]:run.verify(run.P/fn,m['files'][old]['sha256'],m['files'][old]['bytes'])
+    def test_actual_geometry_backbone_and_old_projection(self):
+        g=run.make_geometry();self.assertEqual((g.n,len(g.coarse)),(9756,6864))
+        with tempfile.TemporaryDirectory() as t:
+            p=Path(t);o=p/'bb';o.mkdir();run.write_geometry(g,p)
+            q=bb.geometry(p,run.P/'chrom.sizes',run.P/'genes.tsv',o);self.assertEqual((q['500k']['edges'],q['1Mb']['edges']),(9732,6840));self.assertTrue(q['coarse_projection_exact']);self.assertEqual(q['500k']['components'],24);self.assertEqual(q['1Mb']['components'],24)
+            old=p/'old';old.mkdir();shutil.copyfile(run.P/'old_nodes_500k.tsv',old/'nodes_500k.tsv');shutil.copyfile(run.P/'old_signatures.tsv',old/'signatures.tsv');m=run.old_signature_map(g,old);self.assertEqual(len(m),9807);self.assertEqual(len(set(m)),8197)
+    def test_region_separation_and_nesting(self):
+        g=toy();x=g.lookup(np.array([99,100,199,200,299,300,399,400,499999,500000]));self.assertEqual(x.tolist(),[3,0,0,g.n,g.n,1,1,4,4,5]);self.assertNotEqual(g.parent[3],g.parent[4]);self.assertEqual(g.parent[4],g.parent[5]);self.assertTrue(all(len(n['fragments'])==1 for n in g.nodes+g.coarse));self.assertEqual(g.lookup(np.array([1300000]))[0],g.regions['chr2',0,100]);
+    def test_overlap_moment(self):
+        g=toy();k,c=b.signature_counts(np.array([g.n]),np.array([g.n]),np.array([1]));pk,m,s=b.fractional(k,c,g.members);u,v=b.unpair(pk//7);self.assertEqual({(int(i),int(j)):(int(x),int(y)) for i,j,x,y in zip(u,v,m,s)},{(0,0):(1,1),(0,1):(2,4),(1,1):(1,1)})
+    def test_scalar_attribution(self):
+        g=toy();rng=np.random.default_rng(41);A=rng.integers(0,g.s,1000);B=rng.integers(0,g.s,1000);band=rng.integers(0,7,1000);k,c=b.signature_counts(A,B,band)
+        for par in (None,g.parent):
+            expected={}
+            for a,z,q in zip(A,B,band):
+                mm={};aa=g.signatures[a];bb=g.signatures[z]
+                for i in aa:
+                    for j in bb:
+                        u,v=(int(par[i]),int(par[j])) if par is not None else (i,j);key=7*(max(u,v)*(max(u,v)+1)//2+min(u,v))+q;mm[key]=mm.get(key,0)+4//(len(aa)*len(bb))
+                for key,w in mm.items():
+                    x,y=expected.get(key,(0,0));expected[key]=(x+w,y+w*w)
+            pk,m,s=b.fractional(k,c,g.members,par);self.assertEqual(dict(zip(pk,zip(m,s))),expected);self.assertEqual(m.sum(),4000)
+    def test_spool_to_hdf5_and_projection(self):
+        g=toy()
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d);w=p/'work';w.mkdir();sp=p/'spool';sp.mkdir();off=[{'author_cell_id':'cell1','library':b.LIBS[0],'cell_type':b.TYPES[0]}]
+            # Include overlap, C1/C2 boundary change, repeated contact, trans contact, two sides of a masked grid.
+            x=np.array([99,199,201,399,499999,499999,10,401]);y=np.array([401,300,205,700000,1300100,1300100,1300050,11]);raw=np.column_stack((x,y)).astype('<u4');raw.tofile(sp/'0000.bin');cx,px=g.chrpos(x);cy,py=g.chrpos(y);band=np.where(cx==cy,1+np.searchsorted(b.BANDS,np.abs(px-py),side='right'),0);tot=np.bincount(band,minlength=7);marg=np.array([b.inclusive(g.lookup(x+v),g.lookup(y+v),g)[0][:g.ng] for v in range(2)])
+            b.write_tsv(p/(b.LIBS[0]+'_cells.tsv'),[dict(author_cell_id='cell1',nuclear_cis=int(tot[1:].sum()),nuclear_trans=int(tot[0]))]);b.write_tsv(p/'selected_gene_marginals.tsv',[dict(gene_id=r['gene_id'],C1_Y=int(marg[0,i]),C2_Y=int(marg[1,i])) for i,r in enumerate(g.genes)])
+            # Independent old mask grouping, distinct region IDs within a chromosome/grid collapsed.
+            mapping={};nm=list(range(g.ng))
+            for r in g.nodes[g.ng:]:
+                k=(r['chrom'],r['grid_index']);mapping.setdefault(k,g.ng+len(mapping));nm.append(mapping[k])
+            mp=np.array(nm+[g.ng+len(mapping)],np.int64);self.assertEqual(len(mp),g.s)
+            from collections import Counter
+            def scalar(conv):
+                c=Counter()
+                for a,z,q in zip(g.lookup(x+conv),g.lookup(y+conv),band):
+                    u,v=sorted((mp[a],mp[z]));c[7*(v*(v+1)//2+u)+q]+=1
+                return np.array(sorted(c)),np.array([c[k] for k in sorted(c)])
+            k,c=scalar(0);k2,c2=scalar(1);dk,dv=b.grouped(np.r_[k,k2],np.r_[-c,c2]);nz=dv!=0
+            with h5py.File(p/'old.h5','w') as h:
+                c0=h.create_group('cells/0000');c0['keys_C1']=k;c0['counts_C1']=c;c0['delta_keys_C2_minus_C1']=dk[nz];c0['delta_counts_C2_minus_C1']=dv[nz];c0['gene_inclusive_C1']=marg[0];c0['gene_inclusive_C2']=marg[1]
+            with patch.object(b,'P',p),patch.object(b,'EXPECTED',tot),h5py.File(p/'old.h5','r') as old:
+                result=b.build(g,off,np.array([[len(x),len(x),0,0,0]]),w,sp,old,mp)
+            self.assertEqual(result['cells'],1);self.assertEqual(result['exact_ordered_duplicate_rows'],1);self.assertTrue(result['gene_marginals_exact'])
+            with h5py.File(w/'observations.h5','r') as h:self.assertEqual(h['cells/0000/counts_C1'][:].sum(),len(x));self.assertEqual(h['pooled_C1_500000/mass4'][:].sum(),4*len(x));self.assertEqual(h['pooled_C1_1000000/mass4'][:].sum(),4*len(x))
+    def test_hash_gate(self):
+        with tempfile.TemporaryDirectory() as t:
+            p=Path(t)/'x';p.write_text('abc');h=b.sha(p);run.verify(p,h)
+            with self.assertRaises(ValueError):run.verify(p,h[:-1])
+            p.write_text('xyz')
+            with self.assertRaises(ValueError):run.verify(p,h)
+if __name__=='__main__':unittest.main(verbosity=2)

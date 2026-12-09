@@ -1,0 +1,108 @@
+{
+  "mapping": {
+    "diagnostics/g05c2a_v1/SHA256SUMS": {
+      "action": "copied",
+      "bytes": 79,
+      "destination": "official_v1/diagnostics/g05c2a_v1/SHA256SUMS.historical.txt",
+      "sha256": "71c0141b6181b4ea21642a21f1e822d874b2843f66f882fc53f23d26b26d47f8"
+    },
+    "diagnostics/g05c2a_v1/manifest.json": {
+      "action": "copied",
+      "bytes": 1855,
+      "destination": "official_v1/diagnostics/g05c2a_v1/manifest.json.historical.txt",
+      "sha256": "94faec40530de38732ceb6ce13384b094ad184ffffd755ec66ea6257c1281d33"
+    },
+    "diagnostics/g05c2a_v1/source/SHA256SUMS": {
+      "action": "copied",
+      "bytes": 311,
+      "destination": "official_v1/diagnostics/g05c2a_v1/source/SHA256SUMS.historical.txt",
+      "sha256": "0147f85254d3b40b0425182ffb0fb3b178b8088fe80c72123bbbda3d3a927fda"
+    },
+    "diagnostics/g05c2a_v1/source/TASK.md": {
+      "action": "copied",
+      "bytes": 4661,
+      "destination": "official_v1/diagnostics/g05c2a_v1/source/TASK.md.historical.txt",
+      "sha256": "5de4ac8b50de12fccc5b3509dfde078b7dabf09957209d262693f34986238fc6"
+    },
+    "diagnostics/g05c2a_v1/source/diagnose.py": {
+      "action": "copied",
+      "bytes": 10247,
+      "destination": "official_v1/diagnostics/g05c2a_v1/source/diagnose.py.historical.txt",
+      "sha256": "152c8ddd6ef36772cf822ec3d750f91ff03de79fbb4e4f14eef0d9b6936f5399"
+    },
+    "diagnostics/g05c2a_v1/source/pins.json": {
+      "action": "copied",
+      "bytes": 2265,
+      "destination": "official_v1/diagnostics/g05c2a_v1/source/pins.json.historical.txt",
+      "sha256": "4660fa5ccddb7c380903683e389e35411e5b79f35beb250296ac18da0d6171e2"
+    },
+    "diagnostics/g05c2a_v1/source/test_diagnose.py": {
+      "action": "copied",
+      "bytes": 1225,
+      "destination": "official_v1/diagnostics/g05c2a_v1/source/test_diagnose.py.historical.txt",
+      "sha256": "274a95754593e4d9266d730758a680f9f0e56c23131d9fc2d9da3084058a0006"
+    },
+    "diagnostics/g05c2a_v1/summary.json": {
+      "action": "copied",
+      "bytes": 17838,
+      "destination": "official_v1/diagnostics/g05c2a_v1/summary.json",
+      "sha256": "6b301160da03e000bce462de14603611a50f0a024cd50043368509d9e2bb1719"
+    },
+    "observation_interface_v1/SHA256SUMS": {
+      "action": "copied",
+      "bytes": 468,
+      "destination": "official_v1/diagnostics/g05c2b_v1/SHA256SUMS.historical.txt",
+      "sha256": "21aced7cae70f5ef15d3333289279fbef418cfa8d9e7a6615973b146fbe9ce5e"
+    },
+    "observation_interface_v1/TASK.md": {
+      "action": "existing_identical_historical_copy",
+      "bytes": 4396,
+      "destination": "official_v1/diagnostics/TASK.md.G05C2B.historical.txt",
+      "sha256": "f65755fcdab04d78e6e849b00e6c862e4aa72792ab13b3a9d5d44adcb929c668"
+    },
+    "observation_interface_v1/exposure.py": {
+      "action": "existing_identical_historical_copy",
+      "bytes": 6068,
+      "destination": "official_v1/audit/exposure.py.historical.txt",
+      "sha256": "2acbf85da904436d6945908b079bac71fc302eed5d34d988d4bd0816c2a07626"
+    },
+    "observation_interface_v1/manifest.json": {
+      "action": "copied",
+      "bytes": 2150,
+      "destination": "official_v1/diagnostics/g05c2b_v1/manifest.json.historical.txt",
+      "sha256": "b358ff78914278badd678588029eb8be129a0a58a04d2843533baa1775301f7a"
+    },
+    "observation_interface_v1/observation.py": {
+      "action": "existing_identical_historical_copy",
+      "bytes": 3880,
+      "destination": "official_v1/audit/observation.py.historical.txt",
+      "sha256": "e85b00a9608691f821e4c252a9d7a14b1bb6e0ac8bae172c24c57a2ad8de698a"
+    },
+    "observation_interface_v1/pins.json": {
+      "action": "copied",
+      "bytes": 2560,
+      "destination": "official_v1/diagnostics/g05c2b_v1/pins.json.historical.txt",
+      "sha256": "e9786c13fa9e27d88152f885f12292a851064ff348de8109f95c8cccfd37e942"
+    },
+    "observation_interface_v1/run.py": {
+      "action": "existing_identical_historical_copy",
+      "bytes": 6204,
+      "destination": "official_v1/diagnostics/run.py.G05C2B.historical.txt",
+      "sha256": "d70733f8caeeb75d87a0e5f0aed5f166434db041d6644220de7f0404c93a6999"
+    },
+    "observation_interface_v1/summary.json": {
+      "action": "copied",
+      "bytes": 42314,
+      "destination": "official_v1/diagnostics/g05c2b_v1/summary.json",
+      "sha256": "294b72f9fb813560dfafdb2f9211369dd27f8cef290d977a4eba3058ab303cd7"
+    },
+    "observation_interface_v1/test_observation.py": {
+      "action": "existing_identical_historical_copy",
+      "bytes": 2881,
+      "destination": "official_v1/diagnostics/test_observation.py.G05C2B.historical.txt",
+      "sha256": "6590a706a9bb37352ebd3b1f3601b22cfef55c4dad5be6ade7791471af8510b3"
+    }
+  },
+  "note": "Original historical checksums and manifests refer to pre-migration filenames; mapping verifies byte identity. Never execute historical source text.",
+  "status": "HISTORICAL_EVIDENCE_ONLY"
+}

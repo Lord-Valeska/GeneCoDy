@@ -1,0 +1,218 @@
+{
+  "backbone_separate": true,
+  "coarse_cache_status": "historical_only_not_model_input",
+  "contract_installed": true,
+  "contract_path": "docs/GeneCoDy_Official_Structural_Network_Contract_v1.0.md",
+  "contract_sha256": "26c42cc728eb4ff61ed396449b310247828dfa319e28b4c7f3eef471cddeecb5",
+  "coordinate": "C1 nominal; C2 sensitivity only",
+  "files": {
+    "README.md": {
+      "bytes": 2440,
+      "sha256": "f4b37942eb297bf079cc700adf55f8d2b4ecb71591bfc2c9df1d56facc84d7b1"
+    },
+    "__init__.py": {
+      "bytes": 109,
+      "sha256": "98de56a6ab94cca7cae20db3c516fba39983c295c60185d77f57cff084d576cb"
+    },
+    "api.py": {
+      "bytes": 3271,
+      "sha256": "da9533268e33941d19129ffe5ed7da7ae511a5c18d5a217c3ea563e3c3a7ee59"
+    },
+    "audit/SHA256SUMS": {
+      "bytes": 249,
+      "sha256": "5a9d0eb85d751ffeb6b85efa6a0bb5df18e0380e5d120a077a9cd3e9a17e075d"
+    },
+    "audit/TASK.md.historical.txt": {
+      "bytes": 5790,
+      "sha256": "f4fa58073d732eea4de4c30f0465006c50553ba57f86e3d33de51ae05624739c"
+    },
+    "audit/all_backbone.tsv": {
+      "bytes": 1921471,
+      "sha256": "46b022c40e1e43440e7dbbd7e5b0f1bd9b593e3eb9be1d7a73d9cd1074af8443"
+    },
+    "audit/audit.py.historical.txt": {
+      "bytes": 10179,
+      "sha256": "3ec9c1febf50971d63c4fde8635af2da7234df9f4761fdb680f7c4ebe0b63832"
+    },
+    "audit/exposure.py.historical.txt": {
+      "bytes": 6068,
+      "sha256": "2acbf85da904436d6945908b079bac71fc302eed5d34d988d4bd0816c2a07626"
+    },
+    "audit/observation.py.historical.txt": {
+      "bytes": 3880,
+      "sha256": "e85b00a9608691f821e4c252a9d7a14b1bb6e0ac8bae172c24c57a2ad8de698a"
+    },
+    "audit/pins.json.historical.txt": {
+      "bytes": 2864,
+      "sha256": "08e379eba0a790da0bb2030dc683565e88124c20d5b0bb9fd7a3a0560d2377e7"
+    },
+    "audit/summary.json": {
+      "bytes": 3656,
+      "sha256": "a8418fc412eadc27345f8366004928a81dea0c1545dda87750839762df3a8249"
+    },
+    "audit/test_audit.py.historical.txt": {
+      "bytes": 2422,
+      "sha256": "d2c3b0a45e56dd18bb6c62070acb933e243ddd637fedb7e3c2e4af5361c5a2bd"
+    },
+    "audit/zero_backbone_C1.tsv": {
+      "bytes": 75119,
+      "sha256": "561520c93178a9928b31b69e64c5949971124bcde8b689936c5382678d20d896"
+    },
+    "diagnostics/TASK.md.G05C2B.historical.txt": {
+      "bytes": 4396,
+      "sha256": "f65755fcdab04d78e6e849b00e6c862e4aa72792ab13b3a9d5d44adcb929c668"
+    },
+    "diagnostics/accepted_receipts.json": {
+      "bytes": 716,
+      "sha256": "2fa6386a89e12b7bbf9a155d7305612ddea70a64fa29a72331db767cc4769ac7"
+    },
+    "diagnostics/directory_audit/G05D_archive_manifest.historical.txt": {
+      "bytes": 6801,
+      "sha256": "9afdaf58d8a156cdc996734fc4cef99b5d12f85dccb7c9afd02d8c999d63d811"
+    },
+    "diagnostics/directory_audit/SHA256SUMS": {
+      "bytes": 412,
+      "sha256": "5399c5daa8c8f5377b8b98e20d3b5a02a77a8103c87778cf5df82b3fa0828ee7"
+    },
+    "diagnostics/directory_audit/duplicates.json": {
+      "bytes": 1369,
+      "sha256": "8592e7f609a8953da530c0f08744686f3dc479c0020850060deff09af1d6c399"
+    },
+    "diagnostics/directory_audit/inventory.json": {
+      "bytes": 118038,
+      "sha256": "2fdd4340643457cb144460f2d05a77fdd7950349a09d327db399f0e1c71a3c2c"
+    },
+    "diagnostics/directory_audit/legacy_interface.json": {
+      "bytes": 1956,
+      "sha256": "afc0f61e8cf4bd5d6bea87b335cce76e0742e3a3d47f45793acd1b6392f9991f"
+    },
+    "diagnostics/directory_audit/migration_receipt.json": {
+      "bytes": 4897,
+      "sha256": "0ea58f9af1b57783f13e7795b59fa6d7e8351ee084696f8f76293a2d131fcd13"
+    },
+    "diagnostics/directory_audit/references.json": {
+      "bytes": 41735,
+      "sha256": "4e593e53b060c9ea873a1ba185755634100855048946aa6fd35906b9953bf643"
+    },
+    "diagnostics/directory_audit/summary.json": {
+      "bytes": 4294,
+      "sha256": "af53e9279145811e23f88f187c61d5650db9eb88eb409d973d03526303fc40ff"
+    },
+    "diagnostics/g05c2a_v1/SHA256SUMS.historical.txt": {
+      "bytes": 79,
+      "sha256": "71c0141b6181b4ea21642a21f1e822d874b2843f66f882fc53f23d26b26d47f8"
+    },
+    "diagnostics/g05c2a_v1/manifest.json.historical.txt": {
+      "bytes": 1855,
+      "sha256": "94faec40530de38732ceb6ce13384b094ad184ffffd755ec66ea6257c1281d33"
+    },
+    "diagnostics/g05c2a_v1/source/SHA256SUMS.historical.txt": {
+      "bytes": 311,
+      "sha256": "0147f85254d3b40b0425182ffb0fb3b178b8088fe80c72123bbbda3d3a927fda"
+    },
+    "diagnostics/g05c2a_v1/source/TASK.md.historical.txt": {
+      "bytes": 4661,
+      "sha256": "5de4ac8b50de12fccc5b3509dfde078b7dabf09957209d262693f34986238fc6"
+    },
+    "diagnostics/g05c2a_v1/source/diagnose.py.historical.txt": {
+      "bytes": 10247,
+      "sha256": "152c8ddd6ef36772cf822ec3d750f91ff03de79fbb4e4f14eef0d9b6936f5399"
+    },
+    "diagnostics/g05c2a_v1/source/pins.json.historical.txt": {
+      "bytes": 2265,
+      "sha256": "4660fa5ccddb7c380903683e389e35411e5b79f35beb250296ac18da0d6171e2"
+    },
+    "diagnostics/g05c2a_v1/source/test_diagnose.py.historical.txt": {
+      "bytes": 1225,
+      "sha256": "274a95754593e4d9266d730758a680f9f0e56c23131d9fc2d9da3084058a0006"
+    },
+    "diagnostics/g05c2a_v1/summary.json": {
+      "bytes": 17838,
+      "sha256": "6b301160da03e000bce462de14603611a50f0a024cd50043368509d9e2bb1719"
+    },
+    "diagnostics/g05c2b_v1/SHA256SUMS.historical.txt": {
+      "bytes": 468,
+      "sha256": "21aced7cae70f5ef15d3333289279fbef418cfa8d9e7a6615973b146fbe9ce5e"
+    },
+    "diagnostics/g05c2b_v1/manifest.json.historical.txt": {
+      "bytes": 2150,
+      "sha256": "b358ff78914278badd678588029eb8be129a0a58a04d2843533baa1775301f7a"
+    },
+    "diagnostics/g05c2b_v1/pins.json.historical.txt": {
+      "bytes": 2560,
+      "sha256": "e9786c13fa9e27d88152f885f12292a851064ff348de8109f95c8cccfd37e942"
+    },
+    "diagnostics/g05c2b_v1/summary.json": {
+      "bytes": 42314,
+      "sha256": "294b72f9fb813560dfafdb2f9211369dd27f8cef290d977a4eba3058ab303cd7"
+    },
+    "diagnostics/run.py.G05C2B.historical.txt": {
+      "bytes": 6204,
+      "sha256": "d70733f8caeeb75d87a0e5f0aed5f166434db041d6644220de7f0404c93a6999"
+    },
+    "diagnostics/test_observation.py.G05C2B.historical.txt": {
+      "bytes": 2881,
+      "sha256": "6590a706a9bb37352ebd3b1f3601b22cfef55c4dad5be6ade7791471af8510b3"
+    },
+    "exposure.py": {
+      "bytes": 5380,
+      "sha256": "fbf6e992a74e94f078f5a608ebb4d5f499343b775b7a570593110b28754bf9fd"
+    },
+    "observation.py": {
+      "bytes": 3565,
+      "sha256": "06da1d12ce1c77422922df82f31e32e9067c6fc4fc99c9e0326131827866ee32"
+    }
+  },
+  "gates": {
+    "C2_scope": "three cells only; existing exact attribution sensitivity evidence retained",
+    "backbone": 9732,
+    "cells": 621,
+    "exposure_regression_edges": 9732,
+    "nodes": 9756,
+    "positive_pairs": 14631056,
+    "rows": 143543810,
+    "sample_cells": [
+      0,
+      310,
+      620
+    ],
+    "sample_depth": 792511,
+    "zero_backbone": 411
+  },
+  "homolog_agnostic": true,
+  "legacy_interfaces": "retired; historical evidence migrated; no alternate runtime API",
+  "model_topology": "NOT_DEFINED",
+  "no_contact_filtering": true,
+  "only_active_resolution": true,
+  "population_aggregation": "both APIs; not selected",
+  "previous_G05D_manifest_sha256": "9afdaf58d8a156cdc996734fc4cef99b5d12f85dccb7c9afd02d8c999d63d811",
+  "protected": {
+    "data/HWG.h5ad": "4b08a94d9fa49a659b0b947a4e188664e3c158795267603c84a39d8a26fe2cbd",
+    "data/functional/cd34_2000_v1/genes.tsv": "498946a670ad4d7363e81c64fcd7bfa5f61c5f0b9e3d8cb20b7bd824c6b68bbc",
+    "data/functional/cd34_2000_v1/graph.h5": "2051b20580972ad6904e0b8e56c7a7df6ead73603ca20c22099c06d0a865b3c7",
+    "data/functional/hwg_unified_v1/graph.h5": "f80328a9fdafd43049c43d5cae5207e4e6e6371530b3cdb81f1953e5cc63d5e0",
+    "data/pseudotime/official_v1/cells.tsv": "5ad861aedff575fb06eee5df4cf378e3598f09e71d5bb8e6f748a936349018d4",
+    "data/pseudotime/official_v1/manifest.json": "4b11cfe2a8236cc3009246418f9ec49001c7366160c9ab0ed0f1dab7373f071f",
+    "data/reference/GRCh38.p14/ensembl_113/chrom.sizes": "4dbf90ea764f59b59aea0ab218efe35df77431325dc2fae2a3f85fe92791a71f",
+    "data/reference/GRCh38.p14/ensembl_113/genes_e113_primary_0based.tsv": "eaa4bc00939fb92db7b22ccb5bb9ae1e47d4371bfc007ffd22834810390cf105",
+    "data/structural/raw_attribution_v1/archive_manifest.json": "4eaf843de111c87be33086e811c100d2cccc5fddc28973e659160342134662c9",
+    "data/structural/raw_attribution_v1/observations_v1/atoms.tsv": "3cdbef8146db76e6535c8b9e8fa7576c84183259a065ea1c2f4630ffb9bab620",
+    "data/structural/raw_attribution_v1/observations_v1/backbone/boundaries_500k.tsv": "73371c319ed6f9e243d14a6d2708423b9f22cc547cf3384ee9f67fda5b1a5a93",
+    "data/structural/raw_attribution_v1/observations_v1/backbone/edges_1Mb.tsv": "03c62944aa93237bc15a36dee67aa6424bb1bf2a83e8abbb945016fa7be9e47b",
+    "data/structural/raw_attribution_v1/observations_v1/backbone/edges_500k.tsv": "fea8c589bfaa51bfaaa9031e1d5ff268a1d54544b536ac7a88491c50aad9b815",
+    "data/structural/raw_attribution_v1/observations_v1/backbone/segments_500k.tsv": "ef40c56aeb61e13666e98dc6093354f90ae9a04a9e811b9fa8f3f79daded9159",
+    "data/structural/raw_attribution_v1/observations_v1/cell_axis.tsv": "5ad861aedff575fb06eee5df4cf378e3598f09e71d5bb8e6f748a936349018d4",
+    "data/structural/raw_attribution_v1/observations_v1/nodes_1Mb.tsv": "80d13350714cf70cd14165ffe156aa01eeb203b8c1916976891b7624faf67b3e",
+    "data/structural/raw_attribution_v1/observations_v1/nodes_500k.tsv": "ed3ccb2c877a5a901d3c6e4fbc7cc677d72b9d75cc9617f39591adc71b6f84f8",
+    "data/structural/raw_attribution_v1/observations_v1/observations.h5": "e802cdf99400b034d046d9612c59f424c4163ca2fb678b06bc66121275ebf6ee",
+    "data/structural/raw_attribution_v1/observations_v1/parent.tsv": "d58f366f429038a6462f3a5398294f6cada890bb7e7ebbe9ce1a8ad5760b25ac",
+    "data/structural/raw_attribution_v1/observations_v1/signatures.tsv": "669767a7343d29d29486a04636184c727de0e0f068bd34c223e0b4b4dc3f0bd5",
+    "docs/GeneCoDy_Official_Functional_Network_Contract_v1.0.md": "1076db2ec6dad6613756f7ecc5db98466c348b5fa03dc5b7b2876666a6112429",
+    "docs/GeneCoDy_Official_Pseudotime_Contract_v1.0.md": "dcdf43b5a870085f61cb2cdacc940a5bab53797c5c69c6a319c6c6595b543a10"
+  },
+  "resolution_bp": 500000,
+  "source_archive": "data/structural/raw_attribution_v1",
+  "source_archive_manifest_sha256": "4eaf843de111c87be33086e811c100d2cccc5fddc28973e659160342134662c9",
+  "source_hdf5_sha256": "e802cdf99400b034d046d9612c59f424c4163ca2fb678b06bc66121275ebf6ee",
+  "status": "ACTIVE_500KB_STRUCTURAL_OBSERVATIONS"
+}

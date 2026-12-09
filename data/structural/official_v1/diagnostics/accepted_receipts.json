@@ -1,0 +1,19 @@
+{
+  "G05C2A": {
+    "status": "G05C2A_DIAGNOSTICS_PASS",
+    "summary_sha256": "6b301160da03e000bce462de14603611a50f0a024cd50043368509d9e2bb1719",
+    "source": "user-reported receipt, summary bytes not available locally"
+  },
+  "G05C2B": {
+    "status": "G05C2B_OBSERVATION_API_PASS",
+    "summary_sha256": "294b72f9fb813560dfafdb2f9211369dd27f8cef290d977a4eba3058ab303cd7",
+    "source": "user-reported receipt, summary bytes not available locally",
+    "TV500k": 0.038247,
+    "diagonal_fraction500k": 0.349124
+  },
+  "G05C3": {
+    "status": "G05C3_BACKBONE_AUDIT_PASS",
+    "summary_sha256": "a8418fc412eadc27345f8366004928a81dea0c1545dda87750839762df3a8249",
+    "source": "verified uploaded return ZIP"
+  }
+}

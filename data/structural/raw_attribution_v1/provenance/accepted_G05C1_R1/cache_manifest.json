@@ -1,0 +1,102 @@
+{
+  "package_checks.json": {
+    "bytes": 2054,
+    "sha256": "264cd9d0548bbb7e0a7bdaf60d8f269ae1046a257140b77f0b480484c85569fc"
+  },
+  "protected_before.json": {
+    "bytes": 1381,
+    "sha256": "0aa0f10250ca57b701a4669ed928e6168116b01bde33614eeae59ce16e5fd757"
+  },
+  "nodes_500k.tsv": {
+    "bytes": 646732,
+    "sha256": "ed3ccb2c877a5a901d3c6e4fbc7cc677d72b9d75cc9617f39591adc71b6f84f8"
+  },
+  "nodes_1Mb.tsv": {
+    "bytes": 461777,
+    "sha256": "80d13350714cf70cd14165ffe156aa01eeb203b8c1916976891b7624faf67b3e"
+  },
+  "atoms.tsv": {
+    "bytes": 292563,
+    "sha256": "3cdbef8146db76e6535c8b9e8fa7576c84183259a065ea1c2f4630ffb9bab620"
+  },
+  "signatures.tsv": {
+    "bytes": 96068,
+    "sha256": "669767a7343d29d29486a04636184c727de0e0f068bd34c223e0b4b4dc3f0bd5"
+  },
+  "parent.tsv": {
+    "bytes": 95355,
+    "sha256": "d58f366f429038a6462f3a5398294f6cada890bb7e7ebbe9ce1a8ad5760b25ac"
+  },
+  "old_signature_projection.tsv": {
+    "bytes": 95878,
+    "sha256": "e4383784bdf2d05eb93e4194fb5516f6d0dfe6385a510824d612786fef6d8948"
+  },
+  "cell_axis.tsv": {
+    "bytes": 43097,
+    "sha256": "5ad861aedff575fb06eee5df4cf378e3598f09e71d5bb8e6f748a936349018d4"
+  },
+  "observations.h5": {
+    "bytes": 255436366,
+    "sha256": "e802cdf99400b034d046d9612c59f424c4163ca2fb678b06bc66121275ebf6ee"
+  },
+  "gene_marginal_regression.tsv": {
+    "bytes": 73014,
+    "sha256": "4d88c41384175e8343de776fe866372d9253c5e6ef2d7797ca4beff0cdd6bb5f"
+  },
+  "pooled_summary.json": {
+    "bytes": 7430,
+    "sha256": "e64efd9961bd32c894e8867873e2f077c928c29c0476bcbf9f31209de4098d09"
+  },
+  "cell_diagnostics.tsv": {
+    "bytes": 169572,
+    "sha256": "0b47e4c6233c381fe0c7a2fad36c93fb3ca00494f3f72ed684f13a2e07f607fb"
+  },
+  "overlap_pair_bounds_C1.tsv": {
+    "bytes": 661472,
+    "sha256": "9ad7b69fcfecdac5cb02edb0cd027d4da01ac3a998a0c64098e9257978837cbb"
+  },
+  "protected_after.json": {
+    "bytes": 1381,
+    "sha256": "0aa0f10250ca57b701a4669ed928e6168116b01bde33614eeae59ce16e5fd757"
+  },
+  "summary.json": {
+    "bytes": 1796,
+    "sha256": "80ab6a00027410caeb387eba6bd7a9b0f1141fed6738417de0c56d5a4d020ae9"
+  },
+  "backbone/segments_500k.tsv": {
+    "bytes": 329864,
+    "sha256": "ef40c56aeb61e13666e98dc6093354f90ae9a04a9e811b9fa8f3f79daded9159"
+  },
+  "backbone/boundaries_500k.tsv": {
+    "bytes": 460878,
+    "sha256": "73371c319ed6f9e243d14a6d2708423b9f22cc547cf3384ee9f67fda5b1a5a93"
+  },
+  "backbone/edges_500k.tsv": {
+    "bytes": 153557,
+    "sha256": "fea8c589bfaa51bfaaa9031e1d5ff268a1d54544b536ac7a88491c50aad9b815"
+  },
+  "backbone/chromosomes_500k.tsv": {
+    "bytes": 351,
+    "sha256": "4d343a2bd495030101377161209ec55fca9aa90803f0f54e6ab96d78f14f1f50"
+  },
+  "backbone/segments_1Mb.tsv": {
+    "bytes": 231988,
+    "sha256": "ae8c8f496192459042cf42656de97639530dd5b8b52c748fb2f263ab1d8febbd"
+  },
+  "backbone/boundaries_1Mb.tsv": {
+    "bytes": 323174,
+    "sha256": "41310a1431fdd4af7c0d83dcbbae0239e61c23e604fb31ccffc9da458f905b51"
+  },
+  "backbone/edges_1Mb.tsv": {
+    "bytes": 107285,
+    "sha256": "03c62944aa93237bc15a36dee67aa6424bb1bf2a83e8abbb945016fa7be9e47b"
+  },
+  "backbone/chromosomes_1Mb.tsv": {
+    "bytes": 347,
+    "sha256": "00bc3e66fd4da31e9ec467f3510d359118169012fd16f99e972b56612ceec8ed"
+  },
+  "backbone/summary.json": {
+    "bytes": 842,
+    "sha256": "1d3a4857961bb0b966b7515842e4ac7e10981e0dc3ed53255e1428e72ff0115f"
+  }
+}

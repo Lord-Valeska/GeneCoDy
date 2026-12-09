@@ -1,0 +1,76 @@
+{
+  "protected": {
+    "data/functional/cd34_2000_v1/genes.tsv": {
+      "sha256": "498946a670ad4d7363e81c64fcd7bfa5f61c5f0b9e3d8cb20b7bd824c6b68bbc",
+      "source": "GeneCoDy_G04D3_R1_return.zip:functional_manifest.json/gene_list_sha256"
+    },
+    "data/reference/GRCh38.p14/ensembl_113/chrom.sizes": {
+      "sha256": "4dbf90ea764f59b59aea0ab218efe35df77431325dc2fae2a3f85fe92791a71f",
+      "source": "GeneCoDy_G04D3_R1_return.zip:reference_manifest.json/files/chrom.sizes"
+    },
+    "docs/GeneCoDy_Official_Functional_Network_Contract_v1.0.md": {
+      "sha256": "1076db2ec6dad6613756f7ecc5db98466c348b5fa03dc5b7b2876666a6112429",
+      "source": "SHA256 of enclosed exact contract bytes"
+    },
+    "docs/GeneCoDy_Official_Pseudotime_Contract_v1.0.md": {
+      "sha256": "dcdf43b5a870085f61cb2cdacc940a5bab53797c5c69c6a319c6c6595b543a10",
+      "source": "SHA256 of enclosed exact contract bytes"
+    },
+    "data/pseudotime/official_v1/cells.tsv": {
+      "sha256": "5ad861aedff575fb06eee5df4cf378e3598f09e71d5bb8e6f748a936349018d4",
+      "source": "Reconstructed exact G04C3 serialization from G04C2-R1 accepted coordinates"
+    },
+    "data/pseudotime/official_v1/manifest.json": {
+      "sha256": "4b11cfe2a8236cc3009246418f9ec49001c7366160c9ab0ed0f1dab7373f071f",
+      "source": "Reconstructed G04C3 manifest using fixed finalizer and accepted coordinates/pins"
+    },
+    "data/functional/cd34_2000_v1/graph.h5": {
+      "sha256": "2051b20580972ad6904e0b8e56c7a7df6ead73603ca20c22099c06d0a865b3c7",
+      "source": "GeneCoDy_G04D3_R1_return.zip:functional_manifest.json/graph_sha256"
+    },
+    "data/functional/hwg_unified_v1/graph.h5": {
+      "sha256": "f80328a9fdafd43049c43d5cae5207e4e6e6371530b3cdb81f1953e5cc63d5e0",
+      "source": "GeneCoDy_G04D3_R1_return.zip:functional_manifest.json/source_graph_sha256"
+    },
+    "data/HWG.h5ad": {
+      "sha256": "4b08a94d9fa49a659b0b947a4e188664e3c158795267603c84a39d8a26fe2cbd",
+      "source": "SHA256 of supplied HWG.h5ad bytes"
+    },
+    "data/reference/GRCh38.p14/ensembl_113/genes_e113_primary_0based.tsv": {
+      "sha256": "eaa4bc00939fb92db7b22ccb5bb9ae1e47d4371bfc007ffd22834810390cf105",
+      "source": "GeneCoDy_G04D3_R1_return.zip:reference_manifest.json/files/genes_e113_primary_0based.tsv"
+    }
+  },
+  "raw": {
+    "CD-0722-1": {
+      "source": "GeneCoDy_G02C_audit_return.zip:CD-0722-1_scan.json",
+      "record": {
+        "path": "/data/data/hic/human/normal/single_cell/blood/GSE238001_CD34/raw/GSM7657704_contact_CD-HiC-0722-1.pairs.gz",
+        "bytes": 4707767058,
+        "sha256": "2d07d5181bb77d511a9c4972de5f3f7f32ed8ab3778e92a95292df37f36b3921",
+        "data_rows": 443383262,
+        "cohort_size": 264
+      }
+    },
+    "CD-0722-2": {
+      "source": "GeneCoDy_G02C_audit_return.zip:CD-0722-2_scan.json",
+      "record": {
+        "path": "/data/data/hic/human/normal/single_cell/blood/GSE238001_CD34/raw/GSM7657706_contact_CD-HiC-0722-2.pairs.gz",
+        "bytes": 4239770625,
+        "sha256": "457b77a9873c65a17206e447873635213a3409fab3e1c34378fc294beb45cfb7",
+        "data_rows": 398313228,
+        "cohort_size": 266
+      }
+    },
+    "CD-0722-4": {
+      "source": "GeneCoDy_G02C_audit_return.zip:CD-0722-4_scan.json",
+      "record": {
+        "path": "/data/data/hic/human/normal/single_cell/blood/GSE238001_CD34/raw/GSM7657708_contact_CD-HiC-0722-4.pairs.gz",
+        "bytes": 5188238519,
+        "sha256": "ce2174300f360962bc6f6cc67f9d740cdfa81a1f0bbaed352077ef7f0a96de6d",
+        "data_rows": 490083859,
+        "cohort_size": 307
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+#!/usr/bin/env python3
+import json, hashlib, subprocess, zipfile, traceback, sys
+from pathlib import Path
+import numpy as np
+import h5py
+import exposure as e
+import observation as o
+P=Path(__file__).resolve().parent; REPO=Path('/data/projects/VirtualGenome/GeneCoDy'); ROOT=REPO/'data/structural/raw_attribution_v1'; WORK=Path('/data/projects/GeneCoDy_G05C2B_work'); OUT=Path('/data/projects/GeneCoDy_G05C2B_return.zip'); HEAD='7d571e2b9b2b13e416d124105f3a67fff262b0a9'; OWN_WORK=False
+
+def check_inputs():
+    pins=json.loads((P/'pins.json').read_text());e.need(len(pins)==20,'pin count')
+    for n,h in pins.items(): e.verify(REPO/n,h)
+
+def metrics(p,m,rate,eq,g,ix,backbone):
+    u,v=e.unpair(p);same=g['ch'][ix][u]==g['ch'][ix][v]; typ=(u>=2000).astype(int)+(v>=2000).astype(int);diag=u==v
+    x,_,_=e.expected(g,ix,p);e.need(np.all(x>0),'observed pair with zero exposure');q=np.searchsorted(p,backbone);hit=q<len(p);hit[hit]=p[q[hit]]==backbone[hit]
+    return {'positive_pairs':len(p),'mass':float(m.sum()/4),'depth_vs_equal_TV':float(np.abs(rate-eq).sum()/2),'diagonal_rate':float(rate[diag].sum()),'backbone_pairs':len(backbone),'backbone_positive_pairs':int(hit.sum()),'by_class':[{'relation':name,'cis':bool(cs),'positive_pairs':int(mask.sum()),'rate':float(rate[mask].sum()),'equal_cell_rate':float(eq[mask].sum()),'mass':float(m[mask].sum()/4)} for cs in (True,False) for t,name in enumerate(('GG','GR','RR')) for mask in [(same==cs)&(typ==t)]]}
+
+def main():
+    global OWN_WORK
+    for line in (P/'SHA256SUMS').read_text().splitlines():
+        h,n=line.split('  ',1);e.need(Path(n).name==n,'unsafe package path');e.verify(P/n,h)
+    e.need(not WORK.exists() and not OUT.exists(),'fresh output required');WORK.mkdir();OWN_WORK=True;check_inputs()
+    def git(*a):return subprocess.check_output(['git','-C',str(REPO),*a])
+    e.need(git('rev-parse','HEAD').decode().strip()==HEAD,'HEAD');status=git('status','--porcelain=v1','-z','--untracked-files=all')
+    obs=ROOT/'observations_v1';g=e.geometry(obs,REPO/'data/reference/GRCh38.p14/ensembl_113/chrom.sizes');ns=[len(n) for n in g['nodes']];e.need(ns==[9756,6864],'axis size'); e.need(all(abs(e.domain(g,i).sum()-1)<1e-10 for i in range(2)),'exposure closure')
+    backs=[]
+    for suffix,expected_count in [('500k',9732),('1Mb',6840)]:
+        b=e.rows(obs/'backbone'/f'edges_{suffix}.tsv');q=np.sort(e.pair(np.array([int(r['node_i']) for r in b]),np.array([int(r['node_j']) for r in b])));e.need(len(q)==expected_count and len(np.unique(q))==len(q),'backbone identity');backs.append(q)
+    axis=e.rows(obs/'cell_axis.tsv');e.need(len(axis)==621,'axis size');order=sorted(range(621),key=lambda i:(float(axis[i]['rho']),axis[i]['author_cell_id']));blocks=np.array_split(order,10)
+    result={'status':'G05C2B_OBSERVATION_API_PASS','scope':'diagnostic only; no final resolution, topology, pseudobulk or model edge weight','coordinate':'C1 nominal; C2 optional exact decoder, not revalidated on cohort here','blocks':[],'pooled':{},'depth_weighting':'p_pool and equal-cell alternatives; no final population weighting'}
+    # Exact full-cohort regression by integer accumulation. One read per cell. Dense accumulators are transient RAM only.
+    full=[np.zeros(n*(n+1)//2,np.int64) for n in ns]; equal=[np.zeros(n*(n+1)//2,np.float64) for n in ns]; total=0
+    with h5py.File(obs/'observations.h5','r') as h:
+        e.need(h.attrs['schema']=='GeneCoDy_G05C1_R1_contiguous_signature_counts_v1','schema');e.need([x.decode() for x in h['cell_ids'][:]]==[r['author_cell_id'] for r in axis],'cell IDs');members=h['signature_members'][:].astype(np.int64);par=h['parent500_to1000'][:].astype(np.int64);e.need(np.array_equal(par,np.array([int(r['node1M']) for r in e.rows(obs/'parent.tsv')])),'parent axis')
+        for bi,ids in enumerate(blocks):
+            rec=[[],[]];dep=0
+            for i in ids:
+                d=int(h['accounting'][i,1]);p,m=o.decode_cell(h[f'cells/{i:04d}'],members);cp,cm=o.project(p,m,par);e.need(m.sum()==cm.sum()==4*d,'cell depth');rec[0].append((p,m,d,1.));rec[1].append((cp,cm,d,1.));dep+=d
+            total+=dep; item={'block':bi,'cells':len(ids),'depth':dep,'rho_min':float(axis[ids[0]]['rho']),'rho_max':float(axis[ids[-1]]['rho']),'widths':{}}
+            for ix in range(2):
+                p,m,rate,eq,ds,ws=o.aggregate(rec[ix]);e.need(ds==dep and ws==len(ids) and np.all(m==np.floor(m)),'integer equal-weight block');full[ix][p]+=m.astype(np.int64);equal[ix][p]+=eq*ws;item['widths'][str([500000,1000000][ix])]=metrics(p,m,rate,eq,g,ix,backs[ix]);del p,m,rate,eq
+            result['blocks'].append(item); print('G05C2B_BLOCK',bi+1,flush=True)
+        e.need(total==e.D,'total depth');
+        for ix,width in enumerate((500000,1000000)):
+            p=np.flatnonzero(full[ix]);m=full[ix][p];ref=h[f'pooled_C1_{width}'];e.need(np.array_equal(p,ref['pair_id'][:]) and np.array_equal(m,ref['mass4'][:]),'exact full pooled regression '+str(width));e.need(len(p)==[14631056,8405143][ix] and m.sum()==4*total,'pooled identity');rate=m/(4*total);eq=equal[ix][p]/621;e.need(abs(eq.sum()-1)<1e-10,'equal cell pooled closure');result['pooled'][str(width)]=metrics(p,m,rate,eq,g,ix,backs[ix]);del p,m,rate,eq
+    result['total_rows']=total;result['cells']=621;result['exact_pooled_regression']=True;check_inputs();e.need(status==git('status','--porcelain=v1','-z','--untracked-files=all') and git('rev-parse','HEAD').decode().strip()==HEAD,'git changed');e.dump(WORK/'summary.json',result);print(result['status'],flush=True)
+
+if __name__=='__main__':
+    try: main()
+    except Exception:
+        traceback.print_exc()
+        if OWN_WORK and WORK.is_dir() and not (WORK/'summary.json').exists():e.dump(WORK/'summary.json',{'status':'G05C2B_BLOCKED','traceback':traceback.format_exc()})
+        sys.exit(1)
+    finally:
+        if OWN_WORK and WORK.is_dir() and (WORK/'summary.json').is_file() and not OUT.exists():
+            (WORK/'SHA256SUMS').write_text(e.sha(WORK/'summary.json')+'  summary.json\n')
+            with zipfile.ZipFile(OUT,'x',compression=zipfile.ZIP_DEFLATED) as z:
+                for f in sorted(WORK.iterdir()):z.write(f,f.name)
+            print(OUT,OUT.stat().st_size,e.sha(OUT),flush=True)
