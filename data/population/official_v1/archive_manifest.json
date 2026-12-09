@@ -1,0 +1,40 @@
+{
+  "contract_sha256": "a8085bf46a2a0c16efec2ac30438b0238271f32681291852d5f436cd8b2e42fa",
+  "files": {
+    "README.md": {
+      "bytes": 960,
+      "sha256": "52108291a0a00c082084a8122f359959c3b44edd0f6e9265fcefaced6072f391"
+    },
+    "__init__.py": {
+      "bytes": 75,
+      "sha256": "55fed82a3405e92623d437e00d5379b4086a69dfada1d3c817055f8ee7ae5661"
+    },
+    "api.py": {
+      "bytes": 6460,
+      "sha256": "721a95b95fd706c41d7cba3a53fa8538f51dacb36324c69a535f05a8d0b8ccfa"
+    },
+    "provenance/GeneCoDy_G06A_research_package.zip": {
+      "bytes": 2967680,
+      "sha256": "1405c36e59c61c30163fc94b42744e12c86adb2fa1b47730da1357b3e6a14ade"
+    },
+    "provenance/GeneCoDy_G06B_finalized_v1_20261209.zip": {
+      "bytes": 16860295,
+      "sha256": "3e7c117e555fab2004d2dfc3845d5061b111586916c38d4a7fa16430fb9085a6"
+    },
+    "rna_decode.py": {
+      "bytes": 1458,
+      "sha256": "9f6181e03e03d6da910f02bb92bb673373277f6a0b66fddd9044d9135652f551"
+    },
+    "weights.tsv": {
+      "bytes": 348939,
+      "sha256": "cf8496756f2638cd37b0a3c9825634a276b405f88f839dcfbbc8291787da907b"
+    },
+    "windows.tsv": {
+      "bytes": 73698,
+      "sha256": "886c3086eca6e7d4f42785ba8c9b09c78f7a94f8858fef1caa134d971fde137c"
+    }
+  },
+  "membership_rows": 5700,
+  "population_count": 190,
+  "schema": "GeneCoDy.PopulationObservations.v1"
+}
