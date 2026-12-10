@@ -1,0 +1,65 @@
+{
+  "contract_sha256": "ae53c283657a1ab017d7252ce8f54265c35f5c7c79085265546a94fd905cbfe4",
+  "dimensions": {
+    "biotypes": 2,
+    "cells": 621,
+    "functional_extra": 2,
+    "genes": 2000,
+    "genomic": 4,
+    "nodes": 9756,
+    "populations": 190
+  },
+  "files": {
+    "README.md": {
+      "bytes": 934,
+      "sha256": "d046c41255b31a0e8b376b2bf8dd0d2532a555aa7786149bf9fe9c96feb6d448"
+    },
+    "__init__.py": {
+      "bytes": 34,
+      "sha256": "0fb6d94cb2cdadba958bf00aedf80ef1f930c2391b47e95737c78d30dca20401"
+    },
+    "api.py": {
+      "bytes": 3041,
+      "sha256": "71fbedcb8106d5d39683bfb32c37887688ec4825152c90a86b34dedd12ff9b11"
+    },
+    "expression_cpm.npy": {
+      "bytes": 3040128,
+      "sha256": "c77581406125727744aba6aab097e207784933d5e1525ad36aae51734f2932b1"
+    },
+    "functional_extra.npy": {
+      "bytes": 32128,
+      "sha256": "2c17f2b3da01422ab92f04f31e0b6622c923afe3bd11f389db49c81d411f0ca7"
+    },
+    "genomic.npy": {
+      "bytes": 312320,
+      "sha256": "54d392bb5163bb6ae22259495ff98549b1224650f54d8482e7da756d0428aa92"
+    },
+    "metadata.py": {
+      "bytes": 3144,
+      "sha256": "785be1dc9e99bf6e8cae960e3f16b7b0e62baf120f8e6a9e2cf8b6ad1a1a07f9"
+    },
+    "nodes.tsv": {
+      "bytes": 499226,
+      "sha256": "a4b3529c10be5ceb39864da703397cdfbe53353438016708ffa1d44d51a0db9a"
+    },
+    "observation_precision.npz": {
+      "bytes": 2509398,
+      "sha256": "1ee387e8b45086cd44226020d6d0e38ca22129c4e4e7eb9e1c12d18d883c6a1d"
+    },
+    "provenance/GeneCoDy_G07A_research_results_v1.zip": {
+      "bytes": 921360,
+      "sha256": "da980a4b16aab960851b41646186609023058d81ebb1951aaac28dfe84915f7e"
+    },
+    "provenance/GeneCoDy_G07B_results_v1_20261209.zip": {
+      "bytes": 4272209,
+      "sha256": "1c7f9455129d5cdfe6f6f2970b8ae51e4005a09fb6491f079c87a129aee4b1d9"
+    },
+    "schema.json": {
+      "bytes": 47268,
+      "sha256": "52af3644d57ac79f4bb793216f1faecd4fcce61e0b338b7460e20703169e91c8"
+    }
+  },
+  "schema": "GeneCoDy.NodeObservations.v1",
+  "scran": "WAIVED_NOT_EXECUTED",
+  "source_head": "a7d29fc90118ce49bdbbedd042bd1718007ea9bc"
+}
