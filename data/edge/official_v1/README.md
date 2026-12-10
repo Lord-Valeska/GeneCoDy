@@ -1,0 +1,2 @@
+# G08 official edge observations
+Read the official G08 contract. `EdgeObservations(repo)` exposes primary sparse structural contact CPM, on-demand precision for explicitly supplied pair IDs, static geometry and the unchanged HWG prior path. No data duplication, no production edge sample, no learned model. Provenance archives are diagnostic evidence, not model inputs. For trans pairs distance is undefined (NaN plus cis flag). Large queries should be chunked by caller.

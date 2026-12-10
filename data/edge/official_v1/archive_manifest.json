@@ -1,0 +1,37 @@
+{
+  "G08B_sample_diagnostic_only": 26477,
+  "contract_sha256": "cdc8f7723cd334640141ebb00f4d5e660fff3399fcb5994858180774e4d93f78",
+  "dimensions": {
+    "backbone": 9732,
+    "cells": 621,
+    "functional_candidate_arcs": 233632,
+    "functional_evidence_dim": 8,
+    "nodes": 9756,
+    "populations": 190,
+    "potential_pairs": 47594646
+  },
+  "files": {
+    "README.md": {
+      "bytes": 472,
+      "sha256": "b0446839b83ac18f97506d2d1884695eaf80a1d2d6ba104ac4d3e7d6b4532a58"
+    },
+    "__init__.py": {
+      "bytes": 34,
+      "sha256": "2d6d6ddbe0b3a86cc4965c513d6f593a77c4aa46fe0e35935c0ff574fd70308f"
+    },
+    "api.py": {
+      "bytes": 5325,
+      "sha256": "89601fd5a20c7dbd1cc3ba1084ce056516e30b309af5a914d4f1240e8a0a0aaf"
+    },
+    "provenance/GeneCoDy_G08A_research_results_v1.zip": {
+      "bytes": 325872,
+      "sha256": "80589e1666937b4998c13ebb3ed2e5974932617a80f22aae3af9e8ae0406b6bf"
+    },
+    "provenance/GeneCoDy_G08B_results_v1_20261210.zip": {
+      "bytes": 3554215,
+      "sha256": "3aaa915f3de8a888a8f8c64ce30a2a0ef153cddc47fa53f658e35e4f2139dba9"
+    }
+  },
+  "schema": "GeneCoDy.EdgeObservations.v1",
+  "source_head": "7f6dd139d622f5f6c8f7aeb4b90e8a197f0fd684"
+}
