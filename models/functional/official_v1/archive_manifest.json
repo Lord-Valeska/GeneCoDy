@@ -1,0 +1,70 @@
+{
+  "schema": "GeneCoDy.FunctionalDynamics.v1",
+  "source_head": "27516a1e2b399c8af1faa0565869a0a7363ee0f7",
+  "contract_sha256": "43db8019acbb94446a622aa2232e3ae08e23c82643ed39b486ad9ff20c3e8b66",
+  "files": {
+    "__init__.py": {
+      "bytes": 92,
+      "sha256": "9d9664a4ba1a2b86f3dfe137530247048c38f8de00ad15a578c208bd543b111a"
+    },
+    "api.py": {
+      "bytes": 1496,
+      "sha256": "231cf3a6416159db657089126f12c06f912e5c18ab0b518ab7276c39b4307d7d"
+    },
+    "inputs.py": {
+      "bytes": 5650,
+      "sha256": "8cc02fa395b65301daa2efd817b5802b64411f3f752aadb4ced409470d6b17b8"
+    },
+    "model.py": {
+      "bytes": 1950,
+      "sha256": "036b678e8ac62566e8859ab934ee90036936bb548f75cd3049d1fcf7e7ef403d"
+    },
+    "provenance/GeneCoDy_G09B_R1_Research_Execution_v1.zip": {
+      "bytes": 445063,
+      "sha256": "770b612ebb5de235cb899a0dacaeb19c25cfdc10aae0c2c94c5dab1fe46c7e90"
+    },
+    "provenance/GeneCoDy_G09B_R1_results_v1.zip": {
+      "bytes": 6855637,
+      "sha256": "0b8c262aa8386575a12d50d9b3da9517a5ba43d6203c9075798ea38b396fb1c3"
+    },
+    "validation/diagnose.py": {
+      "bytes": 6568,
+      "sha256": "f49c8c30cfb4002fd1d8e8d00d9973257aa9b5201d02bb69395aadf2e98bc0a5"
+    },
+    "validation/post_install.py": {
+      "bytes": 847,
+      "sha256": "849527d9544975a34a70e437d65824bf4d0aa98cb6fb7f3a6325432656135900"
+    },
+    "validation/teacher.py": {
+      "bytes": 2138,
+      "sha256": "bf7febf401c1aa3436420bced53841b4b69af2d5c8f3a517fa1caca299914c57"
+    },
+    "validation/test_binding.py": {
+      "bytes": 2184,
+      "sha256": "2017773783db5e0e26c6941b655c388e302a544365da9f8934d38ee8e6e306c9"
+    },
+    "validation/test_checkpoint.py": {
+      "bytes": 2092,
+      "sha256": "ddf5185da3f9800ae378cf20aa5a63eba636ed035ab46901857a745b18abded9"
+    },
+    "validation/test_inputs.py": {
+      "bytes": 1328,
+      "sha256": "4c553199042d6d27e68a5569f81671d308c5f4886eaabfd6077b5f51b6fb4fbb"
+    },
+    "validation/test_model.py": {
+      "bytes": 3341,
+      "sha256": "c072b3fa60337885775a24e3b59fb820c21bc801a4454ed15d90a47fb81cadfc"
+    },
+    "provenance/GeneCoDy_G09B_R2_Coding_Execution_v1.zip": {
+      "bytes": 7284434,
+      "sha256": "a53b6fbae14d3be523d5e8a4e95288f30a8f1d670aafd9d5b921abc81e259642"
+    },
+    "provenance/GeneCoDy_G09B_R2_return_v1.zip": {
+      "bytes": 186410,
+      "sha256": "42c3be70da0bb3bb5062f87a1974d6609542be60f39e2341cbfcb12f70f416e0"
+    }
+  },
+  "gated_parameters": 5572,
+  "plain_parameters": 5507,
+  "trained": false
+}
