@@ -6,3 +6,4 @@
 *.pickle filter=lfs diff=lfs merge=lfs -text
 *.gtf.gz filter=lfs diff=lfs merge=lfs -text
 data/structural/raw_attribution_v1/raw_endpoints_v1/spool/*.bin filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
