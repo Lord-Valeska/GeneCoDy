@@ -1,0 +1,20 @@
+{
+  "archives": {
+    "GeneCoDy_G09C_R2B2_full_v3.zip": "b0781f7b9dba36e7b04548d3142ab6e4f42dace172dcdacdba48dd37dfc8af99",
+    "GeneCoDy_G09C_R2B3_results_v1.zip": "4c2ac6edefe5423de6a3218724e471b67cb98f2a843c02927bbbd8fbb896e890",
+    "GeneCoDy_G09C_R2B3_R1_results_v1.zip": "4868ad622947875a1342f59a62a9f55c0ec43599e83057ff575dd92afe038084",
+    "GeneCoDy_G09C_R2B3_R2_Coding_Execution_v1.zip": "c32b2c90b47cd28ca50aa28fd541fa29e9029b33230615fa4bfb7d98334392eb",
+    "GeneCoDy_G09C_R2B3_R2_full_v1.zip": "1812e1cfef8f08cf4d43091d5e51e88fd5e15eade209c0eb31702ff02951c640",
+    "GeneCoDy_G09C_R2B4_Coding_Execution_v1.zip": "2c4ea35007bcc506169c57d5e6809942f671ee0d9b13525eaaec45433d4e65d1",
+    "GeneCoDy_G09C_R2B4_results_v1.zip": "8fceb3194dbba615abf9594be3a396e6a79fbcc53ebb3e41d860e2532fec93d9"
+  },
+  "extracted_source": {
+    "fit.py": "95b2af70eb4c7743ef615eecb1331c0095a41ce0556ac38cd311b3806f8021cb",
+    "model.py": "10e0609820b92d6bc1a91a4431563184563b8d4d6a75a2e32ceed5566d62b2f4",
+    "r1b.py": "8e257492be71ced8d05bdb2baebce142f503e03729fb85f879e705bb72e68b8c",
+    "pilot.py": "d6a308589394f13029b918a3104aa952d167165c499a14da3c7de1e419ccaa68",
+    "multicontext.py": "a59344b33e9a30f53f423e8f4599c681d9ec25d11fa20f3eeebc78fd274a8807",
+    "independent.py": "a7aefe9cf728cf024fc499c5e9f85643367abcb4e27146cb2c0b391c4e7ea17a"
+  },
+  "reference_checkpoint_sha256": "f69420a19b7147f1fc312eba3681ec3f1d8d818d1d0e1d73a827cca13aaa2aaf"
+}

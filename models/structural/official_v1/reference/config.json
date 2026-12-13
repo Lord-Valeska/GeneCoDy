@@ -1,0 +1,12 @@
+{
+  "objective": "OBS",
+  "history_length": 3,
+  "rank": 64,
+  "seed": 0,
+  "normalization": 1.0,
+  "lambda": 0.0,
+  "updates": 1080,
+  "initial_lr": 0.0005,
+  "final_lr": 0.0001,
+  "clip": 1.0
+}

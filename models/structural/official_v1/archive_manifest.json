@@ -1,0 +1,85 @@
+{
+  "version": "1.0",
+  "payloads": [
+    {
+      "path": "__init__.py",
+      "sha256": "1fb63068ec5179411192e94c6ddc038c4580dd2bb6b897a242c533f06fd9151c",
+      "bytes": 53
+    },
+    {
+      "path": "api.py",
+      "sha256": "7d2bb510ccef3c53d7495a82b3c6b3b236cf41e5d8fe33f57dfdecb93d7047f9",
+      "bytes": 812
+    },
+    {
+      "path": "core.py",
+      "sha256": "9212485944696cbc7d0c95de53e28712366066e2b1d7db70d7629d5f5b59b200",
+      "bytes": 13548
+    },
+    {
+      "path": "provenance/R1_calibration_splits.json",
+      "sha256": "7dc15fa05c3bfddb25db97f31b79b11e01666138325bb64e186338474d121c5f",
+      "bytes": 95764
+    },
+    {
+      "path": "provenance/R2B4_receipt.json",
+      "sha256": "254dcea2f0aeed3094302eb02438e1e09405e80dcfd11216743bd7693cf43466",
+      "bytes": 1165
+    },
+    {
+      "path": "provenance/R2B4_summary.json",
+      "sha256": "1636e386438c3c8a056a14b7dc01ecf1630b4e0d3f612218f4953c768491cc15",
+      "bytes": 3075304
+    },
+    {
+      "path": "provenance/R2_plan.json",
+      "sha256": "c0cf113a0cf36e7939da01b392d5ab25e75202284ccf639f84d76bf523a1045d",
+      "bytes": 26723
+    },
+    {
+      "path": "provenance/R2_receipt.json",
+      "sha256": "80f681486bafdc87d1f2df346cb0214eb923e19cafb8c407e777be3084af991f",
+      "bytes": 284
+    },
+    {
+      "path": "provenance/R2_splits.json",
+      "sha256": "dbc169b2e32f5e18c4d6f0b1c2cb934a85467078276e0fd56f7beb08c4df955c",
+      "bytes": 35810
+    },
+    {
+      "path": "provenance/R2_summary.json",
+      "sha256": "477684c8aca391cf15ba2eaa80ccb133900b09ca404f4435dd9bbc7403d90f5b",
+      "bytes": 32464
+    },
+    {
+      "path": "provenance/R2_training_schedule.json",
+      "sha256": "f807395e349f9b1699478b2d35789083b5122d6a3f09094c3637aa61f9876bb0",
+      "bytes": 32349
+    },
+    {
+      "path": "provenance/source_ledger.json",
+      "sha256": "5efe99dc7b411b46bd6d35926cc1ec4b6e77212fa0dba2b4e5cdecd4e53816f6",
+      "bytes": 1449
+    },
+    {
+      "path": "reference/OBS_M3_step1080.pt",
+      "sha256": "f69420a19b7147f1fc312eba3681ec3f1d8d818d1d0e1d73a827cca13aaa2aaf",
+      "bytes": 3717680
+    },
+    {
+      "path": "reference/config.json",
+      "sha256": "52ce0726c380145cab0565f74e3e702e100a887ac0390feac81f2c7f37198ebd",
+      "bytes": 196
+    },
+    {
+      "path": "reference/selection.json",
+      "sha256": "5d4bb1153618b10d8ed53480c613ea415a98dd096100f7350c7ad307dcb5241f",
+      "bytes": 3527
+    },
+    {
+      "path": "test_official.py",
+      "sha256": "1f59d4182f490d49a933f5bdd61c095a2cb3ac6d15ef697d6e729ee2e77f2ac0",
+      "bytes": 1933
+    }
+  ]
+}

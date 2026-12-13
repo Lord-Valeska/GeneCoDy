@@ -1,0 +1,79 @@
+{
+  "status": "G09C_R2B4_COMPLETE",
+  "configuration": "M3",
+  "optimizer_updates": 0,
+  "model_loads": 0,
+  "device": "cpu",
+  "validation_or_test_contact_access": false,
+  "scientific_verdict": "REVIEW_REQUIRED",
+  "counts": {
+    "windows": 30,
+    "cells": 197,
+    "starts": {
+      "4": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        64,
+        68,
+        126,
+        130
+      ],
+      "8": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48
+      ],
+      "12": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28
+      ],
+      "16": [
+        0,
+        4,
+        8
+      ]
+    },
+    "common_starts": [
+      0,
+      4,
+      8
+    ],
+    "shared_rows": 1100,
+    "trend_rows": 1320,
+    "aggregate_rows": 300,
+    "max_mixture_abs": 1.6263032587282567e-19
+  },
+  "seconds": 573.3398082247004,
+  "no_repo_changes_authorized": true,
+  "no_G09D": true
+}
