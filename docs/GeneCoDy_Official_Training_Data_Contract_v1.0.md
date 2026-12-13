@@ -25,7 +25,7 @@ Use the existing frozen rank clock `s_k=(rho_center_k-rho_center_0)/(rho_center_
 
 ## 3. M3 trajectory and supervision
 
-For start index k and positive integer spacing d, the ordered six canonical window indices are J=(k,k+d,k+2d,k+3d,k+4d,k+5d), within 0..189. The spacing, eligible starts and partition assignments must be explicitly approved and recorded in a versioned manifest before training. No particular spacing or partition is authorized by this contract at present. All times are the actual canonical s values, not uniform substitutes or locally normalized time.
+An M3 example consists of six ordered canonical window indices J=(k0,k1,k2,k3,k4,k5), within 0..189, with 2 <= k_(j+1)-k_j <= 10 for each of the five intervals. Intervals may vary independently within and between examples. All times are the actual canonical s values, not uniform substitutes or locally normalized time. The approved finite trajectory pools and validation examples are specified in Section 5; do not generate additional trajectories without an explicit amendment.
 
 - The first three complete paired observations are conditioning; the final three complete paired observations are forecast targets. The six supervision observations are exactly these same six windows; there is no independent second panel at a timepoint. Context observations also serve as their own supervision targets.
 - Under the current official coupled operator, X(s0) is the first RNA observation directly; RNA observations at positions 1 and 2 supervise the trajectory, not the initializer. Z(s0) is inferred from the three conditioning contacts and their times by the official structural encoder. The remaining three observations never enter the initializer, RHS, resets or teacher forcing. Their times may be known.
@@ -40,27 +40,37 @@ Canonical windows intentionally overlap in cell membership. Within-trajectory an
 
 ## 5. Partition and evaluation requirements
 
-The specific split, fold boundaries, spacing, and trajectory manifest are pending scientific approval. They must be added to this contract before training begins; do not use any implicit default, previous split, or agent-selected alternative.
+Use forecast-cell holdout (FCELL), separately within each of the three development folds below. Let V_f be the union of the author-cell IDs of all forecast windows in that fold's validation examples, and T_f the union of author-cell IDs in all six windows of every training example. Require T_f intersect V_f = empty. Conditioning windows may be shared between training and validation if this condition holds. Validation contexts may share cells with their own forecast windows because canonical pseudobulks overlap. Never split or reweight a window. A validation forecast window cannot occur in any training role; an exact validation trajectory cannot occur in training.
 
-- Assign complete windows to partitions; never split their cell memberships. For each approved fold, the union of author-cell IDs across all training inputs and targets must be disjoint from the union across all validation inputs and targets (and any separately designated test partition). Check exact memberships, not only window IDs. If necessary exclude overlapping boundary windows whole.
-- All six windows of a trajectory belong to the same approved eligible partition block. No excluded window may enter an example. Training includes cross-gap examples as specified in Section 4.
-- Evaluate distribution shift across candidate partitions before selection, including pseudotime and cell-type coverage, modality distributions, and usable trajectory counts. A cell-disjoint temporal split need not be in-distribution; distinguish interpolation from extrapolation and label any held-out-region shift. Do not select split boundaries using model prediction performance.
-- Training-derived initialization, scaling, fit statistics and learned weights must not use validation observations. Validation may select checkpoints only under an approved protocol. A fold's held-out observations may not be reused as training inputs or targets in that fold. Shared upstream pseudotime and gene selection mean downstream held-out-observation validation is not an independent biological cohort. Do not claim an untouched test or independent gap validation without a suitable held-out design.
-- Native and coupled baselines must use identical splits and sample manifests. Report results by horizon and segment, and distinguish cross-gap from same-segment trajectories. Report the gap's position in crossing trajectories and whether the results are training fit or validation. No full-cohort refit without separate approval.
+The approved finite M3 pools are the following manifests. Each fold has three validation examples; the two additional examples are the central example shifted by -1 and +1 in all six indices. Every index denotes a full canonical window.
+
+| Fold | Central validation (conditioning / forecast) | Training trajectories | Forecast cells held out | Cross-gap training trajectories |
+|---|---|---:|---:|---:|
+| early0 | 25,29,34 / 38,43,48 | 1020 | 66 | 517 |
+| middle0 | 65,69,74 / 78,83,88 | 855 | 66 | 352 |
+| middle1 | 133,137,142 / 147,151,157 | 1024 | 65 | 517 |
+
+- `data/training/official_v1/m3_fcell_early0.json` SHA256 `72ab22a5fa208b70ecfbc327bbcbbffd3fcd9ce2261391c12bda15aef373a03a`.
+- `data/training/official_v1/m3_fcell_middle0.json` SHA256 `0d905ce1923cc0508416633062189185a87694cde7f887345489ab2470249064`.
+- `data/training/official_v1/m3_fcell_middle1.json` SHA256 `2d615eb504bb2bebec47304d95c6239f9bf5cd9e951012347cf2f304d748e9a7`.
+
+The three folds are separately trained and evaluated. No weight or optimizer-state transfer between folds. Native and coupled comparisons use the same fold manifest. Train-only statistics and initialization must exclude held-out forecast cells: do not initialize from a historically trained checkpoint unless its complete training provenance is proven compatible with the current fold. Validation may select checkpoints only under an approved protocol. Report forecast horizons and folds separately, as well as same-segment and cross-gap training fit. The gap interior is unobserved; these folds do not provide independent gap validation. Shared upstream pseudotime and gene selection preclude claims of an independent biological cohort. These are development folds, not a sealed test. Temporal bracketing and coarse distribution diagnostics do not establish identical distributions. No full-cohort refit without separate approval.
+
+The manifests specify the eligible finite training pools, not their sampling probabilities, epoch composition or optimizer schedule. Cross-gap examples are overrepresented in the enumerated pools; the approved G09E3 training configuration must determine weights/sampling and solver settings before training. Do not silently assume uniform sampling over pool entries.
 
 ## 6. Manifest and mandatory preflight
 
-After the split and spacing are approved, create a single immutable versioned manifest per approved fold. Record source commit and payload hashes; canonical window ID, segment, actual s, ordered 30 author IDs/API indices and equal weights; partition; ordered six windows/times and context/forecast roles; cross-gap flag and crossing interval; forecast-context membership overlap. Stable trajectory identity includes the spacing and start index, with fold identity recorded separately. Use the existing APIs and read-only membership tables; no duplicate large observation payloads are required for the manifest.
+The versioned manifests in Section 5 are immutable. Each contains source commit and data hashes, canonical window ID, segment, actual s, ordered author IDs/API indices and equal weights, role membership flags, ordered six-window trajectories, times, crossing position, and forecast-context cell overlap. The first three positions are conditioning and the last three are forecast. The trajectory ID contains all six window indices; fold identity is recorded separately. Actual integration intervals are consecutive differences of recorded times. Read canonical values through the official APIs; do not duplicate large observation payloads.
 
 Before training, verify all of the following:
 
 1. Canonical 621-cell axis, 190 windows, 5,700 membership rows, exactly 30 distinct paired IDs and equal weights per window, segment counts 126/64; gene and structural axes and exact RNA/Hi-C membership identity. RNA uses full-denominator equal-cell CPM; C1 upper-domain contact mass closes to M. Compare stored RNA CPM and population API at their declared precision.
-2. The approved manifest satisfies exact cell disjointness across partitions, complete window membership, chronological six-point M3 examples, approved spacing and block eligibility, and required cross-gap paths. All counts match the approved configuration; no implicit split or extra direction variants.
+2. Each approved manifest satisfies FCELL against the union of all validation forecast cells, complete window membership, chronological six-point M3 examples, variable index intervals 2–10, and required cross-gap paths. All counts match Section 5; no implicit split or extra direction variants.
 3. Future observation values cannot enter the initializer or RHS. The initial RNA tensor exactly equals the first observation in the chosen representation. Both native and coupled experiments consume the same manifest.
 4. Validate numerical integration, including cross-gap intervals, under the approved solver configuration. Any failed gate blocks execution; no silent changes to data, model, split, spacing, objective or solver.
 
 ## 7. Contract status and canonical sources
 
-The observation unit, M3 roles, continuous gap integration and partition requirements above are binding. Concrete spacing, split, fold boundaries and manifest are not yet approved. This contract does not authorize training or data regeneration.
+The observation unit, M3 roles, variable intervals, continuous gap integration, FCELL folds and finite manifests above are binding. Training sampling probabilities, numerical settings, objective and optimization configuration require separate approval. This contract does not authorize training or data regeneration.
 
 Canonical sources: `data/population/official_v1/windows.tsv`, `data/population/official_v1/weights.tsv`, and the official population, node and edge APIs named in Section 2. At source commit `8ceb2333975d4cb90c001755238d8e8f775da816`, the window and membership Git blobs are respectively `3b7c565fc7b131939caca14d40e6ff7dfa92e1cf` and `a6fe6d20870cbd7e866750ccdbf05dcf587d74ac`. Any change to this contract requires explicit owner approval.
