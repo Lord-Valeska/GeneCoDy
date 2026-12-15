@@ -6,8 +6,8 @@ def build(meta, *, block=256, recompute=True):
     """meta=(node_meta, chromosome, midpoint_bp, backbone)."""
     return attach_encoder(System(meta,64,True,block=block,recompute=recompute))
 
-def trajectory(system, context, times, substeps=1):
-    need(len(context)==3 and len(times)==6 and isinstance(substeps,int) and substeps>0,'M3 interface')
+def trajectory(system, context, times, substeps=None):
+    need(len(context)==3 and len(times)==6 and (substeps is None or (type(substeps)==int and substeps>0)),'M3 interface')
     return predict(system,context,times[:3],times[3:],substeps)
 
 def observation_loss(system, context, times, targets):

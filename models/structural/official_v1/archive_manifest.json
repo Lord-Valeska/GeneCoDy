@@ -8,13 +8,13 @@
     },
     {
       "path": "api.py",
-      "sha256": "7d2bb510ccef3c53d7495a82b3c6b3b236cf41e5d8fe33f57dfdecb93d7047f9",
-      "bytes": 812
+      "sha256": "648b8432597ff0a8fd00552ab12a33bce39e61538e280ed40c15c09ba28c06c1",
+      "bytes": 834
     },
     {
       "path": "core.py",
-      "sha256": "9212485944696cbc7d0c95de53e28712366066e2b1d7db70d7629d5f5b59b200",
-      "bytes": 13548
+      "sha256": "2f4cfaf4a7bbeb8b3914964630dc1935274a3a63f53309bf9fabc9c58c8bda39",
+      "bytes": 14918
     },
     {
       "path": "provenance/R1_calibration_splits.json",
@@ -80,6 +80,21 @@
       "path": "test_official.py",
       "sha256": "1f59d4182f490d49a933f5bdd61c095a2cb3ac6d15ef697d6e729ee2e77f2ac0",
       "bytes": 1933
+    },
+    {
+      "path": "numerics.py",
+      "sha256": "1df658d4a248cf98da131acbd8158a3e0dd3af1d42bdcde96f06769924a1233f",
+      "bytes": 6453
+    },
+    {
+      "path": "provenance/G09E4_finalization.json",
+      "sha256": "a77b4dc8b24be2447c355a6f8c2fc85c93317eb69e1a03ea3a160257b8cfbb4f",
+      "bytes": 2680
+    },
+    {
+      "path": "test_stable.py",
+      "sha256": "049a4081f6bc737973efb729ea6b09fb1b2773a29944ef83ec62eec1f5b6734f",
+      "bytes": 2621
     }
   ]
 }

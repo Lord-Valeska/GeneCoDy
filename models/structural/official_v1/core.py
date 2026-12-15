@@ -130,6 +130,29 @@ class DirectODE(StructuralODE):
         a,b=z.split(self.rank,dim=-1)
         return torch.cat((z,self.meta),-1),a,b
 
+    # G09E4: the direct state uses fixed A3 saturation. The base StructuralODE
+    # remains a historical/synthetic comparator, not an official M3 alternative.
+    def components(self,z):
+        h,a,b=self._projections(z)
+        I=-F.softplus(self.raw_damping)*z+self.intrinsic(h)
+        # Match accepted G09E4C/D arithmetic, including block checkpointing.
+        h,a,b=self._projections(z); v=self.val_c(h); recv=self.recv_c(h)
+        norm=self._lognorm(a,b); blocks=[]
+        for st in range(0,self.n,self.block):
+            en=min(self.n,st+self.block)
+            def calc(a,b,norm,v,st=st,en=en):
+                s=self._scores(a,b,st,en)
+                i=torch.arange(st,en,device=s.device)[:,None]
+                j=torch.arange(self.n,device=s.device)[None,:]
+                s=s.masked_fill(i==j,-torch.inf)
+                alpha=(self.n/2)*(s-norm).exp().sum(1)
+                pi=torch.softmax(s,dim=1)
+                return (4*torch.tanh(alpha/4))[:,None]*(pi@v)
+            blocks.append(self._call(calc,a,b,norm,v))
+        C=recv*torch.cat(blocks,0)
+        B=self.recv_b(h)*self._backbone_aggregate(self.val_b(h))
+        return {'I':I,'contact':C,'backbone':B,'G':I+C+B}
+
 class ProfileInitializer(nn.Module):
     """Contact-only inference; input transforms are features, not new targets.
     Two aggregation rounds; no identity table, future contacts, time or RNA.
@@ -213,12 +236,14 @@ class TemporalEncoder(nn.Module):
         features.append(z.new_tensor(lags+masks).expand(z.shape[0],-1))
         return z+self.fusion(torch.cat(features,-1))
 
-def flow(system,z,times,substeps=1):
+def flow(system,z,times,substeps=None):
     """Differentiable forward-only RK4."""
     states=[z]
     for t,u in zip(times,times[1:]):
-        need(u>t,'nonpositive time interval');h=(u-t)/substeps
-        for l in range(substeps):
+        need(u>t and math.isfinite(u-t),'nonpositive/nonfinite time interval')
+        need(substeps is None or (type(substeps)==int and substeps>0),'substeps')
+        n=math.ceil((u-t)/.02) if substeps is None else substeps;h=(u-t)/n
+        for l in range(n):
             s=t+l*h;f=system.field;a=f(s,z);b=f(s+h/2,z+h*a/2);c=f(s+h/2,z+h*b/2);d=f(s+h,z+h*c);z=z+h*(a+2*b+2*c+d)/6
         need(torch.isfinite(z).all(),'nonfinite RK4 state');states.append(z)
     return states
@@ -230,7 +255,7 @@ def infer(system,context,times):
     need(len(context)==len(times) and 1<=len(context)<=3 and all(b>a for a,b in zip(times,times[1:])),'context shape/time')
     return system.encoder(context,times)
 
-def predict(system,context,ctimes,ftimes,substeps=1):
+def predict(system,context,ctimes,ftimes,substeps=None):
     need(len(ftimes)>0 and ftimes[0]>ctimes[-1] and all(b>a for a,b in zip(ftimes,ftimes[1:])),'future time order')
     z=infer(system,context,ctimes);return flow(system,z,list(ctimes)+list(ftimes),substeps)
 

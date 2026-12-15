@@ -1,0 +1,88 @@
+{
+  "operator": "A3_b04",
+  "base_commit": "c9bb4248ca6e0a9b7c1cee6de0368d57e65150eb",
+  "source_E4D_return_sha256": "898513f2e4cf00dead4e218922bd344661774acd07834f983fa52bdbfc447f83",
+  "source_E4D_execution_sha256": "9ffe90abc00ffbbc0408cbea86a98c9162d76b65a71b2d94168287d40998b8ec",
+  "development_protocol": "early0, single seed 31200, 300 updates per arm; no independent test; no weights adopted",
+  "receipt": {
+    "status": "G09E4D_MATCHED_RETRAINING_PASS",
+    "reasons": [],
+    "arms": {
+      "F": {
+        "status": "ARM_PASS",
+        "arm": "F",
+        "updates": 300,
+        "validation_used_for_selection": false,
+        "commit_push": false,
+        "production_policy_approved": false
+      },
+      "S-A3": {
+        "status": "ARM_PASS",
+        "arm": "S-A3",
+        "updates": 300,
+        "validation_used_for_selection": false,
+        "commit_push": false,
+        "production_policy_approved": false
+      },
+      "C-A3": {
+        "status": "ARM_PASS",
+        "arm": "C-A3",
+        "updates": 300,
+        "validation_used_for_selection": false,
+        "commit_push": false,
+        "production_policy_approved": false
+      },
+      "S-A2": {
+        "status": "ARM_PASS",
+        "arm": "S-A2",
+        "updates": 300,
+        "validation_used_for_selection": false,
+        "commit_push": false,
+        "production_policy_approved": false
+      },
+      "C-A2": {
+        "status": "ARM_PASS",
+        "arm": "C-A2",
+        "updates": 300,
+        "validation_used_for_selection": false,
+        "commit_push": false,
+        "production_policy_approved": false
+      }
+    },
+    "complete_arms": [
+      "F",
+      "S-A3",
+      "C-A3",
+      "S-A2",
+      "C-A2"
+    ],
+    "validation_used_for_selection": false,
+    "production_policy_approved": false,
+    "official_contract_changed": false
+  },
+  "forecast": {
+    "A3_F": {
+      "native": 0.05595468589022753,
+      "coupled": 0.05471795556428725,
+      "relative_gain": 0.022102354901366264
+    },
+    "A3_S": {
+      "native": 3.984420374102749,
+      "coupled": 3.984661746644425,
+      "relative_gain": -6.0579085290533625e-05
+    },
+    "A2_F": {
+      "native": 0.05595468589022753,
+      "coupled": 0.05479596589053371,
+      "relative_gain": 0.02070818522629195
+    },
+    "A2_S": {
+      "native": 3.98671725534115,
+      "coupled": 3.986764114908841,
+      "relative_gain": -1.1753923012281858e-05
+    }
+  },
+  "historical_operator_and_reference_weights": "retain historical provenance only; do not initialize any future fold from these weights without independent explicit approval",
+  "solver": "RK4_MAX020",
+  "event_audit_exercised_in_actual_E4D_training": false
+}

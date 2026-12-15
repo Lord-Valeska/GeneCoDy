@@ -41,8 +41,8 @@ class Coupled(nn.Module):
         for x in RNA_context: self.functional.validate_initial(x)
         # RNA observations 1 and 2 are supervision only, never initializer inputs.
         return RNA_context[0],self.structural.encoder(contact_context,list(times[:3]))
-    def rollout(self,RNA_context,contact_context,times,substeps=1,enable_h=True,enable_k=True,*,stats=None):
-        need(type(substeps)==int and substeps>0,'substeps')
+    def rollout(self,RNA_context,contact_context,times,substeps=None,enable_h=True,enable_k=True,*,stats=None):
+        need(substeps is None or (type(substeps)==int and substeps>0),'substeps')
         x,z=self.initial(RNA_context,contact_context,times); ref=self.reference(); states=[(x,z)]
         def domain(x,z):
             need(torch.isfinite(x).all() and torch.isfinite(z).all() and (x>=0).all() and x.sum()<=M,'RK4 stage outside domain')
@@ -56,8 +56,9 @@ class Coupled(nn.Module):
             return d['dx'],d['dz']
         domain(x,z)
         for t,u in zip(times,times[1:]):
-            h=(u-t)/substeps
-            for _ in range(substeps):
+            n=math.ceil((u-t)/.02) if substeps is None else substeps
+            h=(u-t)/n
+            for _ in range(n):
                 a,p=rhs(x,z,h); b,q=rhs(x+h*a/2,z+h*p/2,h); c,r=rhs(x+h*b/2,z+h*q/2,h); d,w=rhs(x+h*c,z+h*r,h)
                 x=x+h*(a+2*b+2*c+d)/6; z=z+h*(p+2*q+2*r+w)/6; domain(x,z)
             states.append((x,z))
