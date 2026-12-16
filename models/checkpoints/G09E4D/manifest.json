@@ -1,0 +1,128 @@
+{
+  "schema": "GeneCoDy_G09E4D_checkpoint_manifest_v1",
+  "directory": "models/checkpoints/G09E4D",
+  "purpose": "Fixed-parameter development diagnostics from the completed G09E4D early0 retraining. These weights are not the default initialization of the official model and are not an independent biological validation.",
+  "training_code_commit": "c9bb4248ca6e0a9b7c1cee6de0368d57e65150eb",
+  "compatible_official_model_commit": "36f2c26943cd388f67a34ab0ad6f48209018b004",
+  "official_model_code_unchanged": true,
+  "fold": "early0",
+  "initialization_seed": 31200,
+  "schedule_seed": 90325,
+  "optimizer_updates": 300,
+  "structural_contact_operator": "A3_b04",
+  "functional_operator": "official attention functional dynamics",
+  "initialization": {
+    "checkpoint_loaded": false,
+    "cx": 273.1710647757209,
+    "cf": 260.9871788544668,
+    "full_initial_group_hashes": {
+      "F": "12f66f451274c5cba81a825cb1cdef0c2bd23ec4cd8f8a0e7697ce7c3ee28bb8",
+      "G": "6ac78c02024c9f39d2cc143f511367f0770bfa6f3853a2f7ca5d97d6391997b0",
+      "E": "916353f18c2679584884ffb05a89bbd269b3921c755460259d4789c877274193",
+      "H": "102bb395d9d2f7ee7386f5bc7ab30601af4c39433472a595e5b42e8ad190fb4f",
+      "K": "c46eea60612e97ad6e893b5022b6ff2bba33f3979d291be76deb61f881fdea0d",
+      "GLOBAL": "38d9cc5cafb372035fc5d3be1594f41bf4bf30780a14c71af9e9d089edad976a"
+    },
+    "torch": "2.6.0+cu124"
+  },
+  "data_provenance": {
+    "protocol": "M3 FCELL",
+    "fold": "early0",
+    "manifests": [
+      "data/training/official_v1/m3_fcell_early0.json"
+    ],
+    "rna_source": {
+      "path": "/data/data/rna_seq/human/normal/single_cell/blood/GSE238001_CD34/GSE238001_CD34_rnaseq_hg38.h5ad",
+      "sha256": "02a03a8a7bc5312531e2a7af48afde964dc0c90a2612dd2957afd85bd9af369a"
+    },
+    "schedule_source": "results/F/plan.json from the E4D execution, byte-identical to the S-A3 and C-A3 plans",
+    "same_segment_trajectories": 225,
+    "crossing_trajectories": 75
+  },
+  "optimizer": {
+    "name": "Adam",
+    "lr": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.0,
+    "foreach": false,
+    "fused": false,
+    "clip_global_norm": 1.0
+  },
+  "solver": {
+    "method": "RK4_MAX020",
+    "hmax": 0.02,
+    "reference_steps": [
+      16,
+      32
+    ],
+    "block": 256,
+    "recompute": true,
+    "dtype": "float32",
+    "tf32": false
+  },
+  "limits": [
+    "Not a default initialization.",
+    "Not an independent biological test.",
+    "A2 weights, intermediate checkpoints, gradients and RK traces were not migrated."
+  ],
+  "checkpoints": [
+    {
+      "file": "F_step300.pt",
+      "bytes": 78930,
+      "sha256": "21369ea1feef9c146e16005e9bd3598cbb4721036c53e9628976c0bc6a29c7e7",
+      "arm": "F",
+      "structural_contact_operator": null,
+      "step": 300,
+      "contains_adam_state": true,
+      "active_parameter_counts": {
+        "F": 5572,
+        "GLOBAL": 5572
+      }
+    },
+    {
+      "file": "S-A3_step300.pt",
+      "bytes": 2843030,
+      "sha256": "e2b64b0b344d1a0c87b1c3b20448156dbfbd4bb42cfb4c0daa869449d55c982e",
+      "arm": "S-A3",
+      "structural_contact_operator": "A3_b04",
+      "step": 300,
+      "contains_adam_state": true,
+      "active_parameter_counts": {
+        "G": 98883,
+        "E": 135488,
+        "GLOBAL": 234371
+      }
+    },
+    {
+      "file": "C-A3_step300.pt",
+      "bytes": 3473726,
+      "sha256": "a37c1bccb1239057c32fda546d16bcbea3a16b7672013cc97beec8b0e7c08da2",
+      "arm": "C-A3",
+      "structural_contact_operator": "A3_b04",
+      "step": 300,
+      "contains_adam_state": true,
+      "active_parameter_counts": {
+        "F": 5572,
+        "G": 98883,
+        "E": 135488,
+        "H": 18562,
+        "K": 26688,
+        "GLOBAL": 285193
+      }
+    }
+  ],
+  "config_json": {
+    "file": "config.json",
+    "bytes": 891,
+    "sha256": "a8c0d80851375a4b90a0a15875eb8d79f78d82c1ce554f186d937fed7977a9e8"
+  },
+  "training_schedule_json": {
+    "file": "training_schedule.json",
+    "bytes": 146820,
+    "sha256": "07e3849fbf8351d5277c997bec0244205d8dcf7a9b01add808a96c448fada00c"
+  }
+}
