@@ -2,11 +2,11 @@
 
 Updated 2026-12-16 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F4B returned · G09F4B_DIAGNOSTIC_PASS · review pending.** [Execution](./G09F4B/GeneCoDy_G09F4B_Execution_v1.zip) · [Return](./G09F4B/GeneCoDy_G09F4B_return_v1.zip) · [SHA-256](./G09F4B/GeneCoDy_G09F4B_return_v1.zip.sha256)
+**G09F4B reviewed · G09F4B_DIAGNOSTIC_PASS · accepted.** [Execution](./G09F4B/GeneCoDy_G09F4B_Execution_v1.zip) · [Return](./G09F4B/GeneCoDy_G09F4B_return_v1.zip) · [SHA-256](./G09F4B/GeneCoDy_G09F4B_return_v1.zip.sha256)
 
 **G09F4A R1 reviewed · G09F4A_MATCHED_TRAINING_PASS · SCIENTIFIC_NEGATIVE.** [Execution](./G09F4A/GeneCoDy_G09F4A_R1_Execution_v1.zip) · [Return](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip) · [Return SHA-256](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip.sha256). Keep the original KL as the control. D33 is not adopted.
 
-**Finding.** D33 reduced forecast displacement error relative to C0, but both models lost to predicting zero change. The two arms predicted nearly the same direction. The next question is why the structural model places so little probability on short-range region–region contacts and whether its forecasts respond to the conditioning observations.
+**Finding.** Both arms severely underpredict within-node and short-range region contacts. Their small full KL gains over holding s2 are explained by better fit to the old target. The incremental contribution of target change is negative on average. Conditioning changes the predicted movement very little on the tested clock. G09F4A R1 remains SCIENTIFIC_NEGATIVE.
 
 ## Published starting point
 
@@ -56,9 +56,30 @@ The archive at [20b0564](https://github.com/Lord-Valeska/GeneCoDy/commit/20b0564
 
 Approved for fixed-checkpoint diagnosis on 2026-12-16. The protocol separates GG and RR diagonals from the first cis bins, tests the geometry and latent score contributions at fixed states, decomposes the KL gain relative to s2 and measures the response to conditioning on a common time grid. The 52 native replay records are distinct from 78 context sensitivity records. Artificial input changes are diagnostic only.
 
-**Archive-only result.** On the nine correlated step-300 validation forecasts, D33 reduced 33-group KL by 0.006541 nats relative to holding the prediction at s2. Evaluating the same prediction change on the old s2 target gives 0.006511 nats. The target-change contribution is 0.000030 nats. Full KL improved by 0.001727 nats, leaving a within-group residual of about −0.004814 nats including rounding. This decomposition uses the returned R1 aggregates. The full pair-level decomposition, diagonal split and controlled interventions require server evidence.
+### Acceptance review · 2026-12-16
 
-**Review boundary.** Keep both earlier server runs and all weights. Verify source and parameter hashes, native parity, numerical controls and coverage before interpretation. No λ sweep, new objective, model promotion or next stage is authorized.
+**G09F4B_DIAGNOSTIC_PASS accepted.** [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/b91058786196151a35081d9fcbe37da6f1232e83) · SHA-256 `7c80655f61e5026fec11ca7aa346f3838ae7e08cb70bfecd3d237bebdf1875d8`. All 32 manifest entries and all 24 issued execution files matched. The server recorded eight unchanged checkpoints, zero updates and unchanged main. This review used the returned records and R1 anchors without reloading weights or rerunning the GPU jobs. It checked 52 native trajectories, 78 conditions with three solver runs each and 100 response comparisons. Grouped metrics, native parity, full gain closure, sensitivity and coverage passed. Regenerating the summary agreed within 4.5 × 10⁻¹⁶. The largest probe errors were 3.32 × 10⁻⁷ in relative state and 1.59 × 10⁻⁸ in grouped L1.
+
+**Full pair scores.** The nine step-300 forecasts share three overlapping early0 trajectories and one seed. All entries below are mean nats per forecast. G compares each forecast with holding the model at s2. B evaluates that same change against the old s2 observation. T = G − B measures the incremental contribution of the change in the target.
+
+| Panel and score | G | B | T |
+| --- | ---: | ---: | ---: |
+| C0 validation, full | +0.00170839 | +0.00175083 | −0.00004244 |
+| D33 validation, full | +0.00172689 | +0.00177191 | −0.00004501 |
+| D33 validation, 35 groups | +0.01131794 | +0.01125291 | +0.00006503 |
+| D33 validation, within groups | −0.00959104 | −0.00948100 | −0.00011004 |
+| D33 W14 same segment, full (38) | −0.00012505 | +0.00007614 | −0.00020119 |
+| D33 W14 cross-gap, full (4) | −0.01343335 | −0.00457755 | −0.00885580 |
+
+Full G was positive in 9/9 validation forecasts for each arm, but full T was positive in only 3/9. All three D33 trajectory means for T were negative. The small positive grouped T reverses sign once within-group changes are included. W14 is training-pool development evidence.
+
+**Contact distribution.** On D33 validation, all diagonal pairs carried 36.785% observed probability and 0.0723% predicted. Averaging the binary diagonal versus off-diagonal KL per forecast gives 2.0033 of 3.9844 nats (50.3%). The complete 35-group KL was 2.5645 nats. These quantities are nested. The RR diagonal explains 64.65% of the first RR cis bin's mass deficit. The nearest distinct RR pairs alone carried 20.77% observed versus 2.18% predicted mass. After separately normalizing off-diagonal contacts these shares were 32.86% and 2.18%. Off-diagonal displacement still lost to zero change (C0 E_D 1.596, D33 1.534 with alignment −0.113). The off-diagonal view changes the denominator and is diagnostic only.
+
+The official score has no separate diagonal term. Its D33 log-distance coefficient was positive at step 0 (+0.1703) and step 300 (+0.1763), favoring longer cis distances with other terms held fixed. Geometry alone and latent scores alone gave 35-group KL of 3.192 and 3.063 at the same states. These observations cannot separate limited training from model limitations. Within-node contacts belong in C1 supervision. The field excludes diagonal messages but uses the global normalizer in its contact gate.
+
+**Conditioning.** All 100 movement differences cleared the numerical floor. For D33 validation the median distance between ordered forecast changes was 0.453% of their RMS norm at matched times. Repeating the first input gave 0.466% and exchanging the last two inputs gave 0.173%. Ordered differences on development S0 and S1 were 1.82% and 2.39%. The tested trajectories share a strong common movement. Numerical resolution alone cannot establish correct prediction or general insensitivity.
+
+**Proposed G09F4C, awaiting approval.** Use frozen C0 at step 300 to distinguish static contact calibration from feedback through the structural field. Derive fixed group logit offsets from W14 training-pool s2 observations and predictions only. Compare the original replay, readout-only offsets and identical offsets applied to both readout and contact dynamics. Separate a diagonal-only control from the 35-group correction. Keep M3, all pairs and the existing solver checks. At fixed states a time-independent offset cancels from full T because the remaining log-normalizer difference is constant across pairs and target changes sum to zero. Use this as a numerical control. Report calibration, full T, displacement, alignment and matched-clock response separately. No new training, λ sweep, model promotion, cleanup or publication is authorized.
 
 ## Transfer procedure
 
