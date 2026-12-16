@@ -2,8 +2,7 @@
 
 Updated 2026-12-16 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-<!-- G09F4B awaiting return -->
-**G09F4B issued · awaiting server return.** [Execution](./G09F4B/GeneCoDy_G09F4B_Execution_v1.zip) · [SHA-256](./G09F4B/GeneCoDy_G09F4B_Execution_v1.zip.sha256). Read-only replay of the eight retained R1 checkpoints. No retraining or change to main.
+**G09F4B returned · G09F4B_DIAGNOSTIC_PASS · review pending.** [Execution](./G09F4B/GeneCoDy_G09F4B_Execution_v1.zip) · [Return](./G09F4B/GeneCoDy_G09F4B_return_v1.zip) · [SHA-256](./G09F4B/GeneCoDy_G09F4B_return_v1.zip.sha256)
 
 **G09F4A R1 reviewed · G09F4A_MATCHED_TRAINING_PASS · SCIENTIFIC_NEGATIVE.** [Execution](./G09F4A/GeneCoDy_G09F4A_R1_Execution_v1.zip) · [Return](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip) · [Return SHA-256](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip.sha256). Keep the original KL as the control. D33 is not adopted.
 
