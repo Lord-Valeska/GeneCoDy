@@ -2,7 +2,10 @@
 
 Updated 2026-12-16 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F4A R1 reviewed · G09F4A_MATCHED_TRAINING_PASS · SCIENTIFIC_NEGATIVE.** [Execution](./G09F4A/GeneCoDy_G09F4A_R1_Execution_v1.zip) · [Return](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip) · [Return SHA-256](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip.sha256). Keep the original KL as the control. D33 is not adopted. G09F4B has not started.
+<!-- G09F4B awaiting return -->
+**G09F4B issued · awaiting server return.** [Execution](./G09F4B/GeneCoDy_G09F4B_Execution_v1.zip) · [SHA-256](./G09F4B/GeneCoDy_G09F4B_Execution_v1.zip.sha256). Read-only replay of the eight retained R1 checkpoints. No retraining or change to main.
+
+**G09F4A R1 reviewed · G09F4A_MATCHED_TRAINING_PASS · SCIENTIFIC_NEGATIVE.** [Execution](./G09F4A/GeneCoDy_G09F4A_R1_Execution_v1.zip) · [Return](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip) · [Return SHA-256](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip.sha256). Keep the original KL as the control. D33 is not adopted.
 
 **Finding.** D33 reduced forecast displacement error relative to C0, but both models lost to predicting zero change. The two arms predicted nearly the same direction. The next question is why the structural model places so little probability on short-range region–region contacts and whether its forecasts respond to the conditioning observations.
 
@@ -50,7 +53,13 @@ The archive at [20b0564](https://github.com/Lord-Valeska/GeneCoDy/commit/20b0564
 2. **Where the movement occurs.** Across the nine forecasts, trans groups carried 21.68% of observed squared displacement and 96.37% of D33 predicted squared displacement. Region–region (RR) contacts in the first cis distance bin, including diagonal pairs, averaged 54.83% of observed contact probability and 2.24% of D33 probability. RR trans averaged 19.97% observed and 56.93% predicted. C0 showed essentially the same discrepancy. From s2 to s5, all three trajectories showed rising RR trans and falling first-bin RR cis mass. Both models predicted the reverse in all three.
 3. **Limits.** The s0-anchored full-trajectory E_D was 0.9802 for C0 and 0.9521 for D33. It mixes reconstruction and forecasts and cannot replace the primary s2 endpoint. The mismatch in contact levels merits investigation. This run alone cannot distinguish insufficient training, scoring limitations, data effects or a weak response to the conditioning observations.
 
-**Recommended next review, pending approval.** Use the retained checkpoints for a read-only audit of contact calibration by class and distance, separating diagonal from off-diagonal short-range contacts. Measure sensitivity of predicted changes to conditioning at matched time intervals. Keep the original loss and all evaluation rules fixed during diagnosis. No new training, λ search or publication has been authorized.
+## G09F4B · Structural calibration and dynamics diagnosis
+
+Approved for fixed-checkpoint diagnosis on 2026-12-16. The protocol separates GG and RR diagonals from the first cis bins, tests the geometry and latent score contributions at fixed states, decomposes the KL gain relative to s2 and measures the response to conditioning on a common time grid. The 52 native replay records are distinct from 78 context sensitivity records. Artificial input changes are diagnostic only.
+
+**Archive-only result.** On the nine correlated step-300 validation forecasts, D33 reduced 33-group KL by 0.006541 nats relative to holding the prediction at s2. Evaluating the same prediction change on the old s2 target gives 0.006511 nats. The target-change contribution is 0.000030 nats. Full KL improved by 0.001727 nats, leaving a within-group residual of about −0.004814 nats including rounding. This decomposition uses the returned R1 aggregates. The full pair-level decomposition, diagonal split and controlled interventions require server evidence.
+
+**Review boundary.** Keep both earlier server runs and all weights. Verify source and parameter hashes, native parity, numerical controls and coverage before interpretation. No λ sweep, new objective, model promotion or next stage is authorized.
 
 ## Transfer procedure
 
