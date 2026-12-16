@@ -2,6 +2,9 @@
 
 Updated 2026-12-16 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+<!-- G09F4C awaiting return -->
+**G09F4C issued · fixed-checkpoint diagnostic.** [Execution](./G09F4C/GeneCoDy_G09F4C_Execution_v1.zip) · [SHA-256](./G09F4C/GeneCoDy_G09F4C_Execution_v1.zip.sha256)
+
 **G09F4B reviewed · G09F4B_DIAGNOSTIC_PASS · accepted.** [Execution](./G09F4B/GeneCoDy_G09F4B_Execution_v1.zip) · [Return](./G09F4B/GeneCoDy_G09F4B_return_v1.zip) · [SHA-256](./G09F4B/GeneCoDy_G09F4B_return_v1.zip.sha256)
 
 **G09F4A R1 reviewed · G09F4A_MATCHED_TRAINING_PASS · SCIENTIFIC_NEGATIVE.** [Execution](./G09F4A/GeneCoDy_G09F4A_R1_Execution_v1.zip) · [Return](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip) · [Return SHA-256](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip.sha256). Keep the original KL as the control. D33 is not adopted.
@@ -79,7 +82,15 @@ The official score has no separate diagonal term. Its D33 log-distance coefficie
 
 **Conditioning.** All 100 movement differences cleared the numerical floor. For D33 validation the median distance between ordered forecast changes was 0.453% of their RMS norm at matched times. Repeating the first input gave 0.466% and exchanging the last two inputs gave 0.173%. Ordered differences on development S0 and S1 were 1.82% and 2.39%. The tested trajectories share a strong common movement. Numerical resolution alone cannot establish correct prediction or general insensitivity.
 
-**Proposed G09F4C, awaiting approval.** Use frozen C0 at step 300 to distinguish static contact calibration from feedback through the structural field. Derive fixed group logit offsets from W14 training-pool s2 observations and predictions only. Compare the original replay, readout-only offsets and identical offsets applied to both readout and contact dynamics. Separate a diagonal-only control from the 35-group correction. Keep M3, all pairs and the existing solver checks. At fixed states a time-independent offset cancels from full T because the remaining log-normalizer difference is constant across pairs and target changes sum to zero. Use this as a numerical control. Report calibration, full T, displacement, alignment and matched-clock response separately. No new training, λ sweep, model promotion, cleanup or publication is authorized.
+## G09F4C · Contact calibration and dynamics feedback
+
+**Approved scope · 2026-12-16.** Use frozen C0 at step 300 to distinguish static contact calibration from feedback through the structural field. Derive fixed group logit offsets from W14 training-pool s2 observations and predictions only. Compare the original replay, readout-only offsets and identical offsets applied to both readout and contact dynamics. Separate a diagonal-only control from the 35-group correction. Keep M3, all pairs and the existing solver checks. At fixed states a time-independent offset cancels from full T because the remaining log-normalizer difference is constant across pairs and target changes sum to zero. Use this as a numerical control. Report calibration, full T, displacement, alignment and matched-clock response separately. No new training, λ sweep, model promotion, cleanup or publication is authorized.
+
+**Frozen design.** A is the unchanged C0 replay. B2 and B35 share A states and correct only the readout. C2 and C35 use the same respective corrections in the field at every RK4 stage and in the readout. Two groups separate diagonal from off-diagonal pairs. The 35-group correction uses the F4B partition. Fit one log ratio of mean masses per group using only the 14 W14 s2 rows. Keep all offsets fixed. The primary feedback contrast is C35 versus B35. C2 versus B2 isolates the effect of changing contact strength through the global normalizer. Evaluate all arms against A.
+
+**Archive controls only.** The F4B records allow exact recomputation of the readout controls. On the nine correlated validation forecasts, mean full KL for A / B2 / B35 was 3.98442 / 1.98154 / 1.42369. The corresponding 33-group displacement errors were 2.13752 / 17.06235 / 4.01496. Full T stayed at −0.00004244 nats. Scoring calibration can improve absolute fit while amplifying displacement errors. These controls give no result for feedback through the field.
+
+**Execution and review.** Only physical GPU 7 is authorized for this run. Require 504 rollouts including numerical references, 85 native and 195 fixed-clock output records, 250 movement contrasts, baseline parity and unchanged C0 parameters. The only completion labels are G09F4C_DIAGNOSTIC_PASS or G09F4C_BLOCKED, both subject to independent review. Preserve all earlier runs.
 
 ## Transfer procedure
 
