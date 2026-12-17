@@ -2,7 +2,7 @@
 
 Updated 2026-12-16 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F4D returned · G09F4D_RESEARCH_COMPLETE · review pending.** [Execution](./G09F4D/GeneCoDy_G09F4D_Research_Execution_v1.zip) · [Return](./G09F4D/GeneCoDy_G09F4D_return_v1.zip) · [SHA-256](./G09F4D/GeneCoDy_G09F4D_return_v1.zip.sha256)
+**G09F4D reviewed · G09F4D_RESEARCH_COMPLETE · candidate accepted with corrections.** [Execution](./G09F4D/GeneCoDy_G09F4D_Research_Execution_v1.zip) · [Return](./G09F4D/GeneCoDy_G09F4D_return_v1.zip) · [SHA-256](./G09F4D/GeneCoDy_G09F4D_return_v1.zip.sha256)
 
 **G09F4C reviewed · G09F4C_DIAGNOSTIC_PASS · accepted.** [Execution](./G09F4C/GeneCoDy_G09F4C_Execution_v1.zip) · [Return](./G09F4C/GeneCoDy_G09F4C_return_v1.zip) · [SHA-256](./G09F4C/GeneCoDy_G09F4C_return_v1.zip.sha256)
 
@@ -10,7 +10,7 @@ Updated 2026-12-16 · [Published baseline](https://github.com/Lord-Valeska/GeneC
 
 **G09F4A R1 reviewed · G09F4A_MATCHED_TRAINING_PASS · SCIENTIFIC_NEGATIVE.** [Execution](./G09F4A/GeneCoDy_G09F4A_R1_Execution_v1.zip) · [Return](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip) · [Return SHA-256](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip.sha256). Keep the original KL as the control. D33 is not adopted.
 
-**Finding.** Feeding the 35-group calibration into the frozen structural field improves the primary displacement error over both the readout control and the original model. It still loses to zero change. The apparent advantage in the split 35-group view is largely shared across validation trajectories and does not extend to the disjoint horizon. No model or loss is promoted.
+**Finding.** The 35-group background is a candidate for a matched training comparison. It can correct major differences in base contact rates without fixing their future values. Its predictive benefit remains untested. G09F4A R1 remains SCIENTIFIC_NEGATIVE.
 
 ## Published starting point
 
@@ -121,6 +121,22 @@ The official score has no separate diagonal term. Its D33 log-distance coefficie
 **Scope.** Compare empirical, analytic and fold-safe exposure backgrounds and a hybrid. Derive how to retain dynamic changes, global normalization and consistent contact feedback. Preserve the original M3 KL and A3. Investigate identifiability and the separate sparse objective path. The published Psi0 includes whole-cohort frequencies. The F4C offset depends on the trained C0 distribution. Neither is a ready-to-use prior for a fresh model.
 
 **Handoff.** Research Agent only. Use the pinned source snapshots and existing aggregate evidence, primary sources and synthetic CPU checks. Return one proposed specification or a documented blocker for review. A future G09F4E matched from-scratch structural-only comparison precedes the proposed G09D coupling study. No new observations, training, model publication or main edits in this task.
+
+### G09F4D acceptance review · 2026-12-16
+
+[Research return](https://github.com/Lord-Valeska/GeneCoDy/commit/d2b25b9c7c17f5976ef644ca31f7fbc8394afd0a) · SHA-256 `ebabf22d7bf8ec8a403992463d9812b670cb8505cf8b2f950b5c60c3685ce9de`. Both archives verified. All 30 return payload hashes and 22 issued files matched. The 21 NumPy checks reproduced their pass labels with small floating-point differences. Reference checks reproduced. The evidence is synthetic and archival. No new observation reads or model training. Literature supports the relevance of genomic distance, visibility biases and a latent state distinct from measurements. It does not establish this estimator or its predictive value.
+
+**Accepted for a proposed experiment.** For each fold, take every distinct canonical window appearing in any of the six training positions once. Compute m_g as the mean of its equal-cell C1 probability masses in group g. Require positive group masses, correct normalization and exclusion of all held-out forecast cells. For each upper-triangle pair e in group g use π_e = m_g/n_g. With trainable residual score R_e(Z), q = softmax(log π + R). Count each diagonal once in the loss and global denominator and mask it in the contact messages. Never renormalize groups back to m during the trajectory. The mean KL over the training windows, restricted to uniform conditional distributions within groups, differs from its minimum by KL(m || proposed group masses). This justifies the static estimator for that restricted objective. Distinct windows can still share cells.
+
+**Independent review corrections.**
+
+- The synthetic offset test uses a uniform pair baseline. In that special case log(m_g/Q_g) already equals log π_e plus a global constant. It mistakenly adds log n_g again per pair. The real W14 s2 fixture has nonuniform C0 predictions. Its fitted offsets applied to a uniform pair baseline miss the target by 0.41958 total variation, while the proposed formula recovers the group masses at zero residual. Keep this slice as a regression test only.
+- The review reproduced the F4B packed geometry digest `2b34c404bb7086182ec98572436e46a53697cc73cbd7a4106a7b518780252c85` before the diagonal split and all 35 counts after the split from the pinned node table. FP32 midpoints and log distances compared with FP64 bin edges changed 5,930 labels in the NumPy check. Freeze the canonical FP64 right-tie labels, then split the diagonals and reuse one packed table. The field's block geometry already supplies log1p(distance/1000). Do not apply that transform twice or use it to reconstruct bin membership. Add the same log prior once in block scores, sparse target scores and diagnostic paths, including recomputation in backward.
+- The coupled contract sends native derivatives as well as states. At fixed X and Z, a changed G(Z) alters the input of both exchange maps and may change their outputs. Recompute G(0) with the same prior in the differentiable reference. Preserve the H/K zero-reference subtraction and do not subtract G(0) from the native ODE. At fixed parameters the observation rate is dq_e/ds = q_e (dR_e/ds − Σ_f q_f dR_f/ds). Apply this Jacobian separately to G and K. At Z = 0 the state-product derivative vanishes even if G(0) changes.
+- The report gives limited quantitative treatment of analytic and hybrid alternatives. Positive fold-safe weights are possible, for example a product of fractional effective lengths with a diagonal convention. That does not establish good short-range calibration. The first RR cis bin spans midpoint separations up to 7.5 Mb. Within-bin fit needs measurement. The published Psi0 uses cohort counts and is excluded. A zero-residual identity alone cannot certify fitted calibration.
+- The proposed two trained arms measure the total effect of the background during training and inference. A direct feedback test must fix weights, encoder output and readout and switch the field alone. A static reference scored by itself is distinct from rescoring a learned trajectory.
+
+**Proposed G09F4E, awaiting approval.** Start with early0 only. Preflight the estimator, full support, hashes, numerical and gradient parity and coupled reference identities. Then compare two fresh matched structural models at 300 updates. Both start with zero trainable geometry coefficients, so the control differs from historical C0 initialization. Use the original six-point KL, A3, RK4_MAX020 and the full official REF16/REF32 checks. Include static π alone, a control trajectory rescored with π and the prior-trained trajectory replayed with field offsets removed at fixed prior readout. Require a prospective decision on fitted calibration against the static and trained controls, including within-group performance. Separate dynamic evidence from eligibility for coupling. Report 33-group displacement, direction, full T and the zero-overlap s5 forecasts. No checkpoint selection, other fold, training, coupling run or publication has been launched by this review.
 
 ## Transfer procedure
 
