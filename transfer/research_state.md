@@ -2,6 +2,9 @@
 
 Updated 2026-12-17 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+<!-- G09F6B awaiting return -->
+**G09F6B issued · four matched RNA history arms · awaiting return.** [Execution](./G09F6B/GeneCoDy_G09F6B_Execution_v1.zip) · [SHA-256](./G09F6B/GeneCoDy_G09F6B_Execution_v1.zip.sha256)
+
 **G09F6A reviewed · G09F6A_RESEARCH_COMPLETE · accepted with corrections.** [Execution](./G09F6A/GeneCoDy_G09F6A_Research_Execution_v1.zip) · [Return](./G09F6A/GeneCoDy_G09F6A_return_v1.zip) · [SHA-256](./G09F6A/GeneCoDy_G09F6A_return_v1.zip.sha256)
 
 **G09F5A reviewed · G09F5A_MATCHED_TRAINING_PASS · accepted.** [Execution](./G09F5A/GeneCoDy_G09F5A_Execution_v1.zip) · [Return](./G09F5A/GeneCoDy_G09F5A_return_v1.zip) · [SHA-256](./G09F5A/GeneCoDy_G09F5A_return_v1.zip.sha256)
@@ -16,7 +19,7 @@ Updated 2026-12-17 · [Published baseline](https://github.com/Lord-Valeska/GeneC
 
 **G09F4A R1 reviewed · G09F4A_MATCHED_TRAINING_PASS · SCIENTIFIC_NEGATIVE.** [Execution](./G09F4A/GeneCoDy_G09F4A_R1_Execution_v1.zip) · [Return](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip) · [Return SHA-256](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip.sha256). Keep the original KL as the control. D33 is not adopted.
 
-**Finding.** G09F6A supports testing a three-frame RNA initializer with an evolving hidden state and one continuous rollout from s0. The tests are synthetic. G09F6B is proposed only. G09F5B remains paused. P35 remains the research baseline and main is unchanged.
+**Finding.** G09F6A supports testing a three-frame RNA initializer with an evolving hidden state and one continuous rollout from s0. The tests are synthetic. G09F6B is approved for a single early0 pilot. Scientific results are pending. G09F5B remains paused. P35 remains the research baseline and main is unchanged.
 
 ## Published starting point
 
@@ -262,7 +265,15 @@ Within the 300-row schedule, 18 distinct context pairs share both first and thir
 - For the one-start test, (0,5,7) and (0,9,11) occur in the 300-row schedule. (0,6,9) is in the wider early0 pool only. Label all outputs through the last context time as retrospective. Only windows 37–39, 42–44 and 47–49 are designated early0 validation forecasts. Exclude all remaining windows in 27–58, including 40–41 and 45–46, from primary scoring. The nine validation windows fall at s ≈ 0.186–0.247. Reporting to 189 tests stability and development fit through the late segment, without independent late validation. Compare starts as sensitivity, not a posterior interval. Use a finite displacement metric against raw RNA persistence when zero support would make KL infinite.
 - The suggested maxsteps 0.02 and 0.01 give identical single substeps on 188 of 189 adjacent intervals. On the published clock those caps yield 191 and 194 steps overall, and 0.005 yields 384. For a genuine convergence check use n, 2n and 4n on each interval, n = ceil(Δs/0.02), alongside the required local REF16/REF32 checks. Compare actual observable derivatives at each state. Report absolute errors when the initial discrepancy is near zero.
 
-**Proposed G09F6B · pending owner approval.** First validate the complete adapter and gradients. Conditional on passing the frozen preflight, compare Base, endpoint-only RNA, symmetrized RNA and ordered RNA in matched HOnly early0 runs. H stays on and K stays off. Keep original M3 supervision, no continuity penalty, no validation-based checkpoint selection. Evaluate changes on held-out future points, the disjoint s5 subset, common-velocity and zero-change baselines, structural tradeoffs, overlap consistency and one-start long integration. Assess incremental history benefit separately from absolute dynamics and long-horizon reliability. A later bidirectional K comparison needs a separate review and authorization.
+**G09F6B · owner-approved scope.** First validate the complete adapter and gradients. Conditional on passing the frozen preflight, compare Base, endpoint-only RNA, symmetrized RNA and ordered RNA in matched HOnly early0 runs. H stays on and K stays off. Keep original M3 supervision, no continuity penalty, no validation-based checkpoint selection. Evaluate changes on held-out future points, the disjoint s5 subset, common-velocity and zero-change baselines, structural tradeoffs, overlap consistency and one-start long integration. Assess incremental history benefit separately from absolute dynamics and long-horizon reliability. A later bidirectional K comparison needs a separate review and authorization.
+
+## G09F6B · execution and interpretation
+
+Use the [closed execution package](./G09F6B/GeneCoDy_G09F6B_Execution_v1.zip) on idle physical GPU 7. Source stays on f62e2c87. All four training-only preflights precede optimization. Require 300 fresh updates each in Base (258,505 optimized parameters), Endpoint, Symmetric and Ordered (264,779 each). Preserve the F5A early0 schedule, two audit rows, P35, A3, common initialization, the original unit-weight six-point RNA and Hi-C losses, H on and K off. Mask the middle-frame slots in Endpoint. Symmetric averages both outputs of one nonlinear encoder at fixed times. Check head gradients at step zero and upstream access after one update.
+
+Evaluate only after all four training receipts. Compare Ordered with every control and against its own RNA-only perturbations. The package separates numerically resolved history effects, improvements over persistence and common drift, structural tradeoffs and no-reset reliability. Report the 13 training overlap pairs, both long starts and n/2n/4n refinements. Only nine dependent early0 targets count toward validation. A reliable long integration would still leave the isolated time components and late extrapolation unresolved. No automatic promotion or K run.
+
+**RNA velocity feasibility.** The pinned population reader consumes one full-denominator count matrix. This alone cannot identify spliced and unspliced counts. The independent schema check records only selected H5AD layer names and shapes, with no data values. [GSE238001](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE238001) lists three hBM scRNA libraries and raw data in SRA. Verify barcode recovery and splice evidence before considering a molecular direction check. [RegVelo](https://doi.org/10.1016/j.cell.2026.04.022) is a potential comparator. Its directed TF prior differs from the complete HWG. No molecular velocity estimator, new data extraction or auxiliary loss is part of G09F6B.
 
 ## Transfer procedure
 
