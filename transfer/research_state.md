@@ -2,8 +2,7 @@
 
 Updated 2026-12-17 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-<!-- G09F5A awaiting return -->
-**G09F5A issued · matched RNA-to-structure coupling · awaiting return.** [Execution](./G09F5A/GeneCoDy_G09F5A_Execution_v1.zip) · [SHA-256](./G09F5A/GeneCoDy_G09F5A_Execution_v1.zip.sha256)
+**G09F5A returned · G09F5A_MATCHED_TRAINING_PASS · review pending.** [Execution](./G09F5A/GeneCoDy_G09F5A_Execution_v1.zip) · [Return](./G09F5A/GeneCoDy_G09F5A_return_v1.zip) · [SHA-256](./G09F5A/GeneCoDy_G09F5A_return_v1.zip.sha256)
 
 **G09F4E reviewed · G09F4E_MATCHED_TRAINING_PASS · accepted.** [Execution](./G09F4E/GeneCoDy_G09F4E_Execution_v1.zip) · [Return](./G09F4E/GeneCoDy_G09F4E_return_v1.zip) · [SHA-256](./G09F4E/GeneCoDy_G09F4E_return_v1.zip.sha256)
 
