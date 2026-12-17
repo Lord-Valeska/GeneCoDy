@@ -2,7 +2,7 @@
 
 Updated 2026-12-17 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F4E returned · G09F4E_MATCHED_TRAINING_PASS · review pending.** [Execution](./G09F4E/GeneCoDy_G09F4E_Execution_v1.zip) · [Return](./G09F4E/GeneCoDy_G09F4E_return_v1.zip) · [SHA-256](./G09F4E/GeneCoDy_G09F4E_return_v1.zip.sha256)
+**G09F4E reviewed · G09F4E_MATCHED_TRAINING_PASS · accepted.** [Execution](./G09F4E/GeneCoDy_G09F4E_Execution_v1.zip) · [Return](./G09F4E/GeneCoDy_G09F4E_return_v1.zip) · [SHA-256](./G09F4E/GeneCoDy_G09F4E_return_v1.zip.sha256)
 
 **G09F4D reviewed · G09F4D_RESEARCH_COMPLETE · candidate accepted with corrections.** [Execution](./G09F4D/GeneCoDy_G09F4D_Research_Execution_v1.zip) · [Return](./G09F4D/GeneCoDy_G09F4D_return_v1.zip) · [SHA-256](./G09F4D/GeneCoDy_G09F4D_return_v1.zip.sha256)
 
@@ -12,7 +12,7 @@ Updated 2026-12-17 · [Published baseline](https://github.com/Lord-Valeska/GeneC
 
 **G09F4A R1 reviewed · G09F4A_MATCHED_TRAINING_PASS · SCIENTIFIC_NEGATIVE.** [Execution](./G09F4A/GeneCoDy_G09F4A_R1_Execution_v1.zip) · [Return](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip) · [Return SHA-256](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip.sha256). Keep the original KL as the control. D33 is not adopted.
 
-**Finding.** The 35-group background is a candidate for a matched training comparison. It can correct major differences in base contact rates without fixing their future values. Its predictive benefit remains untested. G09F4A R1 remains SCIENTIFIC_NEGATIVE.
+**Finding.** P35 passed the matched calibration screen. Validation full KL fell to 1.238865, but E_D was 1.2403 and full T remained negative. The structural baseline is eligible for a controlled RNA-to-structure coupling study. G09F5A is proposed only. No change to main.
 
 ## Published starting point
 
@@ -145,6 +145,45 @@ The official score has no separate diagonal term. Its D33 log-distance coefficie
 **Frozen handoff.** Use only physical GPU 7. Fit the P35 reference from the 158 distinct early0 training windows. Use a shared frozen packed label map and the same prior once in the ODE, sparse KL and readout. Both arms must clear preflight before the first update. Only open validation observations after both training receipts. Score step 300 only, with the registered controls and no selection. Require 600 ordered updates across two arms, 272 evaluation records and 204 evaluation comparisons. The static control is derived exactly from the observed entropy and prior.
 
 **Prospective interpretation.** Require a numerically resolved reduction in full KL vs both C0 and Static, in 35-group KL vs C0 and in within-group KL vs Static on both validation and same-segment W14. Flag within-group degradation vs C0 above 0.01 nats for review. Dynamic evidence separately requires a resolved primary improvement over C0 plus E_D below one, positive alignment and positive full T on validation and disjoint s5. Dynamic failure alone does not bar later coupling research. G09F4E_MATCHED_TRAINING_PASS and G09F4E_BLOCKED both await independent review. No other fold, coupling training or official publication is authorized.
+
+### G09F4E acceptance review · 2026-12-17
+
+**G09F4E_MATCHED_TRAINING_PASS accepted.** Calibration passed on both required panels. Dynamic evidence failed. Use P35 as a candidate structural comparator for coupled research. Keep the six-point C1 KL and continuous M3 rollout. No publication, loss change, extra fold or follow-on run authorized.
+
+[Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/1e6002fa18b0f12c1badd93477bfd708a564e973) · return SHA-256 `49ed3d076ffc4b87758c804ae97212c6fff79cc70e56322406ab4e34d361a599`. Both archive checksums, 65 return payload hashes and 23 execution payload hashes passed. All 24 embedded execution files matched the issued package. GPU 7, 18,101 seconds per receipt for the complete job. Review used the archived records and published inputs. No GPU rerun, private checkpoint access or raw contact replay.
+
+- Rebuilt 47,594,646 pair labels from the published node geometry. The label digest, counts and prior digest matched. The 158 returned window mass vectors reproduced the reference and log offsets. The early0 manifest confirms 553 training cells and 66 validation forecast cells with zero shared cells. Both preflight and training receipts record zero validation observation reads.
+- Reproduced the 225 + 75 schedule from the 1,020 training rows. Checked both common initialization and all 600 updates against the optimizer hash chains, loss means, guards and checkpoint parameter digests. No training warning. All 32 preflight/training and 204 evaluation solver comparisons passed. Maximum recorded relative state difference 4.37 × 10⁻⁷ or less, contact L1 below 1.93 × 10⁻⁶, relative gradient difference below 3.17 × 10⁻⁴.
+- Recomputed the seven panels and numerical contrasts from 272 records. Flags matched and maximum absolute discrepancy was 2.0 × 10⁻¹⁵ or less. Independently recomputed the validation KL breakdown, G, T and displacement scores. These checks address arithmetic and integration error. One seed and three overlapping trajectories limit scientific interpretation.
+
+**Step 300 · early0 validation.** Nine correlated forecasts. KL and full T in nats per forecast. E_D and A use the registered 33 groups. This C0 has the same zeroed geometry initialization as P35.
+
+| Model or control | Full KL | Group KL35 | Within 35 | Class KL | E_D | A | Full T × 10⁶ |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| C0 | 4.302795 | 2.900804 | 1.401991 | 0.024898 | 3.1180 | −0.0628 | −70.29 |
+| Static | 1.719231 | 0.005242 | 1.713989 | 0.000090 | 1.0000 | 0 | 0 |
+| Readout | 1.564493 | 0.162503 | 1.401991 | 0.081681 | 13.1719 | +0.4661 | −70.29 |
+| FeedbackOff | 1.240959 | 0.011777 | 1.229183 | 0.004007 | 2.5274 | −0.1838 | −21.87 |
+| P35 | 1.238865 | 0.011851 | 1.227014 | 0.003645 | 1.2403 | +0.2613 | −24.01 |
+
+P35 reduced full KL against all four controls on all nine forecasts. Compared with Static, within-group KL improved by 0.486975 while group KL worsened by 0.006609. The net gain was 0.480366. All registered calibration contrasts cleared the numerical threshold and neither panel triggered the within-group warning. Rescoring C0 preserved full T. At fixed P35 weights and readout, restoring the background in the field improved E_D and full KL, but full T remained negative. P35 versus Readout includes effects of training.
+
+| P35 panel | n | Full KL | E_D | A | Full T × 10⁶ | 35-group E_D | Off-diagonal E_D |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Validation | 9 | 1.238865 | 1.2403 | +0.2613 | −24.01 | 1.2710 | 0.8107 |
+| s3 | 3 | 1.229484 | 1.3664 | −0.1013 | −11.6 | 1.2133 | 1.0007 |
+| s4 | 3 | 1.244979 | 1.6796 | −0.0259 | −38.7 | 1.2658 | 0.7829 |
+| s5 | 3 | 1.242132 | 0.8098 | +0.7126 | −21.72 | 1.3040 | 0.7701 |
+| W14 same segment | 38 | 1.173230 | 0.9486 | +0.0481 | +27.05 | 0.9818 | 0.9957 |
+| W14 same, disjoint | 21 | 1.173372 | 0.9395 | +0.0546 | +45.8 | 0.9808 | 0.9927 |
+| W14 gap | 4 | 1.162810 | 1.1826 | +0.0342 | +116.9 | 0.9603 | 1.1071 |
+
+- Validation E_D = 1 + 0.76295 − 2 × 0.26131. The excess above one was 0.24034 with numerical floor 1.02 × 10⁻⁶. All three s5 forecasts beat zero change individually. Each s5 target is disjoint from its context, but the three targets share 24 of 30 cells. W14 is development evidence from the training pool.
+- Relative to holding the model's own s2 prediction, full G was positive in 9/9. Mean G = +0.0003126, B = +0.0003366 and T = −0.0000240. Only 1/9 full T values was positive. Both validation and s5 mean full T were negative beyond the numerical floors.
+- **Post hoc decomposition.** T35 = ⟨ΔP35, Δlog Q35⟩ averaged +20.36 × 10⁻⁶ and the exact residual T − T35 averaged −44.37 × 10⁻⁶. The group contribution was positive and the within-group contribution negative in every forecast under all four numerical modes. RR diagonal mass rose on average at all three horizons while P35 predicted a decline. The restricted off-diagonal diagnostic renormalizes both distributions and cannot replace the primary endpoint.
+- **Post hoc common velocity check.** For each of 38 W14 same-segment forecasts let h = s_j − s_2 and v = Q33_j − Q33_2. Compute c = Σ(hv)/Σ(h²) from P35 predictions alone. Across the nine validation forecasts, Σ‖v − hc‖²/Σ‖v‖² = 0.0006151. Replacing model displacements by hc gave E_D 1.2665 versus 1.2403. This describes a nearly common observable movement per unit pseudotime in these groups. It does not establish that the latent field ignores context or that a single Hi-C observation is sufficient.
+
+**Proposed G09F5A · pending owner approval.** Test whether RNA adds useful state information to the P35 structural trajectory under the existing continuous coupled equations. Compare fresh full H+K against a matched H-only training run with K disabled. Retain P35 alone as a reference. Pair this with a same-weight K-off replay to separate a direct field intervention from changes during optimization. Use identical M3 inputs and schedules, recompute G(0) with P35 and preserve the zero references. Check per-modality gradients, clipping, RNA forecast performance and contact-space J_D K versus J_D G. Report E_D, A, full T and its group and within-group terms alongside absolute KL, s5 and the common velocity diagnostic. Keep numerical, comparative and absolute dynamic decisions separate. No new package issued.
 
 ## Transfer procedure
 
