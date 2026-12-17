@@ -2,6 +2,9 @@
 
 Updated 2026-12-17 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+<!-- G09F5A awaiting return -->
+**G09F5A issued · matched RNA-to-structure coupling · awaiting return.** [Execution](./G09F5A/GeneCoDy_G09F5A_Execution_v1.zip) · [SHA-256](./G09F5A/GeneCoDy_G09F5A_Execution_v1.zip.sha256)
+
 **G09F4E reviewed · G09F4E_MATCHED_TRAINING_PASS · accepted.** [Execution](./G09F4E/GeneCoDy_G09F4E_Execution_v1.zip) · [Return](./G09F4E/GeneCoDy_G09F4E_return_v1.zip) · [SHA-256](./G09F4E/GeneCoDy_G09F4E_return_v1.zip.sha256)
 
 **G09F4D reviewed · G09F4D_RESEARCH_COMPLETE · candidate accepted with corrections.** [Execution](./G09F4D/GeneCoDy_G09F4D_Research_Execution_v1.zip) · [Return](./G09F4D/GeneCoDy_G09F4D_return_v1.zip) · [SHA-256](./G09F4D/GeneCoDy_G09F4D_return_v1.zip.sha256)
@@ -12,7 +15,7 @@ Updated 2026-12-17 · [Published baseline](https://github.com/Lord-Valeska/GeneC
 
 **G09F4A R1 reviewed · G09F4A_MATCHED_TRAINING_PASS · SCIENTIFIC_NEGATIVE.** [Execution](./G09F4A/GeneCoDy_G09F4A_R1_Execution_v1.zip) · [Return](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip) · [Return SHA-256](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip.sha256). Keep the original KL as the control. D33 is not adopted.
 
-**Finding.** P35 passed the matched calibration screen. Validation full KL fell to 1.238865, but E_D was 1.2403 and full T remained negative. The structural baseline is eligible for a controlled RNA-to-structure coupling study. G09F5A is proposed only. No change to main.
+**Finding.** P35 passed the matched calibration screen. Validation full KL fell to 1.238865, but E_D was 1.2403 and full T remained negative. The structural baseline is eligible for a controlled RNA-to-structure coupling study. G09F5A is approved for the comparison below. No change to main.
 
 ## Published starting point
 
@@ -183,7 +186,15 @@ P35 reduced full KL against all four controls on all nine forecasts. Compared wi
 - **Post hoc decomposition.** T35 = ⟨ΔP35, Δlog Q35⟩ averaged +20.36 × 10⁻⁶ and the exact residual T − T35 averaged −44.37 × 10⁻⁶. The group contribution was positive and the within-group contribution negative in every forecast under all four numerical modes. RR diagonal mass rose on average at all three horizons while P35 predicted a decline. The restricted off-diagonal diagnostic renormalizes both distributions and cannot replace the primary endpoint.
 - **Post hoc common velocity check.** For each of 38 W14 same-segment forecasts let h = s_j − s_2 and v = Q33_j − Q33_2. Compute c = Σ(hv)/Σ(h²) from P35 predictions alone. Across the nine validation forecasts, Σ‖v − hc‖²/Σ‖v‖² = 0.0006151. Replacing model displacements by hc gave E_D 1.2665 versus 1.2403. This describes a nearly common observable movement per unit pseudotime in these groups. It does not establish that the latent field ignores context or that a single Hi-C observation is sufficient.
 
-**Proposed G09F5A · pending owner approval.** Test whether RNA adds useful state information to the P35 structural trajectory under the existing continuous coupled equations. Compare fresh full H+K against a matched H-only training run with K disabled. Retain P35 alone as a reference. Pair this with a same-weight K-off replay to separate a direct field intervention from changes during optimization. Use identical M3 inputs and schedules, recompute G(0) with P35 and preserve the zero references. Check per-modality gradients, clipping, RNA forecast performance and contact-space J_D K versus J_D G. Report E_D, A, full T and its group and within-group terms alongside absolute KL, s5 and the common velocity diagnostic. Keep numerical, comparative and absolute dynamic decisions separate. No new package issued.
+**G09F5A · approved design.** Test whether RNA adds useful state information to the P35 structural trajectory under the existing continuous coupled equations. Compare fresh full H+K against a matched H-only training run with K disabled. Retain P35 alone as a reference. Pair this with a same-weight K-off replay to separate a direct field intervention from changes during optimization. Use identical M3 inputs and schedules, recompute G(0) with P35 and preserve the zero references. Check per-modality gradients, clipping, RNA forecast performance and contact-space J_D K versus J_D G. Report E_D, A, full T and its group and within-group terms alongside absolute KL, s5 and the common velocity diagnostic. Keep numerical, comparative and absolute dynamic decisions separate. See the frozen handoff below.
+
+## G09F5A · Matched function-to-structure coupling
+
+**Approved and packaged · 2026-12-17.** The two new training arms are HOnly and Full, each with 300 fresh updates on early0. HOnly keeps H and omits K from integration and Adam. Full trains both directions. KOff replays the Full weights with K disabled from the start. Use the archived G09F4E P35 records for structural comparison only after evaluation. No historical weights. Physical GPU 7 only. Execution archive SHA-256 `ffbe9ee9c5e93ed25003501fd0365aa57de56c794e97e68da418e99a0fe48427`.
+
+**Frozen decisions.** Sum the two six-point mean KL losses with unit weights. Use matched initialization, P35, A3 and RK4_MAX020 throughout. Require two preflights before training and two training receipts before validation. Record per-modality audit gradients, clipping, updates and observable contributions H vs F and J_D K vs J_D G. Require 600 ordered updates, 32 fixed training comparisons, 204 new evaluation records, 153 evaluation comparisons and 67 mechanism records. Archive only aggregate evidence for review.
+
+**Prospective interpretation.** Require numerically resolved lower validation E_D, higher alignment and higher full T against both HOnly and KOff for the paired K signal. Report each contrast and historical P35 separately. Assess absolute dynamics on validation and s5 independently of the paired comparison. Flag resolved worsening of full Hi-C or RNA forecast KL versus HOnly on validation and W14 same segment. Compare each model with a common velocity estimated only from its W14 same-segment predictions. Require an improvement over that proxy and a larger improvement than HOnly for the extra-gain flag. Numerical resolution does not establish statistical independence or biological causality. No automatic selection, publication, additional folds or next stage.
 
 ## Transfer procedure
 
