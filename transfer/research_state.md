@@ -2,7 +2,7 @@
 
 Updated 2026-12-17 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6A returned · G09F6A_RESEARCH_COMPLETE · review pending.** [Execution](./G09F6A/GeneCoDy_G09F6A_Research_Execution_v1.zip) · [Return](./G09F6A/GeneCoDy_G09F6A_return_v1.zip) · [SHA-256](./G09F6A/GeneCoDy_G09F6A_return_v1.zip.sha256)
+**G09F6A reviewed · G09F6A_RESEARCH_COMPLETE · accepted with corrections.** [Execution](./G09F6A/GeneCoDy_G09F6A_Research_Execution_v1.zip) · [Return](./G09F6A/GeneCoDy_G09F6A_return_v1.zip) · [SHA-256](./G09F6A/GeneCoDy_G09F6A_return_v1.zip.sha256)
 
 **G09F5A reviewed · G09F5A_MATCHED_TRAINING_PASS · accepted.** [Execution](./G09F5A/GeneCoDy_G09F5A_Execution_v1.zip) · [Return](./G09F5A/GeneCoDy_G09F5A_return_v1.zip) · [SHA-256](./G09F5A/GeneCoDy_G09F5A_return_v1.zip.sha256)
 
@@ -16,7 +16,7 @@ Updated 2026-12-17 · [Published baseline](https://github.com/Lord-Valeska/GeneC
 
 **G09F4A R1 reviewed · G09F4A_MATCHED_TRAINING_PASS · SCIENTIFIC_NEGATIVE.** [Execution](./G09F4A/GeneCoDy_G09F4A_R1_Execution_v1.zip) · [Return](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip) · [Return SHA-256](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip.sha256). Keep the original KL as the control. D33 is not adopted.
 
-**Finding.** P35 remains the calibrated structural baseline. G09F5A found no paired K benefit under the registered criteria. Full beat HOnly on displacement error but lost to its own K-off replay on all nine validation forecasts. G09F5B is paused while G09F6A examines how to infer a dynamical state from three paired observations. No change to main.
+**Finding.** G09F6A supports testing a three-frame RNA initializer with an evolving hidden state and one continuous rollout from s0. The tests are synthetic. G09F6B is proposed only. G09F5B remains paused. P35 remains the research baseline and main is unchanged.
 
 ## Published starting point
 
@@ -231,6 +231,38 @@ P35 reduced full KL against all four controls on all nine forecasts. Compared wi
 **Research only · approved 2026-12-17.** Investigate how to estimate dynamical states for both networks from M3 while preserving continuous within-network and cross-network dynamics. Compare a three-observation smoother at s0 with an observer at s2 and the existing initializer. Study whether independently estimated states agree where trajectories overlap, and design a single-initialization rollout to test accumulated error. Preserve held-out cells and the frozen gap. No training, model change, checkpoint access or automatic follow-up.
 
 **Coverage audit.** For the executed F5A schedule, the union of s0–s5 integration spans covers 156 of 189 adjacent window intervals (0–26 and 59–189). Starting the solver only at s2 would cover 139 (6–26 and 70–189). Cross-gap integrations would drop from 75 to 63. These are window-index endpoints and counts, not times, independent samples or proof of predictive accuracy. The same field can generate continuous paths from different initial states. Agreement of those paths needs a separate test.
+
+### G09F6A acceptance review · 2026-12-17
+
+**G09F6A_RESEARCH_COMPLETE accepted with corrections.** Decision PROPOSE for a controlled experiment. No empirical performance result for the new state, no approval to train, no change to an official contract. The proposed RNA substitution run G09F5B remains paused.
+
+[Research return](https://github.com/Lord-Valeska/GeneCoDy/commit/399398cfa842a1ac18a648106d51a8b429184ef8) · [Archive](./G09F6A/GeneCoDy_G09F6A_return_v1.zip) · SHA-256 `468b08429692ff87084fb8022a4ece4b5a6dbbbf380354e26111c3731f032e21`. Both ZIPs passed CRC and SHA-256 checks. All 32 return manifest entries passed. All 24 embedded execution files matched the issue. The supplied coverage check reproduced exactly. The eight synthetic checks passed on replay with maximum absolute discrepancy 8.89 × 10⁻¹⁶ or less across 94 numeric entries. The verifier uses reduced synthetic operators. It does not test the complete proposed implementation, full-domain gradients, training, hardware cost or real predictive performance.
+
+**Scientific assessment.** The shared continuous field gives a well-defined trajectory for a specified initial state under the stated existence and uniqueness conditions. Overlapping time ranges alone do not establish agreement of separately estimated states. A synthetic example achieved overlap error 1.11 × 10⁻¹⁶ and still gave E_D 3.155 and alignment −0.771. Another example had equal initial decoded contacts to rounding but future contact L1 divergence 0.1023. Consequently use continuity as a diagnostic first. Measure future accuracy and drift separately.
+
+Preserve measured X0 and introduce a candidate 4-vector Y per gene inferred from the three RNA measurements and actual rank-clock intervals. Use separate modality encoders. Let (X,Y) evolve continuously under native functional and structure-to-function terms, and Z under native structural and function-to-structure terms. Keep the 128D structural state, P35, A3 and the continuous s0–s5 rollout. At identical X0 and Z0, history-dependent initial rates in a fixed autonomous system require some additional state information. The dimension four, the need for time-varying Y and the sufficiency of Z remain hypotheses. The parameter arithmetic checks out at 264,779 HOnly and 291,979 Full. Preserve s2 initialization as a secondary design option.
+
+**Independent coverage audit.** Verified the three manifest digests, the F5A schedule and all training index lists. Each training graph has two time components under interval overlap, shared endpoints and shared endpoints after both contexts are available. These are potential comparisons, not measured state agreement. The early0 components span 0–26 and 59–189. The FCELL exclusion separates them. The 125–126 rank-clock gap is crossed during training but has no interior targets. The scheduled 300 rows cover 156 intervals from s0 versus 139 from s2, with 75 versus 63 cross-gap rows.
+
+For reproducibility, deduplicate same-s2 histories by the three context indices. Count propagated estimates at a given window by context and forecast position. For checking subsequent agreement, require at least one later observed endpoint available to both estimates in the original rows. Counts below describe dependent opportunities in the training pool only.
+
+| Pool | Same-s2 pairs | With common future | Propagated vs fresh s2 | With common future |
+| --- | ---: | ---: | ---: | ---: |
+| early0 | 4,398 | 2,010 | 25,213 | 5,343 |
+| middle0 | 3,052 | 1,458 | 15,494 | 3,703 |
+| middle1 | 4,844 | 2,701 | 26,609 | 8,101 |
+| F5A schedule | 345 | 127 | 1,775 | 416 |
+
+Within the 300-row schedule, 18 distinct context pairs share both first and third windows while differing at the middle window. Nine have a common later endpoint. Use them descriptively. Both paired modalities can change in such natural comparisons, so they cannot isolate an RNA effect alone.
+
+**Corrections before any execution.**
+
+- An order-insensitive encoder using different engineered statistics changes feature content as well as order. Prefer a weight-shared symmetrization of the same nonlinear RNA encoder over the two assignments of X1 and X2 at fixed ordered timestamps. Add a matched first-and-last RNA input control retaining the same time grid and all six supervision observations. This separates the value of the middle measurement from the advantage of seeing the latest expression. In the primary RNA perturbation hold all structural inputs fixed. Paired swaps answer a different question.
+- Track gradient access at initialization and after the first update. At zero output heads in HOnly, gradients into the new encoder and Y field can start at zero. A nonzero hidden state does not certify gradient flow. Check the Y-to-X head first and the upstream paths once the head is active. Reproduce baseline parameter slices by feature identity. Check analytic K-off independence and gradients, then compare GPU differences to same-input replay noise. Do not infer leakage from FP32 rounding alone. Measure resources before quoting a production budget.
+- For the one-start test, (0,5,7) and (0,9,11) occur in the 300-row schedule. (0,6,9) is in the wider early0 pool only. Label all outputs through the last context time as retrospective. Only windows 37–39, 42–44 and 47–49 are designated early0 validation forecasts. Exclude all remaining windows in 27–58, including 40–41 and 45–46, from primary scoring. The nine validation windows fall at s ≈ 0.186–0.247. Reporting to 189 tests stability and development fit through the late segment, without independent late validation. Compare starts as sensitivity, not a posterior interval. Use a finite displacement metric against raw RNA persistence when zero support would make KL infinite.
+- The suggested maxsteps 0.02 and 0.01 give identical single substeps on 188 of 189 adjacent intervals. On the published clock those caps yield 191 and 194 steps overall, and 0.005 yields 384. For a genuine convergence check use n, 2n and 4n on each interval, n = ceil(Δs/0.02), alongside the required local REF16/REF32 checks. Compare actual observable derivatives at each state. Report absolute errors when the initial discrepancy is near zero.
+
+**Proposed G09F6B · pending owner approval.** First validate the complete adapter and gradients. Conditional on passing the frozen preflight, compare Base, endpoint-only RNA, symmetrized RNA and ordered RNA in matched HOnly early0 runs. H stays on and K stays off. Keep original M3 supervision, no continuity penalty, no validation-based checkpoint selection. Evaluate changes on held-out future points, the disjoint s5 subset, common-velocity and zero-change baselines, structural tradeoffs, overlap consistency and one-start long integration. Assess incremental history benefit separately from absolute dynamics and long-horizon reliability. A later bidirectional K comparison needs a separate review and authorization.
 
 ## Transfer procedure
 
