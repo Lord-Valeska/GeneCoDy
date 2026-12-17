@@ -2,13 +2,13 @@
 
 Updated 2026-12-16 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F4C returned · G09F4C_DIAGNOSTIC_PASS · review pending.** [Execution](./G09F4C/GeneCoDy_G09F4C_Execution_v1.zip) · [Return](./G09F4C/GeneCoDy_G09F4C_return_v1.zip) · [SHA-256](./G09F4C/GeneCoDy_G09F4C_return_v1.zip.sha256)
+**G09F4C reviewed · G09F4C_DIAGNOSTIC_PASS · accepted.** [Execution](./G09F4C/GeneCoDy_G09F4C_Execution_v1.zip) · [Return](./G09F4C/GeneCoDy_G09F4C_return_v1.zip) · [SHA-256](./G09F4C/GeneCoDy_G09F4C_return_v1.zip.sha256)
 
 **G09F4B reviewed · G09F4B_DIAGNOSTIC_PASS · accepted.** [Execution](./G09F4B/GeneCoDy_G09F4B_Execution_v1.zip) · [Return](./G09F4B/GeneCoDy_G09F4B_return_v1.zip) · [SHA-256](./G09F4B/GeneCoDy_G09F4B_return_v1.zip.sha256)
 
 **G09F4A R1 reviewed · G09F4A_MATCHED_TRAINING_PASS · SCIENTIFIC_NEGATIVE.** [Execution](./G09F4A/GeneCoDy_G09F4A_R1_Execution_v1.zip) · [Return](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip) · [Return SHA-256](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip.sha256). Keep the original KL as the control. D33 is not adopted.
 
-**Finding.** Both arms severely underpredict within-node and short-range region contacts. Their small full KL gains over holding s2 are explained by better fit to the old target. The incremental contribution of target change is negative on average. Conditioning changes the predicted movement very little on the tested clock. G09F4A R1 remains SCIENTIFIC_NEGATIVE.
+**Finding.** Feeding the 35-group calibration into the frozen structural field improves the primary displacement error over both the readout control and the original model. It still loses to zero change. The apparent advantage in the split 35-group view is largely shared across validation trajectories and does not extend to the disjoint horizon. No model or loss is promoted.
 
 ## Published starting point
 
@@ -90,6 +90,29 @@ The official score has no separate diagonal term. Its D33 log-distance coefficie
 **Archive controls only.** The F4B records allow exact recomputation of the readout controls. On the nine correlated validation forecasts, mean full KL for A / B2 / B35 was 3.98442 / 1.98154 / 1.42369. The corresponding 33-group displacement errors were 2.13752 / 17.06235 / 4.01496. Full T stayed at −0.00004244 nats. Scoring calibration can improve absolute fit while amplifying displacement errors. These controls give no result for feedback through the field.
 
 **Execution and review.** Only physical GPU 7 is authorized for this run. Require 504 rollouts including numerical references, 85 native and 195 fixed-clock output records, 250 movement contrasts, baseline parity and unchanged C0 parameters. The only completion labels are G09F4C_DIAGNOSTIC_PASS or G09F4C_BLOCKED, both subject to independent review. Preserve all earlier runs.
+
+### G09F4C acceptance review · 2026-12-16
+
+**G09F4C_DIAGNOSTIC_PASS accepted.** [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/923a735bc56ee41361f35183966ce2785fde379e) · SHA-256 `800ff572729f6c46b9478a4fbc0de4e2588e5ef52ad8d263ac6b2a0cc6d884d1`. All 35 return manifest entries passed. The 27 execution files matched the issued archive. The server recorded 504 rollouts on GPU 7 in 4,457 seconds, unchanged main and checkpoint, and zero updates. Independent analysis used the returned records and F4B references without rerunning the GPU job. It verified the training-only coefficients, baseline and readout identities, 85 native records, 195 fixed-clock records and 250 response comparisons. Summary regeneration passed. Maximum recorded state, grouped L1 and native relative KL discrepancies were 3.38 × 10⁻⁷, 1.91 × 10⁻⁷ and 5.53 × 10⁻⁸.
+
+**Primary results.** Step 300, early0, one seed, nine correlated forecasts from three overlapping trajectories. Full KL, its gain G over holding each model at its own s2 prediction and target-change contribution T are in nats per forecast. The primary E_D and alignment use the frozen 33-group metric.
+
+| Arm | Full KL | Full G | Full T | E_D | Alignment | 35-group E_D |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| A | 3.984420 | +0.001708 | −0.00004244 | 2.1375 | −0.0451 | 1.5267 |
+| B2 | 1.981538 | −0.012572 | −0.00004244 | 17.0623 | −0.1546 | 7.5679 |
+| C2 | 1.966865 | −0.004067 | −0.00001300 | 3.7961 | −0.0127 | 2.0919 |
+| B35 | 1.423694 | −0.010206 | −0.00004244 | 4.0150 | −0.1111 | 1.6260 |
+| C35 | 1.410479 | −0.003098 | −0.00003187 | 1.6469 | +0.0148 | 0.8849 |
+
+- C35 reduced E_D by 2.36808 versus B35 and 0.49063 versus A. Both differences cleared the numerical floor. C35 had lower squared displacement error in 8/9 forecasts versus B35 and 9/9 versus A, but only 3/9 versus zero change. From E_D = 1 + R − 2A, the reduction in predicted movement energy R accounts for 89.4% of the gain over B35. The C35 cosine with observed 33-group changes is 0.0180.
+- The 35-group KL fell from 2.56439 for A to 0.00366 for B35 and 0.00340 for C35. C35's grouped KL gain over holding s2 was +0.00004725, with a within-group residual of −0.003145. Full G was negative on all nine forecasts. For W14 same-segment forecasts (38), C35 E_D was 1.1088 with alignment −0.0227. For four gap forecasts it was 1.2708 with alignment −0.0587. W14 was used for calibration and provides development evidence only.
+- In the split view the RR diagonal and nearest distinct RR bin accounted for 74.0% of observed squared change. They moved in opposite directions on average. Combining the diagonal and first cis bins lowers the observed energy by 56.0% relative to the split view. The two metrics have different denominators. C35 35-group E_D was 0.812 / 0.632 / 1.236 at s3 / s4 / s5, with 18 / 3 / 0 context cells shared per forecast. Primary E_D was 1.015 / 0.951 / 2.590. On s5 all three observed RR trans changes were positive and all three predictions were negative. The 35-group E_D was 1.215 on same-segment W14. Keep the registered endpoint.
+- In a post hoc check, replacing the three C35 validation movements by their common mean at each horizon changed 35-group E_D from 0.8849 to 0.8864. This is a descriptive control using only predicted movements. For ordered contexts at a fixed clock, the median 33-group movement difference relative to RMS movement increased from 2.97% (B35) to 3.69% (C35), while its absolute norm fell from 0.000245 to 0.000150. Relative sensitivity alone cannot establish history-specific prediction.
+
+**Decision.** Retain calibration as a candidate for further study. No evidence here justifies adopting C35, changing the primary grouping, promoting D33 or opening coupled training. G09F4A R1 remains SCIENTIFIC_NEGATIVE.
+
+**Proposed G09F4D, awaiting approval.** Quantify the predictive value of observed history before further neural training. Use the three official M3 FCELL development folds separately, with coefficients and normalization fitted separately on each training pool. Compare persistence, a time-only common change, a simple last-state predictor with the same clock and its extension with the preceding two observations. Include a context-average control to measure the benefit of smoothing. Predefine all specifications before reading further outcomes. Report 33-group displacement as primary, the 35-group split as diagnostic, and separate horizons and zero-overlap cases. Test whether history adds value beyond stage, last state and averaging. No new data access, experiment or training has been authorized for this proposal.
 
 ## Transfer procedure
 
