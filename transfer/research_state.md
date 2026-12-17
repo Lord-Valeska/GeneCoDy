@@ -2,6 +2,9 @@
 
 Updated 2026-12-16 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+<!-- G09F4D awaiting return -->
+**G09F4D issued · research only.** [Execution](./G09F4D/GeneCoDy_G09F4D_Research_Execution_v1.zip) · [SHA-256](./G09F4D/GeneCoDy_G09F4D_Research_Execution_v1.zip.sha256)
+
 **G09F4C reviewed · G09F4C_DIAGNOSTIC_PASS · accepted.** [Execution](./G09F4C/GeneCoDy_G09F4C_Execution_v1.zip) · [Return](./G09F4C/GeneCoDy_G09F4C_return_v1.zip) · [SHA-256](./G09F4C/GeneCoDy_G09F4C_return_v1.zip.sha256)
 
 **G09F4B reviewed · G09F4B_DIAGNOSTIC_PASS · accepted.** [Execution](./G09F4B/GeneCoDy_G09F4B_Execution_v1.zip) · [Return](./G09F4B/GeneCoDy_G09F4B_return_v1.zip) · [SHA-256](./G09F4B/GeneCoDy_G09F4B_return_v1.zip.sha256)
@@ -112,7 +115,13 @@ The official score has no separate diagonal term. Its D33 log-distance coefficie
 
 **Decision.** Retain calibration as a candidate for further study. No evidence here justifies adopting C35, changing the primary grouping, promoting D33 or opening coupled training. G09F4A R1 remains SCIENTIFIC_NEGATIVE.
 
-**Proposed G09F4D, awaiting approval.** Quantify the predictive value of observed history before further neural training. Use the three official M3 FCELL development folds separately, with coefficients and normalization fitted separately on each training pool. Compare persistence, a time-only common change, a simple last-state predictor with the same clock and its extension with the preceding two observations. Include a context-average control to measure the benefit of smoothing. Predefine all specifications before reading further outcomes. Report 33-group displacement as primary, the 35-group split as diagnostic, and separate horizons and zero-overlap cases. Test whether history adds value beyond stage, last state and averaging. No new data access, experiment or training has been authorized for this proposal.
+## G09F4D · Structural contact background parameterization
+
+**Decision · 2026-12-16.** The owner approved research on a static contact reference for the continuous structural ODE. This replaces the proposed statistical history benchmark. Hi-C is a partial observation. Three context windows still initialize the latent state. A comparable, calibrated and numerically stable structural-only baseline may proceed to coupling research even if it fails to outperform persistence. The forecast comparison remains mandatory. Failure alone does not establish a benefit from coupling.
+
+**Scope.** Compare empirical, analytic and fold-safe exposure backgrounds and a hybrid. Derive how to retain dynamic changes, global normalization and consistent contact feedback. Preserve the original M3 KL and A3. Investigate identifiability and the separate sparse objective path. The published Psi0 includes whole-cohort frequencies. The F4C offset depends on the trained C0 distribution. Neither is a ready-to-use prior for a fresh model.
+
+**Handoff.** Research Agent only. Use the pinned source snapshots and existing aggregate evidence, primary sources and synthetic CPU checks. Return one proposed specification or a documented blocker for review. A future G09F4E matched from-scratch structural-only comparison precedes the proposed G09D coupling study. No new observations, training, model publication or main edits in this task.
 
 ## Transfer procedure
 
