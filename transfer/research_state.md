@@ -2,6 +2,9 @@
 
 Updated 2026-12-17 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+<!-- G09F6A awaiting return -->
+**G09F6A issued · state estimation and continuous coupled trajectories · awaiting return.** [Execution](./G09F6A/GeneCoDy_G09F6A_Research_Execution_v1.zip) · [SHA-256](./G09F6A/GeneCoDy_G09F6A_Research_Execution_v1.zip.sha256)
+
 **G09F5A reviewed · G09F5A_MATCHED_TRAINING_PASS · accepted.** [Execution](./G09F5A/GeneCoDy_G09F5A_Execution_v1.zip) · [Return](./G09F5A/GeneCoDy_G09F5A_return_v1.zip) · [SHA-256](./G09F5A/GeneCoDy_G09F5A_return_v1.zip.sha256)
 
 **G09F4E reviewed · G09F4E_MATCHED_TRAINING_PASS · accepted.** [Execution](./G09F4E/GeneCoDy_G09F4E_Execution_v1.zip) · [Return](./G09F4E/GeneCoDy_G09F4E_return_v1.zip) · [SHA-256](./G09F4E/GeneCoDy_G09F4E_return_v1.zip.sha256)
@@ -14,7 +17,7 @@ Updated 2026-12-17 · [Published baseline](https://github.com/Lord-Valeska/GeneC
 
 **G09F4A R1 reviewed · G09F4A_MATCHED_TRAINING_PASS · SCIENTIFIC_NEGATIVE.** [Execution](./G09F4A/GeneCoDy_G09F4A_R1_Execution_v1.zip) · [Return](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip) · [Return SHA-256](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip.sha256). Keep the original KL as the control. D33 is not adopted.
 
-**Finding.** P35 remains the calibrated structural baseline. G09F5A found no paired K benefit under the registered criteria. Full beat HOnly on displacement error but lost to its own K-off replay on all nine validation forecasts. G09F5B is proposed for fixed-weight diagnosis only. No change to main.
+**Finding.** P35 remains the calibrated structural baseline. G09F5A found no paired K benefit under the registered criteria. Full beat HOnly on displacement error but lost to its own K-off replay on all nine validation forecasts. G09F5B is paused while G09F6A examines how to infer a dynamical state from three paired observations. No change to main.
 
 ## Published starting point
 
@@ -222,7 +225,13 @@ P35 reduced full KL against all four controls on all nine forecasts. Compared wi
 
 **Post hoc check of the K effect.** For each horizon define d = (Q33_j − Q33_2)_Full − (Q33_j − Q33_2)_KOff. Fit c = Σ(hd)/Σ(h²) on 38 same-segment W14 predictions only, with h the elapsed pseudotime from s2. On validation Σ‖d−hc‖²/Σ‖d‖² = 0.003259. The pooled cosine of d and KOff movement was 0.98564. Adding hc to the KOff movement gave E_D 1.21034, close to Full at 1.20787. Adding only the residual d−hc gave 1.16729 versus KOff at 1.16964. Repeat and both reference solvers preserved the pattern. This is a decomposition of integrated grouped predictions. It cannot establish whether the full latent K field uses sample-specific RNA.
 
-**Proposed G09F5B · pending owner approval.** Use the retained Full step-300 weights for an RNA initial-state substitution diagnostic with zero updates. Hold structural context, times, parameters and continuous equations fixed. Compare matched X0 with a common training-only X0 and predeclared alternative training RNA starts. Keep F, H and K evolving throughout. Verify that changing X0 with K disabled leaves the structural path unchanged within numerical tolerance. Compare the matched advantage in E_D, A, full T and contact KL, including group versus within-group and common-velocity residuals. Separate reliance on RNA from sensitivity to mismatched states. No launch, retuning or publication authorized.
+**G09F5B · prior proposal, paused.** Use the retained Full step-300 weights for an RNA initial-state substitution diagnostic with zero updates. Hold structural context, times, parameters and continuous equations fixed. Compare matched X0 with a common training-only X0 and predeclared alternative training RNA starts. Keep F, H and K evolving throughout. Verify that changing X0 with K disabled leaves the structural path unchanged within numerical tolerance. Compare the matched advantage in E_D, A, full T and contact KL, including group versus within-group and common-velocity residuals. Separate reliance on RNA from sensitivity to mismatched states. No launch, retuning or publication authorized.
+
+## G09F6A · History-based state estimation and trajectory continuity
+
+**Research only · approved 2026-12-17.** Investigate how to estimate dynamical states for both networks from M3 while preserving continuous within-network and cross-network dynamics. Compare a three-observation smoother at s0 with an observer at s2 and the existing initializer. Study whether independently estimated states agree where trajectories overlap, and design a single-initialization rollout to test accumulated error. Preserve held-out cells and the frozen gap. No training, model change, checkpoint access or automatic follow-up.
+
+**Coverage audit.** For the executed F5A schedule, the union of s0–s5 integration spans covers 156 of 189 adjacent window intervals (0–26 and 59–189). Starting the solver only at s2 would cover 139 (6–26 and 70–189). Cross-gap integrations would drop from 75 to 63. These are window-index endpoints and counts, not times, independent samples or proof of predictive accuracy. The same field can generate continuous paths from different initial states. Agreement of those paths needs a separate test.
 
 ## Transfer procedure
 
