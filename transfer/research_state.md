@@ -1,9 +1,8 @@
 # GeneCoDy research state
 
-Updated 2026-12-16 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
+Updated 2026-12-17 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-<!-- G09F4E awaiting return -->
-**G09F4E issued · matched early0 training.** [Execution](./G09F4E/GeneCoDy_G09F4E_Execution_v1.zip) · [SHA-256](./G09F4E/GeneCoDy_G09F4E_Execution_v1.zip.sha256)
+**G09F4E returned · G09F4E_MATCHED_TRAINING_PASS · review pending.** [Execution](./G09F4E/GeneCoDy_G09F4E_Execution_v1.zip) · [Return](./G09F4E/GeneCoDy_G09F4E_return_v1.zip) · [SHA-256](./G09F4E/GeneCoDy_G09F4E_return_v1.zip.sha256)
 
 **G09F4D reviewed · G09F4D_RESEARCH_COMPLETE · candidate accepted with corrections.** [Execution](./G09F4D/GeneCoDy_G09F4D_Research_Execution_v1.zip) · [Return](./G09F4D/GeneCoDy_G09F4D_return_v1.zip) · [SHA-256](./G09F4D/GeneCoDy_G09F4D_return_v1.zip.sha256)
 
