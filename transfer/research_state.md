@@ -2,7 +2,7 @@
 
 Updated 2026-12-17 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F5A returned · G09F5A_MATCHED_TRAINING_PASS · review pending.** [Execution](./G09F5A/GeneCoDy_G09F5A_Execution_v1.zip) · [Return](./G09F5A/GeneCoDy_G09F5A_return_v1.zip) · [SHA-256](./G09F5A/GeneCoDy_G09F5A_return_v1.zip.sha256)
+**G09F5A reviewed · G09F5A_MATCHED_TRAINING_PASS · accepted.** [Execution](./G09F5A/GeneCoDy_G09F5A_Execution_v1.zip) · [Return](./G09F5A/GeneCoDy_G09F5A_return_v1.zip) · [SHA-256](./G09F5A/GeneCoDy_G09F5A_return_v1.zip.sha256)
 
 **G09F4E reviewed · G09F4E_MATCHED_TRAINING_PASS · accepted.** [Execution](./G09F4E/GeneCoDy_G09F4E_Execution_v1.zip) · [Return](./G09F4E/GeneCoDy_G09F4E_return_v1.zip) · [SHA-256](./G09F4E/GeneCoDy_G09F4E_return_v1.zip.sha256)
 
@@ -14,7 +14,7 @@ Updated 2026-12-17 · [Published baseline](https://github.com/Lord-Valeska/GeneC
 
 **G09F4A R1 reviewed · G09F4A_MATCHED_TRAINING_PASS · SCIENTIFIC_NEGATIVE.** [Execution](./G09F4A/GeneCoDy_G09F4A_R1_Execution_v1.zip) · [Return](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip) · [Return SHA-256](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip.sha256). Keep the original KL as the control. D33 is not adopted.
 
-**Finding.** P35 passed the matched calibration screen. Validation full KL fell to 1.238865, but E_D was 1.2403 and full T remained negative. The structural baseline is eligible for a controlled RNA-to-structure coupling study. G09F5A is approved for the comparison below. No change to main.
+**Finding.** P35 remains the calibrated structural baseline. G09F5A found no paired K benefit under the registered criteria. Full beat HOnly on displacement error but lost to its own K-off replay on all nine validation forecasts. G09F5B is proposed for fixed-weight diagnosis only. No change to main.
 
 ## Published starting point
 
@@ -194,6 +194,35 @@ P35 reduced full KL against all four controls on all nine forecasts. Compared wi
 **Frozen decisions.** Sum the two six-point mean KL losses with unit weights. Use matched initialization, P35, A3 and RK4_MAX020 throughout. Require two preflights before training and two training receipts before validation. Record per-modality audit gradients, clipping, updates and observable contributions H vs F and J_D K vs J_D G. Require 600 ordered updates, 32 fixed training comparisons, 204 new evaluation records, 153 evaluation comparisons and 67 mechanism records. Archive only aggregate evidence for review.
 
 **Prospective interpretation.** Require numerically resolved lower validation E_D, higher alignment and higher full T against both HOnly and KOff for the paired K signal. Report each contrast and historical P35 separately. Assess absolute dynamics on validation and s5 independently of the paired comparison. Flag resolved worsening of full Hi-C or RNA forecast KL versus HOnly on validation and W14 same segment. Compare each model with a common velocity estimated only from its W14 same-segment predictions. Require an improvement over that proxy and a larger improvement than HOnly for the extra-gain flag. Numerical resolution does not establish statistical independence or biological causality. No automatic selection, publication, additional folds or next stage.
+
+### G09F5A acceptance review · 2026-12-17
+
+**G09F5A_MATCHED_TRAINING_PASS accepted.** Paired K signal, absolute dynamic evidence and the beyond-common-velocity criterion all failed. Full improved validation Hi-C forecast KL slightly against both controls. Removing K from the fitted Full model improved 33-group displacement error in every validation forecast. Retain P35 for comparison. No change to the published model or training policy.
+
+[Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/0ee8c24245e51b162be2988fdd978215ab3eb002) · SHA-256 `b4ebae4d66b82b85abd810f5be67e3198ce4dd1bfe6768751086c3ccd7fbede8`. Both ZIP checksums passed. All 72 return payload hashes and all 25 embedded execution files matched. The receipt records 17,821 seconds on physical GPU 7. Review used returned records, the published FCELL manifest and the accepted F4E archive. No GPU rerun, private weight access or raw observation replay.
+
+- The P35 prior file matched F4E byte for byte. Reconstructed the 225 + 75 schedule and checked training and forecast cell disjointness, common and structural initialization hashes, 600 ordered updates, six-point mean KL sums, monitors, checkpoint parameter digests and optimizer hash chains. Preflight and training receipts record zero validation observation reads. No recorded warning or gradient clipping.
+- All 32 training-side and 153 evaluation comparisons passed. Maximum relative X and Z errors were below 5.71 × 10⁻⁷ and 4.37 × 10⁻⁷, contact L1 below 7.92 × 10⁻⁷ and relative gradient error below 4.64 × 10⁻⁴. All 67 mechanism records passed the anchor and norm checks. Disabled K gave zero contact contribution.
+- Rebuilt all seven panels from the 204 new and 68 historical records. All flags matched. Maximum absolute difference across 3,556 floating-point values was 2.23 × 10⁻¹⁶ or less. Independently reproduced the main contrasts and velocity diagnostics from forecast records.
+
+**Step 300 · early0 validation.** Three overlapping trajectories, nine dependent forecasts, one seed. KL and full T are in nats. A is the registered projection divided by observed energy. R is predicted energy divided by observed energy.
+
+| Arm | Hi-C KL | RNA KL | E_D | A | R | Full T × 10⁶ | s5 E_D |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| P35 | 1.23886482 | — | 1.24034 | 0.26131 | 0.76295 | −24.012 | 0.80978 |
+| HOnly | 1.23885125 | 0.05478258 | 1.22898 | 0.25842 | 0.74581 | −23.907 | 0.79504 |
+| Full | 1.23884470 | 0.05478673 | 1.20787 | 0.25412 | 0.71611 | −23.786 | 0.76726 |
+| KOff | 1.23884923 | 0.05478671 | 1.16964 | 0.24395 | 0.65753 | −24.504 | 0.72453 |
+
+- Full minus HOnly gave ΔE_D −0.021111, ΔA −0.004298 and ΔR −0.029707. Lower movement energy explains the gain. Full improved Hi-C KL by 6.55 × 10⁻⁶ but raised RNA KL by 4.15 × 10⁻⁶, the only registered adverse flag. This is numerically resolved and small. HOnly still has an RNA gradient path through H into structure.
+- Full minus KOff at identical weights gave ΔR +0.058578 and 2ΔA +0.020348, hence ΔE_D +0.038230 (floor 3.14 × 10⁻⁷). All nine had lower full Hi-C KL and higher squared displacement error with K enabled. The normalized movement cosine was 0.30030 for Full and 0.30084 for KOff. The improvement in the registered A alone cannot establish a better direction.
+- Full E_D at s3/s4/s5 was 1.35287 / 1.64533 / 0.76726. Full T was negative on average on validation and s5. The validation T35 contribution averaged +19.51 × 10⁻⁶ and the within-group residual −43.30 × 10⁻⁶, with opposite signs in all nine cases. Full T was positive in only one. The s5 targets share no cells with their own contexts but share 24 of 30 cells with each other. W14 same-segment E_D was 0.94690 versus 0.94675 for KOff. Gap E_D was 1.16330 versus 1.14047. W14 remains training-pool development evidence.
+- On the nine Full validation forecast states the median ‖J_D K‖/‖J_D G‖ was 0.04726, median cosine 0.08813. Median ‖H‖/‖F‖ was 0.69779. These are within-modality derivative ratios. They do not identify the relative information content of RNA and structure. Both step-300 Full audits showed nonzero K gradients dominated by Hi-C. The largest preclip global norm across training was 0.93657 or less.
+- Full beat its own W14 common-velocity approximation by 0.01965 in validation E_D. HOnly gained 0.02141. The incremental criterion failed.
+
+**Post hoc check of the K effect.** For each horizon define d = (Q33_j − Q33_2)_Full − (Q33_j − Q33_2)_KOff. Fit c = Σ(hd)/Σ(h²) on 38 same-segment W14 predictions only, with h the elapsed pseudotime from s2. On validation Σ‖d−hc‖²/Σ‖d‖² = 0.003259. The pooled cosine of d and KOff movement was 0.98564. Adding hc to the KOff movement gave E_D 1.21034, close to Full at 1.20787. Adding only the residual d−hc gave 1.16729 versus KOff at 1.16964. Repeat and both reference solvers preserved the pattern. This is a decomposition of integrated grouped predictions. It cannot establish whether the full latent K field uses sample-specific RNA.
+
+**Proposed G09F5B · pending owner approval.** Use the retained Full step-300 weights for an RNA initial-state substitution diagnostic with zero updates. Hold structural context, times, parameters and continuous equations fixed. Compare matched X0 with a common training-only X0 and predeclared alternative training RNA starts. Keep F, H and K evolving throughout. Verify that changing X0 with K disabled leaves the structural path unchanged within numerical tolerance. Compare the matched advantage in E_D, A, full T and contact KL, including group versus within-group and common-velocity residuals. Separate reliance on RNA from sensitivity to mismatched states. No launch, retuning or publication authorized.
 
 ## Transfer procedure
 
