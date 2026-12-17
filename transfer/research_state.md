@@ -2,6 +2,9 @@
 
 Updated 2026-12-16 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+<!-- G09F4E awaiting return -->
+**G09F4E issued · matched early0 training.** [Execution](./G09F4E/GeneCoDy_G09F4E_Execution_v1.zip) · [SHA-256](./G09F4E/GeneCoDy_G09F4E_Execution_v1.zip.sha256)
+
 **G09F4D reviewed · G09F4D_RESEARCH_COMPLETE · candidate accepted with corrections.** [Execution](./G09F4D/GeneCoDy_G09F4D_Research_Execution_v1.zip) · [Return](./G09F4D/GeneCoDy_G09F4D_return_v1.zip) · [SHA-256](./G09F4D/GeneCoDy_G09F4D_return_v1.zip.sha256)
 
 **G09F4C reviewed · G09F4C_DIAGNOSTIC_PASS · accepted.** [Execution](./G09F4C/GeneCoDy_G09F4C_Execution_v1.zip) · [Return](./G09F4C/GeneCoDy_G09F4C_return_v1.zip) · [SHA-256](./G09F4C/GeneCoDy_G09F4C_return_v1.zip.sha256)
@@ -136,7 +139,13 @@ The official score has no separate diagonal term. Its D33 log-distance coefficie
 - The report gives limited quantitative treatment of analytic and hybrid alternatives. Positive fold-safe weights are possible, for example a product of fractional effective lengths with a diagonal convention. That does not establish good short-range calibration. The first RR cis bin spans midpoint separations up to 7.5 Mb. Within-bin fit needs measurement. The published Psi0 uses cohort counts and is excluded. A zero-residual identity alone cannot certify fitted calibration.
 - The proposed two trained arms measure the total effect of the background during training and inference. A direct feedback test must fix weights, encoder output and readout and switch the field alone. A static reference scored by itself is distinct from rescoring a learned trajectory.
 
-**Proposed G09F4E, awaiting approval.** Start with early0 only. Preflight the estimator, full support, hashes, numerical and gradient parity and coupled reference identities. Then compare two fresh matched structural models at 300 updates. Both start with zero trainable geometry coefficients, so the control differs from historical C0 initialization. Use the original six-point KL, A3, RK4_MAX020 and the full official REF16/REF32 checks. Include static π alone, a control trajectory rescored with π and the prior-trained trajectory replayed with field offsets removed at fixed prior readout. Require a prospective decision on fitted calibration against the static and trained controls, including within-group performance. Separate dynamic evidence from eligibility for coupling. Report 33-group displacement, direction, full T and the zero-overlap s5 forecasts. No checkpoint selection, other fold, training, coupling run or publication has been launched by this review.
+## G09F4E · Matched structural contact background training
+
+**Approved scope · 2026-12-16.** Start with early0 only. Preflight the estimator, full support, hashes, numerical and gradient parity and coupled reference identities. Then compare two fresh matched structural models at 300 updates. Both start with zero trainable geometry coefficients, so the control differs from historical C0 initialization. Use the original six-point KL, A3, RK4_MAX020 and the full official REF16/REF32 checks. Include static π alone, a control trajectory rescored with π and the prior-trained trajectory replayed with field offsets removed at fixed prior readout. Separate dynamic evidence from eligibility for coupling. Report 33-group displacement, direction, full T and the zero-overlap s5 forecasts.
+
+**Frozen handoff.** Use only physical GPU 7. Fit the P35 reference from the 158 distinct early0 training windows. Use a shared frozen packed label map and the same prior once in the ODE, sparse KL and readout. Both arms must clear preflight before the first update. Only open validation observations after both training receipts. Score step 300 only, with the registered controls and no selection. Require 600 ordered updates across two arms, 272 evaluation records and 204 evaluation comparisons. The static control is derived exactly from the observed entropy and prior.
+
+**Prospective interpretation.** Require a numerically resolved reduction in full KL vs both C0 and Static, in 35-group KL vs C0 and in within-group KL vs Static on both validation and same-segment W14. Flag within-group degradation vs C0 above 0.01 nats for review. Dynamic evidence separately requires a resolved primary improvement over C0 plus E_D below one, positive alignment and positive full T on validation and disjoint s5. Dynamic failure alone does not bar later coupling research. G09F4E_MATCHED_TRAINING_PASS and G09F4E_BLOCKED both await independent review. No other fold, coupling training or official publication is authorized.
 
 ## Transfer procedure
 
