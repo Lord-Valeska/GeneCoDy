@@ -2,6 +2,9 @@
 
 Updated 2026-12-18 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+<!-- G09F6C awaiting return -->
+**G09F6C issued · unified functional GAT · awaiting return.** [Execution](./G09F6C/GeneCoDy_G09F6C_Execution_v1.zip) · [SHA-256](./G09F6C/GeneCoDy_G09F6C_Execution_v1.zip.sha256)
+
 **G09F6B reviewed · G09F6B_MATCHED_TRAINING_PASS · accepted, SCIENTIFIC_NEGATIVE.** [Execution](./G09F6B/GeneCoDy_G09F6B_Execution_v1.zip) · [Return](./G09F6B/GeneCoDy_G09F6B_return_v1.zip) · [SHA-256](./G09F6B/GeneCoDy_G09F6B_return_v1.zip.sha256)
 
 **G09F6A reviewed · G09F6A_RESEARCH_COMPLETE · accepted with corrections.** [Execution](./G09F6A/GeneCoDy_G09F6A_Research_Execution_v1.zip) · [Return](./G09F6A/GeneCoDy_G09F6A_return_v1.zip) · [SHA-256](./G09F6A/GeneCoDy_G09F6A_return_v1.zip.sha256)
@@ -18,7 +21,7 @@ Updated 2026-12-18 · [Published baseline](https://github.com/Lord-Valeska/GeneC
 
 **G09F4A R1 reviewed · G09F4A_MATCHED_TRAINING_PASS · SCIENTIFIC_NEGATIVE.** [Execution](./G09F4A/GeneCoDy_G09F4A_R1_Execution_v1.zip) · [Return](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip) · [Return SHA-256](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip.sha256). Keep the original KL as the control. D33 is not adopted.
 
-**Finding.** G09F6B improved RNA level forecasts with additional context, but Ordered missed both the incremental history and absolute RNA dynamics gates. All nine early0 displacement inner products are negative for Ordered. No-reset integration converged numerically but failed to beat persistence. P35 remains the research baseline. G09F5B stays paused. No G09F6C run or change to main.
+**Finding.** G09F6B improved RNA level forecasts with additional context, but Ordered missed both the incremental history and absolute RNA dynamics gates. All nine early0 displacement inner products are negative for Ordered. No-reset integration converged numerically but failed to beat persistence. P35 remains the research baseline. G09F5B stays paused. The owner approved G09F6C to test latent access at the edge level. Main remains unchanged.
 
 ## Published starting point
 
@@ -313,7 +316,17 @@ All eight trajectories lost to persistence on every validation target at every r
 
 **RNA data check.** The server H5AD has X shape 27,619 × 27,565, zero layers and no raw/X. This file cannot supply paired spliced and unspliced counts directly. Other source files and read-level recoverability remain untested.
 
-**Next proposal, pending approval.** G09F6C should test a shared functional graph operator for all five dynamic attributes of each gene. Currently the signed expression edge and gate cannot read latent attributes directly. Compare a matched control masking just latent access to edge computation with full access, holding the history encoder, directed HWG, evidence features, native loops, joint state, expression constraints, H-only setting, solver and objective fixed. Use the same output parameterization in both arms. Add a paired forecast KL comparison against holding each model’s predicted s2 distribution fixed, with no extra loss. Keep the original displacement and no-reset checks. A gate-access benefit alone would not prove an ordering advantage. No authorization to train, modify the official models or start a velocity pipeline.
+**Design motivation.** G09F6C will test a shared functional graph operator for all five dynamic attributes of each gene. Currently the signed expression edge and gate cannot read latent attributes directly. Compare a matched control masking just latent access to edge computation with full access, holding the history encoder, directed HWG, evidence features, native loops, joint state, expression constraints, H-only setting, solver and objective fixed. Use the same output parameterization in both arms. Add a paired forecast KL comparison against holding each model’s predicted s2 distribution fixed, with no extra loss. Keep the original displacement and no-reset checks. A gate-access benefit alone would not prove an ordering advantage. No change to the official models or velocity pipeline.
+
+## G09F6C · approved experiment
+
+The [execution package](./G09F6C/GeneCoDy_G09F6C_Execution_v1.zip) specifies one paired early0 pilot on idle physical GPU 7. Masked and Unified have the same ordered RNA initializer, five dynamic attributes per gene, 265,771 allocated parameters, HWG, original self-loops, eight evidence features, H on, K off, P35, A3, 300 fresh updates each and the original six-point loss. All preflights precede training. Both training receipts must pass before evaluation.
+
+One directed edge representation and one sigmoid attention gate feed expression production, degradation and latent messages. Masked zeroes the four latent input coordinates at each endpoint only during edge computation. Both arms otherwise use the full local state. The extra 64×8 input weights start at zero and stay inactive under masking. Effective capacity thus differs by 512 weights. Reported effects concern the whole edge map. Ordered history is held fixed.
+
+For each future target compare forecast KL with the KL from holding the same model's predicted s2 distribution fixed. Positive gain favors continuation. EdgeOff reuses the exact predicted state at s2 and masks only subsequent edge access, with the same treatment in Masked as a null control. The package separately evaluates relative displacement, alignment and KL gain, post-s2 reliance, structural tradeoffs, absolute RNA dynamics, and two no-reset trajectories through 189. This comparison has no additional loss or automatic promotion rule.
+
+CPU checks covered start parity, both directed endpoints, latent and expression gradients, boundary conditions, K-off independence, paired KL identities, matched s2 replay and continuous integration. A separate synthetic functional graph at the official node, edge and self-loop counts passed masking and gradient checks. These tests carry no biological result.
 
 ## Transfer procedure
 
