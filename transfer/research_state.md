@@ -1,9 +1,8 @@
 # GeneCoDy research state
 
-Updated 2026-12-17 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
+Updated 2026-12-18 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-<!-- G09F6B awaiting return -->
-**G09F6B issued · four matched RNA history arms · awaiting return.** [Execution](./G09F6B/GeneCoDy_G09F6B_Execution_v1.zip) · [SHA-256](./G09F6B/GeneCoDy_G09F6B_Execution_v1.zip.sha256)
+**G09F6B returned · G09F6B_MATCHED_TRAINING_PASS · review pending.** [Execution](./G09F6B/GeneCoDy_G09F6B_Execution_v1.zip) · [Return](./G09F6B/GeneCoDy_G09F6B_return_v1.zip) · [SHA-256](./G09F6B/GeneCoDy_G09F6B_return_v1.zip.sha256)
 
 **G09F6A reviewed · G09F6A_RESEARCH_COMPLETE · accepted with corrections.** [Execution](./G09F6A/GeneCoDy_G09F6A_Research_Execution_v1.zip) · [Return](./G09F6A/GeneCoDy_G09F6A_return_v1.zip) · [SHA-256](./G09F6A/GeneCoDy_G09F6A_return_v1.zip.sha256)
 
