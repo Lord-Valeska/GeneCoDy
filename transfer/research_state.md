@@ -2,7 +2,7 @@
 
 Updated 2026-12-18 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6B returned · G09F6B_MATCHED_TRAINING_PASS · review pending.** [Execution](./G09F6B/GeneCoDy_G09F6B_Execution_v1.zip) · [Return](./G09F6B/GeneCoDy_G09F6B_return_v1.zip) · [SHA-256](./G09F6B/GeneCoDy_G09F6B_return_v1.zip.sha256)
+**G09F6B reviewed · G09F6B_MATCHED_TRAINING_PASS · accepted, SCIENTIFIC_NEGATIVE.** [Execution](./G09F6B/GeneCoDy_G09F6B_Execution_v1.zip) · [Return](./G09F6B/GeneCoDy_G09F6B_return_v1.zip) · [SHA-256](./G09F6B/GeneCoDy_G09F6B_return_v1.zip.sha256)
 
 **G09F6A reviewed · G09F6A_RESEARCH_COMPLETE · accepted with corrections.** [Execution](./G09F6A/GeneCoDy_G09F6A_Research_Execution_v1.zip) · [Return](./G09F6A/GeneCoDy_G09F6A_return_v1.zip) · [SHA-256](./G09F6A/GeneCoDy_G09F6A_return_v1.zip.sha256)
 
@@ -18,7 +18,7 @@ Updated 2026-12-18 · [Published baseline](https://github.com/Lord-Valeska/GeneC
 
 **G09F4A R1 reviewed · G09F4A_MATCHED_TRAINING_PASS · SCIENTIFIC_NEGATIVE.** [Execution](./G09F4A/GeneCoDy_G09F4A_R1_Execution_v1.zip) · [Return](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip) · [Return SHA-256](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip.sha256). Keep the original KL as the control. D33 is not adopted.
 
-**Finding.** G09F6A supports testing a three-frame RNA initializer with an evolving hidden state and one continuous rollout from s0. The tests are synthetic. G09F6B is approved for a single early0 pilot. Scientific results are pending. G09F5B remains paused. P35 remains the research baseline and main is unchanged.
+**Finding.** G09F6B improved RNA level forecasts with additional context, but Ordered missed both the incremental history and absolute RNA dynamics gates. All nine early0 displacement inner products are negative for Ordered. No-reset integration converged numerically but failed to beat persistence. P35 remains the research baseline. G09F5B stays paused. No G09F6C run or change to main.
 
 ## Published starting point
 
@@ -266,13 +266,54 @@ Within the 300-row schedule, 18 distinct context pairs share both first and thir
 
 **G09F6B · owner-approved scope.** First validate the complete adapter and gradients. Conditional on passing the frozen preflight, compare Base, endpoint-only RNA, symmetrized RNA and ordered RNA in matched HOnly early0 runs. H stays on and K stays off. Keep original M3 supervision, no continuity penalty, no validation-based checkpoint selection. Evaluate changes on held-out future points, the disjoint s5 subset, common-velocity and zero-change baselines, structural tradeoffs, overlap consistency and one-start long integration. Assess incremental history benefit separately from absolute dynamics and long-horizon reliability. A later bidirectional K comparison needs a separate review and authorization.
 
-## G09F6B · execution and interpretation
+## G09F6B · registered design
 
 Use the [closed execution package](./G09F6B/GeneCoDy_G09F6B_Execution_v1.zip) on idle physical GPU 7. Source stays on f62e2c87. All four training-only preflights precede optimization. Require 300 fresh updates each in Base (258,505 optimized parameters), Endpoint, Symmetric and Ordered (264,779 each). Preserve the F5A early0 schedule, two audit rows, P35, A3, common initialization, the original unit-weight six-point RNA and Hi-C losses, H on and K off. Mask the middle-frame slots in Endpoint. Symmetric averages both outputs of one nonlinear encoder at fixed times. Check head gradients at step zero and upstream access after one update.
 
 Evaluate only after all four training receipts. Compare Ordered with every control and against its own RNA-only perturbations. The package separates numerically resolved history effects, improvements over persistence and common drift, structural tradeoffs and no-reset reliability. Report the 13 training overlap pairs, both long starts and n/2n/4n refinements. Only nine dependent early0 targets count toward validation. A reliable long integration would still leave the isolated time components and late extrapolation unresolved. No automatic promotion or K run.
 
 **RNA velocity feasibility.** The pinned population reader consumes one full-denominator count matrix. This alone cannot identify spliced and unspliced counts. The independent schema check records only selected H5AD layer names and shapes, with no data values. [GSE238001](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE238001) lists three hBM scRNA libraries and raw data in SRA. Verify barcode recovery and splice evidence before considering a molecular direction check. [RegVelo](https://doi.org/10.1016/j.cell.2026.04.022) is a potential comparator. Its directed TF prior differs from the complete HWG. No molecular velocity estimator, new data extraction or auxiliary loss is part of G09F6B.
+
+## G09F6B · independent review, 2026-12-18
+
+**Accepted execution, negative scientific result.** Reviewed the [return at 438a027](https://github.com/Lord-Valeska/GeneCoDy/blob/438a0274bf5afee4ed9d53513939a17f2a4ee443/transfer/G09F6B/GeneCoDy_G09F6B_return_v1.zip) against the issued 06aa889 package. The 2,852,714-byte return SHA-256 is `8d273e314273343289bf8274681af4bbbf9d7a9cc6f6f33757696679f3980e98`. Both ZIP manifests, CRCs and all 28 embedded execution files matched. GPU 7, 42,703 seconds. Confirmed 12 phase receipts, the four 300-update hash chains, all checkpoint parameter hash links to evaluation, 268 local solver comparisons and 272 evaluation records. No triggered audits or clipping. Maximum local X/Y/Z relative errors were 7.75e-7 / 4.51e-7 / 4.37e-7, full contact L1 8.03e-7. Separate Hi-C gradients to functional-only modules were zero. Upstream RNA gradients were zero as designed at initialization and active after one update. The final 100 Ordered updates had median encoder and latent field gradient norms 0.00375 and 0.000287.
+
+The pinned early0 manifest reproduced the 225+75 schedule, 158 distinct prior windows, 553 training cells and 66 held-out forecast cells with zero intersection. Each validation trajectory has 18, 3 and 0 cells shared with context at s3, s4 and s5 respectively. Nine forecasts come from three related trajectories on a reused fold. Reaggregated 4,124 numeric summary fields to maximum absolute discrepancy 1.78e-15. Separately recomputed primary displacement from scalar energies and folded contact masses. Server-only weights, private traces and per-gene predictions were unavailable for independent forward replay.
+
+| Step 300, early0 | RNA KL | RNA E_D | RNA A | RNA common E_D | RNA s5 E_D | Hi-C KL | Hi-C E_D |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Base | 0.054783 | 1.0268 | +0.01950 | 1.0378 | 1.0430 | 1.238851 | 1.2290 |
+| Endpoint | 0.049969 | 1.0958 | −0.00440 | 1.0478 | 1.1383 | 1.238852 | 1.2277 |
+| Symmetric | 0.049080 | 1.1414 | −0.02156 | 1.0468 | 1.1975 | 1.238854 | 1.2249 |
+| Ordered | 0.049943 | 1.1240 | −0.01497 | 1.0480 | 1.1719 | 1.238853 | 1.2256 |
+
+**Levels and changes.** Ordered vs Base reduced RNA KL at all nine points (8.83% on average) and worsened RNA displacement at all nine. Its mean KL advantage was already 0.008390 at the last context point and shrank to 0.002607 by s5. Ordered lost all nine KL comparisons to Symmetric and all nine displacement comparisons to Endpoint. The three Ordered-minus-control pooled RNA E_D effects were +0.097268, +0.028249 and −0.017395, all numerically resolved. Neither registered RNA criterion passed. The 38 W14 same-segment development forecasts show the same tradeoff vs Base (KL 0.06894 vs 0.07437, E_D 1.1034 vs 1.0348). The four gap forecasts give E_D 1.0282 vs 0.9863. For Hi-C the small Ordered E_D improvement vs Base coincides with a resolved KL increase of 1.84e-6 and negative full T (−2.39e-5). K remained disabled throughout.
+
+**Direction check.** With u = observed change from s2 and v = modeled change from the model’s own s2, each Ordered u·v/||u||² was negative (−0.02421 to −0.00288) across all four solver modes. The same holds for Symmetric. For any positive rescaling c of these fixed displacements, E_D(c) = 1 + c²R − 2cA exceeds 1. Changing amplitude alone cannot correct this. This observation concerns the measured pseudobulk increments. It does not establish a reversed biological field.
+
+| Ordered RNA-only probe | KL | E_D | A |
+| --- | ---: | ---: | ---: |
+| Unchanged | 0.049943 | 1.1240 | −0.01497 |
+| Swap12 | 0.048844 | 1.1365 | −0.01982 |
+| Rep0 | 0.054521 | 1.0356 | +0.01810 |
+| UnifLag | 0.049902 | 1.1223 | −0.01448 |
+
+Swap12 improves KL while worsening displacement. Repeating x0 restores positive inner products in eight of nine cases but still loses to zero change in aggregate. Maximum structural relative discrepancy across probes was 8.84e-8 or less. History affects the model. Correct ordering did not supply the registered benefit. Removing history at inference is a diagnostic only.
+
+**Continuation.** Verified both 190-window rank clocks and 191/382/764 substeps. Maximum normalized X, Y and Z discrepancies across refinements were 1.21e-6, 5.18e-7 and 5.80e-7. Full contact L1 stayed below 6.15e-7. The table gives pooled RNA squared error divided by holding the last observed context constant on the nine early validation windows. This observable-level error uses a different anchor from local E_D.
+
+| Arm | Start (0,5,7) | Start (0,9,11) |
+| --- | ---: | ---: |
+| Base | 1.454 | 1.436 |
+| Endpoint | 1.515 | 1.451 |
+| Symmetric | 1.492 | 1.416 |
+| Ordered | 1.505 | 1.446 |
+
+All eight trajectories lost to persistence on every validation target at every refinement. The relative difference between the two Ordered RNA starts grew to 22.1% at window 189. Late windows provide development and sensitivity evidence only. Among the 13 paired overlap checks per arm, the nine same-endpoint middle-frame pairs yielded median Ordered relative gaps of 0.96% in X and 10.99% in dX/ds at the shared point and 2.23% in X at the common future. These natural pairs change both modalities. Solver convergence alone cannot establish one history-independent inferred trajectory.
+
+**RNA data check.** The server H5AD has X shape 27,619 × 27,565, zero layers and no raw/X. This file cannot supply paired spliced and unspliced counts directly. Other source files and read-level recoverability remain untested.
+
+**Next proposal, pending approval.** G09F6C should test a shared functional graph operator for all five dynamic attributes of each gene. Currently the signed expression edge and gate cannot read latent attributes directly. Compare a matched control masking just latent access to edge computation with full access, holding the history encoder, directed HWG, evidence features, native loops, joint state, expression constraints, H-only setting, solver and objective fixed. Use the same output parameterization in both arms. Add a paired forecast KL comparison against holding each model’s predicted s2 distribution fixed, with no extra loss. Keep the original displacement and no-reset checks. A gate-access benefit alone would not prove an ordering advantage. No authorization to train, modify the official models or start a velocity pipeline.
 
 ## Transfer procedure
 
