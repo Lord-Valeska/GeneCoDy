@@ -2,7 +2,7 @@
 
 Updated 2026-12-19 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6F returned · G09F6F_INTERVAL_AUDIT_PASS · review pending.** [Execution](./G09F6F/GeneCoDy_G09F6F_Execution_v1.zip) · [Return](./G09F6F/GeneCoDy_G09F6F_return_v1.zip) · [SHA-256](./G09F6F/GeneCoDy_G09F6F_return_v1.zip.sha256)
+**G09F6F reviewed · G09F6F_INTERVAL_AUDIT_PASS · accepted.** [Execution](./G09F6F/GeneCoDy_G09F6F_Execution_v1.zip) · [Return](./G09F6F/GeneCoDy_G09F6F_return_v1.zip) · [SHA-256](./G09F6F/GeneCoDy_G09F6F_return_v1.zip.sha256)
 
 **G09F6E reviewed · G09F6E_MATCHED_TRAINING_PASS · accepted.** [Execution](./G09F6E/GeneCoDy_G09F6E_Execution_v1.zip) · [Return](./G09F6E/GeneCoDy_G09F6E_return_v1.zip) · [SHA-256](./G09F6E/GeneCoDy_G09F6E_return_v1.zip.sha256)
 
@@ -26,7 +26,7 @@ Updated 2026-12-19 · [Published baseline](https://github.com/Lord-Valeska/GeneC
 
 **G09F4A R1 reviewed · G09F4A_MATCHED_TRAINING_PASS · SCIENTIFIC_NEGATIVE.** [Execution](./G09F4A/GeneCoDy_G09F4A_R1_Execution_v1.zip) · [Return](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip) · [Return SHA-256](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip.sha256). Keep the original KL as the control. D33 is not adopted.
 
-**Finding.** G09F6E improved RNA forecasting at s4 and s5 and reduced incoming-cell KL. The local change direction remained negative on all nine validation forecasts. Five Hi-C safeguards blocked objective support. Neither objective is promoted. G09F6F is approved for a matched comparison of local and uninterrupted predictions on the same intervals. Main remains unchanged.
+**Finding.** G09F6F found weak, numerically resolved direction and temporal ordering on both continuous starts in both checkpoints. Local predictions had the opposite sign. No route beat zero movement or holding the earlier prediction on any of the three interval pairs. No model promotion. G09F6G is proposed only. Main remains unchanged.
 
 ## Published starting point
 
@@ -458,6 +458,39 @@ An exploratory recheck of long-path energies found positive inner products on al
 [Execution package](./G09F6F/GeneCoDy_G09F6F_Execution_v1.zip) · [SHA-256](./G09F6F/GeneCoDy_G09F6F_Execution_v1.zip.sha256). Replay the G09F6E Control and ForecastOnly step-300 checkpoints on physical GPU 7. Zero optimizer updates. Use the three original local M3 routes plus single starts (0,5,7) and (0,9,11), integrated from 0 through 49 without resetting. Verify each checkpoint against 408 local and 72 continuous RNA KL references including repeats. Use three identical pairs on each route. The six endpoint windows contain 66 distinct cells.
 
 For each pair use observed and predicted endpoint differences, removing any shared starting observation from the displacement calculation. Compare the correct temporal assignment with the swapped assignment by the difference in summed KL. Compare pooled displacement with zero movement and the model's W14 same-segment common drift. Require numerically resolved positive A and time-order margin for direction. Interval benefit also requires E_D below one and improvement over common drift. Evaluate each long start separately and require both to pass for a robust long-start result. Return scalar interval evidence and aggregate comparisons only. No model promotion or changes to main.
+
+## G09F6F · independent review, 2026-12-19
+
+**G09F6F_INTERVAL_AUDIT_PASS accepted. Direction passed for Long7 and Long11 in both arms. No route passed interval benefit.** [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/57006c9f93babf4804cdea923275b7690d050638) · [return archive](./G09F6F/GeneCoDy_G09F6F_return_v1.zip) · 68,645 bytes · SHA-256 `74666008b3aabca6771379c6dc8b24596468b97e81c509443d928820533137d8`.
+
+**Execution and verification.** The receipt records GPU 7, 2,149 seconds and zero updates. Both CRCs and manifests passed. All 20 execution files matched the issue. Both checkpoint and parameter digests match the G09F6E step-300 ledgers. Checked the archived RNA references, W14 drift control, interval membership and clocks. Each arm reports 408 local and 72 continuous KL checks, with maximum error below 1.15e−9 across both arms. Maximum relative state discrepancies were 8.33e−6 for X, 7.98e−7 for Y and 4.08e−7 for Z or less.
+
+Recomputed all 72 interval records across 24 route and solver combinations from the returned scalar energies and KL terms. All 144 correctly assigned endpoint KL values matched G09F6E within 5.19e−10. The largest KL identity discrepancy was below 4.28e−17. Recomputed 264 effects with their numerical floors and signs. Maximum discrepancy in the 528 values and floors was 1.12e−15 or less. The only six unresolved contrasts were the common drift compared with itself across routes. Raw vectors and checkpoint files stayed on the server. The independent review could verify recorded hashes and aggregate arithmetic, without rerunning inference.
+
+### Matched changes at 37→47, 38→48 and 39→49
+
+A is the pooled inner product divided by observed change energy. The order margin is swapped minus correct summed KL, averaged over pairs. Positive values favor the correct assignment. Hold gain is later-target KL under the earlier prediction minus KL under the later prediction. Drift gain is common-drift E_D minus model E_D. KL quantities are in nats.
+
+| Arm | Route | E_D | A | Order margin | Hold gain | Drift gain | Endpoint KL |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Control | Local | 1.15697 | −0.03721 | −0.005881 | −0.007928 | −0.135576 | 0.04904 |
+| Control | Long7 | 1.01673 | +0.01179 | +0.000293 | −0.014854 | +0.004660 | 0.08693 |
+| Control | Long11 | 1.02315 | +0.00776 | +0.000290 | −0.012164 | −0.001756 | 0.07569 |
+| ForecastOnly | Local | 1.10959 | −0.02686 | −0.004555 | −0.003333 | −0.095014 | 0.04764 |
+| ForecastOnly | Long7 | 1.00973 | +0.01099 | +0.000272 | −0.010560 | +0.004848 | 0.07194 |
+| ForecastOnly | Long11 | 1.01435 | +0.00834 | +0.000283 | −0.008542 | +0.000231 | 0.06472 |
+
+**Direction survives the change of origin.** Both long starts have positive A and order margin on each pair in both arms. Both local fits have negative signs on each pair. The same signs hold across all solver modes. The long-start result cannot be attributed entirely to subtracting the same early observation. ForecastOnly pooled displacement cosines are only 0.0617 and 0.0474 for Long7 and Long11. The projection along the observed change remains small compared with the total predicted change.
+
+**Ordering and prediction.** Both long starts prefer the earlier prediction for both observed endpoints on every pair. For ForecastOnly Long7, moving from the earlier to later prediction raises KL by 0.010831 on the earlier target and by 0.010560 on the later one. Their difference gives a positive order margin of 0.000272. Every route loses to holding the earlier prediction on the later target and to zero displacement on each pair. ForecastOnly beats the pooled W14 common drift from both long starts, but the drift itself exceeds E_D=1. Correct temporal assignment alone provides weak evidence.
+
+**Effect of supervision.** ForecastOnly reduced mean endpoint KL and E_D on all three routes. On Long7 and Long11, order margins decreased by 2.13e−5 and 6.95e−6. By E_D = 1 + R − 2A, the Long7 reduction of 0.00700 comes from a 0.00860 drop in R partly offset by worse A. On Long11, R fell by 0.00763 and A rose by 0.00058. Forecast-only supervision improved levels and reduced motion, with no consistent improvement in time ordering. No model or loss is promoted.
+
+### Proposed G09F6G · awaiting owner decision
+
+The three pairs have disjoint endpoints internally, but adjacent earlier windows share 27/30 cells and adjacent later windows share 27/30. All six windows use only 66 distinct cells. This is one short, reused region. The local start shares the first 18 cells of each earlier endpoint with its context. Neither long start shares any. Elapsed integration time, observation reuse and context differ together.
+
+Before a new training run, test whether the measured RNA change is reproducible across disjoint cell subsets. With the same fixed predictions, split the earlier and later endpoints at the same within-window ranks (first 18 and last 12). The last 12 in both endpoints are free of each corresponding local context. For all routes decompose the displacement inner product and order margin linearly, using weights 18/30 and 12/30. Check sensitivity to rank-balanced split halves. Keep subgroup scores aggregate and distinguish rank and composition effects from a causal effect of overlap. This remains a proposal. No new experiment was started.
 
 ## Transfer procedure
 
