@@ -2,8 +2,7 @@
 
 Updated 2026-12-19 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-<!-- G09F6D awaiting return -->
-**G09F6D issued · zero-update RNA turnover audit · awaiting return.** [Execution](./G09F6D/GeneCoDy_G09F6D_Execution_v1.zip) · [SHA-256](./G09F6D/GeneCoDy_G09F6D_Execution_v1.zip.sha256)
+**G09F6D returned · G09F6D_OVERLAP_AUDIT_PASS · review pending.** [Execution](./G09F6D/GeneCoDy_G09F6D_Execution_v1.zip) · [Return](./G09F6D/GeneCoDy_G09F6D_return_v1.zip) · [SHA-256](./G09F6D/GeneCoDy_G09F6D_return_v1.zip.sha256)
 
 **G09F6C reviewed · G09F6C_MATCHED_TRAINING_PASS · accepted, SCIENTIFIC_NEGATIVE.** [Execution](./G09F6C/GeneCoDy_G09F6C_Execution_v1.zip) · [Return](./G09F6C/GeneCoDy_G09F6C_return_v1.zip) · [SHA-256](./G09F6C/GeneCoDy_G09F6C_return_v1.zip.sha256)
 
