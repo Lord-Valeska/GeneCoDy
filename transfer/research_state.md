@@ -2,6 +2,9 @@
 
 Updated 2026-12-19 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+<!-- G09F6G awaiting return -->
+**G09F6G issued · RNA split-half and overlap audit · awaiting return.** [Execution](./G09F6G/GeneCoDy_G09F6G_Execution_v1.zip) · [SHA-256](./G09F6G/GeneCoDy_G09F6G_Execution_v1.zip.sha256)
+
 **G09F6F reviewed · G09F6F_INTERVAL_AUDIT_PASS · accepted.** [Execution](./G09F6F/GeneCoDy_G09F6F_Execution_v1.zip) · [Return](./G09F6F/GeneCoDy_G09F6F_return_v1.zip) · [SHA-256](./G09F6F/GeneCoDy_G09F6F_return_v1.zip.sha256)
 
 **G09F6E reviewed · G09F6E_MATCHED_TRAINING_PASS · accepted.** [Execution](./G09F6E/GeneCoDy_G09F6E_Execution_v1.zip) · [Return](./G09F6E/GeneCoDy_G09F6E_return_v1.zip) · [SHA-256](./G09F6E/GeneCoDy_G09F6E_return_v1.zip.sha256)
@@ -26,7 +29,7 @@ Updated 2026-12-19 · [Published baseline](https://github.com/Lord-Valeska/GeneC
 
 **G09F4A R1 reviewed · G09F4A_MATCHED_TRAINING_PASS · SCIENTIFIC_NEGATIVE.** [Execution](./G09F4A/GeneCoDy_G09F4A_R1_Execution_v1.zip) · [Return](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip) · [Return SHA-256](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip.sha256). Keep the original KL as the control. D33 is not adopted.
 
-**Finding.** G09F6F found weak, numerically resolved direction and temporal ordering on both continuous starts in both checkpoints. Local predictions had the opposite sign. No route beat zero movement or holding the earlier prediction on any of the three interval pairs. No model promotion. G09F6G is proposed only. Main remains unchanged.
+**Finding.** G09F6F found weak, numerically resolved direction and temporal ordering on both continuous starts in both checkpoints. Local predictions had the opposite sign. No route beat zero movement or holding the earlier prediction on any of the three interval pairs. No model promotion. G09F6G is approved for zero-update RNA reproducibility and overlap diagnostics. Main remains unchanged.
 
 ## Published starting point
 
@@ -486,11 +489,17 @@ A is the pooled inner product divided by observed change energy. The order margi
 
 **Effect of supervision.** ForecastOnly reduced mean endpoint KL and E_D on all three routes. On Long7 and Long11, order margins decreased by 2.13e−5 and 6.95e−6. By E_D = 1 + R − 2A, the Long7 reduction of 0.00700 comes from a 0.00860 drop in R partly offset by worse A. On Long11, R fell by 0.00763 and A rose by 0.00058. Forecast-only supervision improved levels and reduced motion, with no consistent improvement in time ordering. No model or loss is promoted.
 
-### Proposed G09F6G · awaiting owner decision
+### G09F6G · design motivation
 
 The three pairs have disjoint endpoints internally, but adjacent earlier windows share 27/30 cells and adjacent later windows share 27/30. All six windows use only 66 distinct cells. This is one short, reused region. The local start shares the first 18 cells of each earlier endpoint with its context. Neither long start shares any. Elapsed integration time, observation reuse and context differ together.
 
-Before a new training run, test whether the measured RNA change is reproducible across disjoint cell subsets. With the same fixed predictions, split the earlier and later endpoints at the same within-window ranks (first 18 and last 12). The last 12 in both endpoints are free of each corresponding local context. For all routes decompose the displacement inner product and order margin linearly, using weights 18/30 and 12/30. Check sensitivity to rank-balanced split halves. Keep subgroup scores aggregate and distinguish rank and composition effects from a causal effect of overlap. This remains a proposal. No new experiment was started.
+Before a new training run, test whether the measured RNA change is reproducible across disjoint cell subsets. With the same fixed predictions, split the earlier and later endpoints at the same within-window ranks (first 18 and last 12). The last 12 in both endpoints are free of each corresponding local context. For all routes decompose the displacement inner product and order margin linearly, using weights 18/30 and 12/30. Check sensitivity to rank-balanced split halves. Keep subgroup scores aggregate and distinguish rank and composition effects from a causal effect of overlap. The subsequent approval covers the diagnostic below.
+
+## G09F6G · approved RNA reproducibility and overlap audit, 2026-12-19
+
+[Execution package](./G09F6G/GeneCoDy_G09F6G_Execution_v1.zip) · [SHA-256](./G09F6G/GeneCoDy_G09F6G_Execution_v1.zip.sha256). Replay G09F6E Control and ForecastOnly step-300 checkpoints on physical GPU 7. Verify the G09F6F full-window evidence across Local, Long7 and Long11 with no updates. Split both endpoints of 37→47, 38→48 and 39→49 into first 18 and last 12 by within-window rank. Keep all predictions fixed. The last 12 are absent from each corresponding local context, with reuse across adjacent rows possible.
+
+Check observed direction across globally disjoint, rank-balanced halves of 33 distinct cells each. Separately calculate the exact expected inner product over adjacent-rank splits within each pair. Decompose the displacement inner product and order margin with 0.6 and 0.4 weights. Test the unweighted contrast to distinguish a group effect from group size. Report whether the Local versus continuous sign gap persists on the last 12 and whether both halves agree. The intervals remain dependent and composition can vary with rank. Only pooled subgroup scalars leave the server. No training or model promotion.
 
 ## Transfer procedure
 
