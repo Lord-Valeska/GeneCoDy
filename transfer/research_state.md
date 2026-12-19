@@ -2,6 +2,9 @@
 
 Updated 2026-12-20 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+<!-- G09F6J awaiting return -->
+**G09F6J issued · global gradient and cost preflight · awaiting return.** [Execution](./G09F6J/GeneCoDy_G09F6J_Execution_v1.zip) · [SHA-256](./G09F6J/GeneCoDy_G09F6J_Execution_v1.zip.sha256)
+
 **G09F6I reviewed · G09F6I_TRAJECTORY_AUDIT_PASS · accepted.** [Execution](./G09F6I/GeneCoDy_G09F6I_Execution_v1.zip) · [Return](./G09F6I/GeneCoDy_G09F6I_return_v1.zip) · [SHA-256](./G09F6I/GeneCoDy_G09F6I_return_v1.zip.sha256)
 
 **G09F6H reviewed · G09F6H_RNA_SCALE_AUDIT_PASS · accepted.** [Execution](./G09F6H/GeneCoDy_G09F6H_Execution_v1.zip) · [Return](./G09F6H/GeneCoDy_G09F6H_return_v1.zip) · [SHA-256](./G09F6H/GeneCoDy_G09F6H_return_v1.zip.sha256)
@@ -32,7 +35,7 @@ Updated 2026-12-20 · [Published baseline](https://github.com/Lord-Valeska/GeneC
 
 **G09F4A R1 reviewed · G09F4A_MATCHED_TRAINING_PASS · SCIENTIFIC_NEGATIVE.** [Execution](./G09F4A/GeneCoDy_G09F4A_R1_Execution_v1.zip) · [Return](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip) · [Return SHA-256](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip.sha256). Keep the original KL as the control. D33 is not adopted.
 
-**Finding.** G09F6I verified stable integration through 190 windows. Both checkpoints show weak B1 trend alignment, fail to track B2, and lose globally to zero movement and their own straight-line projections. No promotion. G09F6J is proposed only. Main remains unchanged.
+**Finding.** G09F6I verified stable integration through 190 windows. Both checkpoints show weak B1 trend alignment, fail to track B2, and lose globally to zero movement and their own straight-line projections. No promotion. G09F6J is approved for a zero-update preflight. Main remains unchanged.
 
 ## Published starting point
 
@@ -638,11 +641,20 @@ All matched lags have zero positive hold gains on all four paths. Longer separat
 - Using the G09F6E primary archive, the ForecastOnly runs beat last-observed persistence in raw squared error on 8/137 and 18/137 windows. Neither beats it on any of the 67 B1 windows. Compare only development targets in B1/B2 with archived W14 local forecasts in the same segment and target membership disjoint from their own context. Average duplicates by target. All 17 distinct targets have lower local KL than either uninterrupted path for both arms. ForecastOnly means are 0.07476 local, 0.20083 Long7 and 0.18149 Long11. Local runs see newer observations. This comparison cannot isolate initialization from rollout length.
 - In both 300-update schedules, the median and maximum forecast lengths after the third input are 15 and 29 window indices. Of 300 updates, 265 reach window 59 or later, but zero start at 0 and reach 59. Local training covers much of the clock through separate initializations. It provides no direct supervision for carrying one estimate from the origin into the later regions.
 
-### Proposed G09F6J · awaiting owner decision
+### G09F6J · design motivation
 
 Prioritize testing the mismatch between local training and a single long rollout. First design and cost a matched training comparison. Keep Unified, the coupled fields, M3 source rows, data exclusions, initial weights, optimizer schedule, RNA target weights and Hi-C objective fixed. Compare local ForecastOnly with a branch in which a fixed portion of the same RNA forecast weight uses a continuous path from the early history to the same eligible later targets. Recompute each long path at current parameters. Never feed intervening observations into the solver. Changing the forward span beyond a single M3 row requires an explicit experimental extension. First verify gradients, memory, wall time and effective exposure. No change to the official contract.
 
-Use the G09F6I global, within-region, B1 and B2 motion scores alongside absolute accuracy, local and Hi-C safeguards. Report the alternate initialization separately. Keep numerical continuity, direction, benefit beyond linear drift and true held-out accuracy separate. No training or new package issued.
+Use the G09F6I global, within-region, B1 and B2 motion scores alongside absolute accuracy, local and Hi-C safeguards. Report the alternate initialization separately. Keep numerical continuity, direction, benefit beyond linear drift and true held-out accuracy separate. Only the feasibility probe below is authorized.
+
+### G09F6J · global KL gradient and cost preflight · 2026-12-20
+
+Approved for zero optimizer updates. [Execution package](./G09F6J/GeneCoDy_G09F6J_Execution_v1.zip) · [SHA-256](./G09F6J/GeneCoDy_G09F6J_Execution_v1.zip.sha256). Fresh and read-only ForecastOnly step 300, Unified H-only, early0 train, physical H100 7. No main changes. No validation reads. The model starts at 0 from [0,5,7] and integrates across the full clock with no observation resets. No scoring in windows 27–58.
+
+- Keep the original local six-point Hi-C loss. Compare the G09F6E local RNA forecast objective with an equal local/global split on identical M3 forecast targets for 265 later rows. Leave the 35 early rows unchanged. The 50% split is a diagnostic setting. No additional shape gradient. Record centered trajectory metrics separately.
+- In the original 300-row sequence, 795 of 900 forecast slots can be split. They cover 115 distinct later windows. The extra global paths would require 38,509 RK4 substeps alongside 2,987 local substeps. Measure full reverse costs before any training decision.
+- Check three matched gradient probes per state at schedule positions 2, 8 and 23, including the terminal window. Check discrete reverse against direct differentiation on short paths and compare 191-step and 382-step global resolutions. Require the existing late checkpoint to reproduce historical Long7 KL. Estimate memory and time. A successful preflight cannot establish learning. G09F6K requires a fresh decision after review.
+
 ## Transfer procedure
 
 - Use `transfer/research-state` for handoffs. Keep the scientific working tree on `main`. Keep packages under `transfer/<task ID>/` with original filenames, revision suffixes and adjacent `.sha256` files. Preserve earlier attempts.
