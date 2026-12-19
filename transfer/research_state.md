@@ -2,6 +2,9 @@
 
 Updated 2026-12-19 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+<!-- G09F6H awaiting return -->
+**G09F6H issued · RNA scale audit · awaiting return.** [Execution](./G09F6H/GeneCoDy_G09F6H_Execution_v1.zip) · [SHA-256](./G09F6H/GeneCoDy_G09F6H_Execution_v1.zip.sha256)
+
 **G09F6G reviewed · G09F6G_RNA_RELIABILITY_AUDIT_PASS · accepted.** [Execution](./G09F6G/GeneCoDy_G09F6G_Execution_v1.zip) · [Return](./G09F6G/GeneCoDy_G09F6G_return_v1.zip) · [SHA-256](./G09F6G/GeneCoDy_G09F6G_return_v1.zip.sha256)
 
 **G09F6F reviewed · G09F6F_INTERVAL_AUDIT_PASS · accepted.** [Execution](./G09F6F/GeneCoDy_G09F6F_Execution_v1.zip) · [Return](./G09F6F/GeneCoDy_G09F6F_return_v1.zip) · [SHA-256](./G09F6F/GeneCoDy_G09F6F_return_v1.zip.sha256)
@@ -28,7 +31,7 @@ Updated 2026-12-19 · [Published baseline](https://github.com/Lord-Valeska/GeneC
 
 **G09F4A R1 reviewed · G09F4A_MATCHED_TRAINING_PASS · SCIENTIFIC_NEGATIVE.** [Execution](./G09F4A/GeneCoDy_G09F4A_R1_Execution_v1.zip) · [Return](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip) · [Return SHA-256](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip.sha256). Keep the original KL as the control. D33 is not adopted.
 
-**Finding.** G09F6G localized most negative Local alignment to the first 18 ranks. On the remaining 12, the pooled direction gap between Local and continuous starts fails to replicate across disjoint halves. No whole-group route beats zero change or holding the earlier prediction. G09F6H is proposed only. Main remains unchanged.
+**Finding.** G09F6G localized most negative Local alignment to the first 18 ranks. On the remaining 12, the pooled direction gap between Local and continuous starts fails to replicate across disjoint halves. No whole-group route beats zero change or holding the earlier prediction. G09F6H is approved for a training-only RNA measurement audit. Main remains unchanged.
 
 ## Published starting point
 
@@ -535,13 +538,19 @@ The pooled directional signs remain (−,+,+) on last12 for both checkpoints. Ne
 
 **Additional paired check, exploratory.** On last12 each long start has lower E_D and higher order margin than Local in both fixed halves of both checkpoints. Yet its A is lower than Local in half 0 and higher in half 1. The lower relative error on half 0 is possible because predicted motion is smaller. Both long starts have worse endpoint KL and worse hold gain than Local in both halves. A relative improvement in displacement error offers insufficient grounds to adopt either start or revise the model.
 
-### Proposed G09F6H · awaiting owner decision
+### G09F6H · design motivation
 
 First map RNA reproducibility against pseudotime separation using only the 553 early0 training cells. CPU only, no fitting, no checkpoints, no validation, no change to M3, and no crossing of the missing interval. Use the original equal-cell observations and linear 2,000-gene coordinates. Compare lags of 10, 20 and 30 window indices with actual clock distances. Stratify by contiguous training region, use common starts for matched comparisons, enforce disjoint endpoints by cell membership and report sensitivity to reuse. Check fixed global halves and exact adjacent-rank moments, including magnitudes and consistency across regions. Report all scales and avoid treating sliding pairs as independent samples.
 
 Manifest feasibility only. Training regions 0–26, 59–125 and 126–189 contain 108, 227 and 218 distinct cells. The 10, 20 and 30 lags have 108, 98 and 71 eligible within-region pairs respectively. Twenty nominal lag-10 pairs still share one cell and must be excluded. There are 78 common starts for 10 versus 20 and 51 for all three lags, requiring disjointness from the start at every horizon. The shortest region cannot support lag 30. No RNA from these pairs has been evaluated in this review.
 
-If a longer scale shows reproducible direction across the available regions, assess existing continuous rollouts at that scale before changing training. Development scores cannot establish generalization. If reproducibility remains weak, reassess the observation model and the RNA target before adding GAT capacity. No new execution has been issued.
+If a longer scale shows reproducible direction across the available regions, assess existing continuous rollouts at that scale before changing training. Development scores cannot establish generalization. If reproducibility remains weak, reassess the observation model and the RNA target before adding GAT capacity. The approval below covers the measurement audit only.
+
+## G09F6H · approved RNA scale audit, 2026-12-19
+
+[Execution package](./G09F6H/GeneCoDy_G09F6H_Execution_v1.zip) · [SHA-256](./G09F6H/GeneCoDy_G09F6H_Execution_v1.zip.sha256). CPU only. Restrict expression reads to 553 early0 training cells in 158 windows. No validation targets, checkpoint reads, model fitting, new M3 data or changes to main. Compare between-window changes in 2,000 linear expression coordinates using both globally fixed disjoint halves and exact adjacent-rank split moments. A 15-cell half can have lower precision than the 30-cell mean. Weak local agreement alone cannot rule out learning a shared vector field from the trajectory.
+
+At separations of 10, 20 and 30 indices, evaluate all 108, 98 and 71 eligible pairs and compare scores on 78 common starts for the first two lags and 51 common starts for all three. Preserve actual clock differences. Show each contiguous training region separately. Report early-first and late-first greedy cell-disjoint subsets for each lag, with 7, 7 and 4 pairs in either order. Report full magnitudes and discordances. The sign checks describe consistency without establishing practical significance. Reused windows are dependent. No automatic selection of a training horizon or follow-up experiment.
 
 ## Transfer procedure
 
