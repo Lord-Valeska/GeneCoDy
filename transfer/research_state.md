@@ -1,8 +1,8 @@
 # GeneCoDy research state
 
-Updated 2026-12-18 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
+Updated 2026-12-19 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6C returned · G09F6C_MATCHED_TRAINING_PASS · review pending.** [Execution](./G09F6C/GeneCoDy_G09F6C_Execution_v1.zip) · [Return](./G09F6C/GeneCoDy_G09F6C_return_v1.zip) · [SHA-256](./G09F6C/GeneCoDy_G09F6C_return_v1.zip.sha256)
+**G09F6C reviewed · G09F6C_MATCHED_TRAINING_PASS · accepted, SCIENTIFIC_NEGATIVE.** [Execution](./G09F6C/GeneCoDy_G09F6C_Execution_v1.zip) · [Return](./G09F6C/GeneCoDy_G09F6C_return_v1.zip) · [SHA-256](./G09F6C/GeneCoDy_G09F6C_return_v1.zip.sha256)
 
 **G09F6B reviewed · G09F6B_MATCHED_TRAINING_PASS · accepted, SCIENTIFIC_NEGATIVE.** [Execution](./G09F6B/GeneCoDy_G09F6B_Execution_v1.zip) · [Return](./G09F6B/GeneCoDy_G09F6B_return_v1.zip) · [SHA-256](./G09F6B/GeneCoDy_G09F6B_return_v1.zip.sha256)
 
@@ -20,7 +20,7 @@ Updated 2026-12-18 · [Published baseline](https://github.com/Lord-Valeska/GeneC
 
 **G09F4A R1 reviewed · G09F4A_MATCHED_TRAINING_PASS · SCIENTIFIC_NEGATIVE.** [Execution](./G09F4A/GeneCoDy_G09F4A_R1_Execution_v1.zip) · [Return](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip) · [Return SHA-256](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip.sha256). Keep the original KL as the control. D33 is not adopted.
 
-**Finding.** G09F6B improved RNA level forecasts with additional context, but Ordered missed both the incremental history and absolute RNA dynamics gates. All nine early0 displacement inner products are negative for Ordered. No-reset integration converged numerically but failed to beat persistence. P35 remains the research baseline. G09F5B stays paused. The owner approved G09F6C to test latent access at the edge level. Main remains unchanged.
+**Finding.** G09F6C confirms that latent endpoint attributes change edge computation. Unified fits the context better but loses to Masked on continuation gain and displacement in all nine validation forecasts. Turning off that pathway only after s2 reverses the sign of all nine displacement inner products while worsening mean KL. The edge benefit and absolute dynamics criteria both failed. No model promotion or new run. P35 remains the structural research baseline. Main remains unchanged.
 
 ## Published starting point
 
@@ -326,6 +326,36 @@ One directed edge representation and one sigmoid attention gate feed expression 
 For each future target compare forecast KL with the KL from holding the same model's predicted s2 distribution fixed. Positive gain favors continuation. EdgeOff reuses the exact predicted state at s2 and masks only subsequent edge access, with the same treatment in Masked as a null control. The package separately evaluates relative displacement, alignment and KL gain, post-s2 reliance, structural tradeoffs, absolute RNA dynamics, and two no-reset trajectories through 189. This comparison has no additional loss or automatic promotion rule.
 
 CPU checks covered start parity, both directed endpoints, latent and expression gradients, boundary conditions, K-off independence, paired KL identities, matched s2 replay and continuous integration. A separate synthetic functional graph at the official node, edge and self-loop counts passed masking and gradient checks. These tests carry no biological result.
+
+## G09F6C · independent review, 2026-12-19
+
+**Execution accepted. Scientific result negative.** Reviewed the [return at e01aeaa](https://github.com/Lord-Valeska/GeneCoDy/blob/e01aeaa13e53128c6f0f0fe1555bf40df56b34c2/transfer/G09F6C/GeneCoDy_G09F6C_return_v1.zip) against the [issued package at 1b4ffad](https://github.com/Lord-Valeska/GeneCoDy/blob/1b4ffadcb6878b576c54f3d87e32d3eac6b87042/transfer/G09F6C/GeneCoDy_G09F6C_Execution_v1.zip). The 1,571,220-byte return SHA-256 is `c5347b45345d88fd397cd8b1862a9e4550fa1156cd6b2592a52663f80e833922`. Both manifests, CRCs and the 27 embedded execution files matched. GPU 7, 22,491 seconds. Both arms completed 300 fresh updates. Verified six phase receipts, the schedule, 600 optimizer transitions, hash links through step 300, 134 local solver comparisons, 136 evaluation records, 288 probe records and both full rank clocks. No clipping or triggered audits. Maximum local relative X/Y/Z discrepancies were 8.33e-6 / 8.00e-7 / 4.37e-7, with contact L1 below 8e-7. Reaggregated 2,062 summary values within 1.12e-15, and independently checked the primary energy, KL and continuation contrasts. No independent forward replay of private checkpoints or raw observations.
+
+The historical 225+75 schedule and 158-window prior matched. Training and validation forecast cell sets were disjoint (553 and 66). Training receipts report zero validation observation reads. Both arms started from the same active parameter hash. The latent edge weight norm stayed zero in Masked and reached 0.52957 in Unified. Unified had nonzero edge gradients on every update, with non-loop gate RMS changes of 0.00865–0.00878 on the three validation s2 states when masked. The contrast involves the whole edge computation, including signed effects and vector messages. Neither an attention-only effect nor a causal gene-regulatory mechanism is identified.
+
+### What improved and what deteriorated
+
+For each future target, gain = KL(target || predicted s2) − KL(target || forecast). Positive gain favors continuation. RNA E_D compares predicted and observed changes, each relative to its own s2. A is their pooled inner product normalized by observed change energy. Zero change scores E_D=1. The nine targets belong to three correlated trajectories on a previously used early0 fold.
+
+| Step 300 | Future RNA KL | Held-s2 KL | Gain | Positive gains | RNA E_D | A | Hi-C E_D |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Masked | 0.049886 | 0.051936 | +0.002050 | 8/9 | 1.12590 | −0.01566 | 1.22546 |
+| Unified | 0.049762 | 0.047562 | −0.002200 | 3/9 | 1.23420 | −0.06177 | 1.23168 |
+| Unified with EdgeOff after s2 | 0.050707 | 0.047562 | −0.003145 | 0/9 | 1.01688 | +0.01469 | — |
+
+Unified's s2 reconstruction KL was 0.030347 vs 0.042423. On the future targets it had a 0.004374 KL advantage if both arms held their own predicted s2 constant. Its lower continuation gain consumed 0.004250 (97.2%) of this advantage, leaving just 0.000124 lower mean forecast KL. Unified lost all nine paired gain and E_D comparisons. The pooled differences in gain and E_D were −0.0042496 and +0.108298 with numerical floors of 5.03e-8 and 7.73e-7. Lower alignment accounted for 85.1% of the E_D increase by E_D = 1 + R − 2A. Full contact KL also increased by 5.72e-6. These are numerical contrasts, without claims of statistical significance.
+
+| Forecast | Shared cells out of 30 | Masked gain | Unified gain | Unified E_D | EdgeOff E_D |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| s3 | 18 | +0.002935 | +0.002676 | 1.08740 | 0.99647 |
+| s4 | 3 | +0.002892 | −0.001303 | 1.19270 | 1.00532 |
+| s5 | 0 | +0.000323 | −0.007972 | 1.32772 | 1.03513 |
+
+**Within the same trained model.** EdgeOff retained identical predicted expression, latent and structural state through s2. At every one of nine points the observed-versus-predicted displacement inner product changed from negative to positive and E_D decreased. The pooled E_D reduction was 0.217315. The mean KL cost was 0.000946, driven by s3 and s4. At s5 masking also reduced forecast KL on all three targets (mean 0.058133 to 0.056536). Results held across repeat, REF16 and REF32. Masked null replay changes were below 5e-11 in mean KL and 4e-9 in E_D. EdgeOff did not beat zero change overall and did not improve upon the model's own held-s2 KL. No recommendation to deploy a switch at s2.
+
+**Reliability and overlap.** On the 38 W14 same-segment development targets, Unified gained over its own held s2 on 15/17 with shared cells (mean +0.002123) and 0/21 without (−0.006471). Masked achieved 16/17 and 10/21 respectively. Rechecked memberships directly. Shared-cell targets span 2–10 window increments, disjoint targets 10–24. Horizon and reuse covary. The four separate gap targets gave mean gains of −0.00791 Masked and −0.01798 Unified. No-reset integration converged numerically across n,2n,4n. On the nine designated validation points, pooled squared RNA error relative to holding the last observed context was 1.506 and 1.446 for Masked and 1.679 and 1.448 for Unified using the two starts. Both models lost at every target. At window 189 the relative between-start expression difference was 22.6% Masked and 43.6% Unified. Late points are development only.
+
+**Next proposal · G09F6D, pending approval.** Use the two retained checkpoints without training to separate the influence of cell reuse from genuine forecasting. On these rows every target cell shared with context is in s2. For fixed predictions the paired KL gain is linear in the target distribution. Evaluate it on cells retained from s2 and newly entering cells separately at the same horizon, then verify that their cell-count-weighted mean reproduces each full target gain. Also compare the entering and exiting populations, and the predicted displacement against an anchor independent of context sampling where feasible. Keep disjoint targets and cross-gap development separate. This could test whether the short-horizon advantage survives on fresh cells before changing architecture or loss. No execution, main edits or K training authorized by this review.
 
 ## Transfer procedure
 
