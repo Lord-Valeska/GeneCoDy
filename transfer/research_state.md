@@ -2,7 +2,7 @@
 
 Updated 2026-12-19 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6G returned · G09F6G_RNA_RELIABILITY_AUDIT_PASS · review pending.** [Execution](./G09F6G/GeneCoDy_G09F6G_Execution_v1.zip) · [Return](./G09F6G/GeneCoDy_G09F6G_return_v1.zip) · [SHA-256](./G09F6G/GeneCoDy_G09F6G_return_v1.zip.sha256)
+**G09F6G reviewed · G09F6G_RNA_RELIABILITY_AUDIT_PASS · accepted.** [Execution](./G09F6G/GeneCoDy_G09F6G_Execution_v1.zip) · [Return](./G09F6G/GeneCoDy_G09F6G_return_v1.zip) · [SHA-256](./G09F6G/GeneCoDy_G09F6G_return_v1.zip.sha256)
 
 **G09F6F reviewed · G09F6F_INTERVAL_AUDIT_PASS · accepted.** [Execution](./G09F6F/GeneCoDy_G09F6F_Execution_v1.zip) · [Return](./G09F6F/GeneCoDy_G09F6F_return_v1.zip) · [SHA-256](./G09F6F/GeneCoDy_G09F6F_return_v1.zip.sha256)
 
@@ -28,7 +28,7 @@ Updated 2026-12-19 · [Published baseline](https://github.com/Lord-Valeska/GeneC
 
 **G09F4A R1 reviewed · G09F4A_MATCHED_TRAINING_PASS · SCIENTIFIC_NEGATIVE.** [Execution](./G09F4A/GeneCoDy_G09F4A_R1_Execution_v1.zip) · [Return](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip) · [Return SHA-256](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip.sha256). Keep the original KL as the control. D33 is not adopted.
 
-**Finding.** G09F6F found weak, numerically resolved direction and temporal ordering on both continuous starts in both checkpoints. Local predictions had the opposite sign. No route beat zero movement or holding the earlier prediction on any of the three interval pairs. No model promotion. G09F6G is approved for zero-update RNA reproducibility and overlap diagnostics. Main remains unchanged.
+**Finding.** G09F6G localized most negative Local alignment to the first 18 ranks. On the remaining 12, the pooled direction gap between Local and continuous starts fails to replicate across disjoint halves. No whole-group route beats zero change or holding the earlier prediction. G09F6H is proposed only. Main remains unchanged.
 
 ## Published starting point
 
@@ -499,6 +499,49 @@ Before a new training run, test whether the measured RNA change is reproducible 
 [Execution package](./G09F6G/GeneCoDy_G09F6G_Execution_v1.zip) · [SHA-256](./G09F6G/GeneCoDy_G09F6G_Execution_v1.zip.sha256). Replay G09F6E Control and ForecastOnly step-300 checkpoints on physical GPU 7. Verify the G09F6F full-window evidence across Local, Long7 and Long11 with no updates. Split both endpoints of 37→47, 38→48 and 39→49 into first 18 and last 12 by within-window rank. Keep all predictions fixed. The last 12 are absent from each corresponding local context, with reuse across adjacent rows possible.
 
 Check observed direction across globally disjoint, rank-balanced halves of 33 distinct cells each. Separately calculate the exact expected inner product over adjacent-rank splits within each pair. Decompose the displacement inner product and order margin with 0.6 and 0.4 weights. Test the unweighted contrast to distinguish a group effect from group size. Report whether the Local versus continuous sign gap persists on the last 12 and whether both halves agree. The intervals remain dependent and composition can vary with rank. Only pooled subgroup scalars leave the server. No training or model promotion.
+
+## G09F6G · independent review, 2026-12-19
+
+**G09F6G_RNA_RELIABILITY_AUDIT_PASS accepted.** [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/b4f7f140bdc404c5e111c3be07983a18f0446858) · [return archive](./G09F6G/GeneCoDy_G09F6G_return_v1.zip) · 122,622 bytes · SHA-256 `c09cd6aae84f50720a25d928434053fd3c17ff1c5fb4af6e0e75c6136162ac57`.
+
+**Verification.** GPU 7, 2,188 seconds and zero updates per the receipt. Both archives passed CRC checks. The return manifest passed and all 22 embedded execution files matched the issue. Both checkpoint and parameter digests match G09F6E. Each arm reported 408 local and 72 continuous RNA KL checks. Maximum error was 1.07e−9 or less. Peak relative solver discrepancy was below 8.33e−6. Independently checked 72 G09F6F interval records, including 720 field comparisons. The largest deviation used 0.264% of its allowed tolerance or less. Recomputed 264 interval effects and 548 subgroup and contrast effects including floors and signs. Reconstructed the summary exactly using the issued aggregation code. Verified the 216 pooled cells of the scoring table, energy and log-score identities, and the two weighted decompositions. The largest reported per-interval closure discrepancy was below 2.78e−16. The membership manifest confirms globally disjoint halves of 33 distinct cells each. Raw expression, predictions and checkpoint bytes remained on the server. The review verified the returned moments, identities and digests without independently re-running inference or recovering per-cell quantities.
+
+### Do the measured changes reproduce across cells?
+
+Each row pools three dependent intervals from a single region. Fixed halves preserve each cell's assignment across windows. The adjacent-rank statistic is the ratio of the expected cross product to the expected mean half energy over within-pair swaps. Positive counts refer to intervals, with three possible in each column.
+
+| Matched ranks at both endpoints | Fixed cosine | Fixed positive | Adjacent-rank ratio | Expected dot positive |
+| --- | ---: | ---: | ---: | ---: |
+| All 30 | +0.02698 | 3/3 | −0.01068 | 1/3 |
+| First 18 | +0.05968 | 3/3 | +0.00326 | 2/3 |
+| Last 12 | −0.04653 | 1/3 | +0.00536 | 2/3 |
+
+Only the first 18 have both pooled signs positive. No group is positive on all intervals under both diagnostics. The full-window observed change energy is 4.723e−5 in probability units squared, close to the adjacent-rank scatter of 4.825e−5. This region provides weak evidence for a reproducible 2,000-gene displacement at this lag. This does not exclude signal in other regions, horizons or lower-dimensional projections.
+
+### What changes when the overlapping ranks are excluded?
+
+The earlier endpoint shares its first 18 positions with the corresponding Local context. The later endpoint shares none. Predictions stay fixed. In Control and ForecastOnly respectively, the first 18 account for 96.36% and 98.87% of negative Local A and 86.97% and 82.95% of negative order margin. The unweighted first-minus-last contrasts are negative for both metrics in both arms. Local is negative in both halves of first18. Its pooled sign stays negative in last12. Rank, cell composition and slice size also vary, and a cell can be reused across adjacent rows. The decomposition identifies concentration without establishing causality.
+
+| Last 12 only | A | Order margin | E_D | Hold gain | Half 0 A | Half 1 A |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Control Local | −0.001316 | −0.001916 | 1.03474 | −0.007949 | +0.011866 | −0.012868 |
+| Control Long7 | +0.005544 | +0.000873 | 1.00459 | −0.014377 | +0.010363 | −0.004921 |
+| Control Long11 | +0.002160 | +0.000940 | 1.01072 | −0.011664 | +0.009421 | −0.007191 |
+| ForecastOnly Local | −0.000294 | −0.001942 | 1.02232 | −0.003452 | +0.011079 | −0.011133 |
+| ForecastOnly Long7 | +0.005364 | +0.000736 | 1.00160 | −0.010109 | +0.010145 | −0.004877 |
+| ForecastOnly Long11 | +0.003246 | +0.000822 | 1.00558 | −0.008117 | +0.009745 | −0.006484 |
+
+The pooled directional signs remain (−,+,+) on last12 for both checkpoints. Neither checkpoint replicates this pattern across halves. All six routes have positive A on half 0 and negative A on half 1. All 18 whole-group scores across three groups, two checkpoints and three routes have E_D above one and negative hold gain. The absolute prediction criterion remains unmet.
+
+**Additional paired check, exploratory.** On last12 each long start has lower E_D and higher order margin than Local in both fixed halves of both checkpoints. Yet its A is lower than Local in half 0 and higher in half 1. The lower relative error on half 0 is possible because predicted motion is smaller. Both long starts have worse endpoint KL and worse hold gain than Local in both halves. A relative improvement in displacement error offers insufficient grounds to adopt either start or revise the model.
+
+### Proposed G09F6H · awaiting owner decision
+
+First map RNA reproducibility against pseudotime separation using only the 553 early0 training cells. CPU only, no fitting, no checkpoints, no validation, no change to M3, and no crossing of the missing interval. Use the original equal-cell observations and linear 2,000-gene coordinates. Compare lags of 10, 20 and 30 window indices with actual clock distances. Stratify by contiguous training region, use common starts for matched comparisons, enforce disjoint endpoints by cell membership and report sensitivity to reuse. Check fixed global halves and exact adjacent-rank moments, including magnitudes and consistency across regions. Report all scales and avoid treating sliding pairs as independent samples.
+
+Manifest feasibility only. Training regions 0–26, 59–125 and 126–189 contain 108, 227 and 218 distinct cells. The 10, 20 and 30 lags have 108, 98 and 71 eligible within-region pairs respectively. Twenty nominal lag-10 pairs still share one cell and must be excluded. There are 78 common starts for 10 versus 20 and 51 for all three lags, requiring disjointness from the start at every horizon. The shortest region cannot support lag 30. No RNA from these pairs has been evaluated in this review.
+
+If a longer scale shows reproducible direction across the available regions, assess existing continuous rollouts at that scale before changing training. Development scores cannot establish generalization. If reproducibility remains weak, reassess the observation model and the RNA target before adding GAT capacity. No new execution has been issued.
 
 ## Transfer procedure
 
