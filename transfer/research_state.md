@@ -2,7 +2,7 @@
 
 Updated 2026-12-19 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6D returned · G09F6D_OVERLAP_AUDIT_PASS · review pending.** [Execution](./G09F6D/GeneCoDy_G09F6D_Execution_v1.zip) · [Return](./G09F6D/GeneCoDy_G09F6D_return_v1.zip) · [SHA-256](./G09F6D/GeneCoDy_G09F6D_return_v1.zip.sha256)
+**G09F6D reviewed · G09F6D_OVERLAP_AUDIT_PASS · accepted.** [Execution](./G09F6D/GeneCoDy_G09F6D_Execution_v1.zip) · [Return](./G09F6D/GeneCoDy_G09F6D_return_v1.zip) · [SHA-256](./G09F6D/GeneCoDy_G09F6D_return_v1.zip.sha256)
 
 **G09F6C reviewed · G09F6C_MATCHED_TRAINING_PASS · accepted, SCIENTIFIC_NEGATIVE.** [Execution](./G09F6C/GeneCoDy_G09F6C_Execution_v1.zip) · [Return](./G09F6C/GeneCoDy_G09F6C_return_v1.zip) · [SHA-256](./G09F6C/GeneCoDy_G09F6C_return_v1.zip.sha256)
 
@@ -22,7 +22,7 @@ Updated 2026-12-19 · [Published baseline](https://github.com/Lord-Valeska/GeneC
 
 **G09F4A R1 reviewed · G09F4A_MATCHED_TRAINING_PASS · SCIENTIFIC_NEGATIVE.** [Execution](./G09F4A/GeneCoDy_G09F4A_R1_Execution_v1.zip) · [Return](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip) · [Return SHA-256](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip.sha256). Keep the original KL as the control. D33 is not adopted.
 
-**Finding.** G09F6C confirms that latent endpoint attributes change edge computation. Unified fits the context better but loses to Masked on continuation gain and displacement in all nine validation forecasts. Turning off that pathway only after s2 reverses the sign of all nine displacement inner products while worsening mean KL. The edge benefit and absolute dynamics criteria both failed. G09F6D is approved for checkpoint replay only. No model promotion. P35 remains the structural research baseline. Main remains unchanged.
+**Finding.** G09F6D localized Unified's continuation deficit relative to Masked to incoming cells. Incoming gains were positive at s3 but negative at s4, s5 and all 21 disjoint W14 targets. Both models failed the consistent incoming benefit criterion. The shared-edge architecture remains a research candidate. P35 remains the structural research baseline. G09F6E is proposed only. Main remains unchanged.
 
 ## Published starting point
 
@@ -367,7 +367,41 @@ For a fixed forecast define g(P) = P · log(qj/q2) with each model's own predict
 
 The primary comparison uses the six mixed validation targets, with separate s3 and s4 summaries. The three s5 targets have no shared cells. Keep W14 mixed (17), disjoint (21) and gap (4) panels distinct. For eight W14 rows, also compare displacement between two forecast endpoints that share no cells with the input context. No validation row qualifies for that last check. Matching horizons cannot remove cell composition or pseudotime differences. This diagnostic cannot establish causality.
 
-Package checks covered original row identities and archived reference values, both synthetic checkpoint restores, equal-cell weighting, missing support, empty groups, 408 synthetic target replays, and return archive validation. Server replay and scientific review are pending.
+Package checks covered original row identities and archived reference values, both synthetic checkpoint restores, equal-cell weighting, missing support, empty groups, 408 synthetic target replays, and return archive validation. Server replay and review are recorded below.
+
+## G09F6D · independent review, 2026-12-19
+
+**G09F6D_OVERLAP_AUDIT_PASS accepted.** [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/5f0a3ea1e284bc7fc07168f51f5de8bef98495d3) · [return](./G09F6D/GeneCoDy_G09F6D_return_v1.zip) · SHA-256 `c455f37422d0a49e1787d2a6d43f33ee2f473d09cf1278dc615210602e09ae07`. Both archives passed CRC and manifest checks. All 20 execution files matched the issue. The receipt records physical GPU 7, 1,523 seconds, zero updates. Both reported checkpoint and parameter hashes match G09F6C step 300.
+
+Verified memberships against the early0 manifest and the 136 archived evaluation records against the issued references. Recomputed panel gains from G09F6C held and forecast KL, and displacement from archived scalar energies across both arms and all four modes. Maximum differences were 4.69e-10 for gain and 1.62e-8 for displacement statistics. Rechecked summary identities, effects, numerical floors and paired differences. All registered effect signs were numerically resolved. The server reported 408 target evaluations with maximum replay error 1.68e-9, weighted closure error 1.05e-17, mass error 4.45e-16 and solver relative error 8.33e-6 or less. Original checkpoints, single-cell scores and per-target subgroup vectors stayed private. Independent review covers the released aggregates and prior records. A separate raw-data forward replay was unavailable.
+
+### Which cells benefit from continuing beyond s2?
+
+Gains are in 10⁻³ nats relative to holding each model's own predicted s2. A positive gain means lower KL. R, I and X denote unweighted group means for retained, incoming and exiting cells. T compares the change in fit to the future population with the change in fit to the s2 population. The weighted terms are formed within each forecast before averaging.
+
+| Panel | Model | G | R | I | X | T | Positive I |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Mixed validation (6) | Masked | +2.914 | +3.231 | +2.748 | +3.534 | −0.698 | 6/6 |
+| Mixed validation (6) | Unified | +0.687 | +3.631 | −0.396 | +4.236 | −3.585 | 3/6 |
+| s3 (18 retained) | Unified | +2.676 | +3.764 | +1.045 | +3.380 | −0.934 | 3/3 |
+| s4 (3 retained) | Unified | −1.303 | +3.498 | −1.836 | +5.092 | −6.236 | 0/3 |
+| s5 (0 retained) | Unified | −7.972 | — | −7.972 | +4.066 | −12.039 | 0/3 |
+| W14 mixed (17) | Masked | +3.520 | +5.388 | +2.949 | +3.547 | −0.573 | 15/17 |
+| W14 mixed (17) | Unified | +2.123 | +6.043 | +0.543 | +4.164 | −2.637 | 10/17 |
+| W14 disjoint (21) | Masked | −0.602 | — | −0.602 | +2.742 | −3.344 | 10/21 |
+| W14 disjoint (21) | Unified | −6.471 | — | −6.471 | +3.700 | −10.171 | 0/21 |
+
+Both models show a retained advantage in both mixed panels. Only Unified on mixed validation meets the registered retained-only pattern in the aggregate. Its retained contribution was +1.304 and incoming contribution −0.617. At s3 both were positive (+2.258 and +0.418). At s4 the small retained contribution (+0.350) could no longer offset incoming harm (−1.653). The pattern does not extend to every horizon or to the W14 mixed mean. Masked incoming gains at s3/s4/s5 were +2.655, +2.842 and +0.323. Neither arm passes consistent incoming benefit. The four separate cross-gap development gains averaged −7.912 for Masked and −17.977 for Unified.
+
+**Paired attribution.** Across all nine validation forecasts, Unified minus Masked gain was −4.2496 in these units, comprising +0.1336 from retained cells and −4.3832 from incoming cells. The same signs occur in W14 same-segment development (+0.1229 and −3.9913). This comparison concerns continuation relative to each arm's own baseline. The absolute mean future KL of Unified remained slightly lower in G09F6C. Unified's continuation improved the fit to the s2 population by +4.2030 on average, but T averaged −6.4026 and was negative in 9/9. Masked had T = −1.6532 with 8/9 negative. Even positive incoming gains can coexist with stronger improvement on exiting cells.
+
+**Anchor sensitivity.** On the eight W14 endpoint pairs free of conditioning cells, pooled E_D and A were 0.98425 and +0.01903 for Masked, 0.98755 and +0.01718 for Unified. Six of these pairs shared cells between their endpoints. No validation row qualified. The weak improvement over zero change on these development pairs limits any claim that the vector field runs backwards. Three related validation trajectories, membership, pseudotime and the prediction horizon remain confounded. This audit supports differential scores, without establishing leakage, causality or independent generalization. Keep the G09F6C negative decision.
+
+### Proposed G09F6E · awaiting owner decision
+
+A secondary review of the 300 paired G09F6C pre-update logs found 600 context targets after s0, 431 mixed forecasts and 469 disjoint forecasts. Of 45,000 equal-weight cell appearances across s1–s5, 23,671 also occur in their own input context. This 52.6% describes target composition only. The mean Unified minus Masked RNA KL differences were −0.004950, −0.004113 and −0.001193 respectively. These are evolving training models, with different horizons in each subset. They do not measure gradient influence.
+
+Test the RNA supervision window with a matched Unified control. Keep the same five attributes per node, shared directed graph, ordered initializer, continuous s0–s5 rollout, 300-row schedule and Hi-C objective. Compare original RNA KL with forecast-only RNA KL at s3–s5, preserving the total coefficient on nontrivial RNA terms (5/6). Retain full-window targets to preserve the population estimand. Report absolute future KL, s2 fit, incoming gain by horizon, T, displacement and Hi-C safeguards. A larger gain obtained by worsening the s2 baseline is insufficient. No follow-up execution, model promotion or contract change is authorized by this review.
 
 ## Transfer procedure
 
