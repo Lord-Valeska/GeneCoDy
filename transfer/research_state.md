@@ -2,6 +2,9 @@
 
 Updated 2026-12-20 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+<!-- G09F6I awaiting return -->
+**G09F6I issued · uninterrupted trajectory audit · awaiting return.** [Execution](./G09F6I/GeneCoDy_G09F6I_Execution_v1.zip) · [SHA-256](./G09F6I/GeneCoDy_G09F6I_Execution_v1.zip.sha256)
+
 **G09F6H reviewed · G09F6H_RNA_SCALE_AUDIT_PASS · accepted.** [Execution](./G09F6H/GeneCoDy_G09F6H_Execution_v1.zip) · [Return](./G09F6H/GeneCoDy_G09F6H_return_v1.zip) · [SHA-256](./G09F6H/GeneCoDy_G09F6H_return_v1.zip.sha256)
 
 **G09F6G reviewed · G09F6G_RNA_RELIABILITY_AUDIT_PASS · accepted.** [Execution](./G09F6G/GeneCoDy_G09F6G_Execution_v1.zip) · [Return](./G09F6G/GeneCoDy_G09F6G_return_v1.zip) · [SHA-256](./G09F6G/GeneCoDy_G09F6G_return_v1.zip.sha256)
@@ -30,7 +33,7 @@ Updated 2026-12-20 · [Published baseline](https://github.com/Lord-Valeska/GeneC
 
 **G09F4A R1 reviewed · G09F4A_MATCHED_TRAINING_PASS · SCIENTIFIC_NEGATIVE.** [Execution](./G09F4A/GeneCoDy_G09F4A_R1_Execution_v1.zip) · [Return](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip) · [Return SHA-256](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip.sha256). Keep the original KL as the control. D33 is not adopted.
 
-**Finding.** G09F6H found greater RNA change agreement at lag 30 than at 10 or 20 on common starts in both eligible regions. Agreement remains weak and changes sign across disjoint selections. No lag passes all sign checks. G09F6I is proposed only. Main remains unchanged.
+**Finding.** G09F6H found greater RNA change agreement at lag 30 than at 10 or 20 on common starts in both eligible regions. Agreement remains weak and changes sign across disjoint selections. No lag passes all sign checks. G09F6I is approved for whole-trajectory replay. Main remains unchanged.
 
 ## Published starting point
 
@@ -581,9 +584,17 @@ Each entry gives the fixed split cosine and the adjacent-rank ratio of expectati
 
 **Existing continuous forecasts.** Reaggregated G09F6E archived primary RNA KL over the 51 common starts and their endpoints. For ForecastOnly Long7 the means at offsets 0, 10, 20 and 30 are 0.17185, 0.18360, 0.19909 and 0.21158. For Long11 they are 0.15482, 0.16638, 0.18078 and 0.19262. Both Control series also rise. These means score predictions against different targets. They cannot isolate the benefit of moving versus holding at the same endpoint or establish interval direction.
 
-### Proposed G09F6I · awaiting owner decision
+### G09F6I · design motivation
 
-Replay the two frozen G09F6E step-300 checkpoints and both uninterrupted starts, with zero updates and no validation target reads. Use the 51 common B1/B2 starts at all three lags as the primary development panel. All these intervals exclude both initialization contexts. Score incremental prediction against observed changes with separate model and observed origins, zero-movement E_D, signed projection, temporal assignment and later-target KL gain over holding the earlier prediction. Include a constant-rate control to ask whether the time-specific changes add value beyond shared drift. Report full and fixed-half results by region. Keep all eligible B1/B2 lag-30 intervals, the 20 outside common support and cell-disjoint selections as sensitivity checks. Preserve the same trajectories across panels. No ranking or selection on these training cells establishes generalization. No new execution issued.
+Replay the two frozen G09F6E step-300 checkpoints and both uninterrupted starts, with zero updates and no validation target reads. Use the 51 common B1/B2 starts at all three lags as the primary development panel. All these intervals exclude both initialization contexts. Score incremental prediction against observed changes with separate model and observed origins, zero-movement E_D, signed projection, temporal assignment and later-target KL gain over holding the earlier prediction. Include a constant-rate control to ask whether the time-specific changes add value beyond shared drift. Report full and fixed-half results by region. Keep all eligible B1/B2 lag-30 intervals, the 20 outside common support and cell-disjoint selections as sensitivity checks. Preserve the same trajectories across panels. No ranking or selection on these training cells establishes generalization. The approved scope follows.
+
+## G09F6I · approved uninterrupted trajectory audit, 2026-12-20
+
+[Execution package](./G09F6I/GeneCoDy_G09F6I_Execution_v1.zip) · [SHA-256](./G09F6I/GeneCoDy_G09F6I_Execution_v1.zip.sha256). The owner prioritized the whole trajectory. Replay G09F6E step-300 Control and ForecastOnly on physical GPU 7 with zero updates. Use one initialization from (0,5,7) or (0,9,11) per path and carry X, Y and Z through all 190 time points. No resets or observation corrections. Only the prescribed initialization RNA and contacts enter the model. The remaining training RNA is read after integration. No validation targets.
+
+Assess RNA shape, temporal assignment and absolute levels separately. There are 137 common development windows disjoint from both contexts, comprising 21–26, 59–125 and 126–189. Compare global centering with removal of each region's mean. Require evidence in B1 and B2 separately and report the short early segment. Compare against zero movement, each predicted path's constant-rate projection and the best straight line fitted to the observations as a descriptive reference. Check absolute levels against the held last-context prediction and raw persistence. Report terminal errors and sensitivity to initialization.
+
+Reuse the same paths for the 51 common starts at 10, 20 and 30 windows. Include the predeclared cell-disjoint checks, extra lag-30 intervals and fixed cell halves. Do not use split signs to screen observations. Scoring uses development data. The trajectories cross gaps without intermediate observations and cannot establish continuous accuracy inside those gaps. No model promotion.
 
 ## Transfer procedure
 
