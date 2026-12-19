@@ -2,7 +2,7 @@
 
 Updated 2026-12-19 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6E returned · G09F6E_MATCHED_TRAINING_PASS · review pending.** [Execution](./G09F6E/GeneCoDy_G09F6E_Execution_v1.zip) · [Return](./G09F6E/GeneCoDy_G09F6E_return_v1.zip) · [SHA-256](./G09F6E/GeneCoDy_G09F6E_return_v1.zip.sha256)
+**G09F6E reviewed · G09F6E_MATCHED_TRAINING_PASS · accepted.** [Execution](./G09F6E/GeneCoDy_G09F6E_Execution_v1.zip) · [Return](./G09F6E/GeneCoDy_G09F6E_return_v1.zip) · [SHA-256](./G09F6E/GeneCoDy_G09F6E_return_v1.zip.sha256)
 
 **G09F6D reviewed · G09F6D_OVERLAP_AUDIT_PASS · accepted.** [Execution](./G09F6D/GeneCoDy_G09F6D_Execution_v1.zip) · [Return](./G09F6D/GeneCoDy_G09F6D_return_v1.zip) · [SHA-256](./G09F6D/GeneCoDy_G09F6D_return_v1.zip.sha256)
 
@@ -24,7 +24,7 @@ Updated 2026-12-19 · [Published baseline](https://github.com/Lord-Valeska/GeneC
 
 **G09F4A R1 reviewed · G09F4A_MATCHED_TRAINING_PASS · SCIENTIFIC_NEGATIVE.** [Execution](./G09F4A/GeneCoDy_G09F4A_R1_Execution_v1.zip) · [Return](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip) · [Return SHA-256](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip.sha256). Keep the original KL as the control. D33 is not adopted.
 
-**Finding.** G09F6D localized Unified's continuation deficit relative to Masked to incoming cells. Incoming gains were positive at s3 but negative at s4, s5 and all 21 disjoint W14 targets. Both models failed the consistent incoming benefit criterion. The shared-edge architecture remains a research candidate. P35 remains the structural research baseline. G09F6E is approved as a matched test of the RNA supervision window. Main remains unchanged.
+**Finding.** G09F6E improved RNA forecasting at s4 and s5 and reduced incoming-cell KL. The local change direction remained negative on all nine validation forecasts. Five Hi-C safeguards blocked objective support. Neither objective is promoted. G09F6F is proposed for a matched comparison of local and uninterrupted predictions on the same intervals. Main remains unchanged.
 
 ## Published starting point
 
@@ -412,6 +412,44 @@ Test the RNA supervision window with a matched Unified control. Keep the same fi
 Control uses the six-point mean RNA KL with s0 exactly zero. ForecastOnly uses (5/18) times the sum of the three forecast RNA KL terms. Hi-C retains its six-point mean in both fits. The complete s0–s5 forward path is differentiable in both. Audit all pointwise losses and the actual weighted objective. Equal nominal RNA coefficient sums do not imply equal gradient norms.
 
 The predeclared comparison requires simultaneous improvement in absolute future RNA KL, displacement, alignment and continuation gain. Compare incoming absolute KL, incoming gain and turnover T on validation, s5 and W14 disjoint. Guard against deterioration in RNA and Hi-C KL and displacement. Score absolute dynamics separately, including the zero-change and common-drift controls. Keep the two continuous 190-window rollouts as diagnostics. Reused early0 and W14 provide dependent evidence. No automatic promotion or publication.
+
+## G09F6E · independent review, 2026-12-19
+
+**G09F6E_MATCHED_TRAINING_PASS accepted.** [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/66dac052ad714de31b21eea005c1e152c40371ae) · [return](./G09F6E/GeneCoDy_G09F6E_return_v1.zip) · 1,601,526 bytes · SHA-256 `4ede5ee20747a63c7dd716534297d88411ea6ea03f2694d318f0594e682d32df`. Relative RNA and paired incoming criteria passed. Overall objective support and absolute RNA dynamic evidence both failed. Retain ForecastOnly for diagnosis. No change to official objectives or contracts.
+
+**Execution checks.** GPU 7, 21,901 s. Both CRCs and manifests passed. All 29 embedded execution files matched the issue. Reconstructed the 225 + 75 schedule, prior and FCELL split (553 training cells, 66 held-out forecast cells, zero intersection). The two Unified fits share the pinned 265,771-parameter initialization. Verified six receipts, two 300-update Adam hash chains and links to step-300 evaluation. Recomputed the assigned RNA weights and joint losses at every update and all 48 scheduled audit records. No clipping or triggered audit. All 134 local solver comparisons passed. Peak relative X/Y/Z discrepancies were 8.33e−6 / 7.98e−7 / 4.37e−7 or less. Peak contact L1 was 8.01e−7 or less. Control reproduced G09F6C Unified validation RNA KL and E_D within 8e−9.
+
+Reaggregated 136 evaluation rows, 408 RNA displacement records, turnover panels and both long starts. Across 2,938 numeric summary fields the largest discrepancy was below 8.5e−16. Checked membership counts and the released weighted identities separately. The server's maximum target-level turnover closure error was below 1.05e−17. The release contains aggregate subgroup scores and checkpoint digests. No independent raw-cell inference or checkpoint rehash was possible here.
+
+### What changed when direct RNA reconstruction was removed?
+
+Full-window RNA KL and gain use nats. Gain compares continuing integration with holding each arm's predicted s2. E_D uses the observed and predicted s2 as separate origins. A is the displacement inner product divided by observed change energy.
+
+| Panel | Control KL | ForecastOnly KL | Control gain | ForecastOnly gain | Control E_D | ForecastOnly E_D |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Validation (9) | 0.049762 | 0.048150 | −0.002200 | +0.001206 | 1.23420 | 1.15957 |
+| s3 (3) | 0.039946 | 0.042444 | +0.002676 | +0.003464 | 1.08740 | 1.05682 |
+| s4 (3) | 0.051207 | 0.049161 | −0.001303 | +0.002103 | 1.19270 | 1.13176 |
+| s5 (3) | 0.058133 | 0.052845 | −0.007972 | −0.001949 | 1.32772 | 1.22392 |
+| W14 same (38) | 0.067955 | 0.066114 | −0.002626 | +0.001463 | 1.16049 | 1.10806 |
+| W14 disjoint (21) | 0.077146 | 0.072540 | −0.006471 | −0.000494 | 1.18154 | 1.12169 |
+| W14 gap (4) | 0.157253 | 0.146185 | −0.017977 | −0.004737 | 1.06470 | 1.02899 |
+
+**Absolute versus relative fit.** ForecastOnly reduced validation forecast KL by 3.24%. KL worsened at all three s3 points and improved at all six s4/s5 points. The s2 reconstruction KL rose from 0.030347 to 0.035357. When scored on future targets, the held-s2 KL rose from 0.047562 to 0.049356. Of the +0.003406 improvement in gain, 47.3% came from lower forecast KL and 52.7% from the weaker held baseline. At s5 the forecast accounted for 87.8% of the improvement. ForecastOnly still lost to its own held prediction on all three s5 targets. W14 disjoint KL improved on 21/21, but only 10/21 beat the arm's own held s2.
+
+**Incoming cells.** Validation incoming KL fell from 0.068478 to 0.065866. Incoming gain rose from −0.002921 to +0.000732. By horizon, ForecastOnly incoming gains were +0.002414, +0.001731 and −0.001949. RNA turnover T improved from −0.006403 to −0.004311 but remained negative on 9/9. Continuing the rollout improved the fit to the old population more than the fit to the future one. Incoming KL, gain and T improved together on validation, s5 and W14 disjoint, passing the paired criterion. Consistent positive incoming benefit failed.
+
+**Local displacement.** All nine targets improved in E_D and A, but every inner product was negative at all four solver settings. Pooled A moved from −0.06177 to −0.04330. By E_D = 1 + R − 2A, lower predicted energy accounts for 50.5% of the 0.07463 reduction. Both arms lost to zero displacement and the W14 common drift. On the eight development pairs with both endpoints disjoint from context, E_D moved from 0.98755 to 0.98206. Six of the pairs have internally overlapping endpoints.
+
+**Hi-C safeguards.** Five resolved increases blocked objective support. Contact E_D rose by 0.003481 on validation and 0.003301 on s5. Full contact KL rose by 3.74e−6 on s5, 3.20e−6 on W14 same and 7.14e−6 on W14 disjoint. These effects exceed the registered numerical floors. Their small magnitude and the dependence among forecasts limit broader interpretation. Validation full contact KL decreased by 3.51e−7.
+
+### Continuous rollouts and proposed follow-up
+
+Both no-reset starts covered 190 windows and passed n/2n/4n numerical checks. The squared error relative to persistence of the last observed context fell from 1.679 to 1.338 for (0,5,7) and from 1.448 to 1.210 for (0,9,11). Both lost to persistence at every designated forecast. Relative between-start expression discrepancy at window 189 fell from 43.6% to 36.5%. Late windows remain development only.
+
+An exploratory recheck of long-path energies found positive inner products on all nine targets from each start at all three refinements. ForecastOnly pooled A was +0.229 and +0.284. Both displacements use the same observed context origin there, unlike the local metric. A shared origin can create positive alignment. These scores cannot establish whether the model predicts the changes within the forecast interval.
+
+**G09F6F proposed, awaiting owner decision.** Replay both step-300 checkpoints with zero updates. Score observed and predicted increments strictly between windows 37→47, 38→48 and 39→49, comparing local initialization with each of the two uninterrupted long starts on the identical intervals. Verify direction, E_D and the paired log-score advantage of assigning predictions to the correct temporal order over swapping endpoints. Include a common drift comparison. Each pair has disjoint endpoints and both are free of the long starts' context cells. For the local start the earlier endpoint shares 18 cells with context. Report this distinction and the dependence across pairs. The existing scalar records do not contain the required cross-time inner products. No follow-up execution has been authorized.
 
 ## Transfer procedure
 
