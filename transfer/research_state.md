@@ -2,6 +2,9 @@
 
 Updated 2026-12-19 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+<!-- G09F6F awaiting return -->
+**G09F6F issued · zero-update matched RNA interval audit · awaiting return.** [Execution](./G09F6F/GeneCoDy_G09F6F_Execution_v1.zip) · [SHA-256](./G09F6F/GeneCoDy_G09F6F_Execution_v1.zip.sha256)
+
 **G09F6E reviewed · G09F6E_MATCHED_TRAINING_PASS · accepted.** [Execution](./G09F6E/GeneCoDy_G09F6E_Execution_v1.zip) · [Return](./G09F6E/GeneCoDy_G09F6E_return_v1.zip) · [SHA-256](./G09F6E/GeneCoDy_G09F6E_return_v1.zip.sha256)
 
 **G09F6D reviewed · G09F6D_OVERLAP_AUDIT_PASS · accepted.** [Execution](./G09F6D/GeneCoDy_G09F6D_Execution_v1.zip) · [Return](./G09F6D/GeneCoDy_G09F6D_return_v1.zip) · [SHA-256](./G09F6D/GeneCoDy_G09F6D_return_v1.zip.sha256)
@@ -24,7 +27,7 @@ Updated 2026-12-19 · [Published baseline](https://github.com/Lord-Valeska/GeneC
 
 **G09F4A R1 reviewed · G09F4A_MATCHED_TRAINING_PASS · SCIENTIFIC_NEGATIVE.** [Execution](./G09F4A/GeneCoDy_G09F4A_R1_Execution_v1.zip) · [Return](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip) · [Return SHA-256](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip.sha256). Keep the original KL as the control. D33 is not adopted.
 
-**Finding.** G09F6E improved RNA forecasting at s4 and s5 and reduced incoming-cell KL. The local change direction remained negative on all nine validation forecasts. Five Hi-C safeguards blocked objective support. Neither objective is promoted. G09F6F is proposed for a matched comparison of local and uninterrupted predictions on the same intervals. Main remains unchanged.
+**Finding.** G09F6E improved RNA forecasting at s4 and s5 and reduced incoming-cell KL. The local change direction remained negative on all nine validation forecasts. Five Hi-C safeguards blocked objective support. Neither objective is promoted. G09F6F is approved for a matched comparison of local and uninterrupted predictions on the same intervals. Main remains unchanged.
 
 ## Published starting point
 
@@ -449,7 +452,13 @@ Both no-reset starts covered 190 windows and passed n/2n/4n numerical checks. Th
 
 An exploratory recheck of long-path energies found positive inner products on all nine targets from each start at all three refinements. ForecastOnly pooled A was +0.229 and +0.284. Both displacements use the same observed context origin there, unlike the local metric. A shared origin can create positive alignment. These scores cannot establish whether the model predicts the changes within the forecast interval.
 
-**G09F6F proposed, awaiting owner decision.** Replay both step-300 checkpoints with zero updates. Score observed and predicted increments strictly between windows 37→47, 38→48 and 39→49, comparing local initialization with each of the two uninterrupted long starts on the identical intervals. Verify direction, E_D and the paired log-score advantage of assigning predictions to the correct temporal order over swapping endpoints. Include a common drift comparison. Each pair has disjoint endpoints and both are free of the long starts' context cells. For the local start the earlier endpoint shares 18 cells with context. Report this distinction and the dependence across pairs. The existing scalar records do not contain the required cross-time inner products. No follow-up execution has been authorized.
+**G09F6F design motivation.** Replay both step-300 checkpoints with zero updates. Score observed and predicted increments strictly between windows 37→47, 38→48 and 39→49, comparing local initialization with each of the two uninterrupted long starts on the identical intervals. Verify direction, E_D and the paired log-score advantage of assigning predictions to the correct temporal order over swapping endpoints. Include a common drift comparison. Each pair has disjoint endpoints and both are free of the long starts' context cells. For the local start the earlier endpoint shares 18 cells with context. Report this distinction and the dependence across pairs. The existing scalar records do not contain the required cross-time inner products. The subsequent approval covers the diagnostic below.
+
+## G09F6F · approved matched interval audit, 2026-12-19
+
+[Execution package](./G09F6F/GeneCoDy_G09F6F_Execution_v1.zip) · [SHA-256](./G09F6F/GeneCoDy_G09F6F_Execution_v1.zip.sha256). Replay the G09F6E Control and ForecastOnly step-300 checkpoints on physical GPU 7. Zero optimizer updates. Use the three original local M3 routes plus single starts (0,5,7) and (0,9,11), integrated from 0 through 49 without resetting. Verify each checkpoint against 408 local and 72 continuous RNA KL references including repeats. Use three identical pairs on each route. The six endpoint windows contain 66 distinct cells.
+
+For each pair use observed and predicted endpoint differences, removing any shared starting observation from the displacement calculation. Compare the correct temporal assignment with the swapped assignment by the difference in summed KL. Compare pooled displacement with zero movement and the model's W14 same-segment common drift. Require numerically resolved positive A and time-order margin for direction. Interval benefit also requires E_D below one and improvement over common drift. Evaluate each long start separately and require both to pass for a robust long-start result. Return scalar interval evidence and aggregate comparisons only. No model promotion or changes to main.
 
 ## Transfer procedure
 
