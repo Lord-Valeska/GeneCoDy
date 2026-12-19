@@ -2,6 +2,9 @@
 
 Updated 2026-12-19 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+<!-- G09F6D awaiting return -->
+**G09F6D issued · zero-update RNA turnover audit · awaiting return.** [Execution](./G09F6D/GeneCoDy_G09F6D_Execution_v1.zip) · [SHA-256](./G09F6D/GeneCoDy_G09F6D_Execution_v1.zip.sha256)
+
 **G09F6C reviewed · G09F6C_MATCHED_TRAINING_PASS · accepted, SCIENTIFIC_NEGATIVE.** [Execution](./G09F6C/GeneCoDy_G09F6C_Execution_v1.zip) · [Return](./G09F6C/GeneCoDy_G09F6C_return_v1.zip) · [SHA-256](./G09F6C/GeneCoDy_G09F6C_return_v1.zip.sha256)
 
 **G09F6B reviewed · G09F6B_MATCHED_TRAINING_PASS · accepted, SCIENTIFIC_NEGATIVE.** [Execution](./G09F6B/GeneCoDy_G09F6B_Execution_v1.zip) · [Return](./G09F6B/GeneCoDy_G09F6B_return_v1.zip) · [SHA-256](./G09F6B/GeneCoDy_G09F6B_return_v1.zip.sha256)
@@ -20,7 +23,7 @@ Updated 2026-12-19 · [Published baseline](https://github.com/Lord-Valeska/GeneC
 
 **G09F4A R1 reviewed · G09F4A_MATCHED_TRAINING_PASS · SCIENTIFIC_NEGATIVE.** [Execution](./G09F4A/GeneCoDy_G09F4A_R1_Execution_v1.zip) · [Return](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip) · [Return SHA-256](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip.sha256). Keep the original KL as the control. D33 is not adopted.
 
-**Finding.** G09F6C confirms that latent endpoint attributes change edge computation. Unified fits the context better but loses to Masked on continuation gain and displacement in all nine validation forecasts. Turning off that pathway only after s2 reverses the sign of all nine displacement inner products while worsening mean KL. The edge benefit and absolute dynamics criteria both failed. No model promotion or new run. P35 remains the structural research baseline. Main remains unchanged.
+**Finding.** G09F6C confirms that latent endpoint attributes change edge computation. Unified fits the context better but loses to Masked on continuation gain and displacement in all nine validation forecasts. Turning off that pathway only after s2 reverses the sign of all nine displacement inner products while worsening mean KL. The edge benefit and absolute dynamics criteria both failed. G09F6D is approved for checkpoint replay only. No model promotion. P35 remains the structural research baseline. Main remains unchanged.
 
 ## Published starting point
 
@@ -355,7 +358,17 @@ Unified's s2 reconstruction KL was 0.030347 vs 0.042423. On the future targets i
 
 **Reliability and overlap.** On the 38 W14 same-segment development targets, Unified gained over its own held s2 on 15/17 with shared cells (mean +0.002123) and 0/21 without (−0.006471). Masked achieved 16/17 and 10/21 respectively. Rechecked memberships directly. Shared-cell targets span 2–10 window increments, disjoint targets 10–24. Horizon and reuse covary. The four separate gap targets gave mean gains of −0.00791 Masked and −0.01798 Unified. No-reset integration converged numerically across n,2n,4n. On the nine designated validation points, pooled squared RNA error relative to holding the last observed context was 1.506 and 1.446 for Masked and 1.679 and 1.448 for Unified using the two starts. Both models lost at every target. At window 189 the relative between-start expression difference was 22.6% Masked and 43.6% Unified. Late points are development only.
 
-**Next proposal · G09F6D, pending approval.** Use the two retained checkpoints without training to separate the influence of cell reuse from genuine forecasting. On these rows every target cell shared with context is in s2. For fixed predictions the paired KL gain is linear in the target distribution. Evaluate it on cells retained from s2 and newly entering cells separately at the same horizon, then verify that their cell-count-weighted mean reproduces each full target gain. Also compare the entering and exiting populations, and the predicted displacement against an anchor independent of context sampling where feasible. Keep disjoint targets and cross-gap development separate. This could test whether the short-horizon advantage survives on fresh cells before changing architecture or loss. No execution, main edits or K training authorized by this review.
+**G09F6D · design motivation.** Use the two retained checkpoints without training to separate the influence of cell reuse from genuine forecasting. On these rows every target cell shared with context is in s2. For fixed predictions the paired KL gain is linear in the target distribution. Evaluate it on cells retained from s2 and newly entering cells separately at the same horizon, then verify that their cell-count-weighted mean reproduces each full target gain. Also compare the entering and exiting populations, and the predicted displacement against an anchor independent of context sampling where feasible. Keep disjoint targets and cross-gap development separate. This could test whether the short-horizon advantage survives on fresh cells before changing architecture or loss. The subsequent approval covers only the diagnostic below.
+
+## G09F6D · approved checkpoint replay
+
+The [execution package](./G09F6D/GeneCoDy_G09F6D_Execution_v1.zip) locates both original G09F6C step-300 checkpoints by digest and reuses the exact Masked and Unified models. Use only physical GPU 7. Zero optimizer updates, no EdgeOff intervention, no new objectives and no changes to main. Verify the archived six-point RNA KL, held-s2 KL and per-target gain under MAX020, repeat, REF16 and REF32.
+
+For a fixed forecast define g(P) = P · log(qj/q2) with each model's own predicted s2 distribution. Split the 30 equally weighted target cells into retained R and incoming I, and the s2 window into R and exiting X. If r is the retained fraction, check G = r g(R) + (1−r) g(I) and T = G − g(P2) = (1−r)[g(I)−g(X)]. Compute these per forecast before aggregation. Empty retained groups have zero contribution and no defined mean. Return only panel-level summaries and audit errors.
+
+The primary comparison uses the six mixed validation targets, with separate s3 and s4 summaries. The three s5 targets have no shared cells. Keep W14 mixed (17), disjoint (21) and gap (4) panels distinct. For eight W14 rows, also compare displacement between two forecast endpoints that share no cells with the input context. No validation row qualifies for that last check. Matching horizons cannot remove cell composition or pseudotime differences. This diagnostic cannot establish causality.
+
+Package checks covered original row identities and archived reference values, both synthetic checkpoint restores, equal-cell weighting, missing support, empty groups, 408 synthetic target replays, and return archive validation. Server replay and scientific review are pending.
 
 ## Transfer procedure
 
