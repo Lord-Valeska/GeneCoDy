@@ -1,8 +1,8 @@
 # GeneCoDy research state
 
-Updated 2026-12-19 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
+Updated 2026-12-20 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6H returned · G09F6H_RNA_SCALE_AUDIT_PASS · review pending.** [Execution](./G09F6H/GeneCoDy_G09F6H_Execution_v1.zip) · [Return](./G09F6H/GeneCoDy_G09F6H_return_v1.zip) · [SHA-256](./G09F6H/GeneCoDy_G09F6H_return_v1.zip.sha256)
+**G09F6H reviewed · G09F6H_RNA_SCALE_AUDIT_PASS · accepted.** [Execution](./G09F6H/GeneCoDy_G09F6H_Execution_v1.zip) · [Return](./G09F6H/GeneCoDy_G09F6H_return_v1.zip) · [SHA-256](./G09F6H/GeneCoDy_G09F6H_return_v1.zip.sha256)
 
 **G09F6G reviewed · G09F6G_RNA_RELIABILITY_AUDIT_PASS · accepted.** [Execution](./G09F6G/GeneCoDy_G09F6G_Execution_v1.zip) · [Return](./G09F6G/GeneCoDy_G09F6G_return_v1.zip) · [SHA-256](./G09F6G/GeneCoDy_G09F6G_return_v1.zip.sha256)
 
@@ -30,7 +30,7 @@ Updated 2026-12-19 · [Published baseline](https://github.com/Lord-Valeska/GeneC
 
 **G09F4A R1 reviewed · G09F4A_MATCHED_TRAINING_PASS · SCIENTIFIC_NEGATIVE.** [Execution](./G09F4A/GeneCoDy_G09F4A_R1_Execution_v1.zip) · [Return](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip) · [Return SHA-256](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip.sha256). Keep the original KL as the control. D33 is not adopted.
 
-**Finding.** G09F6G localized most negative Local alignment to the first 18 ranks. On the remaining 12, the pooled direction gap between Local and continuous starts fails to replicate across disjoint halves. No whole-group route beats zero change or holding the earlier prediction. G09F6H is approved for a training-only RNA measurement audit. Main remains unchanged.
+**Finding.** G09F6H found greater RNA change agreement at lag 30 than at 10 or 20 on common starts in both eligible regions. Agreement remains weak and changes sign across disjoint selections. No lag passes all sign checks. G09F6I is proposed only. Main remains unchanged.
 
 ## Published starting point
 
@@ -550,6 +550,40 @@ If a longer scale shows reproducible direction across the available regions, ass
 [Execution package](./G09F6H/GeneCoDy_G09F6H_Execution_v1.zip) · [SHA-256](./G09F6H/GeneCoDy_G09F6H_Execution_v1.zip.sha256). CPU only. Restrict expression reads to 553 early0 training cells in 158 windows. No validation targets, checkpoint reads, model fitting, new M3 data or changes to main. Compare between-window changes in 2,000 linear expression coordinates using both globally fixed disjoint halves and exact adjacent-rank split moments. A 15-cell half can have lower precision than the 30-cell mean. Weak local agreement alone cannot rule out learning a shared vector field from the trajectory.
 
 At separations of 10, 20 and 30 indices, evaluate all 108, 98 and 71 eligible pairs and compare scores on 78 common starts for the first two lags and 51 common starts for all three. Preserve actual clock differences. Show each contiguous training region separately. Report early-first and late-first greedy cell-disjoint subsets for each lag, with 7, 7 and 4 pairs in either order. Report full magnitudes and discordances. The sign checks describe consistency without establishing practical significance. Reused windows are dependent. No automatic selection of a training horizon or follow-up experiment.
+
+## G09F6H · independent review, 2026-12-20
+
+**G09F6H_RNA_SCALE_AUDIT_PASS accepted.** [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/e4665bcee1b533c76cba3ebd1152481c0ed3db73) · [return archive](./G09F6H/GeneCoDy_G09F6H_return_v1.zip) · 24,821 bytes · SHA-256 `173c04e65bbc38d6438367e2ddaf459a0be53d677cc2d6fcca0e1d069568d01c`. No lag meets all registered sign checks. Longer separations merit a development diagnostic. No change to training or the official contracts.
+
+**Scope and verification.** The receipt records CPU only, 5 s and zero updates. Both archive CRCs, SHA-256 files and internal manifests passed. The 11 embedded execution files match the issue byte for byte. The receipt matches the summary digest. The issued tests passed on replay. Rebuilt the training panel independently from the frozen early0 manifest and population tables. The 1,020 training rows cover 158 windows and 553 cells (global halves 277 and 276), disjoint from the 66 validation forecast cells. The 20 overlapping lag-10 pairs are excluded. Checked all 277 eligible pairs, start-list hashes, clock ranges, multiplicities, common starts and both greedy orders. Recomputed statistics and sign flags from the returned moments for 34 panel-by-lag entries and 13 matched contrasts. Across 364 numerical comparisons the largest absolute discrepancy was below 1.95e−16. Maximum relative half-energy closure error was below 1.84e−16. Counts reconcile across regions. The archive keeps individual moments and RNA on the server. Raw expression, the runtime read trace and individual signs could not be independently reconstructed here.
+
+### How does agreement change with separation?
+
+Each entry gives the fixed split cosine and the adjacent-rank ratio of expectations. Both use sums across intervals before dividing. More positive means greater agreement between estimated changes. Neither statistic measures the accuracy of an ODE. Positive signs near zero can be practically weak.
+
+| Panel | Lag 10 | Lag 20 | Lag 30 |
+| --- | ---: | ---: | ---: |
+| All eligible, 108 / 98 / 71 pairs | +0.0062 / +0.0189 | +0.0476 / +0.0378 | +0.0724 / +0.0832 |
+| Two lags, same 78 starts | −0.0283 / −0.0148 | +0.0408 / +0.0343 | unavailable |
+| Three lags, same 51 starts | −0.0283 / −0.0203 | +0.0023 / −0.0142 | +0.0387 / +0.0470 |
+| B1, same 27 starts | −0.0174 / −0.0008 | +0.0110 / +0.0155 | +0.0391 / +0.0567 |
+| B2, same 24 starts | −0.0356 / −0.0334 | −0.0038 / −0.0341 | +0.0384 / +0.0408 |
+| Cell-disjoint, early first, 7 / 7 / 4 | −0.0491 / −0.0264 | +0.0258 / +0.0244 | −0.0181 / −0.0172 |
+| Cell-disjoint, late first, 7 / 7 / 4 | +0.0925 / +0.0920 | +0.1048 / +0.1086 | +0.2026 / +0.2274 |
+
+**Relative evidence.** On the 51 common starts, lag 30 improves over lag 10 by +0.06693 / +0.06727 and over lag 20 by +0.03638 / +0.06118. Both contrasts increase in B1 and B2 individually. At lag 30, only 21/51 fixed and 26/51 expected inner products are positive. Large positive contributions can coexist with many negative intervals. Lag 20 versus 10 fails the consistency test on both matched panels. In the 78-start panel, B0 declines by 0.10232 / 0.06819 on seven starts. B0 cannot support lag 30. In the 51-start panel, the B2 adjacent ratio declines by 0.00070 from lag 10 to 20.
+
+**Absolute evidence.** Lag 10 fails regional and disjoint checks. Lag 20 is positive in both disjoint orders, but B0 has −0.0869 / −0.0985. Lag 30 is positive in both available regions but changes sign across the two cell-disjoint orders. Each lag-30 order contains only four pairs. The two orders select different locations and may share cells with one another. They are sensitivity checks, with no inference of independence. Neither 15-cell half alone represents the precision of the full 30-cell mean.
+
+### Exploratory checks after the registered review
+
+**Where the pooled signal comes from.** Subtract the 51 matched lag-30 moment sums from all 71 before normalizing. The remaining 20 give +0.1421 / +0.1586 and contribute 64.0% of the total signed fixed inner product C and 61.9% of U−D. Their lag-10 counterparts share a cell internally and so are ineligible for matching. All 20 remain valid for lag 30. Within B1, starts 84–93 and endpoints 114–123 alone account for 48.7% of total C and 43.6% of total U−D across all 71. Mean annotated MPP share falls from 96.7% to 36.0%, while MLP rises from 2.0% to 64.0% across those windows. These proportions average overlapping windows. The ten pairs are highly redundant. The co-occurrence motivates a composition check and does not prove causation. The weak matched improvement also appears in B2, where all windows have the B-NK label. Finer composition, technical differences and the RNA-derived ordering remain possible contributors.
+
+**Existing continuous forecasts.** Reaggregated G09F6E archived primary RNA KL over the 51 common starts and their endpoints. For ForecastOnly Long7 the means at offsets 0, 10, 20 and 30 are 0.17185, 0.18360, 0.19909 and 0.21158. For Long11 they are 0.15482, 0.16638, 0.18078 and 0.19262. Both Control series also rise. These means score predictions against different targets. They cannot isolate the benefit of moving versus holding at the same endpoint or establish interval direction.
+
+### Proposed G09F6I · awaiting owner decision
+
+Replay the two frozen G09F6E step-300 checkpoints and both uninterrupted starts, with zero updates and no validation target reads. Use the 51 common B1/B2 starts at all three lags as the primary development panel. All these intervals exclude both initialization contexts. Score incremental prediction against observed changes with separate model and observed origins, zero-movement E_D, signed projection, temporal assignment and later-target KL gain over holding the earlier prediction. Include a constant-rate control to ask whether the time-specific changes add value beyond shared drift. Report full and fixed-half results by region. Keep all eligible B1/B2 lag-30 intervals, the 20 outside common support and cell-disjoint selections as sensitivity checks. Preserve the same trajectories across panels. No ranking or selection on these training cells establishes generalization. No new execution issued.
 
 ## Transfer procedure
 
