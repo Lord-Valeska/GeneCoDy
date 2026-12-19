@@ -2,6 +2,9 @@
 
 Updated 2026-12-19 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+<!-- G09F6E awaiting return -->
+**G09F6E issued · paired Unified RNA supervision study · awaiting return.** [Execution](./G09F6E/GeneCoDy_G09F6E_Execution_v1.zip) · [SHA-256](./G09F6E/GeneCoDy_G09F6E_Execution_v1.zip.sha256)
+
 **G09F6D reviewed · G09F6D_OVERLAP_AUDIT_PASS · accepted.** [Execution](./G09F6D/GeneCoDy_G09F6D_Execution_v1.zip) · [Return](./G09F6D/GeneCoDy_G09F6D_return_v1.zip) · [SHA-256](./G09F6D/GeneCoDy_G09F6D_return_v1.zip.sha256)
 
 **G09F6C reviewed · G09F6C_MATCHED_TRAINING_PASS · accepted, SCIENTIFIC_NEGATIVE.** [Execution](./G09F6C/GeneCoDy_G09F6C_Execution_v1.zip) · [Return](./G09F6C/GeneCoDy_G09F6C_return_v1.zip) · [SHA-256](./G09F6C/GeneCoDy_G09F6C_return_v1.zip.sha256)
@@ -22,7 +25,7 @@ Updated 2026-12-19 · [Published baseline](https://github.com/Lord-Valeska/GeneC
 
 **G09F4A R1 reviewed · G09F4A_MATCHED_TRAINING_PASS · SCIENTIFIC_NEGATIVE.** [Execution](./G09F4A/GeneCoDy_G09F4A_R1_Execution_v1.zip) · [Return](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip) · [Return SHA-256](./G09F4A/GeneCoDy_G09F4A_R1_return_v1.zip.sha256). Keep the original KL as the control. D33 is not adopted.
 
-**Finding.** G09F6D localized Unified's continuation deficit relative to Masked to incoming cells. Incoming gains were positive at s3 but negative at s4, s5 and all 21 disjoint W14 targets. Both models failed the consistent incoming benefit criterion. The shared-edge architecture remains a research candidate. P35 remains the structural research baseline. G09F6E is proposed only. Main remains unchanged.
+**Finding.** G09F6D localized Unified's continuation deficit relative to Masked to incoming cells. Incoming gains were positive at s3 but negative at s4, s5 and all 21 disjoint W14 targets. Both models failed the consistent incoming benefit criterion. The shared-edge architecture remains a research candidate. P35 remains the structural research baseline. G09F6E is approved as a matched test of the RNA supervision window. Main remains unchanged.
 
 ## Published starting point
 
@@ -397,11 +400,19 @@ Both models show a retained advantage in both mixed panels. Only Unified on mixe
 
 **Anchor sensitivity.** On the eight W14 endpoint pairs free of conditioning cells, pooled E_D and A were 0.98425 and +0.01903 for Masked, 0.98755 and +0.01718 for Unified. Six of these pairs shared cells between their endpoints. No validation row qualified. The weak improvement over zero change on these development pairs limits any claim that the vector field runs backwards. Three related validation trajectories, membership, pseudotime and the prediction horizon remain confounded. This audit supports differential scores, without establishing leakage, causality or independent generalization. Keep the G09F6C negative decision.
 
-### Proposed G09F6E · awaiting owner decision
+### G09F6E · design motivation
 
 A secondary review of the 300 paired G09F6C pre-update logs found 600 context targets after s0, 431 mixed forecasts and 469 disjoint forecasts. Of 45,000 equal-weight cell appearances across s1–s5, 23,671 also occur in their own input context. This 52.6% describes target composition only. The mean Unified minus Masked RNA KL differences were −0.004950, −0.004113 and −0.001193 respectively. These are evolving training models, with different horizons in each subset. They do not measure gradient influence.
 
-Test the RNA supervision window with a matched Unified control. Keep the same five attributes per node, shared directed graph, ordered initializer, continuous s0–s5 rollout, 300-row schedule and Hi-C objective. Compare original RNA KL with forecast-only RNA KL at s3–s5, preserving the total coefficient on nontrivial RNA terms (5/6). Retain full-window targets to preserve the population estimand. Report absolute future KL, s2 fit, incoming gain by horizon, T, displacement and Hi-C safeguards. A larger gain obtained by worsening the s2 baseline is insufficient. No follow-up execution, model promotion or contract change is authorized by this review.
+Test the RNA supervision window with a matched Unified control. Keep the same five attributes per node, shared directed graph, ordered initializer, continuous s0–s5 rollout, 300-row schedule and Hi-C objective. Compare original RNA KL with forecast-only RNA KL at s3–s5, preserving the total coefficient on nontrivial RNA terms (5/6). Retain full-window targets to preserve the population estimand. Report absolute future KL, s2 fit, incoming gain by horizon, T, displacement and Hi-C safeguards. A larger gain obtained by worsening the s2 baseline is insufficient. The subsequent approval covers the paired test below.
+
+## G09F6E · approved matched training, 2026-12-19
+
+[Execution package](./G09F6E/GeneCoDy_G09F6E_Execution_v1.zip) · [SHA-256](./G09F6E/GeneCoDy_G09F6E_Execution_v1.zip.sha256). Run once on idle physical GPU 7 using AGENT_TASK.md. Fresh Control and ForecastOnly fits share the G09F6C Unified model, all 265,771 active parameters at initialization, the ordered three-frame encoder, HOnly, P35, A3, actual M3 intervals and the 300-update early0 schedule. Both preflights precede optimization. Both training receipts must pass before step-300 evaluation. No history detachment, s2 reset, K, other fold or main edit.
+
+Control uses the six-point mean RNA KL with s0 exactly zero. ForecastOnly uses (5/18) times the sum of the three forecast RNA KL terms. Hi-C retains its six-point mean in both fits. The complete s0–s5 forward path is differentiable in both. Audit all pointwise losses and the actual weighted objective. Equal nominal RNA coefficient sums do not imply equal gradient norms.
+
+The predeclared comparison requires simultaneous improvement in absolute future RNA KL, displacement, alignment and continuation gain. Compare incoming absolute KL, incoming gain and turnover T on validation, s5 and W14 disjoint. Guard against deterioration in RNA and Hi-C KL and displacement. Score absolute dynamics separately, including the zero-change and common-drift controls. Keep the two continuous 190-window rollouts as diagnostics. Reused early0 and W14 provide dependent evidence. No automatic promotion or publication.
 
 ## Transfer procedure
 
