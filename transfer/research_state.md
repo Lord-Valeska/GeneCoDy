@@ -2,8 +2,7 @@
 
 Updated 2026-12-19 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-<!-- G09F6E awaiting return -->
-**G09F6E issued · paired Unified RNA supervision study · awaiting return.** [Execution](./G09F6E/GeneCoDy_G09F6E_Execution_v1.zip) · [SHA-256](./G09F6E/GeneCoDy_G09F6E_Execution_v1.zip.sha256)
+**G09F6E returned · G09F6E_MATCHED_TRAINING_PASS · review pending.** [Execution](./G09F6E/GeneCoDy_G09F6E_Execution_v1.zip) · [Return](./G09F6E/GeneCoDy_G09F6E_return_v1.zip) · [SHA-256](./G09F6E/GeneCoDy_G09F6E_return_v1.zip.sha256)
 
 **G09F6D reviewed · G09F6D_OVERLAP_AUDIT_PASS · accepted.** [Execution](./G09F6D/GeneCoDy_G09F6D_Execution_v1.zip) · [Return](./G09F6D/GeneCoDy_G09F6D_return_v1.zip) · [SHA-256](./G09F6D/GeneCoDy_G09F6D_return_v1.zip.sha256)
 
