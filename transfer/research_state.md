@@ -2,8 +2,7 @@
 
 Updated 2026-12-21 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-<!-- G09F6L awaiting return -->
-**G09F6L issued · functional-only B1 fit · awaiting return.** [Execution](./G09F6L/GeneCoDy_G09F6L_Execution_v1.zip) · [SHA-256](./G09F6L/GeneCoDy_G09F6L_Execution_v1.zip.sha256)
+**G09F6L returned · G09F6L_BLOCKED · review pending.** [Execution](./G09F6L/GeneCoDy_G09F6L_Execution_v1.zip) · [Return](./G09F6L/GeneCoDy_G09F6L_return_v1.zip) · [SHA-256](./G09F6L/GeneCoDy_G09F6L_return_v1.zip.sha256)
 
 **G09F6K reviewed · G09F6K_MATCHED_TRAINING_PASS · LEVEL_ONLY.** [Execution](./G09F6K/GeneCoDy_G09F6K_Execution_v1.zip) · [Return](./G09F6K/GeneCoDy_G09F6K_return_v1.zip) · [SHA-256](./G09F6K/GeneCoDy_G09F6K_return_v1.zip.sha256)
 
