@@ -2,7 +2,7 @@
 
 Updated 2026-12-20 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6J returned · G09F6J_GLOBAL_PREFLIGHT_PASS · review pending.** [Execution](./G09F6J/GeneCoDy_G09F6J_Execution_v1.zip) · [Return](./G09F6J/GeneCoDy_G09F6J_return_v1.zip) · [SHA-256](./G09F6J/GeneCoDy_G09F6J_return_v1.zip.sha256)
+**G09F6J reviewed · G09F6J_GLOBAL_PREFLIGHT_PASS · accepted.** [Execution](./G09F6J/GeneCoDy_G09F6J_Execution_v1.zip) · [Return](./G09F6J/GeneCoDy_G09F6J_return_v1.zip) · [SHA-256](./G09F6J/GeneCoDy_G09F6J_return_v1.zip.sha256)
 
 **G09F6I reviewed · G09F6I_TRAJECTORY_AUDIT_PASS · accepted.** [Execution](./G09F6I/GeneCoDy_G09F6I_Execution_v1.zip) · [Return](./G09F6I/GeneCoDy_G09F6I_return_v1.zip) · [SHA-256](./G09F6I/GeneCoDy_G09F6I_return_v1.zip.sha256)
 
@@ -653,6 +653,30 @@ Approved for zero optimizer updates. [Execution package](./G09F6J/GeneCoDy_G09F6
 - Keep the original local six-point Hi-C loss. Compare the G09F6E local RNA forecast objective with an equal local/global split on identical M3 forecast targets for 265 later rows. Leave the 35 early rows unchanged. The 50% split is a diagnostic setting. No additional shape gradient. Record centered trajectory metrics separately.
 - In the original 300-row sequence, 795 of 900 forecast slots can be split. They cover 115 distinct later windows. The extra global paths would require 38,509 RK4 substeps alongside 2,987 local substeps. Measure full reverse costs before any training decision.
 - Check three matched gradient probes per state at schedule positions 2, 8 and 23, including the terminal window. Check discrete reverse against direct differentiation on short paths and compare 191-step and 382-step global resolutions. Require the existing late checkpoint to reproduce historical Long7 KL. Estimate memory and time. A successful preflight cannot establish learning. G09F6K requires a fresh decision after review.
+
+### G09F6J · independent acceptance · 2026-12-20
+
+**G09F6J_GLOBAL_PREFLIGHT_PASS accepted.** [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/a14f4d19402be1785548fda853fab74d6ea12bca). The 118,076-byte return has SHA-256 `0a51f199b8948db1424e58bdc4f15a4d2f29f4de9290fcf0cfc27145a3636fd7`. All 32 ZIP entries were checked, including 27 byte-identical execution files. Reproduced the summary and CPU miniature gradient tests. Independently checked the 300 original schedule rows, early0 training membership, G09F6E parameter hashes and forecast archive, G09F6I motion scores, objective identities, gradient norms and inner products, replay gates, path counts and timing estimates. The review used the aggregate return and historical records. No second full GPU run. The receipt reports physical GPU 7, 4,559 s and zero updates. The issued path reads training observations only. No training or publication on main.
+
+- Both parameter states covered 3,376 monitored stages each. Worst X/Y/Z relative difference for 191 versus 382 substeps was 6.08e-7 or less. Short discrete backward versus direct autograd differed by at most 1.78e-5 in group relative norm error. Across 288 checks (four comparisons, six probes, twelve groups), all thresholds passed. Global and mixed gradient refinement errors were at most 4.03e-5 and 4.95e-5. Both 150-point Long7 archive checks passed, maximum KL deviation 2.14e-9 or less.
+- Peak allocated memory was 12.92 GiB (16.3% of device memory). Estimated cost under one row per optimizer update was about 0.98 h for the local path and an additional 17.8 h for 265 long paths. The estimate excludes loading, optimization, extra audits and evaluation. A and B cost estimates combine measured components.
+- The following KL columns are ordinary three-target means, obtained by multiplying the RNA loss terms by 6/5. The two states are the original initialization and the existing G09F6E ForecastOnly checkpoint. No mixed model was trained. The cosine and ratio use unmodified RNA loss gradients over all active parameters, before Adam and clipping.
+
+| Targets | Local KL, fresh → 300 | Long7 KL, fresh → 300 | Gradient cosine, fresh → 300 | Global/local gradient norm, fresh → 300 |
+|---|---:|---:|---:|---:|
+| 105,111,113 | 0.07151 → 0.06154 | 0.12031 → 0.14962 | −0.979 → −0.441 | 25.93 → 5.05 |
+| 124,132,135 | 0.13636 → 0.11862 | 0.19328 → 0.22015 | −0.982 → +0.898 | 19.36 → 25.22 |
+| 185,187,189 | 0.10749 → 0.08366 | 0.25503 → 0.27637 | −0.990 → +0.370 | 11.99 → 41.37 |
+
+Local KL fell on these three probes while Long7 KL increased. Over all 795 eligible forecast slots at fixed weights the Long7 mean rose from 0.190444 to 0.219177 (+15.1%). These cover 115 unique later windows, with up to 23 appearances per window. The primary centered global137 E_D went from 0.99044 to 1.00895, within137 from 1.00339 to 1.01032 and B2 from 1.01544 to 1.02423. Even the initial global score lost to its own fitted linear component (0.98934). The evidence supports a mismatch between short-window performance and uninterrupted rollout skill in this run. It cannot identify the cause or show an effect of training with global KL.
+
+At initialization the native functional field accounts for almost all of the negative inner product. Even including local Hi-C, the cosines of the 50% mixed gradient with the local RNA gradient were −0.879, −0.916 and −0.961. For RNA gradients with norm ratio r and negative cosine c, simultaneous first-order descent under a plain gradient step requires −c/(r−c) < λ < 1/(1−rc). The three fresh intervals are roughly 3.64–3.79%, 4.83–5.00% and 7.63–7.77%. They do not intersect. This calculation does not predict an Adam update. At step 300, gradients reach the latent and structural initial states on every probe. At the terminal probe the overall RNA cosine is +0.370 but the latent edge weights have cosine −0.914. Gradient access alone cannot demonstrate that a module improves forecasting.
+
+### Proposed G09F6K · owner decision pending
+
+Test matched continuation from the same G09F6E ForecastOnly step 300 checkpoint and Adam state. Use A local and B with a small fixed share of the same eligible RNA targets on Long7. Propose λ = 0.02 as an experimental setting. The largest observed weighted global/local norm ratio would be 0.84, with no such guarantee for new batches. Keep the 35 early rows fully local and the local Hi-C objective unchanged. No shape penalty or latent matching. Use the same 300 rows in both arms, five consecutive rows per optimizer step for 60 updates. Share one freshly computed Long7 path within a batch, accumulating repeated target weights. Check that the combined reverse agrees with the row sum before training. No reuse across updates. This changes the optimizer schedule for both arms. It tests continuation, not a reproduction of the original 300 updates. The full schedule needs 10,839 extra forward substeps instead of 38,509. Simple scaling gives about 7 h for both arms together before extra checks and evaluation.
+
+Judge paired changes in Long7 absolute KL and centered motion against the starting checkpoint and A. Require separate within-region, B2, straight-line, Long11 alternate-history, local RNA and Hi-C checks. Distinguish improved absolute fit from tracking motion. All these training-window diagnostics are development results. No G09F6K package or training authorized yet.
 
 ## Transfer procedure
 
