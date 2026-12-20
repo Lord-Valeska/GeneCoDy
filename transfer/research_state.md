@@ -2,7 +2,7 @@
 
 Updated 2026-12-21 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6K returned · G09F6K_MATCHED_TRAINING_PASS · review pending.** [Execution](./G09F6K/GeneCoDy_G09F6K_Execution_v1.zip) · [Return](./G09F6K/GeneCoDy_G09F6K_return_v1.zip) · [SHA-256](./G09F6K/GeneCoDy_G09F6K_return_v1.zip.sha256)
+**G09F6K reviewed · G09F6K_MATCHED_TRAINING_PASS · LEVEL_ONLY.** [Execution](./G09F6K/GeneCoDy_G09F6K_Execution_v1.zip) · [Return](./G09F6K/GeneCoDy_G09F6K_return_v1.zip) · [SHA-256](./G09F6K/GeneCoDy_G09F6K_return_v1.zip.sha256)
 
 **G09F6J reviewed · G09F6J_GLOBAL_PREFLIGHT_PASS · accepted.** [Execution](./G09F6J/GeneCoDy_G09F6J_Execution_v1.zip) · [Return](./G09F6J/GeneCoDy_G09F6J_return_v1.zip) · [SHA-256](./G09F6J/GeneCoDy_G09F6J_return_v1.zip.sha256)
 
@@ -687,6 +687,45 @@ Judge paired changes in Long7 absolute KL and centered motion against the starti
 - A uses the local six-point Hi-C KL and the original forecast-only local RNA loss. B gives 2% of the same eligible RNA weight to a continuous path from [0,5,7] beginning in the first batch. The other 98% remains local. Both use Unified H-only and the same training data, model architecture and seeds. The 35 early rows stay entirely local. No shape term, alignment, intermediate observation resets or gradient balancing.
 - Both use the 300 original early0 training rows in fixed consecutive batches of five and 60 Adam updates. Recompute one current-parameter global path per B batch through the latest target, applying repeated targets at their full multiplicity. Check shared and separate reverse calculations against one another before fitting. Record the actual parameter displacements and first-order local and global RNA changes.
 - Development endpoints are the initialization, Local 60 and Mixed 60. Compare Long7 and Long11 at two resolutions. Distinguish absolute level, centered motion globally and within B1/B2, gain over linear drift and local RNA and Hi-C safeguards. The evaluation uses training windows and has no validation reads. No checkpoint selection or follow-on experiment. Preserve all checkpoints privately.
+
+## G09F6K · independent review · 2026-12-21
+
+**G09F6K_MATCHED_TRAINING_PASS accepted. Development verdict LEVEL_ONLY.** [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/a702d9697ca12081fa2e0e29787db0772a4f98c3) · [return archive](./G09F6K/GeneCoDy_G09F6K_return_v1.zip) · 327,251 bytes · SHA-256 `46b080141022b4f44499e2b4088809a5ad0e1b772c14d1d5d49ff7de26b0cf56`. The 2% global share improved average RNA KL with both histories. Evidence for motion beyond linear drift across the entire trajectory remains insufficient. No promotion or additional training.
+
+### Verification
+
+Verified both outer checksums, archive CRCs, manifests and all 28 embedded execution files against the issued package. Reproduced the CPU miniature gradients and exact summary. Independently checked early0 training membership, the original G09F6E row sequence, substep counts, all 120 objective decompositions and Adam event chains, snapshot parameter hashes, grouped gradient identities, refinement thresholds, endpoint metric identities and decision flags. The review used the public aggregate records. The private raw states and checkpoint tensors were not rerun on the GPU.
+
+Both fits began at fresh parameter digest `68d785191090cfe85d9bdbf0d847c968a1f17e665112bde273d8a9db736a6b1a`, with no checkpoint load or prior Adam state. Each processed 300 M3 rows in 60 consecutive batches of five. Both logged 60 completed updates and zero validation reads. Both used 2,987 local RK4 substeps. Mixed added 10,839 global substeps over 795 eligible slots, covering 115 distinct later windows. Maximum relative differences were 7.81e−7 or less across 24 strict preflight group checks and 1.05e−4 or less across 228 group refinement checks. No clipping. Mixed updates 37–41 triggered structural concentration audits with peak qmax 0.014623. All five passed refinement, with no collapse. These warnings cover the paths monitored in each arm, which differ in scope.
+
+Physical GPU 7, 51,900 s (14 h 25 min) total. The recorded Local and Mixed update loops including audits took 1.99 h and 9.30 h. The earlier 7 h estimate excluded extra audits and evaluation and underestimated actual loop time. Maxima in the training allocation logs were 28.50 and 30.36 GiB.
+
+### Fixed endpoint evidence
+
+Long7 starts at window 0 with context [0,5,7]. Long11 uses [0,9,11]. All 137 evaluation windows are disjoint from the history cells but are training-region development data. These are correlated windows and two histories on one trajectory with a single seed.
+
+| Long7 metric | Fresh | Local 60 | Mixed 60 | Mixed linear projection |
+|---|---:|---:|---:|---:|
+| RNA KL, 137 windows | 0.164444 | 0.160404 | 0.152509 | — |
+| RNA KL, 795 weighted forecast slots | 0.190444 | 0.184999 | 0.175386 | — |
+| Global centered E_D | 0.990435 | 0.982941 | 0.977706 | 0.974829 |
+| Within-region centered E_D | 1.003389 | 0.999368 | 0.997139 | 1.000521 |
+| B1 centered E_D | 0.986055 | 0.981016 | 0.977332 | 0.974917 |
+| B2 centered E_D | 1.015439 | 1.012076 | 1.010839 | 1.011200 |
+
+- Long7 and Long11 global KL improved 4.92% and 4.93% against Local. Long11 KL was 0.160411 vs 0.152500. On both histories and both resolutions Mixed reduced E_D on all four panels against Local and fresh. Only within137 passed the complete panel motion gate. The two histories give similar aggregate results. This does not imply the inferred states are identical.
+- Long7 Mixed still lost in KL to holding its own predicted state at window 7 fixed (0.131762). It also lost in global and B1 centered error to the linear-in-time component of its own predicted expression. B2 motion was nearly orthogonal to observation (centered cosine −0.00149) with E_D above 1. Both initializations and both resolutions passed every safeguard. Local forecast RNA KL fell 0.091381 → 0.091260, disjoint local RNA KL 0.101579 → 0.101217, local Hi-C 1.248705 → 1.248703 and Long7 Hi-C 1.278967 → 1.278954.
+- Eligible local vs global RNA gradients had negative cosine in 43/60 Mixed updates (median −0.927). The weighted global norm exceeded its eligible local counterpart in 25/60. The actual Adam displacement had negative first-order slope for both RNA terms on 29/60 updates, for local only on 27, global only on 3 and neither on 1. These are directional derivatives, not measured post-update changes.
+
+### Additional decomposition after review
+
+For uniform random permutation of predicted time labels on a fixed panel, the expected RNA KL equals the paired KL plus the recorded order statistic, the average inner product of centered observed probabilities and centered log predictions. This follows by replacing each assigned log prediction by its temporal mean in expectation. The Long7 paired Local minus Mixed gain is 0.00789529. The difference in the correct-pairing benefit is 0.00381524 − 0.00373691 ≈ 0.00007833. The remaining 0.00781696 (99.01%) would survive in expectation after permutation. The corresponding Long11 share is 99.00%. This describes the incremental advantage, not the fraction of all dynamics learned. No randomization significance test or retraining was performed.
+
+For centered squared error, decompose the global residual sum of squares into between-region and within-region terms. The fraction of the global reduction due to region means is 1 − U_within × ΔE_within / (U_global × ΔE_global), where U is centered observed energy and Δ is Local minus Mixed. This yields 85.26% on Long7 and 85.17% on Long11. The Long7 predicted component orthogonal to a linear time trend accounts for 3.42% of centered expression energy globally and about 0.42% and 0.40% in B1 and B2 separately. Curvature exists but the full trajectory loses to its linear component. The archive contains no instantaneous derivatives. The scores cannot establish constant rates, latent collapse or a unique biological ODE.
+
+### Proposed G09F6L · pending owner decision
+
+First use the saved step 0, 20, 40 and 60 snapshots read-only. Compare uninterrupted expression rates and finite displacements on both starts, separately in B1 and B2. Inspect speed and direction changes, including native F and structural H contributions, and test whether the observed residual after removing regional linear trends repeats between the fixed cell halves. Score alignment of the model residual against each half. Use actual time intervals and retain local RNA and Hi-C checks. No inference of within-gap dynamics. Decide on any shape objective only after separating weak observable signal, near-linear predictions and curvature in the wrong direction. No follow-on package issued.
 
 ## Transfer procedure
 
