@@ -2,6 +2,9 @@
 
 Updated 2026-12-21 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+<!-- G09F6L awaiting return -->
+**G09F6L issued · functional-only B1 fit · awaiting return.** [Execution](./G09F6L/GeneCoDy_G09F6L_Execution_v1.zip) · [SHA-256](./G09F6L/GeneCoDy_G09F6L_Execution_v1.zip.sha256)
+
 **G09F6K reviewed · G09F6K_MATCHED_TRAINING_PASS · LEVEL_ONLY.** [Execution](./G09F6K/GeneCoDy_G09F6K_Execution_v1.zip) · [Return](./G09F6K/GeneCoDy_G09F6K_return_v1.zip) · [SHA-256](./G09F6K/GeneCoDy_G09F6K_return_v1.zip.sha256)
 
 **G09F6J reviewed · G09F6J_GLOBAL_PREFLIGHT_PASS · accepted.** [Execution](./G09F6J/GeneCoDy_G09F6J_Execution_v1.zip) · [Return](./G09F6J/GeneCoDy_G09F6J_return_v1.zip) · [SHA-256](./G09F6J/GeneCoDy_G09F6J_return_v1.zip.sha256)
@@ -723,9 +726,18 @@ For uniform random permutation of predicted time labels on a fixed panel, the ex
 
 For centered squared error, decompose the global residual sum of squares into between-region and within-region terms. The fraction of the global reduction due to region means is 1 − U_within × ΔE_within / (U_global × ΔE_global), where U is centered observed energy and Δ is Local minus Mixed. This yields 85.26% on Long7 and 85.17% on Long11. The Long7 predicted component orthogonal to a linear time trend accounts for 3.42% of centered expression energy globally and about 0.42% and 0.40% in B1 and B2 separately. Curvature exists but the full trajectory loses to its linear component. The archive contains no instantaneous derivatives. The scores cannot establish constant rates, latent collapse or a unique biological ODE.
 
-### Proposed G09F6L · pending owner decision
+### Earlier G09F6L proposal · superseded
 
 First use the saved step 0, 20, 40 and 60 snapshots read-only. Compare uninterrupted expression rates and finite displacements on both starts, separately in B1 and B2. Inspect speed and direction changes, including native F and structural H contributions, and test whether the observed residual after removing regional linear trends repeats between the fixed cell halves. Score alignment of the model residual against each half. Use actual time intervals and retain local RNA and Hi-C checks. No inference of within-gap dynamics. Decide on any shape objective only after separating weak observable signal, near-linear predictions and curvature in the wrong direction. No follow-on package issued.
+
+## G09F6L · Single functional trajectory overfitting test · 2026-12-21
+
+The owner approved one functional-only B1 fit. This supersedes the proposed checkpoint analysis above. The question is whether the unified gene state can fit one continuous expression trajectory under direct squared-error supervision. No coupled training, Hi-C, validation outcomes or checkpoint loading.
+
+- Start fresh with the three-observation RNA encoder on windows 59, 61 and 70. Integrate from 59 to 125 on the actual rank clock with 66 RK4 steps, without resets. Expression and four signed latent attributes per gene share functional messages.
+- Optimize the squared error relative to holding X[70] fixed, with 2,000 full-path Adam updates on 71–125. Report MSESS in percent, temporal R², error in CPM, Pearson Delta and the gaps to retrospective per-gene constant and affine fits. Evaluate the fixed endpoint and check solver refinement at 13 snapshots.
+- The 46 targets from 80 through 125 share no cells with the three context windows. They remain training targets. Both panels measure in-sample fit only. Execution success is separate from scientific interpretation. A negative result at this budget does not isolate model capacity from optimization.
+- [Execution package](./G09F6L/GeneCoDy_G09F6L_Execution_v1.zip) and [checksum](./G09F6L/GeneCoDy_G09F6L_Execution_v1.zip.sha256). Physical GPU 7 only. Keep private checkpoints on the server. Return the aggregate receipt to this same task folder.
 
 ## Transfer procedure
 
