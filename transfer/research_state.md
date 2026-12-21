@@ -2,7 +2,10 @@
 
 Updated 2026-12-22 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6M returned · G09F6M_BLOCKED · review pending.** [Execution](./G09F6M/GeneCoDy_G09F6M_Execution_v1.zip) · [Return](./G09F6M/GeneCoDy_G09F6M_return_v1.zip) · [SHA-256](./G09F6M/GeneCoDy_G09F6M_return_v1.zip.sha256)
+<!-- G09F6M_E1 awaiting return -->
+**G09F6M_E1 issued for separate frozen evaluation · awaiting owner dispatch.** [Execution](./G09F6M/GeneCoDy_G09F6M_E1_Execution_v1.zip) · [SHA-256](./G09F6M/GeneCoDy_G09F6M_E1_Execution_v1.zip.sha256)
+
+**G09F6M reviewed · G09F6M_BLOCKED · B endpoint gradient refinement · no held-out scores.** [Review](#g09f6m-review) · [Execution](./G09F6M/GeneCoDy_G09F6M_Execution_v1.zip) · [Return](./G09F6M/GeneCoDy_G09F6M_return_v1.zip) · [SHA-256](./G09F6M/GeneCoDy_G09F6M_return_v1.zip.sha256)
 
 **G09F6L R2 reviewed · G09F6L_R2_FUNCTIONAL_FIT_PASS · BEATS_PERSISTENCE_ONLY.** [Execution](./G09F6L/GeneCoDy_G09F6L_R2_Execution_v1.zip) · [Return](./G09F6L/GeneCoDy_G09F6L_R2_return_v1.zip) · [SHA-256](./G09F6L/GeneCoDy_G09F6L_R2_return_v1.zip.sha256)
 
@@ -918,6 +921,39 @@ Evaluate only the fixed final uninterrupted path with the original unweighted sc
 - Each fit runs 2,000 Adam updates. Use local training through 1,200, cosine transition to global through 1,600 and pure global training for the last 400 updates. The centered component decreases from half to zero during the transition. Integrate from [0,5,7] to 189 without resets, weighting the 131 unique training forecast times equally. Global RK4 uses 198 steps and 396 at refinement. No multiple shooting.
 - Hold out all 66 early0 validation forecast cells from training. Only after both training ledgers pass, evaluate fixed steps 1,200 and 2,000 on all local rows, the uninterrupted global path, B1 55/46 and the nine held-out times under local and global inference. Keep checkpoints and raw data private. Return sanitized ledgers with hashes to [G09F6M](./G09F6M/).
 - Primary comparison is step 2,000 B minus A global train MSESS in percentage points. Also report centered skill and held-out differences beyond solver discrepancies. The two checkpoints describe change with additional optimization and a changed objective. They cannot isolate the effect of the curriculum. A and B isolate the two architecture changes jointly. Execution success is separate from scientific review.
+
+## G09F6M review
+
+2026-12-22 · **G09F6M_BLOCKED confirmed. Both arms completed training updates. No held-out scores.** [Return](./G09F6M/GeneCoDy_G09F6M_return_v1.zip) at [166de2a](https://github.com/Lord-Valeska/GeneCoDy/commit/166de2a1343b80c35274a5210b1c4fae49a01cca), 869,147 bytes, SHA-256 `b58f1f8a98b536c3cc3a3de41aacce562c82b3fe4654de2884317cfcef332409`. Execution on physical H100 7 took 42,220 seconds. No scientific promotion.
+
+### Evidence and failure
+
+- Both outer digests, ZIP integrity, all 39 returned manifest entries and byte equality of the 19 execution files verified. Reconstructed the sampling sequence against pinned early0 metadata, with 553 training cells disjoint from 66 validation forecast cells. All 1,020 candidates appear within the first 1,200 updates. The two independent ledgers match all 1,600 batches, loss weights, learning rates, parameter chains and 2,000 Adam start/return pairs each. A clipped 1,058 times, B 1,244. Initial native expression and rate parity and short derivative checks passed.
+- The only failing audit is B after update 2,000. The 198 vs 396 step gradient norm differences relative to fine gradients were 2.6230% for F, 3.3038% for EF, 2.1041% for edgeY and 2.5321% overall. All exceeded max(1e−8, 2% of the reference norm). J and speed were within tolerance. Earlier scheduled gradient checks passed. The endpoint gradient was measured after the last update and was never used to update weights. This does not rule out sensitivity at intervening updates.
+- All recorded state and loss checks passed. B endpoint maximum relative X and Y differences were 3.827e−6 and 9.312e−7. The raw loss difference was 9.239e−8. The runner saved the endpoint snapshot and wrote the audit before failing. A's training receipt is complete. B has snapshot records and the full update chain, without the post-training private-file verification. The public return has hashes only. Neither arm reached frozen evaluation or validation expression loading.
+
+### What can be recovered
+
+For each archived global audit, convert the two unweighted global ratios R, Q separately to 100(1−R), 100(1−Q). These are whole-path training scores for one initialization [0,5,7], propagated to 189 and scored on the 131 unique train forecasts. They are independent of the mixing coefficient. The step 1,200 state is the state before update 1,201. The last row uses the post-update audit.
+
+| Completed updates | A MSESS % | B MSESS % | A centered % | B centered % |
+|---:|---:|---:|---:|---:|
+| 1200 | −39.805 | −82.516 | −10.955 | −27.230 |
+| 1400 | 25.817 | 22.769 | 10.355 | 9.026 |
+| 1500 | 32.119 | 26.285 | 14.773 | 10.684 |
+| 1600 | 35.992 | 29.634 | 17.074 | 13.076 |
+| 1750 | 38.698 | 35.033 | 18.913 | 16.517 |
+| 2000 | 40.397 | 39.040 | 20.412 | 19.174 |
+
+At 2,000, B−A is −1.357497 pp raw and −1.237441 pp centered. Refined differences are −1.357506 and −1.237436 pp. Solver envelopes are 0.00000936 and 0.00001010 pp. B has 2.28% more raw squared error and 1.55% more centered squared error relative to A. Both directional differences exceed the envelopes. These observations are conditional on the frozen weights. Gradient convergence and statistical replication remain separate questions.
+
+During updates 1,001–1,200, mean pre-update local row skills were 6.25% for A and 9.53% for B, with centered skills −1.70% and 1.73%. B led on 164/200 and 192/200 matched batches respectively. These are averages of changing-model ratios, distinct from a pooled frozen evaluation. During updates 1,601–2,000, A led on both global scores at all 400 pre-update observations. B narrowed the gap, without a demonstrated crossover. Repeated optimizer observations are dependent.
+
+**Interpretation.** Local fit and long autonomous rollout have different rankings. Both fields improve substantially during the transition and subsequent global training. The current evidence favors retaining A as the reference for autonomous fit. Do not infer a generalization ranking, a unique biological flow, a causal effect of the curriculum, or the isolated effect of either added module. Temporal R², improvement beyond an affine trend, frozen pooled local scores, B1 results and both held panels remain missing.
+
+### G09F6M E1 frozen evaluation
+
+[Forward-only package](./G09F6M/GeneCoDy_G09F6M_E1_Execution_v1.zip) · [SHA-256](./G09F6M/GeneCoDy_G09F6M_E1_Execution_v1.zip.sha256). Separate descriptive evaluation, staged for owner dispatch. No training, tuning, continuation or replacement of the original verdict. Verify original logs and four private snapshots against the returned hashes. First reproduce both global scores at both resolutions within 0.001 pp before any held-out access. Then evaluate all predeclared panels at steps 1,200 and 2,000, prioritizing global and held-out records. Compare held_global9 and held_local separately. If B improves only local predictions, keep A for autonomous simulation and test the training horizon before adding capacity. If B improves held_global9, preserve this as a possible generalization tradeoff and replicate before promotion.
 
 ## Transfer procedure
 
