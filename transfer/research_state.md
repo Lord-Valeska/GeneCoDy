@@ -2,7 +2,7 @@
 
 Updated 2026-12-21 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6L returned · G09F6L_BLOCKED · review pending.** [Execution](./G09F6L/GeneCoDy_G09F6L_Execution_v1.zip) · [Return](./G09F6L/GeneCoDy_G09F6L_return_v1.zip) · [SHA-256](./G09F6L/GeneCoDy_G09F6L_return_v1.zip.sha256)
+**G09F6L reviewed · G09F6L_BLOCKED · 0/2,000 updates · no fit result.** [Execution](./G09F6L/GeneCoDy_G09F6L_Execution_v1.zip) · [Return](./G09F6L/GeneCoDy_G09F6L_return_v1.zip) · [SHA-256](./G09F6L/GeneCoDy_G09F6L_return_v1.zip.sha256)
 
 **G09F6K reviewed · G09F6K_MATCHED_TRAINING_PASS · LEVEL_ONLY.** [Execution](./G09F6K/GeneCoDy_G09F6K_Execution_v1.zip) · [Return](./G09F6K/GeneCoDy_G09F6K_return_v1.zip) · [SHA-256](./G09F6K/GeneCoDy_G09F6K_return_v1.zip.sha256)
 
@@ -737,6 +737,16 @@ The owner approved one functional-only B1 fit. This supersedes the proposed chec
 - Optimize the squared error relative to holding X[70] fixed, with 2,000 full-path Adam updates on 71–125. Report MSESS in percent, temporal R², error in CPM, Pearson Delta and the gaps to retrospective per-gene constant and affine fits. Evaluate the fixed endpoint and check solver refinement at 13 snapshots.
 - The 46 targets from 80 through 125 share no cells with the three context windows. They remain training targets. Both panels measure in-sample fit only. Execution success is separate from scientific interpretation. A negative result at this budget does not isolate model capacity from optimization.
 - [Execution package](./G09F6L/GeneCoDy_G09F6L_Execution_v1.zip) and [checksum](./G09F6L/GeneCoDy_G09F6L_Execution_v1.zip.sha256). Physical GPU 7 only. Keep private checkpoints on the server. Return the aggregate receipt to this same task folder.
+
+## G09F6L · independent review · 2026-12-21
+
+**G09F6L_BLOCKED · archive integrity verified · scientific outcome unavailable.** The [return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/7d42fb8c47a3f2ed83d27a463ab325c7f392fd22) adds the return archive and checksum and updates this status. Both ZIPs pass SHA-256, CRC, unique member and complete internal manifest checks. All 16 returned execution files match the issued package byte for byte. Return size 27,818 bytes, SHA-256 `38f6f3418c7167fe02a62112949580c666f12e8fff57a38c13114baaf7289ab6`.
+
+The only result is `results/receipt.json`. It records exit 1, reason `numerics`, 141 seconds to packaging, GPU field 7, audit incomplete and 0 Adam calls started or returned out of 2,000 planned. The packer receives the category from the operator, writes 7 as a constant and counts absent event data as zero. No independent GPU telemetry, event log, initial record, audit, update series or summary is available in the return. There is no measured MSESS, temporal R², linear comparison or convergence result on either panel. The test of single-trajectory fit remains open.
+
+In the issued code, `run.sh` first calls CPU tests. Then `fit.py` checks inputs, device, panel and seed. It evaluates `parity()` before writing `initial.json`. That check covers initial expression and native field equality, valid RK4 stages over three intervals, and agreement of direct and checkpointed states and group gradients. The 66/132-step audit runs after that write. Under the normal file flow the evidence places this block before completion of the initial record. The receipt alone cannot identify a particular assertion or implicate long-horizon fitting.
+
+**Recommended next step.** Recover the first failed assertion and last successful stage from the original private log, matching the run by its return digest. Share only sanitized error and source location. Keep the run and uploaded archives intact. For a repair, emit a small structured failure record before each preflight exit with the check, relevant scalar error and tolerance, and last completed stage. Preserve the functional-only design, all numerical criteria, the same initialization and the 2,000-update endpoint. No retry or follow-on training has been launched.
 
 ## Transfer procedure
 
