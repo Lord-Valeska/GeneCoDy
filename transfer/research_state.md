@@ -1,9 +1,8 @@
 # GeneCoDy research state
 
-Updated 2026-12-21 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
+Updated 2026-12-22 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-<!-- G09F6M awaiting return -->
-**G09F6M issued · paired functional training.** [Execution](./G09F6M/GeneCoDy_G09F6M_Execution_v1.zip) · [SHA-256](./G09F6M/GeneCoDy_G09F6M_Execution_v1.zip.sha256) · [Plan](#g09f6m-paired-functional-training)
+**G09F6M returned · G09F6M_BLOCKED · review pending.** [Execution](./G09F6M/GeneCoDy_G09F6M_Execution_v1.zip) · [Return](./G09F6M/GeneCoDy_G09F6M_return_v1.zip) · [SHA-256](./G09F6M/GeneCoDy_G09F6M_return_v1.zip.sha256)
 
 **G09F6L R2 reviewed · G09F6L_R2_FUNCTIONAL_FIT_PASS · BEATS_PERSISTENCE_ONLY.** [Execution](./G09F6L/GeneCoDy_G09F6L_R2_Execution_v1.zip) · [Return](./G09F6L/GeneCoDy_G09F6L_R2_return_v1.zip) · [SHA-256](./G09F6L/GeneCoDy_G09F6L_R2_return_v1.zip.sha256)
 
