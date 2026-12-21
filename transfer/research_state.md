@@ -2,6 +2,9 @@
 
 Updated 2026-12-21 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+<!-- G09F6L R1 awaiting return -->
+**G09F6L R1 issued · awaiting return.** [Execution](./G09F6L/GeneCoDy_G09F6L_R1_Execution_v1.zip) · [SHA-256](./G09F6L/GeneCoDy_G09F6L_R1_Execution_v1.zip.sha256)
+
 **G09F6L reviewed · G09F6L_BLOCKED · 0/2,000 updates · no fit result.** [Execution](./G09F6L/GeneCoDy_G09F6L_Execution_v1.zip) · [Return](./G09F6L/GeneCoDy_G09F6L_return_v1.zip) · [SHA-256](./G09F6L/GeneCoDy_G09F6L_return_v1.zip.sha256)
 
 **G09F6K reviewed · G09F6K_MATCHED_TRAINING_PASS · LEVEL_ONLY.** [Execution](./G09F6K/GeneCoDy_G09F6K_Execution_v1.zip) · [Return](./G09F6K/GeneCoDy_G09F6K_return_v1.zip) · [SHA-256](./G09F6K/GeneCoDy_G09F6K_return_v1.zip.sha256)
@@ -748,7 +751,15 @@ In the issued code, `run.sh` first calls CPU tests. Then `fit.py` checks inputs,
 
 **Traceback follow-up · 2026-12-21.** The operator report identifies the first failure as `initial native field` at fit.py line 70, after the real input and fresh parameter checks and before the first real RK4 or gradient comparison. The two reported scores were synthetic test outputs. The joint assertion did not log either predicate separately or any measured differences. In the issued code X[59] has passed the finite check and is concatenated unchanged as the first 2,000 values. The initial X-rate comparison is therefore the main suspect. With finite intermediates, the zero edge_y weights and zero final yx layer make the augmented X rate algebraically equal to the official field. The separate FP32 CUDA incoming-message reductions may differ in summation order. The trace does not establish this cause.
 
-**Proposed next step, pending approval.** Retain the original run. Separate the two assertions, record finite checks, first divergent operation, absolute and tolerance-scaled errors and counts before aborting. Repeat the official field against itself and the augmented field against itself at fixed inputs, compare edge messages before reduction, and check both independent implementations with deterministic accumulation and an FP64 reference. Preserve the original tolerances. No change to the functional model, B1 history, objective or 2,000-update budget. No retry or follow-on training has been launched.
+**Original recommendation, now approved as G09F6L R1.** Retain the original run. Separate the two assertions, record finite checks, first divergent operation, absolute and tolerance-scaled errors and counts before aborting. Repeat the official field against itself and the augmented field against itself at fixed inputs, compare edge messages before reduction, and check both independent implementations with deterministic accumulation and an FP64 reference. Preserve the original tolerances. No change to the functional model, B1 history, objective or 2,000-update budget. No retry or follow-on training has been launched.
+
+## G09F6L R1 · deterministic initial field check and single-trajectory fit · 2026-12-21
+
+Approved after the original `initial native field` block. [R1 execution](./G09F6L/GeneCoDy_G09F6L_R1_Execution_v1.zip) · [R1 SHA-256](./G09F6L/GeneCoDy_G09F6L_R1_Execution_v1.zip.sha256). Keep the original execution and blocked return. Use only the new R1 archive, a fresh working directory and idle physical GPU 7.
+
+- Split the exact initial X and X-rate checks. Compare official and augmented fields at identical fixed inputs before and after reduction. Probe eight default FP32 pairs, three deterministic FP32 pairs and two CPU FP64 pairs, including fixed-message replay and independent double summation. Report if the original failure does not recur. The historical cause remains unmeasured.
+- Keep deterministic algorithms enabled throughout the accepted run. Preserve the original tolerances, fresh seed, same functional equations, B1 history, targets, 66-step continuous trajectory, 132-step refinement checks and 2,000-update budget. No historical weights, validation observations, structural field or Hi-C. All scores are in-sample.
+- Start training within the same invocation only after required checks pass. Retain diagnostic records and sanitized failure coordinates on a block. Return the R1 archive and checksum to the same folder. Keep private logs and checkpoints on the server.
 
 ## Transfer procedure
 
