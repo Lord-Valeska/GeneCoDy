@@ -2,7 +2,8 @@
 
 Updated 2026-12-21 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**[G09F6M design review](#g09f6m-design-review) · proposal only, no run issued.**
+<!-- G09F6M awaiting return -->
+**G09F6M issued · paired functional training.** [Execution](./G09F6M/GeneCoDy_G09F6M_Execution_v1.zip) · [SHA-256](./G09F6M/GeneCoDy_G09F6M_Execution_v1.zip.sha256) · [Plan](#g09f6m-paired-functional-training)
 
 **G09F6L R2 reviewed · G09F6L_R2_FUNCTIONAL_FIT_PASS · BEATS_PERSISTENCE_ONLY.** [Execution](./G09F6L/GeneCoDy_G09F6L_R2_Execution_v1.zip) · [Return](./G09F6L/GeneCoDy_G09F6L_R2_return_v1.zip) · [SHA-256](./G09F6L/GeneCoDy_G09F6L_R2_return_v1.zip.sha256)
 
@@ -826,7 +827,7 @@ Prioritize a reciprocal cell split on the same single B1 trajectory before chang
 
 ## G09F6M design review
 
-2026-12-21 · **Research proposal only, pending owner decision.** The objective is still one continuous functional-only B1 fit. The proposed reciprocal cell split, free per-gene latent offsets and a multiple-shooting-only trial are withdrawn as next steps. No changes to main, official contracts, scientific inputs, models or training runs. The working reference is [G09F6L R2](./G09F6L/GeneCoDy_G09F6L_R2_Execution_v1.zip), specifically field.py, fit.py and scores.py. The [published functional contract](https://github.com/Lord-Valeska/GeneCoDy/blob/f62e2c87eeee6e051d21537c336b4f1a77d76d8c/docs/GeneCoDy_Official_Functional_Dynamics_Contract_v1.0.md) describes the earlier expression-only field. R2 already integrates four signed latent attributes alongside expression at every node.
+2026-12-21 · **Historical proposal. See the approved [paired training plan](#g09f6m-paired-functional-training) below.** The objective is still one continuous functional-only B1 fit. The proposed reciprocal cell split, free per-gene latent offsets and a multiple-shooting-only trial are withdrawn as next steps. No changes to main, official contracts, scientific inputs, models or training runs. The working reference is [G09F6L R2](./G09F6L/GeneCoDy_G09F6L_R2_Execution_v1.zip), specifically field.py, fit.py and scores.py. The [published functional contract](https://github.com/Lord-Valeska/GeneCoDy/blob/f62e2c87eeee6e051d21537c336b4f1a77d76d8c/docs/GeneCoDy_Official_Functional_Dynamics_Contract_v1.0.md) describes the earlier expression-only field. R2 already integrates four signed latent attributes alongside expression at every node.
 
 ### What transfers from robot dynamics
 
@@ -908,6 +909,16 @@ $
 Start w at 0.5 for updates 1–1,200, decrease by cosine to zero over 1,201–1,600, then use the original objective through 2,000. The initial ratio of relative weights on centered versus mean squared error is 2.946 on B1. This favors fitting motion early without using noisy point derivatives or any target correction during integration. Unlike high-frequency derivative matching it treats linear and nonlinear centered components alike. This schedule is a design choice. Joint changes test the complete training recipe and cannot apportion a gain among the changes.
 
 Evaluate only the fixed final uninterrupted path with the original unweighted scores. Compare with R2 at 43.85%, the in-sample gene mean at 48.61% and the in-sample affine fit at 62.23%. Require better centered skill than 13.59% and a larger contribution beyond the prediction's own line than 1.50 pp to claim better motion on the 55 targets, with the same direction versus R2 on the 46-target panel and under solver refinement. Differences should exceed the respective numerical discrepancies. Report whether the model also beats the mean or line in raw error. These are in-sample milestones. There is no claim about generalization, the causal importance of the graph or a unique biological vector field.
+
+## G09F6M paired functional training
+
+2026-12-21 · Owner-approved execution. Supersedes the B1-only training plan in the design review. [Execution](./G09F6M/GeneCoDy_G09F6M_Execution_v1.zip) · [Checksum](./G09F6M/GeneCoDy_G09F6M_Execution_v1.zip.sha256) · SHA-256 `00b9a0531e9f58b8b873ebc99b7dc498ac4ccbbda725b103978572b7ca606629`. Use the enclosed AGENT_TASK.md and SCIENTIFIC_SPECIFICATION.md. The issuance records no GPU result.
+
+- Both arms start fresh with identical shared parameters. A uses the G09F6L R2 field. B adds joint_rate and four trainable latent speed factors initialized to recover A. Keep structural terms and coupling disabled. Only idle physical H100 7 may be used. No historical checkpoint input.
+- Both use the same fixed shuffled early0 M3 batches. Four six-point histories and forecasts per batch cover B0, B1, B2 and cross-gap regions in proportions 12.5%, 32.5%, 30% and 25%. The first 1,200 updates cover all 1,020 rows. Of the 6,400 local draws through step 1,600 the final four have zero loss weight at the transition endpoint.
+- Each fit runs 2,000 Adam updates. Use local training through 1,200, cosine transition to global through 1,600 and pure global training for the last 400 updates. The centered component decreases from half to zero during the transition. Integrate from [0,5,7] to 189 without resets, weighting the 131 unique training forecast times equally. Global RK4 uses 198 steps and 396 at refinement. No multiple shooting.
+- Hold out all 66 early0 validation forecast cells from training. Only after both training ledgers pass, evaluate fixed steps 1,200 and 2,000 on all local rows, the uninterrupted global path, B1 55/46 and the nine held-out times under local and global inference. Keep checkpoints and raw data private. Return sanitized ledgers with hashes to [G09F6M](./G09F6M/).
+- Primary comparison is step 2,000 B minus A global train MSESS in percentage points. Also report centered skill and held-out differences beyond solver discrepancies. The two checkpoints describe change with additional optimization and a changed objective. They cannot isolate the effect of the curriculum. A and B isolate the two architecture changes jointly. Execution success is separate from scientific review.
 
 ## Transfer procedure
 
