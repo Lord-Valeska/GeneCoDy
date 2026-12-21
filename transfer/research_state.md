@@ -2,7 +2,10 @@
 
 Updated 2026-12-21 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6L R1 returned · G09F6L_R1_BLOCKED · review pending.** [Execution](./G09F6L/GeneCoDy_G09F6L_R1_Execution_v1.zip) · [Return](./G09F6L/GeneCoDy_G09F6L_R1_return_v1.zip) · [SHA-256](./G09F6L/GeneCoDy_G09F6L_R1_return_v1.zip.sha256)
+<!-- G09F6L R2 awaiting return -->
+**G09F6L R2 issued · launcher correction · pending dispatch.** [Execution](./G09F6L/GeneCoDy_G09F6L_R2_Execution_v1.zip) · [SHA-256](./G09F6L/GeneCoDy_G09F6L_R2_Execution_v1.zip.sha256)
+
+**G09F6L R1 reviewed · G09F6L_R1_BLOCKED · startup conflict · 0 updates.** [Execution](./G09F6L/GeneCoDy_G09F6L_R1_Execution_v1.zip) · [Return](./G09F6L/GeneCoDy_G09F6L_R1_return_v1.zip) · [SHA-256](./G09F6L/GeneCoDy_G09F6L_R1_return_v1.zip.sha256)
 
 **G09F6L reviewed · G09F6L_BLOCKED · 0/2,000 updates · no fit result.** [Execution](./G09F6L/GeneCoDy_G09F6L_Execution_v1.zip) · [Return](./G09F6L/GeneCoDy_G09F6L_return_v1.zip) · [SHA-256](./G09F6L/GeneCoDy_G09F6L_return_v1.zip.sha256)
 
@@ -759,6 +762,18 @@ Approved after the original `initial native field` block. [R1 execution](./G09F6
 - Split the exact initial X and X-rate checks. Compare official and augmented fields at identical fixed inputs before and after reduction. Probe eight default FP32 pairs, three deterministic FP32 pairs and two CPU FP64 pairs, including fixed-message replay and independent double summation. Report if the original failure does not recur. The historical cause remains unmeasured.
 - Keep deterministic algorithms enabled throughout the accepted run. Preserve the original tolerances, fresh seed, same functional equations, B1 history, targets, 66-step continuous trajectory, 132-step refinement checks and 2,000-update budget. No historical weights, validation observations, structural field or Hi-C. All scores are in-sample.
 - Start training within the same invocation only after required checks pass. Retain diagnostic records and sanitized failure coordinates on a block. Return the R1 archive and checksum to the same folder. Keep private logs and checkpoints on the server.
+
+## G09F6L R1 · independent review · 2026-12-21
+
+**G09F6L_R1_BLOCKED · reproducible launcher defect · no scientific result.** Both archive checksums, ZIP CRCs and complete member manifests passed. All 18 execution files in the [return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/d5f3422a89d3dd55ba6780323ef45339e7a64de2) match the issued R1 bytes. The return is 35,452 bytes with SHA-256 `f6d7c57af06131541abbd9e0c611cd02dda9e65bac2655320e3160d3c66feb2c`.
+
+The CPU receipt reports success. The failure record identifies `fit.py` line 200, gate `new external run`. The receipt records 204 seconds through packaging, zero optimizer calls, no verified GPU and no recorded training stage. After CPU tests, guard.py writes `cpu_pass.json` into the new results directory. R1 rejects any entry matching `*.json*` there. This guarantees rejection before main() and was reproduced from the released ZIP. The previous initial-rate discrepancy remains untested. No B1 scores or inference about the functional network follow from R1.
+
+## G09F6L R2 · launcher correction · 2026-12-21
+
+[Corrected execution](./G09F6L/GeneCoDy_G09F6L_R2_Execution_v1.zip) · [SHA-256](./G09F6L/GeneCoDy_G09F6L_R2_Execution_v1.zip.sha256). Prepared for separate owner dispatch. No GPU run started here. Retain both earlier attempts. No new scientific experiment, model change or change to any numerical gate.
+
+The fit entry now requires only a valid `start_epoch` and the exact successful `cpu_pass.json` as regular files outside the repository. The launcher still creates the output directory from scratch. Missing, stale, malformed or extra entries are rejected. Local regression ran both packaged launchers through real CPU tests with a simulated GPU identifier and an intentionally incomplete repository. R1 reproduced the block and R2 passed the handoff and reached repository verification, where the fixture stopped as expected. A second launch into the existing directory was rejected. Synthetic full-size probes and mock update-ledger tests also passed. The original numerical diagnosis and real-data trajectory fit remain pending.
 
 ## Transfer procedure
 
