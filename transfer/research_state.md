@@ -2,6 +2,8 @@
 
 Updated 2026-12-21 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+**[G09F6M design review](#g09f6m-design-review) · proposal only, no run issued.**
+
 **G09F6L R2 reviewed · G09F6L_R2_FUNCTIONAL_FIT_PASS · BEATS_PERSISTENCE_ONLY.** [Execution](./G09F6L/GeneCoDy_G09F6L_R2_Execution_v1.zip) · [Return](./G09F6L/GeneCoDy_G09F6L_R2_return_v1.zip) · [SHA-256](./G09F6L/GeneCoDy_G09F6L_R2_return_v1.zip.sha256)
 
 **G09F6L R1 reviewed · G09F6L_R1_BLOCKED · startup conflict · 0 updates.** [Execution](./G09F6L/GeneCoDy_G09F6L_R1_Execution_v1.zip) · [Return](./G09F6L/GeneCoDy_G09F6L_R1_return_v1.zip) · [SHA-256](./G09F6L/GeneCoDy_G09F6L_R1_return_v1.zip.sha256)
@@ -816,11 +818,96 @@ Project each gene time series onto its mean, its centered linear trend in the pu
 
 On the main panel 84.07% of the gain is in means. Of the observed time-varying sum of squares, 26.50% is linear and 73.50% is detrended. Relative to zero prediction of each component, the model reduces trend error by 40.27% and detrended error by 3.97% (43.53% and 2.58% on 46). The small positive contribution of curvature survives solver refinement. The remaining residual includes sampling variation and cannot be read as an unmet biological target.
 
-### Prior evidence and proposed G09F6M · pending owner decision
+### Prior evidence and earlier G09F6M split proposal · superseded
 
 As context, rechecked the [G09F6I archive](./G09F6I/GeneCoDy_G09F6I_return_v1.zip) on the wider B1 grid 59–125. The observed trajectories there have two fixed, cell-disjoint halves of 15 per window. For any shared linear projection, half inner product equals twice the whole squared norm minus half the sum of half squared norms. Using the returned centered energies U and affine residual fractions oracle_ED gives split cosines 0.0986 for centered observations, 0.3327 for their linear trends and 0.0442 for detrended observations. These describe different targets from the R2 panels. They are neither a performance bound nor an independent test of R2.
 
 Prioritize a reciprocal cell split on the same single B1 trajectory before changing the ODE. Assign each cell consistently across its overlapping windows. Fit on half A only, using A for all three history observations and for training. Score the uninterrupted prediction against B at the same times. Reverse the roles from a fresh initialization. Compare with persistence, per-gene means and per-gene affine fits derived only from the fitting half. Report the two directions separately, including the error change from keeping the predicted curvature versus projecting the same prediction to its affine component. This tests replication across cells at fixed pseudotimes. The existing R2 weights saw both halves and cannot be used for this comparison. No follow-on run or package has been issued.
+
+## G09F6M design review
+
+2026-12-21 · **Research proposal only, pending owner decision.** The objective is still one continuous functional-only B1 fit. The proposed reciprocal cell split, free per-gene latent offsets and a multiple-shooting-only trial are withdrawn as next steps. No changes to main, official contracts, scientific inputs, models or training runs. The working reference is [G09F6L R2](./G09F6L/GeneCoDy_G09F6L_R2_Execution_v1.zip), specifically field.py, fit.py and scores.py. The [published functional contract](https://github.com/Lord-Valeska/GeneCoDy/blob/f62e2c87eeee6e051d21537c336b4f1a77d76d8c/docs/GeneCoDy_Official_Functional_Dynamics_Contract_v1.0.md) describes the earlier expression-only field. R2 already integrates four signed latent attributes alongside expression at every node.
+
+### What transfers from robot dynamics
+
+| Primary study | Modeling and training result | Implication for GeneCoDy |
+|---|---|---|
+| [Sanchez-Gonzalez et al., ICML 2018](https://proceedings.mlr.press/v80/sanchez-gonzalez18a/sanchez-gonzalez18a.pdf), Algorithm 1 and sections 3, 5 | Edge messages are summed, then a node network sees the aggregate and current node. The forward models learn normalized increments. The recurrent model performed better on real JACO arm data. | Give the expression rate direct access to a nonlinear function of the incoming vector. Keep memory in the integrated state. |
+| [Sanchez-Gonzalez et al., ICML 2020](https://arxiv.org/pdf/2002.09405), sections 4 and 5.4 | In particle simulation, residual graph blocks process interactions before integration. Additional processor steps helped on GOOP at additional cost. | Graph computation depth inside one derivative evaluation and RK4 subdivision are different choices. Exploit the vector already computed in R2 before adding a second pass over 233,632 edges. |
+| [Lutter and Peters](https://arxiv.org/pdf/2110.01894), continuous-time robot models | Parameterizing the dynamics through known mechanical structure restricts the learned model to mechanically meaningful forms. | Retain the CPM boundary conditions and directed support. There is no supplied law of inertia or energy conservation for RNA pseudotime. |
+| [Xu et al., NeRD](https://arxiv.org/pdf/2508.15755), sections 3–4 | Uses a 10-frame history, robot-relative state changes, teacher forcing and output normalization. Its inputs include controls and contact information. | Use history and distinguish fitting level from fitting changes. Robot supervision does not justify repeated replacement of the RNA state, an imposed second derivative, or treating window differences as true velocity. |
+| [Beintema, Schoukens and Tóth, ICLR 2023](https://arxiv.org/abs/2204.09405), sections 3–5 and [EMPS implementation](https://github.com/GerbenBeintema/CT-subnet/blob/main/EMPS-train-and-analysis.ipynb) | A history encoder initializes short simulations. The derivative scale matters for continuous-time identification. EMPS uses a 200-step training horizon and a longer simulation evaluation. | Keep a shared initializer. Make latent response times adjustable in the published clock. Do not transfer specific horizon or scale values from electromechanical data. |
+| [Heiden et al., ICRA 2022](https://arxiv.org/pdf/2109.08815), section III.C, [Vantilborgh et al., AIM 2022](https://biblio.ugent.be/publication/8765725) and [Turan and Jäschke](https://arxiv.org/pdf/2109.06786) | Multiple shooting introduces intermediate states and continuity conditions to facilitate fitting. The Acrobot example uses numerical experiments with partial observations. | Exact state matching with identical discrete flows gives the single-shooting feasible paths. Finite penalties may leave gaps. This method alone cannot remove the algebraic restriction below. |
+
+Real robot trajectories often follow the same physical object under measured commands. GeneCoDy observes overlapping populations on a rank clock. Consecutive R2 targets share 27 or 28 of 30 cells. Neither successive windows nor their differences are independent measurements of one tracked cell. A continuous interpolant between observations is not uniquely identified.
+
+### A restriction of the instantaneous field
+
+For node i, write v_i = [r_i,Y_i,m_i] with 34 coordinates. The shared edge embedding reads both endpoints including their latent coordinates. R2 computes a 16-dimensional weighted incoming vector M_i in messages(), and uses it in the network for dY_i/ds. Its expression derivative instead uses two scalar sums and target-only log-rate modulation. With u the remaining mass fraction and A_i, B_i the intrinsic rates plus incoming P and D respectively,
+
+$
+F^X_i = u A_i \exp(\eta^+_i) - X_i B_i \exp(\eta^-_i), \qquad
+\eta_i = g(v_i)-g([r_i,0,m_i]).
+$
+
+Fix all X, the receiver state and the other nodes. Vary the latent attributes of two distinct non-self parents j and k. Since the gate is edgewise sigmoid, each incoming scalar rate depends on at most one of those parents. For every setting of the weights,
+
+$
+F_i^X(1,1)-F_i^X(1,0)-F_i^X(0,1)+F_i^X(0,0)=0.
+$
+
+Here 0 and 1 denote two chosen settings of each parent. This finite-difference identity also holds at ReLU kinks. It applies to the instantaneous expression derivative at fixed X. Variation of X changes the shared composition factor. Latent derivatives can combine neighbors nonlinearly, and later flow can transmit such interactions to X. This distinction prevents an overclaim about the entire trajectory. Making the edge MLP wider, adding more RK4 substeps or changing the shooting method leaves the identity intact.
+
+### Other restrictions and what the evidence supports
+
+- R2's source factor is X²/(X²+c²) with c = 10⁶/27565. At 1, 5 and 10 CPM the factors are 0.000759, 0.01864 and 0.07062 before the sigmoid. At zero, all outgoing messages are zero even if latent coordinates differ. The 16-vector also uses an in-degree mean, so sparse active neighbors may be diluted. These facts do not quantify the influence of low-expression genes in the fitted network. Preserve the zero-source convention in this revision.
+- Each latent coordinate obeys Y′ = b − λY with |b| ≤ 1 and λ = softplus(lam) > 0. Over span h the difference from free decay has magnitude at most (1−exp(−λh))/λ ≤ h. B1 spans exactly 1/3, the 55 targets span 0.27242. A single typical step spans 0.00508. At initial λ = log 2, the upper bound over B1 is 0.29763. This bounds the forced contribution, not total displacement, network gain or attainable frequency.
+- After demeaning each gene, let U be observed and V be predicted variation. The best scalar rescaling of the fixed V achieves skill cos²(U,V). On the 55 R2 targets that is 13.679% versus 13.591% already achieved. On the 46 it is 16.512% versus 16.347%. Global amplitude recalibration alone has little room. This says nothing about changing directions, relative amplitudes or timing by retraining.
+- Of R2's 43.85 pp gain, 36.87 pp came from matching means, 5.48 pp from linear trends and 1.50 pp from deviations from those trends. This is a decomposition of the improvement, not a decomposition of the gradients. Subtracting the same X[70] from prediction and target inside an MSE cancels exactly. It cannot increase the emphasis on motion. Earlier G09F6C/D/E results caution that improving level scores can coexist with worsening continuation. Those runs used different tasks and cannot isolate the R2 bottleneck.
+
+### Candidate for one training run
+
+Reuse M_i exactly as computed in R2, including the native self-loops. Introduce a shared node MLP J with 50 inputs, 32 tanh hidden units and two linear outputs without output bias. Use the same weights on a zero-message reference. Define
+
+$
+d_i=\tanh\!\left(J([v_i,M_i])-J([v_i,0])\right),\qquad
+\dot X_i=u A_i e^{\eta_i^+ + d_i^+}-X_i B_i e^{\eta_i^- + d_i^-}.
+$
+
+Call J **joint_rate** in the implementation. This remains inside the functional network. It adds no connection outside the directed candidate graph. The new joint contribution can be reported as the change in the rate at fixed state after enabling d. Its allocation to a unique causal incoming edge is not identified. Preserve the existing pairwise contributions separately. If coupling is later restored, the two modulated nonnegative gross rates are the functional quantities to pass to the coupling calculation, subject to a separate interface review.
+
+The gain is one at zero incoming vector. At X_i = 0, the derivative is nonnegative. At sum X = 10⁶, all expression derivatives are nonpositive. The exact flow respects the same domain. RK4 still requires stage checks. Keep the R2 latent head and add one positive speed multiplier per coordinate, shared across genes,
+
+$
+\dot Y_{i\ell}=a_\ell \left(b_{i\ell}-\lambda_\ell Y_{i\ell}\right),\qquad
+a_\ell=\exp(\log(8)\tanh\xi_\ell).
+$
+
+The range (1/8, 8) is a proposed design choice in rank-clock units, not a measured biological time constant. Zero-initialize the final joint_rate matrix and ξ, leave the hidden layer nonzero and train everything. With identical values of the original parameters, d = 0 and a = 1 reproduce R2 exactly. The extra 1,696 + 4 parameters give 13,766 total, with no new integrated variables or extra edge traversal. Do not change the graph, M3 history, observation space, state size or add independent initial offsets.
+
+**Constructive check on a synthetic graph.** CPU FP64, no fitting. Two source nodes with X = c send to a third with X = 0, no loops. Set all metadata and evidence features to zero for this algebraic example. The two latent inputs p and q are each 0 or 1. Set the first edge embedding coordinate to tanh of its source input, signed output to 0.2 times that coordinate, gate to 0.5, and first message value to tanh of that coordinate before gating. Use zero intrinsic logits and zero target modulation. For the production head only choose J = 0.8 tanh(10 M₁ − 1.2). Using the R2 code for all shared terms gives the following rates in CPM per unit rank.
+
+| Source settings | R2 | Candidate |
+|---|---:|---:|
+| 00 | 25.1441 | 25.1441 |
+| 10 or 01 | 26.5254 | 37.6165 |
+| 11 | 27.9068 | 59.1141 |
+| Mixed difference | 0 | +9.0251 |
+
+The zero-initialized extension exactly matched the original derivative in eight additional synthetic states. Simple boundary checks passed. This demonstrates an additional representable interaction under the stated inputs. The observation-space benefit on the real graph remains unknown.
+
+### Training and decision
+
+Use a single fresh deterministic B1 training run, the same history 59/61/70, uninterrupted integration 59–125, equal observations 71–125, and R2's 2,000-update Adam budget, clipping, numerical gates and 66/132-step audits. For the trajectory error e = predicted X − observed X, let C remove each gene's own temporal mean. Use the following training proposal, with sums across all genes and times,
+
+$
+L=(1-w)\frac{\|e\|^2}{\|X-X_{70}\|^2}
++w\frac{\|Ce\|^2}{\|CX\|^2}.
+$
+
+Start w at 0.5 for updates 1–1,200, decrease by cosine to zero over 1,201–1,600, then use the original objective through 2,000. The initial ratio of relative weights on centered versus mean squared error is 2.946 on B1. This favors fitting motion early without using noisy point derivatives or any target correction during integration. Unlike high-frequency derivative matching it treats linear and nonlinear centered components alike. This schedule is a design choice. Joint changes test the complete training recipe and cannot apportion a gain among the changes.
+
+Evaluate only the fixed final uninterrupted path with the original unweighted scores. Compare with R2 at 43.85%, the in-sample gene mean at 48.61% and the in-sample affine fit at 62.23%. Require better centered skill than 13.59% and a larger contribution beyond the prediction's own line than 1.50 pp to claim better motion on the 55 targets, with the same direction versus R2 on the 46-target panel and under solver refinement. Differences should exceed the respective numerical discrepancies. Report whether the model also beats the mean or line in raw error. These are in-sample milestones. There is no claim about generalization, the causal importance of the graph or a unique biological vector field.
 
 ## Transfer procedure
 
