@@ -2,7 +2,7 @@
 
 Updated 2026-12-21 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6L R2 returned · G09F6L_R2_FUNCTIONAL_FIT_PASS · review pending.** [Execution](./G09F6L/GeneCoDy_G09F6L_R2_Execution_v1.zip) · [Return](./G09F6L/GeneCoDy_G09F6L_R2_return_v1.zip) · [SHA-256](./G09F6L/GeneCoDy_G09F6L_R2_return_v1.zip.sha256)
+**G09F6L R2 reviewed · G09F6L_R2_FUNCTIONAL_FIT_PASS · BEATS_PERSISTENCE_ONLY.** [Execution](./G09F6L/GeneCoDy_G09F6L_R2_Execution_v1.zip) · [Return](./G09F6L/GeneCoDy_G09F6L_R2_return_v1.zip) · [SHA-256](./G09F6L/GeneCoDy_G09F6L_R2_return_v1.zip.sha256)
 
 **G09F6L R1 reviewed · G09F6L_R1_BLOCKED · startup conflict · 0 updates.** [Execution](./G09F6L/GeneCoDy_G09F6L_R1_Execution_v1.zip) · [Return](./G09F6L/GeneCoDy_G09F6L_R1_return_v1.zip) · [SHA-256](./G09F6L/GeneCoDy_G09F6L_R1_return_v1.zip.sha256)
 
@@ -773,6 +773,54 @@ The CPU receipt reports success. The failure record identifies `fit.py` line 200
 [Corrected execution](./G09F6L/GeneCoDy_G09F6L_R2_Execution_v1.zip) · [SHA-256](./G09F6L/GeneCoDy_G09F6L_R2_Execution_v1.zip.sha256). Prepared for separate owner dispatch. No GPU run started here. Retain both earlier attempts. No new scientific experiment, model change or change to any numerical gate.
 
 The fit entry now requires only a valid `start_epoch` and the exact successful `cpu_pass.json` as regular files outside the repository. The launcher still creates the output directory from scratch. Missing, stale, malformed or extra entries are rejected. Local regression ran both packaged launchers through real CPU tests with a simulated GPU identifier and an intentionally incomplete repository. R1 reproduced the block and R2 passed the handoff and reached repository verification, where the fixture stopped as expected. A second launch into the existing directory was rejected. Synthetic full-size probes and mock update-ledger tests also passed. The original numerical diagnosis and real-data trajectory fit remain pending.
+
+## G09F6L R2 · independent review · 2026-12-21
+
+**G09F6L_R2_FUNCTIONAL_FIT_PASS accepted. Both training panels are BEATS_PERSISTENCE_ONLY.** [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/42fc75188a95d526aee98e1312a845b1c733d01a) · [return archive](./G09F6L/GeneCoDy_G09F6L_R2_return_v1.zip) · 354,054 bytes · SHA-256 `2377ad9d8492af1b1ff0d26214929e02732e0a141b7a4788c39a3ee1b90bdf7f`. The continuous functional-only fit captures some time variation. Most of its improvement over holding X[70] fixed comes from adjusting gene means. A retrospective per-gene constant still fits better. This is an in-sample diagnostic, with no claim of forecasting, edge utility, unique velocities or biological dynamics.
+
+### Independent checks
+
+Both ZIPs passed SHA-256, CRC, unique membership and internal manifest checks. All 18 execution members matched the issue. Rebuilt the clock and memberships from the pinned early0 manifest, population weights and windows. The B1 trajectory spans 59–125, with 227 training cells and 63 context cells across 59, 61 and 70. None of the 66 validation forecast cells appear. All 55 targets at 71–125 were optimized. The 46 at 80–125 share no cells with the context. Of the 54 consecutive target pairs, 53 share 27 of 30 cells and one shares 28. These are dependent measurements.
+
+The receipts report physical GPU 7, 7,818 seconds through packaging, fresh 12,066-parameter initialization, empty Adam state and no validation observation, checkpoint or contact reads. Verified 4,000 ordered start/return events for 2,000 updates, all parameter digest transitions, learning rates and gradient norm partitions, 13 snapshot identifiers, 13 diagnostic trials and 13 paired 66/132-step audits. Recomputed aggregate score identities across 52 panel-resolution-snapshot records. The largest state discrepancy was 9.04e−7, loss discrepancy 8.20e−8 and group gradient discrepancy 1.7295% (F at step 2,000, limit 2%). The refined verdict agrees on both panels. Raw RNA, predictions, checkpoints and private logs remain on the server. This review verifies recorded aggregates and scope, without an independent GPU replay or direct observation of runtime file reads.
+
+**Numerical diagnosis.** Eight default FP32 pairs had identical pre-aggregation values and first differed in the non-self incoming sum. Six exceeded the rate tolerance. Replaying fixed messages also varied. The official and augmented rates matched exactly in all three deterministic FP32 pairs and both CPU FP64 pairs. X and the separate deterministic rate gate passed exactly. The same-precision results strongly support summation order as the mechanism of the original failure. The old run saved no measured divergence. In the separate cross-precision check, both implementations had one of 2,000 entries outside the nominal comparison band (maximum scaled error 1.798). This was a rounding diagnostic under the issued protocol. No threshold was changed.
+
+### Fixed endpoint
+
+| In-sample measure | 71–125, all 55 | 80–125, context-disjoint 46 |
+|---|---:|---:|
+| Initial MSESS | −3.42% | +1.80% |
+| Final MSESS against X[70] | +43.85% | +47.39% |
+| Best constant per gene | +48.61% | +52.25% |
+| Best affine fit per gene | +62.23% | +68.30% |
+| Temporal R², raw predictions | −0.0927 | −0.1018 |
+| Centered skill, removing each path's own gene means | +13.59% | +16.35% |
+| Centered cosine | 0.370 | 0.406 |
+| Detrended residual cosine | 0.210 | 0.180 |
+| Mean Pearson Delta | 0.639 | 0.676 |
+| RMSE / MAE in CPM | 75.10 / 47.67 | 76.63 / 49.05 |
+
+The two best fits use all targets in their respective panel. They assess fitting capacity and cannot serve as forecasts. On 55 targets the ODE's MSE is 9.27% above the constant and 48.66% above the affine fit. The common subtracted reference can inflate Pearson Delta. Training improved MSESS by 47.27 percentage points from initialization. The last two 200-update mean scores were 42.79% and 43.74%, a gain of 0.949 pp, so the preregistered plateau flag is false. Clipping occurred on 1,739 updates including only three of the last 200. The final two 50-update means differ by 0.034 pp during learning rate decay. Convergence and a capacity ceiling remain unestablished.
+
+### Post hoc breakdown of skill
+
+Project each gene time series onto its mean, its centered linear trend in the published clock and the residual orthogonal to both. Let P be persistence SSE, V the observed temporal SST, B the mean-bias SSE, E the ODE SSE and Q the SSE of the ODE's own affine projection against observations. The three orthogonal contributions to MSESS in percentage points are 100(P−V−B)/P, 100(V−Q+B)/P and 100(Q−E)/P. This is an identity on the returned sums, not attribution to particular model parameters.
+
+| Gain versus persistence | All 55 | Context-disjoint 46 |
+|---|---:|---:|
+| Gene means | +36.866 pp | +39.586 pp |
+| Linear trends | +5.484 pp | +6.986 pp |
+| Beyond linear trends | +1.500 pp | +0.819 pp |
+| Total | +43.850 pp | +47.391 pp |
+
+On the main panel 84.07% of the gain is in means. Of the observed time-varying sum of squares, 26.50% is linear and 73.50% is detrended. Relative to zero prediction of each component, the model reduces trend error by 40.27% and detrended error by 3.97% (43.53% and 2.58% on 46). The small positive contribution of curvature survives solver refinement. The remaining residual includes sampling variation and cannot be read as an unmet biological target.
+
+### Prior evidence and proposed G09F6M · pending owner decision
+
+As context, rechecked the [G09F6I archive](./G09F6I/GeneCoDy_G09F6I_return_v1.zip) on the wider B1 grid 59–125. The observed trajectories there have two fixed, cell-disjoint halves of 15 per window. For any shared linear projection, half inner product equals twice the whole squared norm minus half the sum of half squared norms. Using the returned centered energies U and affine residual fractions oracle_ED gives split cosines 0.0986 for centered observations, 0.3327 for their linear trends and 0.0442 for detrended observations. These describe different targets from the R2 panels. They are neither a performance bound nor an independent test of R2.
+
+Prioritize a reciprocal cell split on the same single B1 trajectory before changing the ODE. Assign each cell consistently across its overlapping windows. Fit on half A only, using A for all three history observations and for training. Score the uninterrupted prediction against B at the same times. Reverse the roles from a fresh initialization. Compare with persistence, per-gene means and per-gene affine fits derived only from the fitting half. Report the two directions separately, including the error change from keeping the predicted curvature versus projecting the same prediction to its affine component. This tests replication across cells at fixed pseudotimes. The existing R2 weights saw both halves and cannot be used for this comparison. No follow-on run or package has been issued.
 
 ## Transfer procedure
 
