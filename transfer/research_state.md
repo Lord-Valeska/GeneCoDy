@@ -1081,20 +1081,21 @@ The primary Global and Local held centered changes are −0.070903 and +1.107479
 - **Global held.** Decompose the raw change as +0.234 pp for the per-gene level and −0.017 pp for motion. Motion contributes only 0.182 pp of O's 18.897% raw skill. Nonlinear gain rose from 0.0030 to 0.0053 pp. Centered cosine fell from 0.09168 to 0.08830. Even a hindsight optimal single scalar on the centered O predictions would give only 100 times cosine squared, or 0.780% centered skill. This bound applies only to scaling fixed predictions. Temporal R² moved from −2.434 to −2.425.
 - **Local held.** The change is −1.441 pp for level plus 0.313 pp for motion. Centered skill still trails a constant prediction. First, second and third horizon MSESS moved from −29.32, 7.52, 10.43% to −35.89, 6.91, 10.91%. The first horizon accounts for −1.096 pp of the pooled −1.129 pp. History overlaps are 18, 3 and 0 cells. Horizon and overlap effects cannot be separated. Temporal R² moved from −2.450 to −2.490. Held-local persistence RMSE is 78.94 CPM, using later observations than the global reference. Retain N for local comparisons and O for full-path motion comparisons.
 
-### G09F6P proposal pending approval
+### G09F6P three-arm plan
 
-Use a 2 × 2 comparison on available physical GPUs 4–7, one independent training job per idle GPU, no preemption. Keep matched seeds, 2,000 fresh updates, M3 schedule, the 25/75 endpoint split, original grids, numerical gates and frozen evaluations. In every arm anneal Local centering as in N while retaining 50% total Global centering as in O. This hybrid A control permits comparisons with both N and O.
+2026-12-23 · The owner retained P2, P3 and P4 only. Reserve physical GPU 4 for Chromocon throughout this round. Use physical GPUs 5–7 only when idle, one independent run per GPU, without preemption or fallback to GPU 4. The assignments below are planned, with no hardware reservation or job launch.
 
-| Arm | Node update | Global loss |
-|---|---|---|
-| P1 | A | 0.5 R + 0.5 Q |
-| P2 | A | 0.5 R + 0.25 Q + 0.25 Qshort |
-| P3 | Shared node network for X and four Y derivatives | Same as P1 |
-| P4 | Same as P3 | Same as P2 |
+| Arm | Physical GPU | Node update | Global loss |
+|---|---:|---|---|
+| P2 | 6 | A | 0.5 R + 0.25 Q + 0.25 Qshort |
+| P3 | 5 | Shared node network for X and four Y derivatives | 0.5 R + 0.5 Q |
+| P4 | 7 | Same as P3 | Same as P2 |
+
+Keep matched seeds, 2,000 fresh updates, M3 schedule, the 25/75 endpoint split, original grids, numerical gates and frozen evaluations. In every arm anneal Local centering as in N while retaining 50% total Global centering as in O.
 
 Compute Qshort by pooling centered error energy divided by pooled centered target energy over nine-point subgroups of the **same uninterrupted** global path. Center each gene within each group. Use only the 131 training targets. Offsets 0,1,2,5,6,7,10,11,12 give 4, 36 and 52 eligible starts within B0, B1 and B2, respectively. No cross-gap groups, new observations, intermediate initialization or additional ODE solves. These 92 overlapping groups change loss weighting and are correlated. The design uses the known development forecast spacing. Reserve a separate region for later confirmation.
 
-The shared alternative should use one shared hidden representation of the receiving state, metadata and aggregated neighbor vector for all five derivatives, preserving expression domain constraints and the original latent time scale. M B combined an additional rate adjustment with a speed change. Separate architecture and time-scale supervision effects via P3−P1 and P4−P2 versus P2−P1 and P4−P3. Compare fixed held-centered skill, raw error, B1 restarts and full-path fit. No experiment issued.
+The shared alternative should use one shared hidden representation of the receiving state, metadata and aggregated neighbor vector for all five derivatives, preserving expression domain constraints and the original latent time scale. M B combined an additional rate adjustment with a speed change. P4 minus P2 isolates the shared update under multiscale supervision. P4 minus P3 isolates multiscale supervision within the shared model. P2 and P3 differ in both factors. Omitting P1 precludes a full interaction estimate. N and O remain historical references because neither used the same pair of Local and Global centering schedules. Compare fixed held-out centered skill, raw error, B1 restarts and full-path fit. No experiment issued.
 
 ## Transfer procedure
 
