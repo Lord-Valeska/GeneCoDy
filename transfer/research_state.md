@@ -2,8 +2,7 @@
 
 Updated 2026-12-22 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-<!-- G09F6M_E1 awaiting return -->
-**G09F6M_E1 issued for separate frozen evaluation · awaiting owner dispatch.** [Execution](./G09F6M/GeneCoDy_G09F6M_E1_Execution_v1.zip) · [SHA-256](./G09F6M/GeneCoDy_G09F6M_E1_Execution_v1.zip.sha256)
+**G09F6M_E1 returned · G09F6M_E1_FORWARD_PASS · review pending.** [Execution](./G09F6M/GeneCoDy_G09F6M_E1_Execution_v1.zip) · [Return](./G09F6M/GeneCoDy_G09F6M_E1_return_v1.zip) · [SHA-256](./G09F6M/GeneCoDy_G09F6M_E1_return_v1.zip.sha256)
 
 **G09F6M reviewed · G09F6M_BLOCKED · B endpoint gradient refinement · no held-out scores.** [Review](#g09f6m-review) · [Execution](./G09F6M/GeneCoDy_G09F6M_Execution_v1.zip) · [Return](./G09F6M/GeneCoDy_G09F6M_return_v1.zip) · [SHA-256](./G09F6M/GeneCoDy_G09F6M_return_v1.zip.sha256)
 
