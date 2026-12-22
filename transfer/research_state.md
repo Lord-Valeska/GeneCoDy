@@ -2,7 +2,7 @@
 
 Updated 2026-12-22 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6N returned · G09F6N_FUNCTIONAL_FIT_PASS · review pending.** [Execution](./G09F6N/GeneCoDy_G09F6N_Execution_v1.zip) · [Return](./G09F6N/GeneCoDy_G09F6N_return_v1.zip) · [SHA-256](./G09F6N/GeneCoDy_G09F6N_return_v1.zip.sha256)
+**G09F6N reviewed · G09F6N_FUNCTIONAL_FIT_PASS · local recovery with a global tradeoff.** [Review](#g09f6n-review) · [Execution](./G09F6N/GeneCoDy_G09F6N_Execution_v1.zip) · [Return](./G09F6N/GeneCoDy_G09F6N_return_v1.zip) · [SHA-256](./G09F6N/GeneCoDy_G09F6N_return_v1.zip.sha256)
 
 **G09F6M_E1 reviewed · G09F6M_E1_FORWARD_PASS · A leads on raw held-out and global MSESS.** [Review](#g09f6m-e1-review) · [Execution](./G09F6M/GeneCoDy_G09F6M_E1_Execution_v1.zip) · [Return](./G09F6M/GeneCoDy_G09F6M_E1_return_v1.zip) · [SHA-256](./G09F6M/GeneCoDy_G09F6M_E1_return_v1.zip.sha256)
 
@@ -1002,6 +1002,45 @@ Keep A fixed. Test retaining a 25% local loss floor during the transition and fi
 - Updates 1–1,200 are local. Over 1,201–1,600 the local share decreases by cosine from 100% to 25%. Updates 1,601–2,000 retain 25% local and 75% global. Keep the centered component at 50% through 1,200 and anneal it independently to zero by 1,600. Accumulate all paths before one clip and one Adam step. The four M3 draws per update give 8,000 local paths, continuing the same queues after the original 1,600 batches. Each of the last 800 updates includes one uninterrupted global path.
 - Compare the common 1,200-update parameter history and fixed snapshots at 1,200 and 2,000. Check recovery of local and held-local accuracy together with global train and held-out MSESS, held-out centered skill and nonlinear contribution. Report all six panels on both grids. This is a reused development fold.
 - Keep the original 2% relative or 1e−8 absolute gradient tolerance. If only the unused final diagnostic gradient fails after all updates, retain the failed training status and report frozen evaluation independently. All other required gates remain blocking. Keep checkpoints and raw observations private.
+
+## G09F6N review
+
+2026-12-22 · **G09F6N_FUNCTIONAL_FIT_PASS accepted. Local accuracy recovered at some cost to the global trajectory. No improvement in held-out global motion.** [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/0260fa1a8a5993c3b3e8a76df7166c125114aee9) · [Return ZIP](./G09F6N/GeneCoDy_G09F6N_return_v1.zip) · 482,187 bytes · SHA-256 `51102e5a3f7827ef1020e5200145ccf710f436bea27c76dc5465f1eaa9f1d975`. The comparison is the original A architecture under the schedule in [G09F6M](#g09f6m-e1-review), using its frozen E1 evaluation.
+
+### Verification and scope
+
+- Verified both outer digests, archive integrity, 35 manifest entries, and byte equality of all 20 issued execution files. Reconstructed the 2,000 batches and their 8,000 draws from the early0 manifest. The first 1,600 batches match M, followed by 400 additional local batches. All 1,200 initial parameter-update records match M A on starting and ending parameter hashes, loss components, gradient norms and learning rate. The first differing post-update hash is at 1,201. Both grids match at step 1,200 on all six panels. The validation region label was corrected in N and the membership is unchanged.
+- Verified 2,000 Adam start and return pairs, the full hash chain, schedule, mixed-objective arithmetic and 15 refinement audits. The terminal gradient passed. Maximum relative gradient discrepancy was 0.19471% or less against a 2% gate. Maximum relative evaluation state discrepancy was 4.09e−5 or less. The audit and frozen global scores agree within 2.85e−14 pp. The receipt records 24,558 seconds on physical H100 7. The training fold has 553 cells disjoint from the 66 forecast cells. The held-out read followed training. The check used public aggregate records and metadata. Raw RNA and private checkpoints remained on the server.
+- Recomputed score identities, horizon, region and overlap subtotals, checkpoint contrasts, level and motion contributions, and resolution envelopes. Both methods use 2,000 updates. The late local paths in N require more computation. This comparison measures the full change in the local weight schedule, including the cosine transition.
+
+### Results at step 2000
+
+MSESS and centered skill are percentages. Changes are N minus M A in percentage points. All raw score directions agree on both grids and exceed the numerical envelopes. This does not address sampling uncertainty.
+
+| Panel | M A MSESS | N MSESS | Change | M A centered | N centered |
+|---|---:|---:|---:|---:|---:|
+| Local train, 3,060 slots | −1.399 | 9.728 | +11.126 | −0.943 | −0.196 |
+| Local held, 9 slots | −1.677 | 2.645 | +4.321 | −6.690 | −6.313 |
+| Global train, 131 times | 40.397 | 37.638 | −2.759 | 20.412 | 17.698 |
+| Global held, 9 times | 18.932 | 18.680 | −0.252 | 0.890 | 0.840 |
+| B1, 55 times | 15.226 | 18.356 | +3.130 | 3.156 | 2.793 |
+| B1, context-disjoint 46 | 18.059 | 20.625 | +2.566 | 3.644 | 2.898 |
+
+Local train MSESS at the shared 1,200 checkpoint was 10.582%. With the local floor N retained most of that performance while M A fell below persistence. Local train scores improved in every region, including across the gap (−3.36% to 8.47%). Global train error increased 4.63% versus M A. Global held error rose 0.31% and RMSE moved from 79.37 to 79.50 CPM. The difference is small but measurable on these predictions. No noninferiority margin was specified.
+
+| Held local horizon | Cells shared with history | M A MSESS % | N MSESS % |
+|---|---:|---:|---:|
+| First | 18 | −43.81 | −29.32 |
+| Second | 3 | 5.80 | 7.52 |
+| Third | 0 | 7.63 | 10.43 |
+
+Local held SSE fell 4.25% versus M A. RMSE moved from 79.60 to 77.89 CPM, below the 78.94 CPM local persistence baseline. All three horizons improved, including the three forecasts with no context cells shared. Horizon and overlap are confounded. The two held protocols score the same nine targets with different available histories and persistence references. Their MSESS percentages should not be directly compared. This is one reused early0 development region with correlated windows.
+
+### Interpretation and next step
+
+Decomposing the change in MSESS with the previously defined orthogonal mean and time-centered error terms, 10.925 of the 11.126 pp local train gain and 4.215 of the 4.321 pp local held gain came from better per-gene level estimates. Local held motion contributed only 0.106 pp of the improvement. Its centered skill remains negative. N global held MSESS consists of 18.481 pp level and 0.199 pp motion, of which 0.003 pp comes from deviations beyond the prediction's own linear fit. The global held centered cosine is 0.0917. For the full training path, nonlinear contribution fell from 0.805 to 0.504 pp. Better level prediction from varied starts has not established better autonomous dynamics.
+
+**Proposed G09F6O, pending approval.** Keep A and the N local/global curriculum. Keep the existing centered term at half weight for both local and global losses through the endpoint, instead of annealing it to zero. Keep the same examples, updates, solver, raw targets and six evaluation panels. Contrast against N with held-global and held-local centered skills as the main motion readouts, reporting raw MSESS, RMSE, nonlinear contribution and the loss of any existing gain separately. M A remains the stronger uninterrupted baseline. No new experiment issued or official model changed.
 
 ## Transfer procedure
 
