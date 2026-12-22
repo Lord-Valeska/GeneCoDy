@@ -2,8 +2,7 @@
 
 Updated 2026-12-22 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-<!-- G09F6N awaiting return -->
-**G09F6N issued · functional A with a 25% local loss floor.** [Execution](./G09F6N/GeneCoDy_G09F6N_Execution_v1.zip) · [SHA-256](./G09F6N/GeneCoDy_G09F6N_Execution_v1.zip.sha256) · [Plan](#g09f6n-local-supervision-during-global-training)
+**G09F6N returned · G09F6N_FUNCTIONAL_FIT_PASS · review pending.** [Execution](./G09F6N/GeneCoDy_G09F6N_Execution_v1.zip) · [Return](./G09F6N/GeneCoDy_G09F6N_return_v1.zip) · [SHA-256](./G09F6N/GeneCoDy_G09F6N_return_v1.zip.sha256)
 
 **G09F6M_E1 reviewed · G09F6M_E1_FORWARD_PASS · A leads on raw held-out and global MSESS.** [Review](#g09f6m-e1-review) · [Execution](./G09F6M/GeneCoDy_G09F6M_E1_Execution_v1.zip) · [Return](./G09F6M/GeneCoDy_G09F6M_E1_return_v1.zip) · [SHA-256](./G09F6M/GeneCoDy_G09F6M_E1_return_v1.zip.sha256)
 
