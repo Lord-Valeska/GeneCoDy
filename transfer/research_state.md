@@ -2,7 +2,7 @@
 
 Updated 2026-12-22 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6M_E1 returned · G09F6M_E1_FORWARD_PASS · review pending.** [Execution](./G09F6M/GeneCoDy_G09F6M_E1_Execution_v1.zip) · [Return](./G09F6M/GeneCoDy_G09F6M_E1_return_v1.zip) · [SHA-256](./G09F6M/GeneCoDy_G09F6M_E1_return_v1.zip.sha256)
+**G09F6M_E1 reviewed · G09F6M_E1_FORWARD_PASS · A leads on raw held-out and global MSESS.** [Review](#g09f6m-e1-review) · [Execution](./G09F6M/GeneCoDy_G09F6M_E1_Execution_v1.zip) · [Return](./G09F6M/GeneCoDy_G09F6M_E1_return_v1.zip) · [SHA-256](./G09F6M/GeneCoDy_G09F6M_E1_return_v1.zip.sha256)
 
 **G09F6M reviewed · G09F6M_BLOCKED · B endpoint gradient refinement · no held-out scores.** [Review](#g09f6m-review) · [Execution](./G09F6M/GeneCoDy_G09F6M_Execution_v1.zip) · [Return](./G09F6M/GeneCoDy_G09F6M_return_v1.zip) · [SHA-256](./G09F6M/GeneCoDy_G09F6M_return_v1.zip.sha256)
 
@@ -952,7 +952,45 @@ During updates 1,001–1,200, mean pre-update local row skills were 6.25% for A 
 
 ### G09F6M E1 frozen evaluation
 
-[Forward-only package](./G09F6M/GeneCoDy_G09F6M_E1_Execution_v1.zip) · [SHA-256](./G09F6M/GeneCoDy_G09F6M_E1_Execution_v1.zip.sha256). Separate descriptive evaluation, staged for owner dispatch. No training, tuning, continuation or replacement of the original verdict. Verify original logs and four private snapshots against the returned hashes. First reproduce both global scores at both resolutions within 0.001 pp before any held-out access. Then evaluate all predeclared panels at steps 1,200 and 2,000, prioritizing global and held-out records. Compare held_global9 and held_local separately. If B improves only local predictions, keep A for autonomous simulation and test the training horizon before adding capacity. If B improves held_global9, preserve this as a possible generalization tradeoff and replicate before promotion.
+[Forward-only package](./G09F6M/GeneCoDy_G09F6M_E1_Execution_v1.zip) · [SHA-256](./G09F6M/GeneCoDy_G09F6M_E1_Execution_v1.zip.sha256). Separate descriptive evaluation, now [completed and reviewed](#g09f6m-e1-review). No training, tuning, continuation or replacement of the original verdict. Verify original logs and four private snapshots against the returned hashes. First reproduce both global scores at both resolutions within 0.001 pp before any held-out access. Then evaluate all predeclared panels at steps 1,200 and 2,000, prioritizing global and held-out records. Compare held_global9 and held_local separately. If B improves only local predictions, keep A for autonomous simulation and test the training horizon before adding capacity. If B improves held_global9, preserve this as a possible generalization tradeoff and replicate before promotion.
+
+## G09F6M E1 review
+
+2026-12-22 · **G09F6M_E1_FORWARD_PASS accepted. Retain A as the comparison model. B did not improve endpoint global or held-out MSESS.** [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/402f11e174664a8f1c3a74e93415123a1760da0a) · [Archive](./G09F6M/GeneCoDy_G09F6M_E1_return_v1.zip) · 72,029 bytes · SHA-256 `6715fcd88d0bb13638ef05f9e26db809e4a0f48fa0c497233f56a1f08796af94`. The original G09F6M_BLOCKED decision stands because B did not meet the endpoint gradient criterion.
+
+### Verification
+
+The server ran forward evaluation on GPU 7 for 5,647 seconds with zero optimizer calls. Verified both exterior checksums and CRCs, 28 returned manifest entries and all 20 execution files byte for byte. Reconciled source ledger hashes, all four snapshot identities and both resolution references with the original return. The server verified the private files. The public evidence contains no private weights or expression arrays. Maximum deviation across 16 replays of global training metrics was 4.27e−14 pp or less. Maximum relative state difference across all panels was 7.84e−5, below 0.001. The recorded order places all replays before validation access. Recalculated score identities, local strata, all B−A and within-arm checkpoint contrasts and solver envelopes from aggregate records.
+
+### Frozen forward scores
+
+The table reports MSESS in percent. Positive values beat the appropriate persistence baseline. B−A is in percentage points at the fixed endpoint. Ranking by endpoint MSESS was unchanged on the refined grid in all six panels.
+
+| Panel | A 1200 | B 1200 | A 2000 | B 2000 | B−A at 2000 |
+|---|---:|---:|---:|---:|---:|
+| Global train, 131 times | −39.80 | −82.52 | 40.40 | 39.04 | −1.36 |
+| Global held, 9 times | −42.35 | −43.21 | 18.93 | 16.50 | −2.43 |
+| Local held, 9 slots | −4.60 | −2.89 | −1.68 | −14.19 | −12.52 |
+| Local train, 3,060 slots | 10.58 | 10.98 | −1.40 | −2.67 | −1.27 |
+| B1, 55 times | −14.65 | −15.45 | 15.23 | 3.00 | −12.22 |
+| B1, context-disjoint 46 | −14.20 | −15.17 | 18.06 | 6.32 | −11.74 |
+
+The previous moving-batch local comparison overstated the size of the frozen advantage. At 1,200 the pooled local advantage for B was only 0.40 pp. Both arms lost local accuracy as the objective shifted toward a single global origin. Final B had lower MSESS but higher centered skill on both local panels. B's local held centered skill was 0.034% versus −6.690% for A. B's larger error in the mean level outweighed the reduction in local motion error. On the three forecasts with zero cell overlap with their own context, A had +7.63% and B −5.77% MSESS. These are all third-horizon forecasts, so overlap and horizon are confounded. The held rows are at indices 24–49 in the early validation region. The generic region helper's B1 label for held rows is an artifact of applying a train-region classifier outside its domain. The held rows are separate from the B1 training panel.
+
+| Continuous panel at 2000 | Centered skill % | Temporal R² | Mean-level gain pp | Linear motion pp | Additional nonlinear gain pp |
+|---|---:|---:|---:|---:|---:|
+| A global train | 20.4117 | −0.2987 | 31.0297 | 8.5625 | 0.8050 |
+| B global train | 19.1742 | −0.3283 | 30.2401 | 8.3312 | 0.4684 |
+| A global held | 0.8904 | −2.4232 | 18.7207 | 0.2040 | 0.0069 |
+| B global held | 0.8884 | −2.5257 | 16.2942 | 0.2089 | 0.0015 |
+
+Let P be persistence SSE, T the observed time-centered sum of squares, E the prediction SSE and M its centered error. The mean-level gain is 100[(P−T)−(E−M)]/P. The motion contribution is 100(T−M)/P. Split motion at the per-gene affine projection of the prediction, with nonlinear gain 100(own-line SSE−E)/P. These contributions sum to raw MSESS. A's motion term is only 0.211 pp of 18.932 pp on held observations. The centered prediction-to-observation cosines are 0.0944 and 0.0955. Scaling the predicted centered paths uniformly could reach at most 0.8904% and 0.9127% centered skill on these data. The limited match in direction cannot be addressed by a single scalar rescaling. This does not establish a specific biological mechanism.
+
+Global and local held use the same nine targets and different persistence references. At 2,000 the global RMSE values were 79.37 and 80.55 CPM for A and B. Local RMSE was 79.60 and 84.36 CPM. Carrying forward each local context's last observation gave 78.94 CPM. It has access to later observations than the global origin. The primary global comparison uses X[7]. The nine validation times 37–39, 42–44 and 47–49 share cells and come from one early0 fold, with 66 forecast cells disjoint from all 553 training cells. This is a held region within the training time span. Neither independent long-range extrapolation nor reproducible dynamics across development stages has been demonstrated.
+
+### Proposed next comparison
+
+Keep A fixed. Test retaining a 25% local loss floor during the transition and final stage against the original schedule. Use the same early0 sampling policy, initialization, optimizer and two-grid checks. Assess uninterrupted held-out centered skill jointly with raw error and time-local performance. Keep evaluation available for frozen snapshots even if a separate final gradient audit flags a discrepancy, while reporting both statuses explicitly. No new run issued. E1 evaluated the joint-rate and latent-speed changes together. A fully shared five-output node update was not tested.
 
 ## Transfer procedure
 
