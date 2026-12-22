@@ -2,7 +2,7 @@
 
 Updated 2026-12-23 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6O returned · G09F6O_FUNCTIONAL_FIT_PASS · review pending.** [Execution](./G09F6O/GeneCoDy_G09F6O_Execution_v1.zip) · [Return](./G09F6O/GeneCoDy_G09F6O_return_v1.zip) · [SHA-256](./G09F6O/GeneCoDy_G09F6O_return_v1.zip.sha256)
+**G09F6O reviewed · G09F6O_FUNCTIONAL_FIT_PASS · stronger training motion, mixed held-out results.** [Review](#g09f6o-review) · [Execution](./G09F6O/GeneCoDy_G09F6O_Execution_v1.zip) · [Return](./G09F6O/GeneCoDy_G09F6O_return_v1.zip) · [SHA-256](./G09F6O/GeneCoDy_G09F6O_return_v1.zip.sha256)
 
 **G09F6N reviewed · G09F6N_FUNCTIONAL_FIT_PASS · local recovery with a global tradeoff.** [Review](#g09f6n-review) · [Execution](./G09F6N/GeneCoDy_G09F6N_Execution_v1.zip) · [Return](./G09F6N/GeneCoDy_G09F6N_return_v1.zip) · [SHA-256](./G09F6N/GeneCoDy_G09F6N_return_v1.zip.sha256)
 
@@ -1051,6 +1051,50 @@ Decomposing the change in MSESS with the previously defined orthogonal mean and 
 Train original A from scratch on idle physical H100 7 for 2,000 updates. Match G09F6N seeds, 8,000 local draws, 800 uninterrupted global rollouts, solver and local/global curriculum. Keep centered weight 0.5 in every active path through the endpoint. The final loss weights are 1/8 each for local raw and centered losses and 3/8 each for global raw and centered losses. Check the first 1,200 parameter digests and the fixed step-1200 snapshot against N.
 
 After fitting, evaluate both fixed checkpoints on six panels at both resolutions. Primary contrasts are separate step-2000 changes in held_global9 and held_local centered skill against [G09F6N](#g09f6n-review). Report endpoint signs, solver sensitivity, MSESS, RMSE, temporal R² and nonlinear gains where defined. These are correlated early0 development forecasts. Preserve all original numerical gates and report a terminal gradient failure separately. No retries, no change to main.
+
+## G09F6O review
+
+2026-12-23 · **G09F6O_FUNCTIONAL_FIT_PASS accepted. Stronger motion fit on the training path, mixed development results.** [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/12b434c9fb09a6262190c0d1c0eb19271702a30e) · [ZIP](./G09F6O/GeneCoDy_G09F6O_return_v1.zip) · 479,172 bytes · SHA-256 `50a65fb9d71c9b6d1c1c8de509fcd06f3fc2dcd760314dc51227b1ef16a29e26`. No change to main or official model.
+
+### Independent checks
+
+- Verified both issued and returned ZIP digests, CRCs and manifests, all 35 return entries and byte equality of the 20 issued files. Used the [N return](./G09F6N/GeneCoDy_G09F6N_return_v1.zip) directly. Rebuilt all 2,000 batches and 8,000 draws from pinned early0 metadata. The 553 training cells are disjoint from the 66 held forecast cells. The recorded held read followed training. Checks use aggregate records and metadata. Private checkpoints and raw RNA stayed on the server.
+- Confirmed deterministic native parity and FP64 summation checks. Six of eight ordinary FP32 probes showed reduction differences. These were read-only probes. Checked all 2,000 Adam event pairs, the parameter hash chain, learning rates, objective components and 15 refinement audits including terminal gradients. The first 1,200 steps exactly match N on parameter digests, loss components and gradient norms. All six panels match at 1,200 on both grids. The first different parameter digest is at 1,201. The only change is retaining 50% centering within both paths. The final Local/Global split stays 25/75.
+- Verified panel identities, raw and centered scores, RMSE, subgroup sums, both resolution contrasts and level/motion decompositions. Maximum relative gradient discrepancy was 0.19468% or less against 2%. Maximum relative evaluation state discrepancy was 2.90e−5 or less against 0.001. Global score replay error was below 2.85e−14 pp. Physical H100 7, 24,555 seconds.
+
+### Fixed step 2,000
+
+Scores are percentages and changes are O minus N in percentage points. RMSE is in CPM. The held panels share the same nine forecast times but differ in history, persistence reference and centering scope.
+
+| Panel | N → O MSESS | Change | N → O centered skill | Change | N → O RMSE |
+|---|---:|---:|---:|---:|---:|
+| Global train 131 | 37.638 → 39.040 | +1.402 | 17.698 → 21.177 | +3.479 | 157.02 → 155.24 |
+| Global held 9 | 18.680 → 18.897 | +0.217 | 0.840 → 0.769 | −0.071 | 79.50 → 79.39 |
+| Local train 3,060 | 9.728 → 7.173 | −2.555 | −0.196 → −0.271 | −0.075 | 131.46 → 133.31 |
+| Local held 9 | 2.645 → 1.516 | −1.129 | −6.313 → −5.206 | +1.107 | 77.89 → 78.34 |
+| B1 55 | 18.356 → 15.371 | −2.985 | 2.793 → 1.766 | −1.026 | 90.56 → 92.20 |
+| B1 context-disjoint 46 | 20.625 → 17.690 | −2.935 | 2.898 → 1.864 | −1.034 | 94.13 → 95.85 |
+
+The primary Global and Local held centered changes are −0.070903 and +1.107479 pp. Refined changes are −0.070920 and +1.107448 pp, beyond the respective solver envelopes 0.0000173 and 0.0000349 pp. This checks numerical resolution only. Both use one seed and the same reused early0 region. These nine correlated windows lie inside the training time range. No independent replication or late extrapolation claim.
+
+- **Continuous fit.** From one uninterrupted rollout, centered training SSE fell 4.23%. Global centered skill was 17.967% at 1,600 and 21.177% at 2,000 versus 15.581% and 17.698% for N. The O endpoint exceeds the earlier M A centered score of 20.412% while trailing its raw 40.397%. Temporal R² improved from −0.359 to −0.328. The nonlinear gain over each prediction's own time-linear projection rose from 0.504 to 0.905 pp of raw MSESS. The gain did not extend to the B1 restart.
+- **Global held.** Decompose the raw change as +0.234 pp for the per-gene level and −0.017 pp for motion. Motion contributes only 0.182 pp of O's 18.897% raw skill. Nonlinear gain rose from 0.0030 to 0.0053 pp. Centered cosine fell from 0.09168 to 0.08830. Even a hindsight optimal single scalar on the centered O predictions would give only 100 times cosine squared, or 0.780% centered skill. This bound applies only to scaling fixed predictions. Temporal R² moved from −2.434 to −2.425.
+- **Local held.** The change is −1.441 pp for level plus 0.313 pp for motion. Centered skill still trails a constant prediction. First, second and third horizon MSESS moved from −29.32, 7.52, 10.43% to −35.89, 6.91, 10.91%. The first horizon accounts for −1.096 pp of the pooled −1.129 pp. History overlaps are 18, 3 and 0 cells. Horizon and overlap effects cannot be separated. Temporal R² moved from −2.450 to −2.490. Held-local persistence RMSE is 78.94 CPM, using later observations than the global reference. Retain N for local comparisons and O for full-path motion comparisons.
+
+### G09F6P proposal pending approval
+
+Use a 2 × 2 comparison on available physical GPUs 4–7, one independent training job per idle GPU, no preemption. Keep matched seeds, 2,000 fresh updates, M3 schedule, the 25/75 endpoint split, original grids, numerical gates and frozen evaluations. In every arm anneal Local centering as in N while retaining 50% total Global centering as in O. This hybrid A control permits comparisons with both N and O.
+
+| Arm | Node update | Global loss |
+|---|---|---|
+| P1 | A | 0.5 R + 0.5 Q |
+| P2 | A | 0.5 R + 0.25 Q + 0.25 Qshort |
+| P3 | Shared node network for X and four Y derivatives | Same as P1 |
+| P4 | Same as P3 | Same as P2 |
+
+Compute Qshort by pooling centered error energy divided by pooled centered target energy over nine-point subgroups of the **same uninterrupted** global path. Center each gene within each group. Use only the 131 training targets. Offsets 0,1,2,5,6,7,10,11,12 give 4, 36 and 52 eligible starts within B0, B1 and B2, respectively. No cross-gap groups, new observations, intermediate initialization or additional ODE solves. These 92 overlapping groups change loss weighting and are correlated. The design uses the known development forecast spacing. Reserve a separate region for later confirmation.
+
+The shared alternative should use one shared hidden representation of the receiving state, metadata and aggregated neighbor vector for all five derivatives, preserving expression domain constraints and the original latent time scale. M B combined an additional rate adjustment with a speed change. Separate architecture and time-scale supervision effects via P3−P1 and P4−P2 versus P2−P1 and P4−P3. Compare fixed held-centered skill, raw error, B1 restarts and full-path fit. No experiment issued.
 
 ## Transfer procedure
 
