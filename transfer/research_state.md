@@ -2,6 +2,9 @@
 
 Updated 2026-12-22 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+<!-- G09F6N awaiting return -->
+**G09F6N issued · functional A with a 25% local loss floor.** [Execution](./G09F6N/GeneCoDy_G09F6N_Execution_v1.zip) · [SHA-256](./G09F6N/GeneCoDy_G09F6N_Execution_v1.zip.sha256) · [Plan](#g09f6n-local-supervision-during-global-training)
+
 **G09F6M_E1 reviewed · G09F6M_E1_FORWARD_PASS · A leads on raw held-out and global MSESS.** [Review](#g09f6m-e1-review) · [Execution](./G09F6M/GeneCoDy_G09F6M_E1_Execution_v1.zip) · [Return](./G09F6M/GeneCoDy_G09F6M_E1_return_v1.zip) · [SHA-256](./G09F6M/GeneCoDy_G09F6M_E1_return_v1.zip.sha256)
 
 **G09F6M reviewed · G09F6M_BLOCKED · B endpoint gradient refinement · no held-out scores.** [Review](#g09f6m-review) · [Execution](./G09F6M/GeneCoDy_G09F6M_Execution_v1.zip) · [Return](./G09F6M/GeneCoDy_G09F6M_return_v1.zip) · [SHA-256](./G09F6M/GeneCoDy_G09F6M_return_v1.zip.sha256)
@@ -990,7 +993,16 @@ Global and local held use the same nine targets and different persistence refere
 
 ### Proposed next comparison
 
-Keep A fixed. Test retaining a 25% local loss floor during the transition and final stage against the original schedule. Use the same early0 sampling policy, initialization, optimizer and two-grid checks. Assess uninterrupted held-out centered skill jointly with raw error and time-local performance. Keep evaluation available for frozen snapshots even if a separate final gradient audit flags a discrepancy, while reporting both statuses explicitly. No new run issued. E1 evaluated the joint-rate and latent-speed changes together. A fully shared five-output node update was not tested.
+Keep A fixed. Test retaining a 25% local loss floor during the transition and final stage against the original schedule. Use the same early0 sampling policy, initialization, optimizer and two-grid checks. Assess uninterrupted held-out centered skill jointly with raw error and time-local performance. Keep evaluation available for frozen snapshots even if a separate final gradient audit flags a discrepancy, while reporting both statuses explicitly. This proposal was subsequently approved as [G09F6N](#g09f6n-local-supervision-during-global-training). E1 evaluated the joint-rate and latent-speed changes together. A fully shared five-output node update was not tested.
+
+## G09F6N local supervision during global training
+
+2026-12-22 · Owner-approved execution. [Package](./G09F6N/GeneCoDy_G09F6N_Execution_v1.zip) · [Checksum](./G09F6N/GeneCoDy_G09F6N_Execution_v1.zip.sha256) · SHA-256 `f84f029d20589bec6a5dc4c3786791a2628db9db0b52cd30ae27c99471f8bd45`. Use the enclosed AGENT_TASK.md and SCIENTIFIC_SPECIFICATION.md. No server result at issuance.
+
+- Train one original functional model A from scratch for 2,000 Adam updates on idle physical H100 7. No pretrained weights or structural terms. Compare to the archived [G09F6M_E1 A results](#g09f6m-e1-review). The parameter initialization, optimizer, numerical grids, validation split, centered-loss annealing and original functional field are unchanged.
+- Updates 1–1,200 are local. Over 1,201–1,600 the local share decreases by cosine from 100% to 25%. Updates 1,601–2,000 retain 25% local and 75% global. Keep the centered component at 50% through 1,200 and anneal it independently to zero by 1,600. Accumulate all paths before one clip and one Adam step. The four M3 draws per update give 8,000 local paths, continuing the same queues after the original 1,600 batches. Each of the last 800 updates includes one uninterrupted global path.
+- Compare the common 1,200-update parameter history and fixed snapshots at 1,200 and 2,000. Check recovery of local and held-local accuracy together with global train and held-out MSESS, held-out centered skill and nonlinear contribution. Report all six panels on both grids. This is a reused development fold.
+- Keep the original 2% relative or 1e−8 absolute gradient tolerance. If only the unused final diagnostic gradient fails after all updates, retain the failed training status and report frozen evaluation independently. All other required gates remain blocking. Keep checkpoints and raw observations private.
 
 ## Transfer procedure
 
