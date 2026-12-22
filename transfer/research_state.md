@@ -1,9 +1,8 @@
 # GeneCoDy research state
 
-Updated 2026-12-22 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
+Updated 2026-12-23 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-<!-- G09F6O awaiting return -->
-**G09F6O issued · constant centered supervision.** [Execution](./G09F6O/GeneCoDy_G09F6O_Execution_v1.zip) · [SHA-256](./G09F6O/GeneCoDy_G09F6O_Execution_v1.zip.sha256) · [Plan](#g09f6o-constant-centered-supervision)
+**G09F6O returned · G09F6O_FUNCTIONAL_FIT_PASS · review pending.** [Execution](./G09F6O/GeneCoDy_G09F6O_Execution_v1.zip) · [Return](./G09F6O/GeneCoDy_G09F6O_return_v1.zip) · [SHA-256](./G09F6O/GeneCoDy_G09F6O_return_v1.zip.sha256)
 
 **G09F6N reviewed · G09F6N_FUNCTIONAL_FIT_PASS · local recovery with a global tradeoff.** [Review](#g09f6n-review) · [Execution](./G09F6N/GeneCoDy_G09F6N_Execution_v1.zip) · [Return](./G09F6N/GeneCoDy_G09F6N_return_v1.zip) · [SHA-256](./G09F6N/GeneCoDy_G09F6N_return_v1.zip.sha256)
 
