@@ -2,6 +2,9 @@
 
 Updated 2026-12-22 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+<!-- G09F6O awaiting return -->
+**G09F6O issued · constant centered supervision.** [Execution](./G09F6O/GeneCoDy_G09F6O_Execution_v1.zip) · [SHA-256](./G09F6O/GeneCoDy_G09F6O_Execution_v1.zip.sha256) · [Plan](#g09f6o-constant-centered-supervision)
+
 **G09F6N reviewed · G09F6N_FUNCTIONAL_FIT_PASS · local recovery with a global tradeoff.** [Review](#g09f6n-review) · [Execution](./G09F6N/GeneCoDy_G09F6N_Execution_v1.zip) · [Return](./G09F6N/GeneCoDy_G09F6N_return_v1.zip) · [SHA-256](./G09F6N/GeneCoDy_G09F6N_return_v1.zip.sha256)
 
 **G09F6M_E1 reviewed · G09F6M_E1_FORWARD_PASS · A leads on raw held-out and global MSESS.** [Review](#g09f6m-e1-review) · [Execution](./G09F6M/GeneCoDy_G09F6M_E1_Execution_v1.zip) · [Return](./G09F6M/GeneCoDy_G09F6M_E1_return_v1.zip) · [SHA-256](./G09F6M/GeneCoDy_G09F6M_E1_return_v1.zip.sha256)
@@ -1040,7 +1043,15 @@ Local held SSE fell 4.25% versus M A. RMSE moved from 79.60 to 77.89 CPM, below 
 
 Decomposing the change in MSESS with the previously defined orthogonal mean and time-centered error terms, 10.925 of the 11.126 pp local train gain and 4.215 of the 4.321 pp local held gain came from better per-gene level estimates. Local held motion contributed only 0.106 pp of the improvement. Its centered skill remains negative. N global held MSESS consists of 18.481 pp level and 0.199 pp motion, of which 0.003 pp comes from deviations beyond the prediction's own linear fit. The global held centered cosine is 0.0917. For the full training path, nonlinear contribution fell from 0.805 to 0.504 pp. Better level prediction from varied starts has not established better autonomous dynamics.
 
-**Proposed G09F6O, pending approval.** Keep A and the N local/global curriculum. Keep the existing centered term at half weight for both local and global losses through the endpoint, instead of annealing it to zero. Keep the same examples, updates, solver, raw targets and six evaluation panels. Contrast against N with held-global and held-local centered skills as the main motion readouts, reporting raw MSESS, RMSE, nonlinear contribution and the loss of any existing gain separately. M A remains the stronger uninterrupted baseline. No new experiment issued or official model changed.
+**[G09F6O](#g09f6o-constant-centered-supervision) subsequently approved.** Keep A and the N local/global curriculum. Keep the existing centered term at half weight for both local and global losses through the endpoint, instead of annealing it to zero. Keep the same examples, updates, solver, raw targets and six evaluation panels. Contrast against N with held-global and held-local centered skills as the main motion readouts, reporting raw MSESS, RMSE, nonlinear contribution and the loss of any existing gain separately. M A remains the stronger uninterrupted baseline. No official model changed.
+
+## G09F6O constant centered supervision
+
+2026-12-22 · Owner-approved execution. [Package](./G09F6O/GeneCoDy_G09F6O_Execution_v1.zip) · [Checksum](./G09F6O/GeneCoDy_G09F6O_Execution_v1.zip.sha256) · SHA-256 `20a952935aba83266530274435495c1c9b4bc8ed8a1f7e94183a897e61e3d962`.
+
+Train original A from scratch on idle physical H100 7 for 2,000 updates. Match G09F6N seeds, 8,000 local draws, 800 uninterrupted global rollouts, solver and local/global curriculum. Keep centered weight 0.5 in every active path through the endpoint. The final loss weights are 1/8 each for local raw and centered losses and 3/8 each for global raw and centered losses. Check the first 1,200 parameter digests and the fixed step-1200 snapshot against N.
+
+After fitting, evaluate both fixed checkpoints on six panels at both resolutions. Primary contrasts are separate step-2000 changes in held_global9 and held_local centered skill against [G09F6N](#g09f6n-review). Report endpoint signs, solver sensitivity, MSESS, RMSE, temporal R² and nonlinear gains where defined. These are correlated early0 development forecasts. Preserve all original numerical gates and report a terminal gradient failure separately. No retries, no change to main.
 
 ## Transfer procedure
 
