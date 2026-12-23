@@ -2,6 +2,9 @@
 
 Updated 2026-12-23 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+<!-- G09F6P awaiting return -->
+**G09F6P issued · P2, P3 and P4 in parallel.** [Execution](./G09F6P/GeneCoDy_G09F6P_Execution_v1.zip) · [SHA-256](./G09F6P/GeneCoDy_G09F6P_Execution_v1.zip.sha256) · [Plan](#g09f6p-three-arm-plan)
+
 **G09F6O reviewed · G09F6O_FUNCTIONAL_FIT_PASS · stronger training motion, mixed held-out results.** [Review](#g09f6o-review) · [Execution](./G09F6O/GeneCoDy_G09F6O_Execution_v1.zip) · [Return](./G09F6O/GeneCoDy_G09F6O_return_v1.zip) · [SHA-256](./G09F6O/GeneCoDy_G09F6O_return_v1.zip.sha256)
 
 **G09F6N reviewed · G09F6N_FUNCTIONAL_FIT_PASS · local recovery with a global tradeoff.** [Review](#g09f6n-review) · [Execution](./G09F6N/GeneCoDy_G09F6N_Execution_v1.zip) · [Return](./G09F6N/GeneCoDy_G09F6N_return_v1.zip) · [SHA-256](./G09F6N/GeneCoDy_G09F6N_return_v1.zip.sha256)
@@ -1083,7 +1086,7 @@ The primary Global and Local held centered changes are −0.070903 and +1.107479
 
 ### G09F6P three-arm plan
 
-2026-12-23 · The owner retained P2, P3 and P4 only. Reserve physical GPU 4 for Chromocon throughout this round. Use physical GPUs 5–7 only when idle, one independent run per GPU, without preemption or fallback to GPU 4. The assignments below are planned, with no hardware reservation or job launch.
+2026-12-23 · The owner retained P2, P3 and P4 only. Reserve physical GPU 4 for Chromocon throughout this round. Use physical GPUs 5–7 only when idle, one independent run per GPU, without preemption or fallback to GPU 4. The owner approved the following assignments for parallel execution. [Issued ZIP](./G09F6P/GeneCoDy_G09F6P_Execution_v1.zip) · [Checksum](./G09F6P/GeneCoDy_G09F6P_Execution_v1.zip.sha256) · SHA-256 `c3bea0001b63aef8e2f3e509ef54d850157d2a41dbdc41715c5ff0a4c1ea6137`.
 
 | Arm | Physical GPU | Node update | Global loss |
 |---|---:|---|---|
@@ -1095,7 +1098,9 @@ Keep matched seeds, 2,000 fresh updates, M3 schedule, the 25/75 endpoint split, 
 
 Compute Qshort by pooling centered error energy divided by pooled centered target energy over nine-point subgroups of the **same uninterrupted** global path. Center each gene within each group. Use only the 131 training targets. Offsets 0,1,2,5,6,7,10,11,12 give 4, 36 and 52 eligible starts within B0, B1 and B2, respectively. No cross-gap groups, new observations, intermediate initialization or additional ODE solves. These 92 overlapping groups change loss weighting and are correlated. The design uses the known development forecast spacing. Reserve a separate region for later confirmation.
 
-The shared alternative should use one shared hidden representation of the receiving state, metadata and aggregated neighbor vector for all five derivatives, preserving expression domain constraints and the original latent time scale. M B combined an additional rate adjustment with a speed change. P4 minus P2 isolates the shared update under multiscale supervision. P4 minus P3 isolates multiscale supervision within the shared model. P2 and P3 differ in both factors. Omitting P1 precludes a full interaction estimate. N and O remain historical references because neither used the same pair of Local and Global centering schedules. Compare fixed held-out centered skill, raw error, B1 restarts and full-path fit. No experiment issued.
+The shared alternative should use one shared hidden representation of the receiving state, metadata and aggregated neighbor vector for all five derivatives, preserving expression domain constraints and the original latent time scale. M B combined an additional rate adjustment with a speed change. P4 minus P2 isolates the shared update under multiscale supervision. P4 minus P3 isolates multiscale supervision within the shared model. P2 and P3 differ in both factors. Omitting P1 precludes a full interaction estimate. N and O remain historical references because neither used the same pair of Local and Global centering schedules. The primary endpoint is held_global9 centered skill at step 2,000. Report held_local separately, together with raw error, B1 restarts and full-path fit.
+
+P2 has 12,066 parameters. P3 and P4 each have 12,076 using a shared 50-to-26 tanh layer and constrained readouts for one expression and four latent derivatives. Check the common seed subset and parameter histories for P2 against N and P3 against P4 through step 1,200. Each arm uses the same two-grid checks. Frozen evaluation begins only after every arm has finished optimization or stopped with a failure. Publish the three aggregate returns and their checksums together. Keep private checkpoints and logs on the server. No change to main.
 
 ## Transfer procedure
 
