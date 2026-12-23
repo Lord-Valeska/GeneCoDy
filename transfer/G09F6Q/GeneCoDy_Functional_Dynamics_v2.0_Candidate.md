@@ -1,6 +1,6 @@
 # GeneCoDy · Functional Dynamics v2.0 候选合同
 
-2026-12-23 · 研究负责人批准的机制候选 **G09F6P / P3** · 版本 v2.0-candidate.1
+2026-12-24 · 研究负责人批准的机制候选 **G09F6P / P3** · 版本 v2.0-candidate.2
 
 **适用范围**　本合同规定功能网络内部的连续动力学、历史编码、训练和评价。保留的模型模块共 12,076 个可训练标量。冻结的是设计，训练时所有参数均参与优化。正式发布前，main 的 v1.0 合同继续有效。本文件不批准跨网络耦合、结构网络改动或任何生产权重替换。
 
@@ -12,8 +12,8 @@
 | 节点 | 每个基因有一个五维动态状态，表达量和四个有符号隐属性共同演化 | 三点历史初始化，整段连续积分，不设置每条轨迹的自由隐变量 |
 | 向量场 | 采用 P3 的共享节点更新 | 五个导数共用隐层，表达量输出遵守非负和总量约束 |
 | 训练 | Local 与 Global 最终为 25% / 75%，Local 中心化退火，Global 中心化固定 50% | 关闭多尺度损失。短区间只做评价 |
-| Global 起始历史 | 单起点 [0,5,7] 是当前参考，唯一待决项是训练起点的抽样规则 | G09F6Q 对照轮换起点。主评价始终保留固定起点 |
-| 定稿 | Q 验收后记录起点决定，再对保留时段做最终评价 | 评价时不重新选结构、权重或 checkpoint。正式发布须研究负责人另行批准 |
+| Global 起始历史 | 固定单起点，early0 训练与 Global 主评价均用 [0,5,7] | G09F6Q 轮换起点提高了跨起点平均表现，但固定起点的 Global held-out MSESS 下降 1.742 个百分点 |
+| 定稿 | 机制和起点策略已选定，保留时段的最终评价尚未执行 | 评价时不重新选结构、权重或 checkpoint。正式发布须研究负责人另行批准 |
 
 P3 是机制选择。P4 在本轮原始 held-out MSESS 上最优，P2 在 held-out Global centered skill 上最优。P4 对 P2 支持共享更新在多尺度条件下的 Local 收益，P4 对 P3 的短区间 centered skill 只提高约 0.030 个百分点。缺少 P1，不能分离完整交互效应。选择 P3 保留共享更新，并减少一项训练目标。当前结果还无法确认跨阶段的生物动力学。
 
@@ -50,7 +50,9 @@ X_i(s_0)=x_{0i},\qquad
 Y_i(s_0)=\tanh L_{32\to4}\big(\tanh L_{64\to32}([p_i,\bar p_i])\big).
 $$
 
-只在第一个时刻初始化一次。第二、三个历史点不重置任何状态。第三个历史点及之前的路径是条件重构区间。其后才是预测。Local 和 Global 共用编码器和向量场，区别在于可用历史与积分跨度。
+**Global 单起点规则。** 每个数据划分预先固定一组三点训练历史。early0 的每次 Global 更新和主预测均用 [0,5,7]，在窗口 0 以 X[0] 和三点编码所得的四个隐属性初始化，连续积分到 189。窗口 7 之后才计预测分。起点不轮换，不按评价结果选起点，也不平均多条预测。其他划分须在训练前明确合法的三点历史及对应的末次观测基线，三个窗口必须属于训练集并早于全部 Global 目标。Local 仍按抽到的六点行使用各自的前三点。B1 和跨起点敏感性分析仅用于独立报告。
+
+每条路径只在第一个时刻初始化一次。第二、三个历史点不重置任何状态。第三个历史点及之前的路径是条件重构区间。其后才是预测。Local 和 Global 共用编码器和向量场，区别在于可用历史与积分跨度。
 
 ## 4. 有向消息与共享节点更新
 
@@ -100,7 +102,7 @@ R_T=\frac{\sum e^2}{\sum(X-c)^2},\qquad
 Q_T=\frac{\sum(\mathcal C_Te)^2}{\sum(\mathcal C_TX)^2}.
 $$
 
-Local 的 $c$ 是该行第三次历史观测。每行独立求比值，四行等权平均。Global 参考历史为 [0,5,7]，$c=X[7]$。对全部训练行的 131 个互异目标时点等权，从起点连续积分至 189。所有分母须为正。
+Local 的 $c$ 是该行第三次历史观测。每行独立求比值，四行等权平均。early0 的 Global 固定使用 [0,5,7]，$c=X[7]$。对全部训练行的 131 个互异目标时点等权，从起点连续积分至 189。所有分母须为正。
 
 $$
 L_i=l_i\,\frac14\sum_{r=1}^{4}\left[(1-w_i)R_r+w_i Q_r\right]
@@ -146,4 +148,6 @@ $$
 
 - [P3 所属执行包](https://github.com/Lord-Valeska/GeneCoDy/raw/1a4f8a1f31798680a5a64b3d49f26acd5b1f0495/transfer/G09F6P/GeneCoDy_G09F6P_Execution_v1.zip) 中的 field.py、config.json、pins.json、schedule.json 和 P3 分支是实现依据。field.py 的 SHA-256 为 `3aae49f9c333700db07ede1eb141c3efd6a79e4ecb98568cda4fe5524c77673a`。
 - [P3 返回包](https://github.com/Lord-Valeska/GeneCoDy/raw/92465ecef9ab6d7d62e6cccd029d996cfe3a2437/transfer/G09F6P/GeneCoDy_G09F6P_P3_return_v1.zip) 和[独立验收记录](https://github.com/Lord-Valeska/GeneCoDy/blob/3d1cf9a8ed0997735557f5c5aa7af769e39a063d/transfer/research_state.md#g09f6p-review)给出单次开发基线。Global held-out 的 MSESS 为 18.601%，centered skill 为 0.638%。Local held-out 分别为 4.141% 和 −2.471%。这些相关窗口已用于模型选择。
+- v2.0-candidate.2 相对[执行前的 candidate.1](https://github.com/Lord-Valeska/GeneCoDy/blob/7be6daad5220a1794ff3163fd728eb676a00bf38/transfer/G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md)只确定 Global 起始历史策略。模型、历史编码、Local 抽样、损失及数值门不变。[Q 验收记录](../research_state.md#g09f6q-review)及[返回包](./GeneCoDy_G09F6Q_return_v1.zip)记录了决策依据。执行包保留原版合同。
+- 轮换训练在 14 组配对历史中使 held_global9 的平均 centered skill 从 0.450% 升至 0.606%，其中 13 组提高。固定起点也从 0.638% 升至 0.686%，但原始 MSESS 从 18.601% 降至 16.859%，未通过预设的两项原始 held-out MSESS 均不得下降的条件。单个种子、同一组九个相关窗口只支持开发决策。
 - 未来版本必须列出改变的条款、对照、验收证据和负责人决定。实验未确认时保留本版参考机制。跨网络项须在后续耦合合同中独立定义，功能网络内部项保持可单独调用。
