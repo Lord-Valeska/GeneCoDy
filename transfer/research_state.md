@@ -2,8 +2,7 @@
 
 Updated 2026-12-23 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-<!-- G09F6P awaiting return -->
-**G09F6P issued · P2, P3 and P4 in parallel.** [Execution](./G09F6P/GeneCoDy_G09F6P_Execution_v1.zip) · [SHA-256](./G09F6P/GeneCoDy_G09F6P_Execution_v1.zip.sha256) · [Plan](#g09f6p-three-arm-plan)
+**G09F6P returned · G09F6P_FUNCTIONAL_FIT_PASS · review pending.** [Execution](./G09F6P/GeneCoDy_G09F6P_Execution_v1.zip) · [P2](./G09F6P/GeneCoDy_G09F6P_P2_return_v1.zip) · [SHA-256](./G09F6P/GeneCoDy_G09F6P_P2_return_v1.zip.sha256) · [P3](./G09F6P/GeneCoDy_G09F6P_P3_return_v1.zip) · [SHA-256](./G09F6P/GeneCoDy_G09F6P_P3_return_v1.zip.sha256) · [P4](./G09F6P/GeneCoDy_G09F6P_P4_return_v1.zip) · [SHA-256](./G09F6P/GeneCoDy_G09F6P_P4_return_v1.zip.sha256)
 
 **G09F6O reviewed · G09F6O_FUNCTIONAL_FIT_PASS · stronger training motion, mixed held-out results.** [Review](#g09f6o-review) · [Execution](./G09F6O/GeneCoDy_G09F6O_Execution_v1.zip) · [Return](./G09F6O/GeneCoDy_G09F6O_return_v1.zip) · [SHA-256](./G09F6O/GeneCoDy_G09F6O_return_v1.zip.sha256)
 
