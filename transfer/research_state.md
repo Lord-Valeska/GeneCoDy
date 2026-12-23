@@ -2,8 +2,7 @@
 
 Updated 2026-12-23 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-<!-- G09F6Q awaiting return -->
-**G09F6Q issued · single-seed multi-start.** [Execution](./G09F6Q/GeneCoDy_G09F6Q_Execution_v1.zip) · [SHA-256](./G09F6Q/GeneCoDy_G09F6Q_Execution_v1.zip.sha256)
+**G09F6Q returned · G09F6Q_FUNCTIONAL_FIT_PASS · review pending.** [Execution](./G09F6Q/GeneCoDy_G09F6Q_Execution_v1.zip) · [Return](./G09F6Q/GeneCoDy_G09F6Q_return_v1.zip) · [SHA-256](./G09F6Q/GeneCoDy_G09F6Q_return_v1.zip.sha256)
 
 **Functional Dynamics v2.0 candidate · P3 selected.** [Contract](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) · [Decision and plan](#functional-dynamics-v20-candidate-and-g09f6q)
 
