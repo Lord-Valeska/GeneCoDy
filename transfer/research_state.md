@@ -2,6 +2,11 @@
 
 Updated 2026-12-23 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+<!-- G09F6Q awaiting return -->
+**G09F6Q issued · single-seed multi-start.** [Execution](./G09F6Q/GeneCoDy_G09F6Q_Execution_v1.zip) · [SHA-256](./G09F6Q/GeneCoDy_G09F6Q_Execution_v1.zip.sha256)
+
+**Functional Dynamics v2.0 candidate · P3 selected.** [Contract](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) · [Decision and plan](#functional-dynamics-v20-candidate-and-g09f6q)
+
 **G09F6P reviewed · G09F6P_FUNCTIONAL_FIT_PASS · lower raw held error, weaker Global motion for P4.** [Review](#g09f6p-review) · [Execution](./G09F6P/GeneCoDy_G09F6P_Execution_v1.zip) · [P2](./G09F6P/GeneCoDy_G09F6P_P2_return_v1.zip) · [SHA-256](./G09F6P/GeneCoDy_G09F6P_P2_return_v1.zip.sha256) · [P3](./G09F6P/GeneCoDy_G09F6P_P3_return_v1.zip) · [SHA-256](./G09F6P/GeneCoDy_G09F6P_P3_return_v1.zip.sha256) · [P4](./G09F6P/GeneCoDy_G09F6P_P4_return_v1.zip) · [SHA-256](./G09F6P/GeneCoDy_G09F6P_P4_return_v1.zip.sha256)
 
 **G09F6O reviewed · G09F6O_FUNCTIONAL_FIT_PASS · stronger training motion, mixed held-out results.** [Review](#g09f6o-review) · [Execution](./G09F6O/GeneCoDy_G09F6O_Execution_v1.zip) · [Return](./G09F6O/GeneCoDy_G09F6O_return_v1.zip) · [SHA-256](./G09F6O/GeneCoDy_G09F6O_return_v1.zip.sha256)
@@ -1135,9 +1140,21 @@ Each entry is raw MSESS / centered skill in percent. Short92 uses only the poole
 - **Multiscale supervision with shared updates, P4 minus P3.** Primary held Global centered change −0.035411 pp, refined −0.035409 pp, solver envelope 0.00002319 pp. Short92 rose 0.030 pp and Global train centered fell 2.556 pp. Raw held Global gained 0.575 pp through +0.583 pp level and −0.008 pp motion. Held Local gained 0.689 pp raw and 0.148 pp centered. Both contrasts favor P4 for B1 restart motion, a training-region result.
 - **Interpretation.** P4 held Global RMSE is 79.25 CPM and held Local RMSE is 77.01 CPM. The two protocols have different observed histories and persistence denominators. P4's 19.176% held Global score decomposes into 19.033 pp level and 0.143 pp motion. Its nonlinear contribution over its own time-linear projection is −0.00072 pp. The short-group skill remains below 0.23% even on training data. Report raw gains separately from evidence of temporal generalization. Solver agreement addresses numerical error only. The nine forecasts share cells, reuse a single early0 development region and use a single seed. P1 was omitted, so effects are conditional on the paired setting.
 
-### Follow-up proposal, pending approval
+### Historical proposal superseded by the P3 decision
 
-Keep P4 for local prediction comparisons and retain A for uninterrupted trajectory comparisons. Test whether training the same vector field from multiple early M3 histories improves full-path motion. The manifest contains 14 distinct training histories ending before target 11. Rotate one history per Global update, then integrate continuously through 189 with no resets. Preserve the 131 targets, 92 short groups and fixed original evaluation history [0,5,7]. Compare against matched fixed-history controls, keeping the loss normalization fixed across histories. This tests sensitivity to the training origin within one trajectory. Reserve a separate region for later confirmation. No new execution issued.
+Keep P4 for local prediction comparisons and retain A for uninterrupted trajectory comparisons. Test whether training the same vector field from multiple early M3 histories improves full-path motion. The manifest contains 14 distinct training histories ending before target 11. Rotate one history per Global update, then integrate continuously through 189 with no resets. Preserve the 131 targets, 92 short groups and fixed original evaluation history [0,5,7]. Compare against matched fixed-history controls, keeping the loss normalization fixed across histories. This tests sensitivity to the training origin within one trajectory. Reserve a separate region for later confirmation. See the approved single-run design below.
+
+## Functional Dynamics v2.0 candidate and G09F6Q
+
+2026-12-23 · **Owner decision.** [Functional Dynamics v2.0 candidate.1](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) · [Contract checksum](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md.sha256) · [G09F6Q ZIP](./G09F6Q/GeneCoDy_G09F6Q_Execution_v1.zip) · [ZIP checksum](./G09F6Q/GeneCoDy_G09F6Q_Execution_v1.zip.sha256).
+
+The selected mechanism is **G09F6P P3**, with one trainable five-attribute node state, a shared node update and 12,076 trainable parameters. The final loss retains 25% Local and 75% Global. Local centering decays to zero. Global keeps equal raw and centered weights. Short92 is evaluation only. The only open training choice is the sampling of Global histories. This candidate supersedes the previous suggestion to pursue several architectures. The official v1.0 contract and main remain unchanged.
+
+- G09F6Q runs one fresh fit on idle physical H100 7. Use the same training seed, local schedule and optimizer as the [archived P3 control](./G09F6P/GeneCoDy_G09F6P_P3_return_v1.zip). No new control training, no second seed and no use of other GPUs. During the last 800 updates rotate one of fourteen legal early training histories, 57 or 58 uses each. Carry the state continuously to 189 and retain all 131 training targets and the fixed X[7] normalization. No observation resets.
+- At 1,200 verify the shared parameter history. At 2,000 compare Q minus P3 on the original [0,5,7] held_global9 centered skill, reporting raw and centered tradeoffs, Local and B1. Assess all fourteen origins on both grids. An exact, hash-verified private P3 endpoint may be used only after Q evaluation to measure paired sensitivity. If absent, preserve the fixed comparison and report the missing pairing. This is a single-seed early0 development comparison.
+- Prefer multi-start only with a resolved improvement on both the fixed primary and the paired mean, no resolved loss in either raw held MSESS, matched prefix and passing gates. Otherwise retain the single-start reference and report limitations. The owner retains the publication decision. No final evaluation or publication launched.
+
+Contract SHA-256 `951d45969e4c0209a70185235522fa455a63d08fc6b5b40e08291cd3d6123962`. Execution SHA-256 `d4ca6757f3783d678edf3cab762d9c5d38fb553f6c8f8aa6cff4d0b950d5850d`.
 
 ## Transfer procedure
 
