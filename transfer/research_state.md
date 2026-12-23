@@ -2,7 +2,7 @@
 
 Updated 2026-12-23 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6P returned · G09F6P_FUNCTIONAL_FIT_PASS · review pending.** [Execution](./G09F6P/GeneCoDy_G09F6P_Execution_v1.zip) · [P2](./G09F6P/GeneCoDy_G09F6P_P2_return_v1.zip) · [SHA-256](./G09F6P/GeneCoDy_G09F6P_P2_return_v1.zip.sha256) · [P3](./G09F6P/GeneCoDy_G09F6P_P3_return_v1.zip) · [SHA-256](./G09F6P/GeneCoDy_G09F6P_P3_return_v1.zip.sha256) · [P4](./G09F6P/GeneCoDy_G09F6P_P4_return_v1.zip) · [SHA-256](./G09F6P/GeneCoDy_G09F6P_P4_return_v1.zip.sha256)
+**G09F6P reviewed · G09F6P_FUNCTIONAL_FIT_PASS · lower raw held error, weaker Global motion for P4.** [Review](#g09f6p-review) · [Execution](./G09F6P/GeneCoDy_G09F6P_Execution_v1.zip) · [P2](./G09F6P/GeneCoDy_G09F6P_P2_return_v1.zip) · [SHA-256](./G09F6P/GeneCoDy_G09F6P_P2_return_v1.zip.sha256) · [P3](./G09F6P/GeneCoDy_G09F6P_P3_return_v1.zip) · [SHA-256](./G09F6P/GeneCoDy_G09F6P_P3_return_v1.zip.sha256) · [P4](./G09F6P/GeneCoDy_G09F6P_P4_return_v1.zip) · [SHA-256](./G09F6P/GeneCoDy_G09F6P_P4_return_v1.zip.sha256)
 
 **G09F6O reviewed · G09F6O_FUNCTIONAL_FIT_PASS · stronger training motion, mixed held-out results.** [Review](#g09f6o-review) · [Execution](./G09F6O/GeneCoDy_G09F6O_Execution_v1.zip) · [Return](./G09F6O/GeneCoDy_G09F6O_return_v1.zip) · [SHA-256](./G09F6O/GeneCoDy_G09F6O_return_v1.zip.sha256)
 
@@ -1100,6 +1100,44 @@ Compute Qshort by pooling centered error energy divided by pooled centered targe
 The shared alternative should use one shared hidden representation of the receiving state, metadata and aggregated neighbor vector for all five derivatives, preserving expression domain constraints and the original latent time scale. M B combined an additional rate adjustment with a speed change. P4 minus P2 isolates the shared update under multiscale supervision. P4 minus P3 isolates multiscale supervision within the shared model. P2 and P3 differ in both factors. Omitting P1 precludes a full interaction estimate. N and O remain historical references because neither used the same pair of Local and Global centering schedules. The primary endpoint is held_global9 centered skill at step 2,000. Report held_local separately, together with raw error, B1 restarts and full-path fit.
 
 P2 has 12,066 parameters. P3 and P4 each have 12,076 using a shared 50-to-26 tanh layer and constrained readouts for one expression and four latent derivatives. Check the common seed subset and parameter histories for P2 against N and P3 against P4 through step 1,200. Each arm uses the same two-grid checks. Frozen evaluation begins only after every arm has finished optimization or stopped with a failure. Publish the three aggregate returns and their checksums together. Keep private checkpoints and logs on the server. No change to main.
+
+## G09F6P review
+
+2026-12-23 · **G09F6P_FUNCTIONAL_FIT_PASS accepted for P2, P3 and P4. Both registered contrasts decrease held_global9 centered skill.** [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/92465ecef9ab6d7d62e6cccd029d996cfe3a2437) · [Execution plan](#g09f6p-three-arm-plan). P4 is the strongest of these three on raw held prediction error. No change to the official model.
+
+### Verification
+
+| Return | Physical GPU | Bytes | SHA-256 |
+|---|---:|---:|---|
+| [P2](./G09F6P/GeneCoDy_G09F6P_P2_return_v1.zip) | 6 | 499929 | `93a505a9a67baf46e5cfb62ddf1b679585c296667350d80590d4d2768e2ce98c` |
+| [P3](./G09F6P/GeneCoDy_G09F6P_P3_return_v1.zip) | 5 | 523319 | `8c1693f6c8a8435d0f98ef38d83ec04a2d1c40db6ca4b8a2e3f1cdaaf50a579b` |
+| [P4](./G09F6P/GeneCoDy_G09F6P_P4_return_v1.zip) | 7 | 523361 | `88fe1764c44d991a040c2928c4a504877966d5a09cc4f9c6de29434281fb3103` |
+
+- Checked all four archive checksums and CRCs, all 41 manifest entries per return and byte equality of the 22 issued files in each. Cohort, barrier and comparison records match across all returns. The controller records 25,754 s wall time. All three arms reached the training barrier before held evaluation. The manifest separates 553 training cells from the 66 held forecast cells. Verification used the published source, metadata and aggregate ledgers. Private checkpoints and RNA remained on the server.
+- Reconstructed all 2,000 batches per arm from early0 and confirmed 4 + 36 + 52 short groups. Checked initialization, deterministic probes, 6,000 paired Adam events, parameter chains, loss weights and arithmetic, and 45 two-grid audits. P2 matches N and P4 matches P3 on all parameter digests, gradient norms, active loss components and learning rates through update 1,200. Both pairs match on both grids for the six panels at that snapshot and first differ in post-update digest at 1,201.
+- Maximum relative gradient discrepancies were 0.1947%, 0.3515% and 0.4065% against the 2% limit. Maximum relative frozen state discrepancy was below 9.0e−5. Independently verified score identities, subgroup sums, level and motion contributions, both registered contrasts and solver envelopes. Global and short replay differences were below 1.12e−13 pp.
+
+### Frozen endpoint at update 2,000
+
+Each entry is raw MSESS / centered skill in percent. Short92 uses only the pooled centered score on the uninterrupted training path.
+
+| Panel | P2 A, multiscale | P3 shared, standard | P4 shared, multiscale |
+|---|---:|---:|---:|
+| Held Global 9 | 17.527 / 0.857 | 18.601 / 0.638 | 19.176 / 0.602 |
+| Held Local 9 | 2.321 / −6.295 | 4.141 / −2.471 | 4.830 / −2.323 |
+| Global train 131 | 37.092 / 18.431 | 34.908 / 17.966 | 32.770 / 15.410 |
+| Short92 | 0.092 | 0.197 | 0.228 |
+| Local train 3,060 slots | 10.036 / −0.285 | 9.331 / 0.742 | 9.607 / 0.868 |
+| B1 restart 55 | 17.005 / 2.530 | 16.308 / 3.051 | 17.438 / 3.635 |
+| B1 context-disjoint 46 | 19.221 / 2.601 | 18.494 / 3.158 | 19.621 / 3.701 |
+
+- **Shared update under multiscale supervision, P4 minus P2.** Primary held Global centered change −0.254447 pp, refined −0.254462 pp, solver envelope 0.00001484 pp. Raw held Global MSESS gained 1.648 pp, comprising +1.709 pp level and −0.060 pp motion. Held Local gained 2.509 pp raw and 3.972 pp centered. Its first horizon supplies 1.997 pp of the raw gain, with 18 context cells shared. Third-horizon MSESS with zero overlap went from 10.096% to 10.484%. Horizon and overlap covary.
+- **Multiscale supervision with shared updates, P4 minus P3.** Primary held Global centered change −0.035411 pp, refined −0.035409 pp, solver envelope 0.00002319 pp. Short92 rose 0.030 pp and Global train centered fell 2.556 pp. Raw held Global gained 0.575 pp through +0.583 pp level and −0.008 pp motion. Held Local gained 0.689 pp raw and 0.148 pp centered. Both contrasts favor P4 for B1 restart motion, a training-region result.
+- **Interpretation.** P4 held Global RMSE is 79.25 CPM and held Local RMSE is 77.01 CPM. The two protocols have different observed histories and persistence denominators. P4's 19.176% held Global score decomposes into 19.033 pp level and 0.143 pp motion. Its nonlinear contribution over its own time-linear projection is −0.00072 pp. The short-group skill remains below 0.23% even on training data. Report raw gains separately from evidence of temporal generalization. Solver agreement addresses numerical error only. The nine forecasts share cells, reuse a single early0 development region and use a single seed. P1 was omitted, so effects are conditional on the paired setting.
+
+### Follow-up proposal, pending approval
+
+Keep P4 for local prediction comparisons and retain A for uninterrupted trajectory comparisons. Test whether training the same vector field from multiple early M3 histories improves full-path motion. The manifest contains 14 distinct training histories ending before target 11. Rotate one history per Global update, then integrate continuously through 189 with no resets. Preserve the 131 targets, 92 short groups and fixed original evaluation history [0,5,7]. Compare against matched fixed-history controls, keeping the loss normalization fixed across histories. This tests sensitivity to the training origin within one trajectory. Reserve a separate region for later confirmation. No new execution issued.
 
 ## Transfer procedure
 
