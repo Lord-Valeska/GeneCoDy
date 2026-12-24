@@ -2,6 +2,9 @@
 
 Updated 2026-12-24 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+<!-- G09F6R awaiting return -->
+**G09F6R issued · P3 derivative and latent width comparison.** [Execution](./G09F6R/GeneCoDy_G09F6R_Execution_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_Execution_v1.zip.sha256) · [Plan](#g09f6r-derivative-and-latent-width)
+
 **G09F6Q reviewed · G09F6Q_FUNCTIONAL_FIT_PASS · retain single-start.** [Review](#g09f6q-review) · [Execution](./G09F6Q/GeneCoDy_G09F6Q_Execution_v1.zip) · [Return](./G09F6Q/GeneCoDy_G09F6Q_return_v1.zip) · [SHA-256](./G09F6Q/GeneCoDy_G09F6Q_return_v1.zip.sha256)
 
 **Functional Dynamics v2.0 candidate.2 · P3 with fixed Global history.** [Contract](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) · [Original decision and plan](#functional-dynamics-v20-candidate-and-g09f6q)
@@ -1199,6 +1202,21 @@ The paired held centered gain was +0.155597 pp (+0.155594 refined, mean envelope
 - Return commit [d1d0c5c](https://github.com/Lord-Valeska/GeneCoDy/commit/d1d0c5c857d4d2725dfe17863e3452de06b2f8d4) · 565,813 bytes · SHA-256 `7e2ab8e5ff8c375bdf1cb8aad1432179b7b5606698bbe034dccfb379838cbbf8`. Checked the ZIP, 41 manifest entries, all 24 execution files and the archived P3 aggregates. Candidate.2 SHA-256 `ee89e3f5cf51c2a9907205e1184e530f9ef05a39749a89a6fa63f5b866d87d54`.
 - One fresh fit on GPU 7 in 24,299 seconds. Rebuilt the Local draws and history rotation. All 2,000 optimizer calls returned, with 12 histories used 57 times and two used 58 times. Verified objective arithmetic, parameter chain and identical P3 prefix through 1,200 including both evaluation grids. First divergence at 1,201. Training and held forecast cells were disjoint (553 and 66). The ledger records held reads after training.
 - Checked 15 audits, maximum relative gradient discrepancy 0.239%. Matched both sampled-history audits on both grids within 0.001 pp. Verified the reported P3 replay checkpoint and parameter hashes against its archived snapshot and reproduced the fixed comparison from aggregate errors. Recomputed all paired directions and grid envelopes. Private weights and per-cell data stayed on the server. This review uses returned measurements and logs.
+
+## G09F6R derivative and latent width
+
+2026-12-24 · **Approved for execution.** [Execution](./G09F6R/GeneCoDy_G09F6R_Execution_v1.zip) · [P3 control](./G09F6P/GeneCoDy_G09F6P_P3_return_v1.zip) · [Candidate.2](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md). SHA-256 `d202222e14291bb46a7aa2674f83a7ac9c872226eeb5047225942f7b35f9cebd`.
+
+P3 achieved 17.966% centered skill on the uninterrupted training path. Its detrended residual skill was 2.350%. This experiment tests whether a signed addition to the expression derivative, more latent attributes, or their combination improves time variation and held forecasts. Preserve the frozen single origin, early0 targets, graph, metadata, solver, 2,000 updates and P3 losses. No identity embedding, latent speed change, checkpoint initialization or new control fit.
+
+| Arm | Latent attributes | Added rate | Parameters | Physical H100 |
+|---|---:|---|---:|---:|
+| Archived P3 | 4 | none | 12,076 | — |
+| R1 | 4 | u X Wv(h − h0) | 12,102 | 5 |
+| R2 | 8 | none | 12,936 | 6 |
+| R3 | 8 | u X Wv(h − h0) | 12,962 | 7 |
+
+Reserve GPU 4 for Chromocon. Run three fresh single-seed fits in parallel and wait for all optimizers to stop before held expression access. Compare each against P3, report both conditional contrasts and the interaction at the fixed endpoint. Require passing numerical checks, improved Global training centered and detrended skill, improved held Global centered skill and no resolved loss of raw Global or Local held MSESS for consideration. Report every tradeoff. The nine early0 forecasts remain a reused development region. No contract change, final evaluation or publication.
 
 ## Transfer procedure
 
