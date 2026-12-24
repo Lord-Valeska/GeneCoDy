@@ -1,9 +1,8 @@
 # GeneCoDy research state
 
-Updated 2026-12-24 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
+Updated 2026-12-25 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-<!-- G09F6S awaiting return -->
-**G09F6S issued · three latent time scale fits against R3.** [Execution](./G09F6S/GeneCoDy_G09F6S_Execution_v1.zip) · [SHA-256](./G09F6S/GeneCoDy_G09F6S_Execution_v1.zip.sha256) · [Decision and plan](#g09f6s-latent-time-scales)
+**G09F6S returned · G09F6S_FUNCTIONAL_FIT_PASS · review pending.** [Execution](./G09F6S/GeneCoDy_G09F6S_Execution_v1.zip) · [S1](./G09F6S/GeneCoDy_G09F6S_S1_return_v1.zip) · [SHA-256](./G09F6S/GeneCoDy_G09F6S_S1_return_v1.zip.sha256) · [S2](./G09F6S/GeneCoDy_G09F6S_S2_return_v1.zip) · [SHA-256](./G09F6S/GeneCoDy_G09F6S_S2_return_v1.zip.sha256) · [S3](./G09F6S/GeneCoDy_G09F6S_S3_return_v1.zip) · [SHA-256](./G09F6S/GeneCoDy_G09F6S_S3_return_v1.zip.sha256)
 
 **Functional Dynamics v2.0 candidate.4 · R3 approved.** [Contract](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) · [Contract checksum](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md.sha256)
 
