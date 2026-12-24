@@ -2,8 +2,7 @@
 
 Updated 2026-12-24 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-<!-- G09F6R awaiting return -->
-**G09F6R issued · P3 derivative and latent width comparison.** [Execution](./G09F6R/GeneCoDy_G09F6R_Execution_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_Execution_v1.zip.sha256) · [Plan](#g09f6r-derivative-and-latent-width)
+**G09F6R returned · G09F6R_FUNCTIONAL_FIT_PASS · review pending.** [Execution](./G09F6R/GeneCoDy_G09F6R_Execution_v1.zip) · [R1](./G09F6R/GeneCoDy_G09F6R_R1_return_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_R1_return_v1.zip.sha256) · [R2](./G09F6R/GeneCoDy_G09F6R_R2_return_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_R2_return_v1.zip.sha256) · [R3](./G09F6R/GeneCoDy_G09F6R_R3_return_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_R3_return_v1.zip.sha256)
 
 **G09F6Q reviewed · G09F6Q_FUNCTIONAL_FIT_PASS · retain single-start.** [Review](#g09f6q-review) · [Execution](./G09F6Q/GeneCoDy_G09F6Q_Execution_v1.zip) · [Return](./G09F6Q/GeneCoDy_G09F6Q_return_v1.zip) · [SHA-256](./G09F6Q/GeneCoDy_G09F6Q_return_v1.zip.sha256)
 
