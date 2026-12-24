@@ -2,11 +2,11 @@
 
 Updated 2026-12-24 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6R returned · G09F6R_FUNCTIONAL_FIT_PASS · review pending.** [Execution](./G09F6R/GeneCoDy_G09F6R_Execution_v1.zip) · [R1](./G09F6R/GeneCoDy_G09F6R_R1_return_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_R1_return_v1.zip.sha256) · [R2](./G09F6R/GeneCoDy_G09F6R_R2_return_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_R2_return_v1.zip.sha256) · [R3](./G09F6R/GeneCoDy_G09F6R_R3_return_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_R3_return_v1.zip.sha256)
+**G09F6R reviewed · G09F6R_FUNCTIONAL_FIT_PASS · retain P3.** [Review](#g09f6r-review) · [Execution](./G09F6R/GeneCoDy_G09F6R_Execution_v1.zip) · [R1](./G09F6R/GeneCoDy_G09F6R_R1_return_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_R1_return_v1.zip.sha256) · [R2](./G09F6R/GeneCoDy_G09F6R_R2_return_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_R2_return_v1.zip.sha256) · [R3](./G09F6R/GeneCoDy_G09F6R_R3_return_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_R3_return_v1.zip.sha256)
 
 **G09F6Q reviewed · G09F6Q_FUNCTIONAL_FIT_PASS · retain single-start.** [Review](#g09f6q-review) · [Execution](./G09F6Q/GeneCoDy_G09F6Q_Execution_v1.zip) · [Return](./G09F6Q/GeneCoDy_G09F6Q_return_v1.zip) · [SHA-256](./G09F6Q/GeneCoDy_G09F6Q_return_v1.zip.sha256)
 
-**Functional Dynamics v2.0 candidate.2 · P3 with fixed Global history.** [Contract](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) · [Original decision and plan](#functional-dynamics-v20-candidate-and-g09f6q)
+**Functional Dynamics v2.0 candidate.3 · P3, four latent attributes and fixed Global history.** [Contract](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) · [Original decision and plan](#functional-dynamics-v20-candidate-and-g09f6q)
 
 **G09F6P reviewed · G09F6P_FUNCTIONAL_FIT_PASS · lower raw held error, weaker Global motion for P4.** [Review](#g09f6p-review) · [Execution](./G09F6P/GeneCoDy_G09F6P_Execution_v1.zip) · [P2](./G09F6P/GeneCoDy_G09F6P_P2_return_v1.zip) · [SHA-256](./G09F6P/GeneCoDy_G09F6P_P2_return_v1.zip.sha256) · [P3](./G09F6P/GeneCoDy_G09F6P_P3_return_v1.zip) · [SHA-256](./G09F6P/GeneCoDy_G09F6P_P3_return_v1.zip.sha256) · [P4](./G09F6P/GeneCoDy_G09F6P_P4_return_v1.zip) · [SHA-256](./G09F6P/GeneCoDy_G09F6P_P4_return_v1.zip.sha256)
 
@@ -1159,7 +1159,7 @@ Contract SHA-256 `951d45969e4c0209a70185235522fa455a63d08fc6b5b40e08291cd3d61239
 
 ## G09F6Q review
 
-2026-12-24 · **G09F6Q_FUNCTIONAL_FIT_PASS. Retain P3 single-start.** [Candidate.2](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) · [Checksum](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md.sha256) · [Q return](./G09F6Q/GeneCoDy_G09F6Q_return_v1.zip) · [P3 control](./G09F6P/GeneCoDy_G09F6P_P3_return_v1.zip)
+2026-12-24 · **G09F6Q_FUNCTIONAL_FIT_PASS. Retain P3 single-start.** [Candidate.2](https://github.com/Lord-Valeska/GeneCoDy/blob/8afe17358d46af2ccf81306fe3c520d3952e2bb2/transfer/G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) · [Checksum](https://github.com/Lord-Valeska/GeneCoDy/blob/8afe17358d46af2ccf81306fe3c520d3952e2bb2/transfer/G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md.sha256) · [Q return](./G09F6Q/GeneCoDy_G09F6Q_return_v1.zip) · [P3 control](./G09F6P/GeneCoDy_G09F6P_P3_return_v1.zip)
 
 **Decision.** The fixed and paired held Global centered gains both exceeded solver variation. Raw held Local improved. Raw held Global fell by 1.741657 percentage points on the base grid and 1.741700 on the refined grid, against a combined grid difference of 0.000559. This fails the prespecified no-harm condition. Keep one fixed three-observation Global history per split, [0,5,7] for early0. Initialize the node once at the first observation and carry it continuously through 189. Local still samples six-point rows. No history selection or ensembling. No change to the P3 field, loss, optimizer or step count.
 
@@ -1204,7 +1204,7 @@ The paired held centered gain was +0.155597 pp (+0.155594 refined, mean envelope
 
 ## G09F6R derivative and latent width
 
-2026-12-24 · **Approved for execution.** [Execution](./G09F6R/GeneCoDy_G09F6R_Execution_v1.zip) · [P3 control](./G09F6P/GeneCoDy_G09F6P_P3_return_v1.zip) · [Candidate.2](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md). SHA-256 `d202222e14291bb46a7aa2674f83a7ac9c872226eeb5047225942f7b35f9cebd`.
+2026-12-24 · **Approved for execution.** [Execution](./G09F6R/GeneCoDy_G09F6R_Execution_v1.zip) · [P3 control](./G09F6P/GeneCoDy_G09F6P_P3_return_v1.zip) · [Candidate.2](https://github.com/Lord-Valeska/GeneCoDy/blob/8afe17358d46af2ccf81306fe3c520d3952e2bb2/transfer/G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md). SHA-256 `d202222e14291bb46a7aa2674f83a7ac9c872226eeb5047225942f7b35f9cebd`.
 
 P3 achieved 17.966% centered skill on the uninterrupted training path. Its detrended residual skill was 2.350%. This experiment tests whether a signed addition to the expression derivative, more latent attributes, or their combination improves time variation and held forecasts. Preserve the frozen single origin, early0 targets, graph, metadata, solver, 2,000 updates and P3 losses. No identity embedding, latent speed change, checkpoint initialization or new control fit.
 
@@ -1216,6 +1216,67 @@ P3 achieved 17.966% centered skill on the uninterrupted training path. Its detre
 | R3 | 8 | u X Wv(h − h0) | 12,962 | 7 |
 
 Reserve GPU 4 for Chromocon. Run three fresh single-seed fits in parallel and wait for all optimizers to stop before held expression access. Compare each against P3, report both conditional contrasts and the interaction at the fixed endpoint. Require passing numerical checks, improved Global training centered and detrended skill, improved held Global centered skill and no resolved loss of raw Global or Local held MSESS for consideration. Report every tradeoff. The nine early0 forecasts remain a reused development region. No contract change, final evaluation or publication.
+
+## G09F6R review
+
+2026-12-24 · **G09F6R_FUNCTIONAL_FIT_PASS for all three arms. Retain P3 in [candidate.3](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md).** [Contract checksum](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md.sha256) · [Issued plan](#g09f6r-derivative-and-latent-width) · [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/b8294171ed6b1a7e609ba35233e52a1306919bc6).
+
+**Decision.** Keep the shared node field, four latent attributes, original expression rate and fixed three-observation Global start. All three new arms reduced held Global centered skill relative to P3. R2 improved uninterrupted training fit but also lost raw held Global skill. R3 minimized both raw held errors. No arm passed every prespecified criterion. The original candidate remains the reference for continuous dynamics. Its held motion score is close to zero. No evidence of transfer across stages, no further training or official publication.
+
+### Step 2,000 on the same panels
+
+Every cell below gives MSESS / centered skill in percent, except the final two rows. Global uses one uninterrupted rollout from [0,5,7] through 189. Local uses the three observations of each row. B1 restarts inside training. These protocols use different persistence denominators.
+
+| Panel | P3, 4 | R1, 4 + direct | R2, 8 | R3, 8 + direct |
+|---|---:|---:|---:|---:|
+| Global training, 131 targets | 34.908 / 17.966 | 30.208 / 14.395 | 36.949 / 19.099 | 32.532 / 16.632 |
+| Global held, 9 targets | 18.601 / 0.638 | 19.157 / −0.278 | 18.329 / 0.466 | 22.854 / −0.163 |
+| Local training, 3,060 slots | 9.331 / 0.742 | 9.092 / 0.628 | 10.343 / 0.436 | 10.444 / 1.802 |
+| Local held, 9 slots | 4.141 / −2.471 | 8.033 / −3.180 | 4.185 / 1.936 | 9.469 / 1.418 |
+| B1 all55 | 16.308 / 3.051 | 18.087 / 2.956 | 9.981 / 1.145 | 19.398 / 4.639 |
+| B1 disjoint46 | 18.494 / 3.158 | 20.160 / 3.754 | 11.797 / 1.555 | 21.469 / 4.606 |
+| Short92 centered only | 0.197 | 0.113 | 0.132 | 0.172 |
+| Global training trend / detrended skill | 34.165 / 2.350 | 29.028 / 0.289 | 35.648 / 3.146 | 31.607 / 2.196 |
+
+### Effects of rate and width
+
+All differences below are percentage points. The final row is R3 − R2 − R1 + P3. All listed directions resolved on both grids by the prespecified solver rule. The test concerns numerical error only.
+
+| Contrast | Train Global centered | Train detrended | Held Global MSESS | Held Global centered | Held Local MSESS | Held Local centered |
+|---|---:|---:|---:|---:|---:|---:|
+| Direct at 4, R1 − P3 | −3.571 | −2.061 | +0.557 | −0.916 | +3.892 | −0.709 |
+| Direct at 8, R3 − R2 | −2.467 | −0.950 | +4.525 | −0.629 | +5.284 | −0.518 |
+| Width alone, R2 − P3 | +1.133 | +0.796 | −0.271 | −0.172 | +0.044 | +4.407 |
+| Width with direct, R3 − R1 | +2.237 | +1.908 | +3.697 | +0.115 | +1.436 | +4.599 |
+| Combined, R3 − P3 | −1.334 | −0.153 | +4.254 | −0.801 | +5.328 | +3.890 |
+| Interaction | +1.104 | +1.112 | +3.968 | +0.287 | +1.392 | +0.191 |
+
+- Adding the signed rate at either width reduced train Global MSESS by 4.700 and 4.417 pp, respectively. It improved raw held forecasts at both widths but weakened held Global and Local time variation. This comparison is specific to the trained u X Wv(h − h0) term and budget.
+- Widening improved train Global MSESS by 2.041 pp without the direct term and 2.324 pp with it. Held Local centered skill improved at both widths. Held Global centered skill depended on the direct term. The 0.115 pp improvement from R1 to R3 still left R3 below zero. R2 also lost B1 restart skill. The width change adds 860 parameters including the projections for the new coordinates.
+- The positive interaction was strongest on raw held Global. R3 gained 4.443 pp from mean expression and lost 0.190 pp from motion compared with P3, using unrounded components. Its held Global mean and motion contributions were 22.893 and −0.039 pp. Held Local gains were 4.230 and 1.098 pp. Local third-horizon MSESS with no shared context cells rose from 9.924% to 16.043%. These same nine correlated windows have different histories across protocols. The three horizons differ in both overlap and lead time.
+- At update 1,200 before any Global gradient, training Global centered scores were −14.084%, 1.108%, −63.593% and −11.684% in table order. Endpoint comparisons reflect the fixed training schedule. No snapshot selection.
+
+### Percentage interpretation and held forecasts
+
+MSESS is the percentage reduction in squared error against keeping the last observed expression constant. Subtracting it from 100 gives the remaining percentage of persistence error. Centered skill applies the same interpretation after removing per-gene time means. Its denominator is observed temporal variation. A negative score means residual error exceeds baseline. Temporal R² uses raw errors against the retrospective per-gene mean. Pearson Delta measures correlation and has no percentage accuracy interpretation.
+
+| Global held | RMSE CPM | Persistence error remaining | Centered error remaining | Temporal R² × 100 | Mean Pearson Delta | Local held RMSE CPM |
+|---|---:|---:|---:|---:|---:|---:|
+| P3 | 79.534 | 81.399% | 99.362% | −243.72% | 0.455 | 77.291 |
+| R1 | 79.262 | 80.843% | 100.278% | −241.37% | 0.459 | 75.706 |
+| R2 | 79.667 | 81.671% | 99.534% | −244.86% | 0.477 | 77.273 |
+| R3 | 77.428 | 77.146% | 100.163% | −225.76% | 0.489 | 75.112 |
+
+R3 reduced raw Global and Local held MSE relative to P3 by 5.226% and 5.558%. The reference for those two reductions is P3 itself. On the held Global panel detrended skill was −0.005%, −0.019%, +0.091% and −0.004% respectively. These results do not establish reliable nonlinear forecasts.
+
+### Independent checks
+
+- Verified all ZIPs against the supplied checksums, unique filenames, CRCs, all 42 manifest entries per return, all 23 execution files against issuance and the archived P3 evaluation reference. Candidate.3 SHA-256 `b3c9ba3ca4c6da54b52f8b06fa5aeb04f3ec3e376532220d26c5fbbb29c96ca9`.
+- Physical H100s 5, 6 and 7, 26,527 s cohort wall time. Rebuilt the sample schedule and checked starting digests, gradient access, 6,000 Adam start/return pairs, loss and learning rate arithmetic, snapshot chains, 39 diagnostic probes and 45 audits. The reported peak relative gradient differences were 0.1101%, 0.4197% and 0.8042%. Largest frozen state discrepancy was 0.000133. Global and short audit replay differed by less than 7e−14 pp.
+- The barrier and ledgers record completion of optimization before held reads. The reconstructed training and forecast sets have 553 and 66 cells with no intersection. Recomputed scores from aggregate errors, mean/motion contributions, trend decomposition and 540 two-grid metric contrasts. R2's held Global centered loss of 0.17173 pp exceeds its 0.000171 pp solver envelope. No independent rerun on private RNA or checkpoints. One seed, one reused development fold.
+- [R1](./G09F6R/GeneCoDy_G09F6R_R1_return_v1.zip) · 578,825 bytes · `cd66855d8fed090324a7945a9fc6bdd5d551787518a5b7c372e7b3146c818bd3`
+- [R2](./G09F6R/GeneCoDy_G09F6R_R2_return_v1.zip) · 555,999 bytes · `f6668a904406f2493edb436270612e2bcd129788af831216d2f6d550e6fef145`
+- [R3](./G09F6R/GeneCoDy_G09F6R_R3_return_v1.zip) · 578,935 bytes · `8fc31fa9afdba0c5e4f1287f5517c89751e0f27bbd19766f09739b23cc9595ff`
 
 ## Transfer procedure
 

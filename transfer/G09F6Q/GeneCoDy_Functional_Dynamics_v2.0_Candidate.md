@@ -1,6 +1,6 @@
 # GeneCoDy · Functional Dynamics v2.0 候选合同
 
-2026-12-24 · 研究负责人批准的机制候选 **G09F6P / P3** · 版本 v2.0-candidate.2
+2026-12-24 · 研究负责人批准的机制候选 **G09F6P / P3** · 版本 v2.0-candidate.3
 
 **适用范围**　本合同规定功能网络内部的连续动力学、历史编码、训练和评价。保留的模型模块共 12,076 个可训练标量。冻结的是设计，训练时所有参数均参与优化。正式发布前，main 的 v1.0 合同继续有效。本文件不批准跨网络耦合、结构网络改动或任何生产权重替换。
 
@@ -10,12 +10,12 @@
 |---|---|---|
 | 输入 | 沿用官方 2,000 基因功能图、M3 和秩时钟 | 训练和推断使用同一基因顺序、量纲和真实时间间隔 |
 | 节点 | 每个基因有一个五维动态状态，表达量和四个有符号隐属性共同演化 | 三点历史初始化，整段连续积分，不设置每条轨迹的自由隐变量 |
-| 向量场 | 采用 P3 的共享节点更新 | 五个导数共用隐层，表达量输出遵守非负和总量约束 |
+| 向量场 | 保留 P3 的共享节点更新及 4 维隐属性，不加入 G09F6R 的直接速度项 | R2 改善整条训练轨迹的拟合，R3 降低原始预测误差，三组均未提高 Global held-out 时间变化得分 |
 | 训练 | Local 与 Global 最终为 25% / 75%，Local 中心化退火，Global 中心化固定 50% | 关闭多尺度损失。短区间只做评价 |
 | Global 起始历史 | 固定单起点，early0 训练与 Global 主评价均用 [0,5,7] | G09F6Q 轮换起点提高了跨起点平均表现，但固定起点的 Global held-out MSESS 下降 1.742 个百分点 |
 | 定稿 | 机制和起点策略已选定，保留时段的最终评价尚未执行 | 评价时不重新选结构、权重或 checkpoint。正式发布须研究负责人另行批准 |
 
-P3 是机制选择。P4 在本轮原始 held-out MSESS 上最优，P2 在 held-out Global centered skill 上最优。P4 对 P2 支持共享更新在多尺度条件下的 Local 收益，P4 对 P3 的短区间 centered skill 只提高约 0.030 个百分点。缺少 P1，不能分离完整交互效应。选择 P3 保留共享更新，并减少一项训练目标。当前结果还无法确认跨阶段的生物动力学。
+G09F6P 选定 P3。P4 在该轮原始 held-out MSESS 上最优，P2 在 held-out Global centered skill 上最优。P4 对 P2 支持共享更新在多尺度条件下的 Local 收益，P4 对 P3 的短区间 centered skill 只提高约 0.030 个百分点。缺少 P1，不能分离完整交互效应。选择 P3 保留共享更新，并减少一项训练目标。当前结果还无法确认跨阶段的生物动力学。
 
 ## 2. 输入及时间轴
 
@@ -144,10 +144,24 @@ $$
 
 报告 $100(1-R)$ 的 MSESS、$100(1-Q)$ 的 centered skill、RMSE 与时间 $R^2$。Local 面板合并分子和分母后再相除。连续面板另报告均值和时间变化对 MSESS 的贡献，以及相对预测自身逐基因线性投影的非线性收益。不同历史的 persistence 分母不同，不直接以 MSESS 高低比较 Local 和 Global。
 
+### 百分比的判读
+
+在相同面板并列列出技能分数和剩余误差。对分数 $S$，距满分的差为 $100-S$ 个百分点，数值上也就是该指标对应的基线平方误差还剩百分之多少。完美预测为 100%，与基线持平为 0%，比基线差允许得负分。不得截断负值，或称作逐点预测准确率。
+
+| 量 | 100% 满分的含义 | 剩余误差 |
+|---|---|---|
+| MSESS | 原始表达量预测完全正确 | $100R_T$%，分母是保持最后一次历史观测不变的平方误差 |
+| centered skill | 每个基因的时间变化完全正确，允许固定偏移 | $100Q_T$%，分母是实际时间变化的平方和 |
+| 时间 $R^2$ 乘 100 | 原始表达量预测完全正确 | $100\sum e^2/\sum(\mathcal C_T X)^2$%，参照的是事后拟合的逐基因均值 |
+
+连续面板另报告去趋势得分。用相同目标时点上的常数和秩时钟张成线性空间，令 $\Pi$ 表示逐基因最小二乘投影。去趋势得分为 $100[1-\|(I-\Pi)e\|^2/\|(I-\Pi)X\|^2]$，分母为零时不定义。该分数衡量偏离直线的变化拟合程度，其中也包含采样波动。Pearson Delta 仍按相关系数报告。三者的误差分母不同。比较两个模型时，另以 $100(1-\mathrm{SSE}_{新}/\mathrm{SSE}_{旧})$ 表示同一目标上的相对误差降幅。
+
 ## 7. 依据与版本管理
 
 - [P3 所属执行包](https://github.com/Lord-Valeska/GeneCoDy/raw/1a4f8a1f31798680a5a64b3d49f26acd5b1f0495/transfer/G09F6P/GeneCoDy_G09F6P_Execution_v1.zip) 中的 field.py、config.json、pins.json、schedule.json 和 P3 分支是实现依据。field.py 的 SHA-256 为 `3aae49f9c333700db07ede1eb141c3efd6a79e4ecb98568cda4fe5524c77673a`。
 - [P3 返回包](https://github.com/Lord-Valeska/GeneCoDy/raw/92465ecef9ab6d7d62e6cccd029d996cfe3a2437/transfer/G09F6P/GeneCoDy_G09F6P_P3_return_v1.zip) 和[独立验收记录](https://github.com/Lord-Valeska/GeneCoDy/blob/3d1cf9a8ed0997735557f5c5aa7af769e39a063d/transfer/research_state.md#g09f6p-review)给出单次开发基线。Global held-out 的 MSESS 为 18.601%，centered skill 为 0.638%。Local held-out 分别为 4.141% 和 −2.471%。这些相关窗口已用于模型选择。
 - v2.0-candidate.2 相对[执行前的 candidate.1](https://github.com/Lord-Valeska/GeneCoDy/blob/7be6daad5220a1794ff3163fd728eb676a00bf38/transfer/G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md)只确定 Global 起始历史策略。模型、历史编码、Local 抽样、损失及数值门不变。[Q 验收记录](../research_state.md#g09f6q-review)及[返回包](./GeneCoDy_G09F6Q_return_v1.zip)记录了决策依据。执行包保留原版合同。
 - 轮换训练在 14 组配对历史中使 held_global9 的平均 centered skill 从 0.450% 升至 0.606%，其中 13 组提高。固定起点也从 0.638% 升至 0.686%，但原始 MSESS 从 18.601% 降至 16.859%，未通过预设的两项原始 held-out MSESS 均不得下降的条件。单个种子、同一组九个相关窗口只支持开发决策。
+- v2.0-candidate.3 在 [candidate.2](https://github.com/Lord-Valeska/GeneCoDy/blob/8afe17358d46af2ccf81306fe3c520d3952e2bb2/transfer/G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) 的基础上记录 [G09F6R 验收结论](../research_state.md#g09f6r-review)，补充百分比报告口径。保留 P3 的 12,076 个参数、四维隐属性、固定三点历史、原导数、训练和数值门。执行前的 [R 方案](../G09F6R/GeneCoDy_G09F6R_Execution_v1.zip) 及其内置合同保持原样。
+- 在 2,000 步的固定终点，R2 的训练 centered skill 从 17.966% 提高到 19.099%，去趋势得分从 2.350% 提高到 3.146%，但 Global held-out 的 centered skill 从 0.638% 降至 0.466%，MSESS 从 18.601% 降至 18.329%。R3 的 Global 和 Local held-out MSESS 最好，分别为 22.854% 和 9.469%，但 Global held-out centered skill 为 −0.163%。R1 为 −0.278%。所有新增方案均未满足预设采纳条件。P3 的 Global held-out 时间变化误差仍有基线的 99.362%，跨阶段连续动力学尚未得到验证。
 - 未来版本必须列出改变的条款、对照、验收证据和负责人决定。实验未确认时保留本版参考机制。跨网络项须在后续耦合合同中独立定义，功能网络内部项保持可单独调用。
