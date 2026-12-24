@@ -2,11 +2,14 @@
 
 Updated 2026-12-24 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6R reviewed · G09F6R_FUNCTIONAL_FIT_PASS · retain P3.** [Review](#g09f6r-review) · [Execution](./G09F6R/GeneCoDy_G09F6R_Execution_v1.zip) · [R1](./G09F6R/GeneCoDy_G09F6R_R1_return_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_R1_return_v1.zip.sha256) · [R2](./G09F6R/GeneCoDy_G09F6R_R2_return_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_R2_return_v1.zip.sha256) · [R3](./G09F6R/GeneCoDy_G09F6R_R3_return_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_R3_return_v1.zip.sha256)
+<!-- G09F6S awaiting return -->
+**G09F6S issued · three latent time scale fits against R3.** [Execution](./G09F6S/GeneCoDy_G09F6S_Execution_v1.zip) · [SHA-256](./G09F6S/GeneCoDy_G09F6S_Execution_v1.zip.sha256) · [Decision and plan](#g09f6s-latent-time-scales)
+
+**Functional Dynamics v2.0 candidate.4 · R3 approved.** [Contract](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) · [Contract checksum](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md.sha256)
+
+**G09F6R reviewed · G09F6R_FUNCTIONAL_FIT_PASS · P3 under the original criteria.** [Review](#g09f6r-review) · [Execution](./G09F6R/GeneCoDy_G09F6R_Execution_v1.zip) · [R1](./G09F6R/GeneCoDy_G09F6R_R1_return_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_R1_return_v1.zip.sha256) · [R2](./G09F6R/GeneCoDy_G09F6R_R2_return_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_R2_return_v1.zip.sha256) · [R3](./G09F6R/GeneCoDy_G09F6R_R3_return_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_R3_return_v1.zip.sha256)
 
 **G09F6Q reviewed · G09F6Q_FUNCTIONAL_FIT_PASS · retain single-start.** [Review](#g09f6q-review) · [Execution](./G09F6Q/GeneCoDy_G09F6Q_Execution_v1.zip) · [Return](./G09F6Q/GeneCoDy_G09F6Q_return_v1.zip) · [SHA-256](./G09F6Q/GeneCoDy_G09F6Q_return_v1.zip.sha256)
-
-**Functional Dynamics v2.0 candidate.3 · P3, four latent attributes and fixed Global history.** [Contract](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) · [Original decision and plan](#functional-dynamics-v20-candidate-and-g09f6q)
 
 **G09F6P reviewed · G09F6P_FUNCTIONAL_FIT_PASS · lower raw held error, weaker Global motion for P4.** [Review](#g09f6p-review) · [Execution](./G09F6P/GeneCoDy_G09F6P_Execution_v1.zip) · [P2](./G09F6P/GeneCoDy_G09F6P_P2_return_v1.zip) · [SHA-256](./G09F6P/GeneCoDy_G09F6P_P2_return_v1.zip.sha256) · [P3](./G09F6P/GeneCoDy_G09F6P_P3_return_v1.zip) · [SHA-256](./G09F6P/GeneCoDy_G09F6P_P3_return_v1.zip.sha256) · [P4](./G09F6P/GeneCoDy_G09F6P_P4_return_v1.zip) · [SHA-256](./G09F6P/GeneCoDy_G09F6P_P4_return_v1.zip.sha256)
 
@@ -1219,9 +1222,9 @@ Reserve GPU 4 for Chromocon. Run three fresh single-seed fits in parallel and wa
 
 ## G09F6R review
 
-2026-12-24 · **G09F6R_FUNCTIONAL_FIT_PASS for all three arms. Retain P3 in [candidate.3](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md).** [Contract checksum](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md.sha256) · [Issued plan](#g09f6r-derivative-and-latent-width) · [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/b8294171ed6b1a7e609ba35233e52a1306919bc6).
+2026-12-24 · **G09F6R_FUNCTIONAL_FIT_PASS for all three arms. Retain P3 in [candidate.3](https://github.com/Lord-Valeska/GeneCoDy/blob/7ac5fd7966fc102ac79e72b97cd7cfac1436a907/transfer/G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md).** [Contract checksum](https://github.com/Lord-Valeska/GeneCoDy/blob/7ac5fd7966fc102ac79e72b97cd7cfac1436a907/transfer/G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md.sha256) · [Issued plan](#g09f6r-derivative-and-latent-width) · [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/b8294171ed6b1a7e609ba35233e52a1306919bc6).
 
-**Decision.** Keep the shared node field, four latent attributes, original expression rate and fixed three-observation Global start. All three new arms reduced held Global centered skill relative to P3. R2 improved uninterrupted training fit but also lost raw held Global skill. R3 minimized both raw held errors. No arm passed every prespecified criterion. The original candidate remains the reference for continuous dynamics. Its held motion score is close to zero. No evidence of transfer across stages, no further training or official publication.
+**Original decision, superseded by the [owner’s R3 selection](#g09f6s-latent-time-scales).** Keep the shared node field, four latent attributes, original expression rate and fixed three-observation Global start. All three new arms reduced held Global centered skill relative to P3. R2 improved uninterrupted training fit but also lost raw held Global skill. R3 minimized both raw held errors. No arm passed every prespecified criterion. The original candidate remains the reference for continuous dynamics. Its held motion score is close to zero. No evidence of transfer across stages, no further training or official publication.
 
 ### Step 2,000 on the same panels
 
@@ -1277,6 +1280,24 @@ R3 reduced raw Global and Local held MSE relative to P3 by 5.226% and 5.558%. Th
 - [R1](./G09F6R/GeneCoDy_G09F6R_R1_return_v1.zip) · 578,825 bytes · `cd66855d8fed090324a7945a9fc6bdd5d551787518a5b7c372e7b3146c818bd3`
 - [R2](./G09F6R/GeneCoDy_G09F6R_R2_return_v1.zip) · 555,999 bytes · `f6668a904406f2493edb436270612e2bcd129788af831216d2f6d550e6fef145`
 - [R3](./G09F6R/GeneCoDy_G09F6R_R3_return_v1.zip) · 578,935 bytes · `8fc31fa9afdba0c5e4f1287f5517c89751e0f27bbd19766f09739b23cc9595ff`
+
+## G09F6S latent time scales
+
+2026-12-24 · **Owner decision.** [Candidate.4](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) adopts **G09F6R R3**. Keep the fixed [0,5,7] early0 Global history, shared node update, eight latent attributes, signed expression correction u X Wv(h − h0), 12,962 parameters and existing losses. The standing R3 multiplier is one. Official v1.0 and main remain unchanged.
+
+The owner revised the selection priorities after R. The historical review and its prespecified outcome remain available above. Relative to P3, R3 reduced held Global and Local MSE by 5.23% and 5.56%. Its Global training fit was weaker (32.532% versus 34.908%). On the nine held targets, 76.318% of persistence energy came from displacement to the regional mean. Shift skill rose from 24.175% to 29.997%, while centered skill fell from 0.638% to −0.163%. R3 is a development candidate. Confirmation on other time regions remains open.
+
+**Two primary scores from S onward.** Report Global held-out and uninterrupted training MSESS separately, together with percentages of baseline error remaining. For [archived R3](./G09F6R/GeneCoDy_G09F6R_R3_return_v1.zip) these are 22.854% and 32.532%, leaving 77.146% and 67.468%. Both must resolve upward to claim a joint gain. Report tradeoffs explicitly. Keep shift, centered, detrended, Local and B1 measures visible. Report the reconstructed history endpoint and actual integrated change after window 7 for the new arms only. Never fill unavailable historical scores.
+
+| Arm | Multiplier on the full latent derivative | Parameters | Physical GPU |
+|---|---|---:|---:|
+| S1 | 6.25 uniformly | 12,962 | 5 |
+| S2 | 1, 1, 4, 4, 4, 4, 16, 16 | 12,962 | 6 |
+| S3 | S2 values times 2 raised to tanh(Wα h), zero-initialized bias-free gate | 13,170 | 7 |
+
+GPU 4 stays available to Chromocon. Three parallel fresh fits use one matched seed, 2,000 updates, the same 198/396 step grids and gates. All optimization ends before held reads. Compare each arm with R3 and each pair within S. Report realized speed summaries. No automatic adoption or follow-up execution.
+
+[Execution](./G09F6S/GeneCoDy_G09F6S_Execution_v1.zip) SHA-256 `d4cf6441919800a57413a41b3f5c21ffb5a8d34282a6dd9f0bd4acd0ac72aab4`. Contract SHA-256 `9289693f8eaf956e3bcabf6cea6096dacd672cd00492ddc85f2602fc8b39f77b`.
 
 ## Transfer procedure
 
