@@ -2,11 +2,11 @@
 
 Updated 2026-12-25 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6T returned · G09F6T_INCOMPLETE · review pending.** [Execution](./G09F6T/GeneCoDy_G09F6T_Execution_v1.zip) · [T1](./G09F6T/GeneCoDy_G09F6T_T1_return_v1.zip) · [SHA-256](./G09F6T/GeneCoDy_G09F6T_T1_return_v1.zip.sha256) · [T2](./G09F6T/GeneCoDy_G09F6T_T2_return_v1.zip) · [SHA-256](./G09F6T/GeneCoDy_G09F6T_T2_return_v1.zip.sha256) · [T3](./G09F6T/GeneCoDy_G09F6T_T3_return_v1.zip) · [SHA-256](./G09F6T/GeneCoDy_G09F6T_T3_return_v1.zip.sha256)
+**G09F6T reviewed · G09F6T_INCOMPLETE · T3 selected, T2 blocked.** [Review](./G09F6T/G09F6T_Review_CN.md) · [Execution](./G09F6T/GeneCoDy_G09F6T_Execution_v1.zip) · [T1](./G09F6T/GeneCoDy_G09F6T_T1_return_v1.zip) · [SHA-256](./G09F6T/GeneCoDy_G09F6T_T1_return_v1.zip.sha256) · [T2](./G09F6T/GeneCoDy_G09F6T_T2_return_v1.zip) · [SHA-256](./G09F6T/GeneCoDy_G09F6T_T2_return_v1.zip.sha256) · [T3](./G09F6T/GeneCoDy_G09F6T_T3_return_v1.zip) · [SHA-256](./G09F6T/GeneCoDy_G09F6T_T3_return_v1.zip.sha256)
 
 **G09F6S reviewed · G09F6S_FUNCTIONAL_FIT_PASS · S3 selected with a tradeoff.** [Review](./G09F6S/G09F6S_Review_CN.md) · [Execution](./G09F6S/GeneCoDy_G09F6S_Execution_v1.zip) · [S1](./G09F6S/GeneCoDy_G09F6S_S1_return_v1.zip) · [SHA-256](./G09F6S/GeneCoDy_G09F6S_S1_return_v1.zip.sha256) · [S2](./G09F6S/GeneCoDy_G09F6S_S2_return_v1.zip) · [SHA-256](./G09F6S/GeneCoDy_G09F6S_S2_return_v1.zip.sha256) · [S3](./G09F6S/GeneCoDy_G09F6S_S3_return_v1.zip) · [SHA-256](./G09F6S/GeneCoDy_G09F6S_S3_return_v1.zip.sha256)
 
-**Functional Dynamics v2.0 candidate.5 · R3 field with S3 latent rates.** [Contract](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) · [Contract checksum](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md.sha256)
+**Functional Dynamics v2.0 candidate.6 · T3 node dynamics with S3 rates.** [Contract](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) · [Contract checksum](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md.sha256)
 
 **G09F6R reviewed · G09F6R_FUNCTIONAL_FIT_PASS · P3 under the original criteria.** [Review](#g09f6r-review) · [Execution](./G09F6R/GeneCoDy_G09F6R_Execution_v1.zip) · [R1](./G09F6R/GeneCoDy_G09F6R_R1_return_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_R1_return_v1.zip.sha256) · [R2](./G09F6R/GeneCoDy_G09F6R_R2_return_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_R2_return_v1.zip.sha256) · [R3](./G09F6R/GeneCoDy_G09F6R_R3_return_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_R3_return_v1.zip.sha256)
 
@@ -1324,6 +1324,21 @@ All three are tradeoffs versus R3. Adopt S3 as the provisional time-scale choice
 | T3 | 54 → 256 → 256 | 95,982 | 7 |
 
 GPU 4 reserved for Chromocon. The widths include the corresponding four head input changes. S3 speeds, graph messages, state size, single-start schedule, gates and losses stay fixed. One fresh matched seed per arm. Both Global endpoints at update 2,000 determine the comparison to S3. Check each against R3 separately, especially the 22.854% held benchmark. Also compare all three T pairs on both grids and both snapshots. No global readout or coupling. Do not adopt on training gains alone.
+
+## G09F6T review
+
+2026-12-25 · [Full review](./G09F6T/G09F6T_Review_CN.md) · [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/d4b960e563c7373e8f28c7e95a05a556b46cea62) · [Candidate.6](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) SHA-256 `a9e8c8aaba7d44f31fcde4b3e1b76d5628e7e2b452d07a62d28c76f54616e505`. No change to main. No retry or additional experiment started.
+
+The cohort remains incomplete. T1 and T3 each passed 2,000 updates, both frozen evaluations and all 15 audits. T2 completed 1,487 updates and 11 audits. It stopped during the next forward solve at the aggregate RK4 admissibility check. No held read or score for T2. The returned ledger does not isolate the violation or path. T1 and T3 scored after the optimization barrier. Verified execution identity, all three returns, 5,487 optimizer steps and 750 score comparisons across two grids and snapshots.
+
+| Arm | Global held MSESS | Global train MSESS | Held centered | Train centered | Local held MSESS | B1 disjoint46 |
+|---|---:|---:|---:|---:|---:|---:|
+| R3 | 22.854% | 32.532% | −0.163% | 16.632% | 9.469% | 21.469% |
+| S3 | 22.208% | 39.538% | −0.143% | 22.114% | 14.557% | 21.583% |
+| T1 | 21.911% | 39.886% | 0.106% | 22.512% | 14.222% | 22.195% |
+| T3 | 25.107% | 58.211% | 1.225% | 41.466% | 11.303% | 15.440% |
+
+Select T3 under the prespecified two Global endpoints. The 54→256→256 trunk and its heads total 95,982 parameters with the rest of the model. Relative to S3, squared error fell 30.88% on training and 3.73% on Global held targets. Held MSESS improved 2.253 pp over R3. Of the 2.899 pp gain over S3, 2.575 pp comes from displacement to the held mean and 0.324 pp from within-region variation. Held detrended skill is still only 0.026%. Local held and B1 reinitialization weakened. Keep S3 as a comparator. T2's missing endpoint prevents separate attribution to depth and width. One seed on reused early0 supports a development choice only. Confirm performance in other prespecified time regions before release.
 
 ## Transfer procedure
 
