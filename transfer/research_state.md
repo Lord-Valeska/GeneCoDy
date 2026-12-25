@@ -2,8 +2,7 @@
 
 Updated 2026-12-25 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-<!-- G09F6T awaiting return -->
-**G09F6T issued · node capacity study prepared for operator launch.** [Execution](./G09F6T/GeneCoDy_G09F6T_Execution_v1.zip) · [SHA-256](./G09F6T/GeneCoDy_G09F6T_Execution_v1.zip.sha256) · [Design](#g09f6t-node-capacity)
+**G09F6T returned · G09F6T_INCOMPLETE · review pending.** [Execution](./G09F6T/GeneCoDy_G09F6T_Execution_v1.zip) · [T1](./G09F6T/GeneCoDy_G09F6T_T1_return_v1.zip) · [SHA-256](./G09F6T/GeneCoDy_G09F6T_T1_return_v1.zip.sha256) · [T2](./G09F6T/GeneCoDy_G09F6T_T2_return_v1.zip) · [SHA-256](./G09F6T/GeneCoDy_G09F6T_T2_return_v1.zip.sha256) · [T3](./G09F6T/GeneCoDy_G09F6T_T3_return_v1.zip) · [SHA-256](./G09F6T/GeneCoDy_G09F6T_T3_return_v1.zip.sha256)
 
 **G09F6S reviewed · G09F6S_FUNCTIONAL_FIT_PASS · S3 selected with a tradeoff.** [Review](./G09F6S/G09F6S_Review_CN.md) · [Execution](./G09F6S/GeneCoDy_G09F6S_Execution_v1.zip) · [S1](./G09F6S/GeneCoDy_G09F6S_S1_return_v1.zip) · [SHA-256](./G09F6S/GeneCoDy_G09F6S_S1_return_v1.zip.sha256) · [S2](./G09F6S/GeneCoDy_G09F6S_S2_return_v1.zip) · [SHA-256](./G09F6S/GeneCoDy_G09F6S_S2_return_v1.zip.sha256) · [S3](./G09F6S/GeneCoDy_G09F6S_S3_return_v1.zip) · [SHA-256](./G09F6S/GeneCoDy_G09F6S_S3_return_v1.zip.sha256)
 
