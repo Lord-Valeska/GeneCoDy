@@ -1,8 +1,8 @@
 # GeneCoDy · Functional Dynamics v2.0 候选合同
 
-2026-12-24 · 研究负责人批准的机制候选 **G09F6R / R3** · 版本 v2.0-candidate.4
+2026-12-25 · 机制候选 **R3 节点向量场 + S3 自适应多时间尺度** · 版本 v2.0-candidate.5
 
-**适用范围**　本合同规定功能网络内部的连续动力学、历史编码、训练和评价。保留的模型模块共 12,962 个可训练标量。冻结的是设计，训练时所有参数均参与优化。正式发布前，main 的 v1.0 合同继续有效。本文件不批准跨网络耦合、结构网络改动或任何生产权重替换。
+**适用范围**　本合同规定功能网络内部的连续动力学、历史编码、训练和评价。保留的模型模块共 13,170 个可训练标量。冻结的是设计，训练时所有参数均参与优化。正式发布前，main 的 v1.0 合同继续有效。本文件不批准跨网络耦合、结构网络改动或任何生产权重替换。
 
 ## 1. 决策与边界
 
@@ -11,12 +11,13 @@
 | 输入 | 沿用官方 2,000 基因功能图、M3 和秩时钟 | 训练和推断使用同一基因顺序、量纲和真实时间间隔 |
 | 节点 | 每个基因有一个九维动态状态，表达量和八个有符号隐属性共同演化 | 三点历史初始化，整段连续积分，不设置每条轨迹的自由隐变量 |
 | 向量场 | R3 共享节点更新，保留直接速度项 | 8 维隐属性和表达量共同决定有向消息。无基因身份嵌入 |
+| 隐属性速度 | S3 以固定多尺度为基础，按当前节点表示调节八个倍率 | 选择包含取舍。保留 R3 为固定单速率的预测对照 |
 | 主指标 | Global held-out MSESS 和 Global 训练 MSESS | 分别报告跨保留区间的状态预测和整条路径拟合。保留区间内部的 centered skill 单列 |
 | 训练 | Local 与 Global 最终为 25% / 75%，Local 中心化退火，Global 中心化固定 50% | 关闭多尺度损失。短区间只做评价 |
 | Global 起始历史 | 固定单起点，early0 训练与 Global 主评价均用 [0,5,7] | G09F6Q 轮换起点提高了跨起点平均表现，但固定起点的 Global held-out MSESS 下降 1.742 个百分点 |
 | 定稿 | 机制和起点策略已选定，保留时段的最终评价尚未执行 | 评价时不重新选结构、权重或 checkpoint。正式发布须研究负责人另行批准 |
 
-研究负责人在 G09F6R 验收后批准 R3 为机制候选。P3 按当时标准保留的结论照录在版本历史中。新标准从 G09F6S 开始使用。R3 在 early0 降低了 Global 和 Local 的验证误差，但其整条训练路径拟合较 P3 弱，验证区间内部的变化也未得到可靠复现。选择 R3 作为研究基线仍需在其他预留时段确认。
+本版只改变隐属性导数的时间尺度。沿用 candidate.4 的双主指标、训练与数值门。G09F6S 三组相对 R3 均为 `tradeoff`。选 S3 作为下一轮容量实验的基线，理由是连续训练拟合和近历史预测明显改善，且其 Global 验证损失在三组中最小。R3 仍有最高的 Global 验证 MSESS。保留该对照，后续不得把只超过 S3 的分数说成超过 R3。T 的宽度和深度仍处于研究阶段。
 
 ## 2. 输入及时间轴
 
@@ -90,14 +91,21 @@ $$
 \frac{dX_i}{ds}=u A_i\exp(\eta_{i1})-X_i B_i\exp(\eta_{i2})+u X_i g_i,
 $$
 $$
-\frac{dY_i}{ds}=\tanh L_Y(h_i)-\operatorname{softplus}(\lambda)\odot Y_i .
+\frac{dY_i}{ds}=\alpha_i\odot\left[\tanh L_Y(h_i)-\operatorname{softplus}(\lambda)\odot Y_i\right].
 $$
 
-$L_X$ 输出两个速率修正，$L_Y$ 输出八个驱动。$\lambda$ 为跨基因共享的八个可训练原始阻尼参数。两次隐层计算、两次 $L_X$ 计算分别共享权重。$W_v$ 为无偏置的 $1\times26$ 线性映射，输出有符号速率，参考分支与实际分支在每次求导时使用相同的表达和静态信息。直接项仅由当前状态和图决定，不需要 RNA velocity 数据。先计算原生内禀、自环和非自环项，再用 expm1 累加两项修正，最后加 $u X_i g_i$。候选 R3 的隐属性速度倍率恒为 1。G09F6S 只按其执行规范测试该倍率的变化，验收前不纳入候选。
+$$
+a=(1,1,4,4,4,4,16,16),\qquad
+\alpha_i=a\odot 2^{\tanh(W_\alpha h_i)}.
+$$
+
+$L_X$ 输出两个速率修正，$L_Y$ 输出八个驱动。$\lambda$ 为跨基因共享的八个可训练原始阻尼参数。两次隐层计算、两次 $L_X$ 计算分别共享权重。$W_v$ 为无偏置的 $1\times26$ 线性映射，输出有符号速率，参考分支与实际分支在每次求导时使用相同的表达和静态信息。直接项仅由当前状态和图决定，不需要 RNA velocity 数据。先计算原生内禀、自环和非自环项，再用 expm1 累加两项修正，最后加 $u X_i g_i$。
+
+$W_\alpha\in\mathbb R^{8\times26}$ 是无偏置、跨基因共享的线性映射。每个 RK4 阶段以当前 $h_i$ 重算八个速度倍率，逐通道范围为 $[a_k/2,2a_k]$。速度同时乘在驱动和阻尼上，不缩放表达导数或时钟。给定冻结驱动与倍率，被动半衰期为 $\log(2)/(\alpha_{ik}\operatorname{softplus}(\lambda_k))$，以秩时钟为单位。它不代表真实时间中的生物半衰期。门的梯度经隐属性积分影响后续表达。
 
 新增项在 $X_i=0$ 或 $u=0$ 时为零。在 $X_i=0$ 且总量合法时，表达导数非负。在总量达到 $C$ 时，所有表达导数非正。连续场具有对应的边界方向约束。离散积分每个阶段仍需检查，不得裁剪状态来掩盖越界。
 
-## 5. R3 训练定义
+## 5. S3 训练定义
 
 训练行是严格递增的六个窗口，前三个为历史，后三个为目标。令 $e=\hat X-X$，$\mathcal C_T$ 为沿目标时间轴对每个基因分别减均值的算子。所有误差在原始 CPM 上用 FP64 汇总。
 
@@ -126,6 +134,8 @@ $$
 - 首先使用 P3 的初始化次序。原生模块、历史与隐变量模块、共享更新层、Local 采样的随机流分别为 31200、61200、61201、61202，属于一次训练。隐属性边映射、表达速率输出头及阻尼原始参数初值为零。初始表达导数必须与原生场一致。P3 完整初始参数摘要为 `7b21fd2c58a2283fccef53bf3fbd3c6a32bb279416d12b038ca62875d9c16805`。
 
 - 从上述初始参数扩展为 R3。固定随机流 61204，在 32→8 的编码器末层、54→26 的共享层和 26→8 的驱动层保留原四维对应的行列，将原元数据与消息列顺移四位。新权重按 R3 顺序以增益 0.1 的 Xavier 均匀初始化，新偏置、16→64 隐属性边投影、原始阻尼及直接速度头初始值均为零。R3 完整初始参数摘要为 `cfe10e6655473eb04337562d354b2bd83059539b0beaadd0a9ff55e0ce0349bd`。只复现初始化，不加载训练权重。
+
+- 校验 R3 后追加速度门，208 个权重初始化为零，起始倍率等于固定 S2。S3 初始参数摘要为 `0a905350f490f3c13d45c25c6d736fff29e48d6cd492951495be06ae5179fa96`。门作为独立参数组参加反向一致性审计，第二次更新须有非零梯度。两次冻结评价均在两网格的 131 个训练预测状态上报告各通道倍率均值、时间标准差的跨基因均方根和合并的被动半衰期分位数。
 
 ## 6. 数值门与验收
 
@@ -179,8 +189,13 @@ $$
 
 ## 7. 依据与版本管理
 
-- 本版的实现依据为 [G09F6R 执行包](https://github.com/Lord-Valeska/GeneCoDy/raw/dae43ac696f6f6a2644414f31b958137218001f4/transfer/G09F6R/GeneCoDy_G09F6R_Execution_v1.zip) 中的 R3 分支，SHA-256 `d202222e14291bb46a7aa2674f83a7ac9c872226eeb5047225942f7b35f9cebd`。[R3 返回包](https://github.com/Lord-Valeska/GeneCoDy/raw/b8294171ed6b1a7e609ba35233e52a1306919bc6/transfer/G09F6R/GeneCoDy_G09F6R_R3_return_v1.zip) SHA-256 为 `8fc31fa9afdba0c5e4f1287f5517c89751e0f27bbd19766f09739b23cc9595ff`。
-- 相对 [candidate.3](https://github.com/Lord-Valeska/GeneCoDy/blob/7ac5fd7966fc102ac79e72b97cd7cfac1436a907/transfer/G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md)，本版按负责人决定更换机制和主指标。R3 的 held_global9、global131 MSESS 为 22.854% 和 32.532%，相应剩余误差为 77.146% 和 67.468%。held_global9 的基线能量中 76.318% 源于累计位移。该部分得分 29.997%，区间内变化得分 −0.163%。这次根据已见结果改换标准属于开发决策，不把 R3 追认为通过旧门槛。
+- [G09F6S 执行包](https://github.com/Lord-Valeska/GeneCoDy/raw/a1c33e25c4f3c02005f01d8cca4ff6387d3ddc95/transfer/G09F6S/GeneCoDy_G09F6S_Execution_v1.zip) 中的 S3 为当前实现依据，SHA-256 为 `d4cf6441919800a57413a41b3f5c21ffb5a8d34282a6dd9f0bd4acd0ac72aab4`。[S3 返回包](https://github.com/Lord-Valeska/GeneCoDy/raw/a1c33e25c4f3c02005f01d8cca4ff6387d3ddc95/transfer/G09F6S/GeneCoDy_G09F6S_S3_return_v1.zip) SHA-256 为 `e3edba637e87f8bf0b019ca1af2e559defad7c2ca9c44238961a9c8968702edf`。
+- [S 验收](../research_state.md#g09f6s-review)中，S3 相对 R3 的 Global 验证 MSESS 从 22.854% 降至 22.208%，Global 训练从 32.532% 升至 39.538%，Local 验证从 9.469% 升至 14.557%。S3 的验证区间累计位移得分为 29.144%，内部变化为 −0.143%。单种子及反复使用的 early0 仅支持候选选择。
+
+### [candidate.4](https://github.com/Lord-Valeska/GeneCoDy/blob/a1c33e25c4f3c02005f01d8cca4ff6387d3ddc95/transfer/G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md)
+
+- R3 的实现依据为 [G09F6R 执行包](https://github.com/Lord-Valeska/GeneCoDy/raw/dae43ac696f6f6a2644414f31b958137218001f4/transfer/G09F6R/GeneCoDy_G09F6R_Execution_v1.zip) 中的 R3 分支，SHA-256 `d202222e14291bb46a7aa2674f83a7ac9c872226eeb5047225942f7b35f9cebd`。[R3 返回包](https://github.com/Lord-Valeska/GeneCoDy/raw/b8294171ed6b1a7e609ba35233e52a1306919bc6/transfer/G09F6R/GeneCoDy_G09F6R_R3_return_v1.zip) SHA-256 为 `8fc31fa9afdba0c5e4f1287f5517c89751e0f27bbd19766f09739b23cc9595ff`。
+- 相对 [candidate.3](https://github.com/Lord-Valeska/GeneCoDy/blob/7ac5fd7966fc102ac79e72b97cd7cfac1436a907/transfer/G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md)，candidate.4 按负责人决定更换机制和主指标。R3 的 held_global9、global131 MSESS 为 22.854% 和 32.532%，相应剩余误差为 77.146% 和 67.468%。held_global9 的基线能量中 76.318% 源于累计位移。该部分得分 29.997%，区间内变化得分 −0.163%。这次根据已见结果改换标准属于开发决策，不把 R3 追认为通过旧门槛。
 
 ### 早期版本记录
 
