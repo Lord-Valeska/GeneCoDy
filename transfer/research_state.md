@@ -2,6 +2,9 @@
 
 Updated 2026-12-25 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+<!-- G09F6U awaiting return -->
+**G09F6U issued · T3 with random histories and full path supervision.** [Execution](./G09F6U/GeneCoDy_G09F6U_Execution_v1.zip) · [SHA-256](./G09F6U/GeneCoDy_G09F6U_Execution_v1.zip.sha256) · [Design](#g09f6u-random-trajectories)
+
 **G09F6T reviewed · G09F6T_INCOMPLETE · T3 selected, T2 blocked.** [Review](./G09F6T/G09F6T_Review_CN.md) · [Execution](./G09F6T/GeneCoDy_G09F6T_Execution_v1.zip) · [T1](./G09F6T/GeneCoDy_G09F6T_T1_return_v1.zip) · [SHA-256](./G09F6T/GeneCoDy_G09F6T_T1_return_v1.zip.sha256) · [T2](./G09F6T/GeneCoDy_G09F6T_T2_return_v1.zip) · [SHA-256](./G09F6T/GeneCoDy_G09F6T_T2_return_v1.zip.sha256) · [T3](./G09F6T/GeneCoDy_G09F6T_T3_return_v1.zip) · [SHA-256](./G09F6T/GeneCoDy_G09F6T_T3_return_v1.zip.sha256)
 
 **G09F6S reviewed · G09F6S_FUNCTIONAL_FIT_PASS · S3 selected with a tradeoff.** [Review](./G09F6S/G09F6S_Review_CN.md) · [Execution](./G09F6S/GeneCoDy_G09F6S_Execution_v1.zip) · [S1](./G09F6S/GeneCoDy_G09F6S_S1_return_v1.zip) · [SHA-256](./G09F6S/GeneCoDy_G09F6S_S1_return_v1.zip.sha256) · [S2](./G09F6S/GeneCoDy_G09F6S_S2_return_v1.zip) · [SHA-256](./G09F6S/GeneCoDy_G09F6S_S2_return_v1.zip.sha256) · [S3](./G09F6S/GeneCoDy_G09F6S_S3_return_v1.zip) · [SHA-256](./G09F6S/GeneCoDy_G09F6S_S3_return_v1.zip.sha256)
@@ -1339,6 +1342,18 @@ The cohort remains incomplete. T1 and T3 each passed 2,000 updates, both frozen 
 | T3 | 25.107% | 58.211% | 1.225% | 41.466% | 11.303% | 15.440% |
 
 Select T3 under the prespecified two Global endpoints. The 54→256→256 trunk and its heads total 95,982 parameters with the rest of the model. Relative to S3, squared error fell 30.88% on training and 3.73% on Global held targets. Held MSESS improved 2.253 pp over R3. Of the 2.899 pp gain over S3, 2.575 pp comes from displacement to the held mean and 0.324 pp from within-region variation. Held detrended skill is still only 0.026%. Local held and B1 reinitialization weakened. Keep S3 as a comparator. T2's missing endpoint prevents separate attribution to depth and width. One seed on reused early0 supports a development choice only. Confirm performance in other prespecified time regions before release.
+
+## G09F6U random trajectories
+
+2026-12-25 · [Execution](./G09F6U/GeneCoDy_G09F6U_Execution_v1.zip) SHA-256 `71162f81fab269a32f082c8dee97d4410ddf7a87cb838efd5be01ba1b4f8fca3`. Prepared for one parallel launch on physical GPUs 5, 6 and 7. GPU 4 stays free for Chromocon. The scientific baseline remains [candidate.6](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md).
+
+The three fresh fits share 2,000 updates, two overlapping paths per update and the same sampled histories and spans. Every training window after each history through its endpoint is scored. Integrate across 27–58 with no training observations there. The 4,000 paths cover all 151 attainable target windows, including 615 very long rollouts ending at 189. Fixed Global and the six-window Local panels are evaluation only.
+
+- U1 uses T3 and equal raw and time-centered trajectory terms.
+- U2 adds a soft X and Y agreement penalty across shared forecasts, reaching weight 0.10 at update 400.
+- U3 keeps U2 and widens the history encoder from 32 to 128. The 256-wide two-layer node field stays fixed in architecture and trains throughout.
+
+Review step 2,000 on both grids after all optimizers stop. Check preservation of Global train and held against T3 and improvements to held Local and B1 disjoint46. Compare restart performance with S3 and inspect five training-range suffixes, centered variation and latent spread. The reused early0 panels support development comparisons only. No automatic adoption.
 
 ## Transfer procedure
 
