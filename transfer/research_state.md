@@ -1,9 +1,8 @@
 # GeneCoDy research state
 
-Updated 2026-12-25 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
+Updated 2026-12-26 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-<!-- G09F6U awaiting return -->
-**G09F6U issued · T3 with random histories and full path supervision.** [Execution](./G09F6U/GeneCoDy_G09F6U_Execution_v1.zip) · [SHA-256](./G09F6U/GeneCoDy_G09F6U_Execution_v1.zip.sha256) · [Design](#g09f6u-random-trajectories)
+**G09F6U returned · G09F6U_FUNCTIONAL_FIT_PASS · review pending.** [Execution](./G09F6U/GeneCoDy_G09F6U_Execution_v1.zip) · [U1](./G09F6U/GeneCoDy_G09F6U_U1_return_v1.zip) · [SHA-256](./G09F6U/GeneCoDy_G09F6U_U1_return_v1.zip.sha256) · [U2](./G09F6U/GeneCoDy_G09F6U_U2_return_v1.zip) · [SHA-256](./G09F6U/GeneCoDy_G09F6U_U2_return_v1.zip.sha256) · [U3](./G09F6U/GeneCoDy_G09F6U_U3_return_v1.zip) · [SHA-256](./G09F6U/GeneCoDy_G09F6U_U3_return_v1.zip.sha256)
 
 **G09F6T reviewed · G09F6T_INCOMPLETE · T3 selected, T2 blocked.** [Review](./G09F6T/G09F6T_Review_CN.md) · [Execution](./G09F6T/GeneCoDy_G09F6T_Execution_v1.zip) · [T1](./G09F6T/GeneCoDy_G09F6T_T1_return_v1.zip) · [SHA-256](./G09F6T/GeneCoDy_G09F6T_T1_return_v1.zip.sha256) · [T2](./G09F6T/GeneCoDy_G09F6T_T2_return_v1.zip) · [SHA-256](./G09F6T/GeneCoDy_G09F6T_T2_return_v1.zip.sha256) · [T3](./G09F6T/GeneCoDy_G09F6T_T3_return_v1.zip) · [SHA-256](./G09F6T/GeneCoDy_G09F6T_T3_return_v1.zip.sha256)
 
