@@ -2,6 +2,9 @@
 
 Updated 2026-12-26 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+<!-- G09F6X awaiting return -->
+**G09F6X issued · Last observed expression, history encoder and node capacity on early0.** [Execution](./G09F6X/GeneCoDy_G09F6X_Execution_v1.zip) · [SHA-256](./G09F6X/GeneCoDy_G09F6X_Execution_v1.zip.sha256) · [Design](#g09f6x-last-observed-expression)
+
 **G09F6V reviewed · G09F6V_INCOMPLETE · U2 and U3 shortlisted, cross-fold refitting cancelled.** [Review](./G09F6V/G09F6V_Review_CN.md) · [Execution](./G09F6V/GeneCoDy_G09F6V_Execution_v1.zip) · [Results](./G09F6V/GeneCoDy_G09F6V_return_v1.zip) · [SHA-256](./G09F6V/GeneCoDy_G09F6V_return_v1.zip.sha256)
 
 **G09F6U reviewed · G09F6U_FUNCTIONAL_FIT_PASS · retain T3.** [Review](./G09F6U/G09F6U_Review_CN.md) · [Execution](./G09F6U/GeneCoDy_G09F6U_Execution_v1.zip) · [U1](./G09F6U/GeneCoDy_G09F6U_U1_return_v1.zip) · [SHA-256](./G09F6U/GeneCoDy_G09F6U_U1_return_v1.zip.sha256) · [U2](./G09F6U/GeneCoDy_G09F6U_U2_return_v1.zip) · [SHA-256](./G09F6U/GeneCoDy_G09F6U_U2_return_v1.zip.sha256) · [U3](./G09F6U/GeneCoDy_G09F6U_U3_return_v1.zip) · [SHA-256](./G09F6U/GeneCoDy_G09F6U_U3_return_v1.zip.sha256)
@@ -1394,6 +1397,12 @@ Use both numerical grids and all ten paired comparisons. Report exposure to the 
 | U3 | 0.43 | 19.13 | 32.56 | 32.53 | 21.16 | 13.80 |
 
 U2 beats U3 on 57/57 very long training histories. U3 beats U2 on 54/57 held histories. All held centered scores are below 0.30%. The 57 histories reuse nine targets. S3 leads when every band uses the same early histories. T3 remains the historical fixed-start candidate pending broader evidence.
+
+## G09F6X last observed expression
+
+2026-12-26 · [Execution](./G09F6X/GeneCoDy_G09F6X_Execution_v1.zip) SHA-256 `ba9c8e009c6531c52f4a52c2f1d832b3805f480c786f2c743067c94b8d59f44b`. Prepared for server execution. No change to the candidate contract. Start all three early0 fits from scratch. Set X(t_c) to the last observed expression and initialize eight latent attributes from the three history windows. Integrate continuously from c. X1 keeps the exact U3 initial parameters (encoder 128, trunk 256). X2 increases encoder width to 256. X3 keeps that encoder and increases both node layers to 512. The 2,000 paired updates use the original U schedule and overlap penalty. Physical GPUs 5–7 only, leaving GPU 4 available for Chromocon.
+
+Compare X1 to archived U3, then X2 to X1 and X3 to X2. Use the 7,064 V training paths and 57 histories forecasting nine shared held targets. Break down short paths by lead and by whether the large 125→126 interval occurs in the history or forecast. The full U3 ledger gives 0.426% short MSESS, −11.360% for leads 6–10 and −37.375% for histories spanning that interval. Check all longer fits and the fixed trajectory alongside held displacement and centered skill. Only short and medium leads have held evidence here. Historical U3 references use every valid U3 path, independently of T3 coverage.
 
 ## Transfer procedure
 
