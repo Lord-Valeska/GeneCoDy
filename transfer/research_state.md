@@ -2,8 +2,7 @@
 
 Updated 2026-12-26 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-<!-- G09F6X awaiting return -->
-**G09F6X issued · Last observed expression, history encoder and node capacity on early0.** [Execution](./G09F6X/GeneCoDy_G09F6X_Execution_v1.zip) · [SHA-256](./G09F6X/GeneCoDy_G09F6X_Execution_v1.zip.sha256) · [Design](#g09f6x-last-observed-expression)
+**G09F6X returned · G09F6X_INCOMPLETE · review pending.** [Execution](./G09F6X/GeneCoDy_G09F6X_Execution_v1.zip) · [Results](./G09F6X/GeneCoDy_G09F6X_return_v1.zip) · [SHA-256](./G09F6X/GeneCoDy_G09F6X_return_v1.zip.sha256)
 
 **G09F6V reviewed · G09F6V_INCOMPLETE · U2 and U3 shortlisted, cross-fold refitting cancelled.** [Review](./G09F6V/G09F6V_Review_CN.md) · [Execution](./G09F6V/GeneCoDy_G09F6V_Execution_v1.zip) · [Results](./G09F6V/GeneCoDy_G09F6V_return_v1.zip) · [SHA-256](./G09F6V/GeneCoDy_G09F6V_return_v1.zip.sha256)
 
