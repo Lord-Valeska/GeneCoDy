@@ -2,13 +2,13 @@
 
 Updated 2026-12-26 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6U returned · G09F6U_FUNCTIONAL_FIT_PASS · review pending.** [Execution](./G09F6U/GeneCoDy_G09F6U_Execution_v1.zip) · [U1](./G09F6U/GeneCoDy_G09F6U_U1_return_v1.zip) · [SHA-256](./G09F6U/GeneCoDy_G09F6U_U1_return_v1.zip.sha256) · [U2](./G09F6U/GeneCoDy_G09F6U_U2_return_v1.zip) · [SHA-256](./G09F6U/GeneCoDy_G09F6U_U2_return_v1.zip.sha256) · [U3](./G09F6U/GeneCoDy_G09F6U_U3_return_v1.zip) · [SHA-256](./G09F6U/GeneCoDy_G09F6U_U3_return_v1.zip.sha256)
+**G09F6U reviewed · G09F6U_FUNCTIONAL_FIT_PASS · retain T3.** [Review](./G09F6U/G09F6U_Review_CN.md) · [Execution](./G09F6U/GeneCoDy_G09F6U_Execution_v1.zip) · [U1](./G09F6U/GeneCoDy_G09F6U_U1_return_v1.zip) · [SHA-256](./G09F6U/GeneCoDy_G09F6U_U1_return_v1.zip.sha256) · [U2](./G09F6U/GeneCoDy_G09F6U_U2_return_v1.zip) · [SHA-256](./G09F6U/GeneCoDy_G09F6U_U2_return_v1.zip.sha256) · [U3](./G09F6U/GeneCoDy_G09F6U_U3_return_v1.zip) · [SHA-256](./G09F6U/GeneCoDy_G09F6U_U3_return_v1.zip.sha256)
 
 **G09F6T reviewed · G09F6T_INCOMPLETE · T3 selected, T2 blocked.** [Review](./G09F6T/G09F6T_Review_CN.md) · [Execution](./G09F6T/GeneCoDy_G09F6T_Execution_v1.zip) · [T1](./G09F6T/GeneCoDy_G09F6T_T1_return_v1.zip) · [SHA-256](./G09F6T/GeneCoDy_G09F6T_T1_return_v1.zip.sha256) · [T2](./G09F6T/GeneCoDy_G09F6T_T2_return_v1.zip) · [SHA-256](./G09F6T/GeneCoDy_G09F6T_T2_return_v1.zip.sha256) · [T3](./G09F6T/GeneCoDy_G09F6T_T3_return_v1.zip) · [SHA-256](./G09F6T/GeneCoDy_G09F6T_T3_return_v1.zip.sha256)
 
 **G09F6S reviewed · G09F6S_FUNCTIONAL_FIT_PASS · S3 selected with a tradeoff.** [Review](./G09F6S/G09F6S_Review_CN.md) · [Execution](./G09F6S/GeneCoDy_G09F6S_Execution_v1.zip) · [S1](./G09F6S/GeneCoDy_G09F6S_S1_return_v1.zip) · [SHA-256](./G09F6S/GeneCoDy_G09F6S_S1_return_v1.zip.sha256) · [S2](./G09F6S/GeneCoDy_G09F6S_S2_return_v1.zip) · [SHA-256](./G09F6S/GeneCoDy_G09F6S_S2_return_v1.zip.sha256) · [S3](./G09F6S/GeneCoDy_G09F6S_S3_return_v1.zip) · [SHA-256](./G09F6S/GeneCoDy_G09F6S_S3_return_v1.zip.sha256)
 
-**Functional Dynamics v2.0 candidate.6 · T3 node dynamics with S3 rates.** [Contract](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) · [Contract checksum](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md.sha256)
+**Functional Dynamics v2.0 candidate.6 · T3 retained after G09F6U.** [Contract](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) · [Contract checksum](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md.sha256)
 
 **G09F6R reviewed · G09F6R_FUNCTIONAL_FIT_PASS · P3 under the original criteria.** [Review](#g09f6r-review) · [Execution](./G09F6R/GeneCoDy_G09F6R_Execution_v1.zip) · [R1](./G09F6R/GeneCoDy_G09F6R_R1_return_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_R1_return_v1.zip.sha256) · [R2](./G09F6R/GeneCoDy_G09F6R_R2_return_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_R2_return_v1.zip.sha256) · [R3](./G09F6R/GeneCoDy_G09F6R_R3_return_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_R3_return_v1.zip.sha256)
 
@@ -1353,6 +1353,23 @@ The three fresh fits share 2,000 updates, two overlapping paths per update and t
 - U3 keeps U2 and widens the history encoder from 32 to 128. The 256-wide two-layer node field stays fixed in architecture and trains throughout.
 
 Review step 2,000 on both grids after all optimizers stop. Check preservation of Global train and held against T3 and improvements to held Local and B1 disjoint46. Compare restart performance with S3 and inspect five training-range suffixes, centered variation and latent spread. The reused early0 panels support development comparisons only. No automatic adoption.
+
+## G09F6U review
+
+2026-12-26 · [Review](./G09F6U/G09F6U_Review_CN.md) · [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/80ba4dbd873c4b69b6d736f7d91ccbcb2cce28cd) · [Candidate.6 decision record](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) SHA-256 `52b9f4fbf8883df6e516988845e9dcd0be958517daf2166e228e629368f662bf`.
+
+All three arms passed execution. The ledger replay verified 6,000 Adam updates, 45 paired-grid audits, the joint evaluation barrier, both frozen snapshots and 1,350 comparison entries. This was an aggregate review of returned records. No weights were published. The single-seed early0 panels are reused development data.
+
+| Step 2,000 MSESS (%) | Global train | Global held | Local train | Local held | B1 disjoint46 |
+|---|---:|---:|---:|---:|---:|
+| T3 | 58.211 | 25.107 | 10.234 | 11.303 | 15.440 |
+| U1 | 47.491 | 16.691 | 17.010 | 8.324 | 9.448 |
+| U2 | 50.963 | 14.010 | 18.395 | 3.950 | 12.857 |
+| U3 | 44.937 | 21.690 | 20.449 | 8.760 | 6.272 |
+
+No U arm met the joint criterion. The Local train improvement came from rows spanning the 125→126 interval, which account for 71.185% of Local persistence SSE. Pooling only rows within segments gave 17.507% for T3 and at most 11.541% for U. Soft overlap consistency improved all five restart scores over U1 but reduced both held scores. The wider encoder improved the last two restart scores to 18.25% and 10.86% and reduced the first two relative to U2. The four extra suffixes have no archived T3 counterpart.
+
+**Decision.** Retain T3 with the fixed Global schedule, final 25% Local and 75% Global weights, and width-32 history encoder. S3 remains the restart comparator. Only decision evidence changed in candidate.6. No new experiment, main change or checkpoint promotion.
 
 ## Transfer procedure
 
