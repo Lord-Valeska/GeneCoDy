@@ -2,10 +2,7 @@
 
 Updated 2026-12-26 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-<!-- G09F6W awaiting return -->
-**G09F6W issued · Fresh U2 and U3 fits in middle0 and middle1.** [Execution](./G09F6W/GeneCoDy_G09F6W_Execution_v1.zip) · [SHA-256](./G09F6W/GeneCoDy_G09F6W_Execution_v1.zip.sha256) · [Design](#g09f6w-two-fold-retraining)
-
-**G09F6V reviewed · G09F6V_INCOMPLETE · U2 and U3 selected for refitting.** [Review](./G09F6V/G09F6V_Review_CN.md) · [Execution](./G09F6V/GeneCoDy_G09F6V_Execution_v1.zip) · [Results](./G09F6V/GeneCoDy_G09F6V_return_v1.zip) · [SHA-256](./G09F6V/GeneCoDy_G09F6V_return_v1.zip.sha256)
+**G09F6V reviewed · G09F6V_INCOMPLETE · U2 and U3 shortlisted, cross-fold refitting cancelled.** [Review](./G09F6V/G09F6V_Review_CN.md) · [Execution](./G09F6V/GeneCoDy_G09F6V_Execution_v1.zip) · [Results](./G09F6V/GeneCoDy_G09F6V_return_v1.zip) · [SHA-256](./G09F6V/GeneCoDy_G09F6V_return_v1.zip.sha256)
 
 **G09F6U reviewed · G09F6U_FUNCTIONAL_FIT_PASS · retain T3.** [Review](./G09F6U/G09F6U_Review_CN.md) · [Execution](./G09F6U/GeneCoDy_G09F6U_Execution_v1.zip) · [U1](./G09F6U/GeneCoDy_G09F6U_U1_return_v1.zip) · [SHA-256](./G09F6U/GeneCoDy_G09F6U_U1_return_v1.zip.sha256) · [U2](./G09F6U/GeneCoDy_G09F6U_U2_return_v1.zip) · [SHA-256](./G09F6U/GeneCoDy_G09F6U_U2_return_v1.zip.sha256) · [U3](./G09F6U/GeneCoDy_G09F6U_U3_return_v1.zip) · [SHA-256](./G09F6U/GeneCoDy_G09F6U_U3_return_v1.zip.sha256)
 
@@ -1397,10 +1394,6 @@ Use both numerical grids and all ten paired comparisons. Report exposure to the 
 | U3 | 0.43 | 19.13 | 32.56 | 32.53 | 21.16 | 13.80 |
 
 U2 beats U3 on 57/57 very long training histories. U3 beats U2 on 54/57 held histories. All held centered scores are below 0.30%. The 57 histories reuse nine targets. S3 leads when every band uses the same early histories. T3 remains the historical fixed-start candidate pending broader evidence.
-
-## G09F6W two-fold retraining
-
-2026-12-26 · [Execution](./G09F6W/GeneCoDy_G09F6W_Execution_v1.zip) SHA-256 `9756d6631afe4f44245425cd67118a100c633161875f4271ab6a886b9846b63c`. Prepared for the training server. No live fit launched here. U2 and U3 share the same training schedule per fold and differ only in encoder width. Run two independent pairs from scratch, GPUs 6 and 7, with all optimizer work finished before frozen scoring. No cross-fold checkpoints or optimizer state. Report separate all-history held results (218 and 848 histories) and the strict nine-target long and very long panels (19 and 56 histories). No automatic changes to candidate.6 or main.
 
 ## Transfer procedure
 
