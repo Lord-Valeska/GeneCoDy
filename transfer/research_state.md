@@ -2,7 +2,7 @@
 
 Updated 2026-12-27 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6X_R1 returned · G09F6X_R1_MATCHED_TRAINING_PASS · review pending.** [Execution](./G09F6X/GeneCoDy_G09F6X_R1_Execution_v1.zip) · [Results](./G09F6X/GeneCoDy_G09F6X_R1_return_v1.zip) · [SHA-256](./G09F6X/GeneCoDy_G09F6X_R1_return_v1.zip.sha256)
+**G09F6X_R1 reviewed · G09F6X_R1_MATCHED_TRAINING_PASS · X3 for trajectory fits, U3 for held performance.** [Review](./G09F6X/G09F6X_R1_Review_CN.md) · [Execution](./G09F6X/GeneCoDy_G09F6X_R1_Execution_v1.zip) · [Results](./G09F6X/GeneCoDy_G09F6X_R1_return_v1.zip) · [SHA-256](./G09F6X/GeneCoDy_G09F6X_R1_return_v1.zip.sha256)
 
 **G09F6X reviewed · G09F6X_INCOMPLETE · 0 real updates in each arm.** [Review](./G09F6X/G09F6X_Review_CN.md) · [Execution](./G09F6X/GeneCoDy_G09F6X_Execution_v1.zip) · [Results](./G09F6X/GeneCoDy_G09F6X_return_v1.zip) · [SHA-256](./G09F6X/GeneCoDy_G09F6X_return_v1.zip.sha256)
 
@@ -1408,6 +1408,19 @@ Compare X1 to archived U3, then X2 to X1 and X3 to X2. Use the 7,064 V training 
 ### G09F6X startup review and R1
 
 2026-12-26 · [Return](https://github.com/Lord-Valeska/GeneCoDy/commit/49a4996797e13afb546ba2c8ceb0cf6abbb61c4c) verified. All three CPU tests passed. The controller created private.log in the job directory, conflicting with the two-file startup check. All three fits stopped before reading training RNA or running Adam. No held evaluation or scientific decision. [R1](./G09F6X/GeneCoDy_G09F6X_R1_Execution_v1.zip) moves logs to results/private_logs and adds a launcher regression. The same three receipts reproduced the failure on the original launcher and passed handoff on R1 with simulated devices. No changes to the scientific protocol, gates or candidate. Use a fresh directory and preserve the initial return.
+
+### G09F6X_R1 review
+
+2026-12-27 · [Review](./G09F6X/G09F6X_R1_Review_CN.md) · [Return](https://github.com/Lord-Valeska/GeneCoDy/commit/8e8af15072f763795ee459da747e9dd9803ca28d). Three fresh 2,000-update fits passed all audits and all 7,064 paths. The archived U3 reference uses its full valid support. MSESS in percent follows.
+
+| Model | S | M | L | F | To 189 | Held, 57 histories | Held centered |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| U3 | 0.43 | 19.13 | 32.56 | 32.62 | 41.60 | 13.80 | 0.26 |
+| X1 | 13.04 | 22.96 | 32.70 | 45.18 | 51.96 | 6.39 | 1.30 |
+| X2 | 12.73 | 23.75 | 34.44 | 45.87 | 53.38 | 7.01 | 0.44 |
+| X3 | 13.47 | 25.73 | 38.91 | 52.85 | 59.04 | 8.86 | 0.18 |
+
+Last-observation starts lifted S by 12.61 points. Widening the encoder lost 0.31 on S. Widening the node network added 0.74 on S and 6.98 on F. On the same 57 early histories, X3 beat U3 on every history in each training band and only 10 histories on the nine held targets. Most held loss came from the mean displacement. The 57 starts share nine targets, with no long-range held coverage. Retain Candidate.6. Next proposal is a matched-capacity test of history integration with and without a final observation correction. No new run issued.
 
 ## Transfer procedure
 
