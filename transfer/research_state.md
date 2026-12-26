@@ -2,7 +2,10 @@
 
 Updated 2026-12-26 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6X returned · G09F6X_INCOMPLETE · review pending.** [Execution](./G09F6X/GeneCoDy_G09F6X_Execution_v1.zip) · [Results](./G09F6X/GeneCoDy_G09F6X_return_v1.zip) · [SHA-256](./G09F6X/GeneCoDy_G09F6X_return_v1.zip.sha256)
+<!-- G09F6X_R1 awaiting return -->
+**G09F6X_R1 issued · Launcher fix ready for assignment.** [Execution](./G09F6X/GeneCoDy_G09F6X_R1_Execution_v1.zip) · [SHA-256](./G09F6X/GeneCoDy_G09F6X_R1_Execution_v1.zip.sha256)
+
+**G09F6X reviewed · G09F6X_INCOMPLETE · 0 real updates in each arm.** [Review](./G09F6X/G09F6X_Review_CN.md) · [Execution](./G09F6X/GeneCoDy_G09F6X_Execution_v1.zip) · [Results](./G09F6X/GeneCoDy_G09F6X_return_v1.zip) · [SHA-256](./G09F6X/GeneCoDy_G09F6X_return_v1.zip.sha256)
 
 **G09F6V reviewed · G09F6V_INCOMPLETE · U2 and U3 shortlisted, cross-fold refitting cancelled.** [Review](./G09F6V/G09F6V_Review_CN.md) · [Execution](./G09F6V/GeneCoDy_G09F6V_Execution_v1.zip) · [Results](./G09F6V/GeneCoDy_G09F6V_return_v1.zip) · [SHA-256](./G09F6V/GeneCoDy_G09F6V_return_v1.zip.sha256)
 
@@ -1402,6 +1405,10 @@ U2 beats U3 on 57/57 very long training histories. U3 beats U2 on 54/57 held his
 2026-12-26 · [Execution](./G09F6X/GeneCoDy_G09F6X_Execution_v1.zip) SHA-256 `ba9c8e009c6531c52f4a52c2f1d832b3805f480c786f2c743067c94b8d59f44b`. Prepared for server execution. No change to the candidate contract. Start all three early0 fits from scratch. Set X(t_c) to the last observed expression and initialize eight latent attributes from the three history windows. Integrate continuously from c. X1 keeps the exact U3 initial parameters (encoder 128, trunk 256). X2 increases encoder width to 256. X3 keeps that encoder and increases both node layers to 512. The 2,000 paired updates use the original U schedule and overlap penalty. Physical GPUs 5–7 only, leaving GPU 4 available for Chromocon.
 
 Compare X1 to archived U3, then X2 to X1 and X3 to X2. Use the 7,064 V training paths and 57 histories forecasting nine shared held targets. Break down short paths by lead and by whether the large 125→126 interval occurs in the history or forecast. The full U3 ledger gives 0.426% short MSESS, −11.360% for leads 6–10 and −37.375% for histories spanning that interval. Check all longer fits and the fixed trajectory alongside held displacement and centered skill. Only short and medium leads have held evidence here. Historical U3 references use every valid U3 path, independently of T3 coverage.
+
+### G09F6X startup review and R1
+
+2026-12-26 · [Return](https://github.com/Lord-Valeska/GeneCoDy/commit/49a4996797e13afb546ba2c8ceb0cf6abbb61c4c) verified. All three CPU tests passed. The controller created private.log in the job directory, conflicting with the two-file startup check. All three fits stopped before reading training RNA or running Adam. No held evaluation or scientific decision. [R1](./G09F6X/GeneCoDy_G09F6X_R1_Execution_v1.zip) moves logs to results/private_logs and adds a launcher regression. The same three receipts reproduced the failure on the original launcher and passed handoff on R1 with simulated devices. No changes to the scientific protocol, gates or candidate. Use a fresh directory and preserve the initial return.
 
 ## Transfer procedure
 
