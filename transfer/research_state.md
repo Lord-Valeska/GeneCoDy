@@ -2,7 +2,10 @@
 
 Updated 2026-12-26 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6V returned · G09F6V_INCOMPLETE · review pending.** [Execution](./G09F6V/GeneCoDy_G09F6V_Execution_v1.zip) · [Results](./G09F6V/GeneCoDy_G09F6V_return_v1.zip) · [SHA-256](./G09F6V/GeneCoDy_G09F6V_return_v1.zip.sha256)
+<!-- G09F6W awaiting return -->
+**G09F6W issued · Fresh U2 and U3 fits in middle0 and middle1.** [Execution](./G09F6W/GeneCoDy_G09F6W_Execution_v1.zip) · [SHA-256](./G09F6W/GeneCoDy_G09F6W_Execution_v1.zip.sha256) · [Design](#g09f6w-two-fold-retraining)
+
+**G09F6V reviewed · G09F6V_INCOMPLETE · U2 and U3 selected for refitting.** [Review](./G09F6V/G09F6V_Review_CN.md) · [Execution](./G09F6V/GeneCoDy_G09F6V_Execution_v1.zip) · [Results](./G09F6V/GeneCoDy_G09F6V_return_v1.zip) · [SHA-256](./G09F6V/GeneCoDy_G09F6V_return_v1.zip.sha256)
 
 **G09F6U reviewed · G09F6U_FUNCTIONAL_FIT_PASS · retain T3.** [Review](./G09F6U/G09F6U_Review_CN.md) · [Execution](./G09F6U/GeneCoDy_G09F6U_Execution_v1.zip) · [U1](./G09F6U/GeneCoDy_G09F6U_U1_return_v1.zip) · [SHA-256](./G09F6U/GeneCoDy_G09F6U_U1_return_v1.zip.sha256) · [U2](./G09F6U/GeneCoDy_G09F6U_U2_return_v1.zip) · [SHA-256](./G09F6U/GeneCoDy_G09F6U_U2_return_v1.zip.sha256) · [U3](./G09F6U/GeneCoDy_G09F6U_U3_return_v1.zip) · [SHA-256](./G09F6U/GeneCoDy_G09F6U_U3_return_v1.zip.sha256)
 
@@ -1380,6 +1383,24 @@ No U arm met the joint criterion. The Local train improvement came from rows spa
 The common design uses all 885 legal training histories in random order and up to three random endpoints per feasible band per history. Score all legal windows on 7,064 paths per model. Report equal-history, equal-band overall MSESS and centered skill, plus the 57 matched histories spanning every band. The held panel evaluates those same 57 early histories on the nine shared early0 targets. Only short and medium leads have held support. Report the 56 nonfixed starts separately. These are reused development targets, not independent tests.
 
 Use both numerical grids and all ten paired comparisons. Report exposure to the U schedule and crossing of 125→126. Verify the six original panels on both grids against the archived results. A numerical failure or failed replay prevents a joint verdict. Return a single aggregate archive with all five ledgers and the comparison.
+
+## G09F6V review
+
+2026-12-26 · [Review](./G09F6V/G09F6V_Review_CN.md) · [Return](https://github.com/Lord-Valeska/GeneCoDy/commit/b86223bb7d17b0dc29d3c1d98fcf9bd202a8edf4). All legacy panels replayed. T3 failed X grid refinement at window 150 from [9,11,15]. Common support was 7,063 of 7,064 sampled paths, 56 of 57 full rollouts to 189 and all 57 held histories. Retain the incomplete verdict and no automatic promotion.
+
+| MSESS (%) | Short | Medium | Long | Full | Equal bands | Held 57 |
+|---|---:|---:|---:|---:|---:|---:|
+| S3 | 2.42 | 8.71 | 9.70 | 19.95 | 10.20 | 12.38 |
+| T3 | 4.55 | 8.79 | 3.75 | −107.14 | −22.51 | 11.42 |
+| U1 | −1.96 | 15.35 | 30.77 | 40.32 | 21.12 | 11.63 |
+| U2 | −1.14 | 16.63 | 31.37 | 41.10 | 21.99 | 10.22 |
+| U3 | 0.43 | 19.13 | 32.56 | 32.53 | 21.16 | 13.80 |
+
+U2 beats U3 on 57/57 very long training histories. U3 beats U2 on 54/57 held histories. All held centered scores are below 0.30%. The 57 histories reuse nine targets. S3 leads when every band uses the same early histories. T3 remains the historical fixed-start candidate pending broader evidence.
+
+## G09F6W two-fold retraining
+
+2026-12-26 · [Execution](./G09F6W/GeneCoDy_G09F6W_Execution_v1.zip) SHA-256 `9756d6631afe4f44245425cd67118a100c633161875f4271ab6a886b9846b63c`. Prepared for the training server. No live fit launched here. U2 and U3 share the same training schedule per fold and differ only in encoder width. Run two independent pairs from scratch, GPUs 6 and 7, with all optimizer work finished before frozen scoring. No cross-fold checkpoints or optimizer state. Report separate all-history held results (218 and 848 histories) and the strict nine-target long and very long panels (19 and 56 histories). No automatic changes to candidate.6 or main.
 
 ## Transfer procedure
 
