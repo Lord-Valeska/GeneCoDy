@@ -2,6 +2,9 @@
 
 Updated 2026-12-26 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+<!-- G09F6V awaiting return -->
+**G09F6V issued · Frozen evaluation of S3, T3, U1, U2 and U3.** [Execution](./G09F6V/GeneCoDy_G09F6V_Execution_v1.zip) · [SHA-256](./G09F6V/GeneCoDy_G09F6V_Execution_v1.zip.sha256) · [Design](#g09f6v-frozen-trajectory-evaluation)
+
 **G09F6U reviewed · G09F6U_FUNCTIONAL_FIT_PASS · retain T3.** [Review](./G09F6U/G09F6U_Review_CN.md) · [Execution](./G09F6U/GeneCoDy_G09F6U_Execution_v1.zip) · [U1](./G09F6U/GeneCoDy_G09F6U_U1_return_v1.zip) · [SHA-256](./G09F6U/GeneCoDy_G09F6U_U1_return_v1.zip.sha256) · [U2](./G09F6U/GeneCoDy_G09F6U_U2_return_v1.zip) · [SHA-256](./G09F6U/GeneCoDy_G09F6U_U2_return_v1.zip.sha256) · [U3](./G09F6U/GeneCoDy_G09F6U_U3_return_v1.zip) · [SHA-256](./G09F6U/GeneCoDy_G09F6U_U3_return_v1.zip.sha256)
 
 **G09F6T reviewed · G09F6T_INCOMPLETE · T3 selected, T2 blocked.** [Review](./G09F6T/G09F6T_Review_CN.md) · [Execution](./G09F6T/GeneCoDy_G09F6T_Execution_v1.zip) · [T1](./G09F6T/GeneCoDy_G09F6T_T1_return_v1.zip) · [SHA-256](./G09F6T/GeneCoDy_G09F6T_T1_return_v1.zip.sha256) · [T2](./G09F6T/GeneCoDy_G09F6T_T2_return_v1.zip) · [SHA-256](./G09F6T/GeneCoDy_G09F6T_T2_return_v1.zip.sha256) · [T3](./G09F6T/GeneCoDy_G09F6T_T3_return_v1.zip) · [SHA-256](./G09F6T/GeneCoDy_G09F6T_T3_return_v1.zip.sha256)
@@ -1370,6 +1373,14 @@ All three arms passed execution. The ledger replay verified 6,000 Adam updates, 
 No U arm met the joint criterion. The Local train improvement came from rows spanning the 125→126 interval, which account for 71.185% of Local persistence SSE. Pooling only rows within segments gave 17.507% for T3 and at most 11.541% for U. Soft overlap consistency improved all five restart scores over U1 but reduced both held scores. The wider encoder improved the last two restart scores to 18.25% and 10.86% and reduced the first two relative to U2. The four extra suffixes have no archived T3 counterpart.
 
 **Decision.** Retain T3 with the fixed Global schedule, final 25% Local and 75% Global weights, and width-32 history encoder. S3 remains the restart comparator. Only decision evidence changed in candidate.6. No new experiment, main change or checkpoint promotion.
+
+## G09F6V frozen trajectory evaluation
+
+2026-12-26 · [Execution](./G09F6V/GeneCoDy_G09F6V_Execution_v1.zip) SHA-256 `f5ee47be46f5835dd6910ead88eec91b7d7789ebc5b8c76c07315b8d588c1046`. Issued for GPU 7 only. Use the five original update-2,000 checkpoints in place. No optimization, checkpoint selection, model changes or public weight transfer. T3 remains the candidate pending review.
+
+The common design uses all 885 legal training histories in random order and up to three random endpoints per feasible band per history. Score all legal windows on 7,064 paths per model. Report equal-history, equal-band overall MSESS and centered skill, plus the 57 matched histories spanning every band. The held panel evaluates those same 57 early histories on the nine shared early0 targets. Only short and medium leads have held support. Report the 56 nonfixed starts separately. These are reused development targets, not independent tests.
+
+Use both numerical grids and all ten paired comparisons. Report exposure to the U schedule and crossing of 125→126. Verify the six original panels on both grids against the archived results. A numerical failure or failed replay prevents a joint verdict. Return a single aggregate archive with all five ledgers and the comparison.
 
 ## Transfer procedure
 
