@@ -2,6 +2,9 @@
 
 Updated 2026-12-28 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+<!-- G09F6Z_R2 awaiting return -->
+**G09F6Z_R2 issued · Resume Z2 and Z3 only from step 750. Z1 retained.** [Execution](./G09F6Z/GeneCoDy_G09F6Z_R2_Execution_v1.zip) · [SHA-256](./G09F6Z/GeneCoDy_G09F6Z_R2_Execution_v1.zip.sha256)
+
 **G09F6Z_R1 reviewed · G09F6Z_R1_INCOMPLETE · Z1 complete, Z2 and Z3 stopped at 750.** [Review](./G09F6Z/G09F6Z_R1_Review_CN.md) · [Execution](./G09F6Z/GeneCoDy_G09F6Z_R1_Execution_v1.zip) · [Results](./G09F6Z/GeneCoDy_G09F6Z_R1_return_v1.zip) · [SHA-256](./G09F6Z/GeneCoDy_G09F6Z_R1_return_v1.zip.sha256)
 
 **G09F6Z reviewed · G09F6Z_INCOMPLETE · RK4 stage outside expression domain in all three arms.** [Review](./G09F6Z/G09F6Z_Review_CN.md) · [Execution](./G09F6Z/GeneCoDy_G09F6Z_Execution_v1.zip) · [Results](./G09F6Z/GeneCoDy_G09F6Z_return_v1.zip) · [SHA-256](./G09F6Z/GeneCoDy_G09F6Z_return_v1.zip.sha256)
@@ -1474,6 +1477,12 @@ Each completed fit must account for 4,000 supervised arrivals at each boundary. 
 With weight 0.1, Z1 outperformed Y1 on all 57 held histories, yet lost to Y1 and X3 on all 57 Full paths after averaging endpoints within history. The held gain mainly reflects improved mean displacement. The Full loss mainly reflects poorer temporal variation. Z1 beat X3 on 32/57 held histories. Archived references used fixed grids. The same nine held targets are reused and early0 provides no long-range held evidence.
 
 Retain X3 as the fit reference and Z1 as a research candidate. Candidate.6 remains unchanged. Proposed next comparison pending approval is a fresh matched middle1 fit of Y1, Z1 and X3 with the same solver policy, emphasizing the 194 histories with nine L targets and the 56 with nine F targets. No further training started.
+
+## G09F6Z_R2 continuation
+
+2026-12-28 · [Execution](./G09F6Z/GeneCoDy_G09F6Z_R2_Execution_v1.zip) SHA-256 `4066008f9db6a8709dafaf1a339737036f8b52321a914d05600ff4e738c27877`. [R1 source](./G09F6Z/GeneCoDy_G09F6Z_R1_return_v1.zip) SHA-256 `2b1e78a7ccc9c55d157b717b35bd153448b62a0be00da8d68705b71ecf573481`. The owner approved restoring Z2 and Z3 from their respective step-750 model and Adam snapshots on idle GPUs 6 and 7. Z1 remains the frozen R1 reference with no new training or evaluation. Preserve the failed R1 audit and require the identical step-750 pair to pass all existing gates before update 751. Run exactly 1,250 new updates per arm through step 2,000 with the same weights, optimizer schedule, observation policy and random path pairs.
+
+R2 adds a local RK4 step-doubling test for expression and latent state separately at 5e−6 relative error. All prior domain, state, loss and gradient thresholds stay unchanged. Evaluate only the final snapshot after both fits exit. Use matched histories and flag the difference in integration policy versus Z1. Do not promote partial runs. Candidate.6 and main remain unchanged.
 
 ## Transfer procedure
 
