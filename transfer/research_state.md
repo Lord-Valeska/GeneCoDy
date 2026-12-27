@@ -2,8 +2,7 @@
 
 Updated 2026-12-27 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-<!-- G09F6Z awaiting return -->
-**G09F6Z issued · Z1, Z2 and Z3 pre-calibration expression supervision · awaiting results.** [Execution](./G09F6Z/GeneCoDy_G09F6Z_Execution_v1.zip) · [SHA-256](./G09F6Z/GeneCoDy_G09F6Z_Execution_v1.zip.sha256)
+**G09F6Z returned · G09F6Z_INCOMPLETE · review pending.** [Execution](./G09F6Z/GeneCoDy_G09F6Z_Execution_v1.zip) · [Results](./G09F6Z/GeneCoDy_G09F6Z_return_v1.zip) · [SHA-256](./G09F6Z/GeneCoDy_G09F6Z_return_v1.zip.sha256)
 
 **G09F6Y reviewed · G09F6Y_MATCHED_TRAINING_PASS · two corrections recovered most training fits but reduced held skill.** [Review](./G09F6Y/G09F6Y_Review_CN.md) · [Execution](./G09F6Y/GeneCoDy_G09F6Y_Execution_v1.zip) · [Results](./G09F6Y/GeneCoDy_G09F6Y_return_v1.zip) · [SHA-256](./G09F6Y/GeneCoDy_G09F6Y_return_v1.zip.sha256)
 
