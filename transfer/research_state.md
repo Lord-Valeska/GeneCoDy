@@ -2,6 +2,9 @@
 
 Updated 2026-12-27 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+<!-- G09F6Z awaiting return -->
+**G09F6Z issued · Z1, Z2 and Z3 pre-calibration expression supervision · awaiting results.** [Execution](./G09F6Z/GeneCoDy_G09F6Z_Execution_v1.zip) · [SHA-256](./G09F6Z/GeneCoDy_G09F6Z_Execution_v1.zip.sha256)
+
 **G09F6Y reviewed · G09F6Y_MATCHED_TRAINING_PASS · two corrections recovered most training fits but reduced held skill.** [Review](./G09F6Y/G09F6Y_Review_CN.md) · [Execution](./G09F6Y/GeneCoDy_G09F6Y_Execution_v1.zip) · [Results](./G09F6Y/GeneCoDy_G09F6Y_return_v1.zip) · [SHA-256](./G09F6Y/GeneCoDy_G09F6Y_return_v1.zip.sha256)
 
 **G09F6X_R1 reviewed · G09F6X_R1_MATCHED_TRAINING_PASS · X3 for trajectory fits, U3 for held performance.** [Review](./G09F6X/G09F6X_R1_Review_CN.md) · [Execution](./G09F6X/GeneCoDy_G09F6X_R1_Execution_v1.zip) · [Results](./G09F6X/GeneCoDy_G09F6X_R1_return_v1.zip) · [SHA-256](./G09F6X/GeneCoDy_G09F6X_R1_return_v1.zip.sha256)
@@ -1444,6 +1447,12 @@ Reuse the 2,000 paired updates, original legal masks, overlap loss, numerical ga
 The joint objective was missed. Y1 beat Y2 on S, L and F for every one of the 57 shared early histories, yet lost to both Y2 and X3 on the nine held targets for all 57. Relative to X3, mean displacement cost 13.71 points while within-interval changes recovered 0.03 points. The two corrections were tested jointly. A single seed and nine shared targets provide no long-range held evidence on early0.
 
 Retain Candidate.6 unchanged. Keep X3 as the fit reference and U3 as the held reference. Proposed next step pending approval is to compare the two complete models from scratch on middle0 and middle1 with matched starts and lead-specific held evaluation. No new run issued.
+
+## G09F6Z history supervision
+
+2026-12-27 · [Execution](./G09F6Z/GeneCoDy_G09F6Z_Execution_v1.zip) SHA-256 `4255c534a60caeee150c32886780b48976159a345a99b1735f4d13dd9ee1e567`. Three matched fresh early0 fits on idle physical H100s 5, 6 and 7, leaving GPU 4 for Chromocon. Z1, Z2 and Z3 add the same history term with respective weights 0.1, 0.5 and 1.0 to the Y1 objective. All three start at t0, score each expression arrival before overwriting it at t1 and t2, retain the evolving latent attributes and forecast freely after t2. For each path divide the sum of both pre-correction expression SSEs by the sum of the two observed squared displacements plus 1e−12 in FP64. Average those path ratios over the pair. Keep the Y1 model, seed, 2,000 updates, masks, sampler and evaluation identical.
+
+Each completed fit must account for 4,000 supervised arrivals at each boundary. Report frozen history consistency separately from post-t2 skill. Evaluate the final checkpoint on both grids across 7,064 paths and compare all and nonfixed held histories with Y1 and X3 alongside short and long fits. Reference summaries enter only at pack time. Candidate.6 and main unchanged.
 
 ## Transfer procedure
 
