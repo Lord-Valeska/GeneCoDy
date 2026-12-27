@@ -2,7 +2,10 @@
 
 Updated 2026-12-27 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6Z returned · G09F6Z_INCOMPLETE · review pending.** [Execution](./G09F6Z/GeneCoDy_G09F6Z_Execution_v1.zip) · [Results](./G09F6Z/GeneCoDy_G09F6Z_return_v1.zip) · [SHA-256](./G09F6Z/GeneCoDy_G09F6Z_return_v1.zip.sha256)
+<!-- G09F6Z_R1 awaiting return -->
+**G09F6Z_R1 issued · Numerical repair prepared for owner-directed execution.** [Execution](./G09F6Z/GeneCoDy_G09F6Z_R1_Execution_v1.zip) · [SHA-256](./G09F6Z/GeneCoDy_G09F6Z_R1_Execution_v1.zip.sha256)
+
+**G09F6Z reviewed · G09F6Z_INCOMPLETE · RK4 stage outside expression domain in all three arms.** [Review](./G09F6Z/G09F6Z_Review_CN.md) · [Execution](./G09F6Z/GeneCoDy_G09F6Z_Execution_v1.zip) · [Results](./G09F6Z/GeneCoDy_G09F6Z_return_v1.zip) · [SHA-256](./G09F6Z/GeneCoDy_G09F6Z_return_v1.zip.sha256)
 
 **G09F6Y reviewed · G09F6Y_MATCHED_TRAINING_PASS · two corrections recovered most training fits but reduced held skill.** [Review](./G09F6Y/G09F6Y_Review_CN.md) · [Execution](./G09F6Y/GeneCoDy_G09F6Y_Execution_v1.zip) · [Results](./G09F6Y/GeneCoDy_G09F6Y_return_v1.zip) · [SHA-256](./G09F6Y/GeneCoDy_G09F6Y_return_v1.zip.sha256)
 
@@ -1452,6 +1455,12 @@ Retain Candidate.6 unchanged. Keep X3 as the fit reference and U3 as the held re
 2026-12-27 · [Execution](./G09F6Z/GeneCoDy_G09F6Z_Execution_v1.zip) SHA-256 `4255c534a60caeee150c32886780b48976159a345a99b1735f4d13dd9ee1e567`. Three matched fresh early0 fits on idle physical H100s 5, 6 and 7, leaving GPU 4 for Chromocon. Z1, Z2 and Z3 add the same history term with respective weights 0.1, 0.5 and 1.0 to the Y1 objective. All three start at t0, score each expression arrival before overwriting it at t1 and t2, retain the evolving latent attributes and forecast freely after t2. For each path divide the sum of both pre-correction expression SSEs by the sum of the two observed squared displacements plus 1e−12 in FP64. Average those path ratios over the pair. Keep the Y1 model, seed, 2,000 updates, masks, sampler and evaluation identical.
 
 Each completed fit must account for 4,000 supervised arrivals at each boundary. Report frozen history consistency separately from post-t2 skill. Evaluate the final checkpoint on both grids across 7,064 paths and compare all and nonfixed held histories with Y1 and X3 alongside short and long fits. Reference summaries enter only at pack time. Candidate.6 and main unchanged.
+
+## G09F6Z review and R1 numerical repair
+
+2026-12-27 · [Review](./G09F6Z/G09F6Z_Review_CN.md) · [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/28e41dfd75be8926f2176746922765771ca3be95). Z1, Z2 and Z3 completed 335, 242 and 244 updates. All failed on a negative expression component in the input to k4 before the first observation replacement of the failing path. The failed updates were 336, 243 and 245. No frozen scoring or scientific conclusion. The original return and checkpoints are retained.
+
+[R1 execution](./G09F6Z/GeneCoDy_G09F6Z_R1_Execution_v1.zip) SHA-256 `e9f5463ea2b2ac2ccaa6e0650ef408bbb13b2937a84a566f6296677ec93f107a`. Use the original seed, schedule, weights, GPUs 5–7 and all existing gates. Reject finite out-of-domain trial stages before evaluating the next derivative and subdivide only the affected nominal RK4 step. Keep the refined grid nested. Preserve all valid gradients without clipping states. Record rejected trial magnitudes. No new run started. Candidate.6 and main unchanged.
 
 ## Transfer procedure
 
