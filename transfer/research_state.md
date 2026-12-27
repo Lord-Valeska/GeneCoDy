@@ -1,9 +1,8 @@
 # GeneCoDy research state
 
-Updated 2026-12-27 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
+Updated 2026-12-28 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-<!-- G09F6Z_R1 awaiting return -->
-**G09F6Z_R1 issued · Numerical repair prepared for owner-directed execution.** [Execution](./G09F6Z/GeneCoDy_G09F6Z_R1_Execution_v1.zip) · [SHA-256](./G09F6Z/GeneCoDy_G09F6Z_R1_Execution_v1.zip.sha256)
+**G09F6Z_R1 returned · G09F6Z_R1_INCOMPLETE · review pending.** [Execution](./G09F6Z/GeneCoDy_G09F6Z_R1_Execution_v1.zip) · [Results](./G09F6Z/GeneCoDy_G09F6Z_R1_return_v1.zip) · [SHA-256](./G09F6Z/GeneCoDy_G09F6Z_R1_return_v1.zip.sha256)
 
 **G09F6Z reviewed · G09F6Z_INCOMPLETE · RK4 stage outside expression domain in all three arms.** [Review](./G09F6Z/G09F6Z_Review_CN.md) · [Execution](./G09F6Z/GeneCoDy_G09F6Z_Execution_v1.zip) · [Results](./G09F6Z/GeneCoDy_G09F6Z_return_v1.zip) · [SHA-256](./G09F6Z/GeneCoDy_G09F6Z_return_v1.zip.sha256)
 
