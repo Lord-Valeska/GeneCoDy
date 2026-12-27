@@ -2,8 +2,7 @@
 
 Updated 2026-12-27 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-<!-- G09F6Y awaiting return -->
-**G09F6Y issued · Two history corrections versus none at X3 capacity.** [Execution](./G09F6Y/GeneCoDy_G09F6Y_Execution_v1.zip) · [SHA-256](./G09F6Y/GeneCoDy_G09F6Y_Execution_v1.zip.sha256) · [Design](#g09f6y-history-calibration)
+**G09F6Y returned · G09F6Y_MATCHED_TRAINING_PASS · review pending.** [Execution](./G09F6Y/GeneCoDy_G09F6Y_Execution_v1.zip) · [Results](./G09F6Y/GeneCoDy_G09F6Y_return_v1.zip) · [SHA-256](./G09F6Y/GeneCoDy_G09F6Y_return_v1.zip.sha256)
 
 **G09F6X_R1 reviewed · G09F6X_R1_MATCHED_TRAINING_PASS · X3 for trajectory fits, U3 for held performance.** [Review](./G09F6X/G09F6X_R1_Review_CN.md) · [Execution](./G09F6X/GeneCoDy_G09F6X_R1_Execution_v1.zip) · [Results](./G09F6X/GeneCoDy_G09F6X_R1_return_v1.zip) · [SHA-256](./G09F6X/GeneCoDy_G09F6X_R1_return_v1.zip.sha256)
 
