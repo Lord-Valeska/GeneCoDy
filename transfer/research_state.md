@@ -2,7 +2,7 @@
 
 Updated 2026-12-27 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6Y returned · G09F6Y_MATCHED_TRAINING_PASS · review pending.** [Execution](./G09F6Y/GeneCoDy_G09F6Y_Execution_v1.zip) · [Results](./G09F6Y/GeneCoDy_G09F6Y_return_v1.zip) · [SHA-256](./G09F6Y/GeneCoDy_G09F6Y_return_v1.zip.sha256)
+**G09F6Y reviewed · G09F6Y_MATCHED_TRAINING_PASS · two corrections recovered most training fits but reduced held skill.** [Review](./G09F6Y/G09F6Y_Review_CN.md) · [Execution](./G09F6Y/GeneCoDy_G09F6Y_Execution_v1.zip) · [Results](./G09F6Y/GeneCoDy_G09F6Y_return_v1.zip) · [SHA-256](./G09F6Y/GeneCoDy_G09F6Y_return_v1.zip.sha256)
 
 **G09F6X_R1 reviewed · G09F6X_R1_MATCHED_TRAINING_PASS · X3 for trajectory fits, U3 for held performance.** [Review](./G09F6X/G09F6X_R1_Review_CN.md) · [Execution](./G09F6X/GeneCoDy_G09F6X_R1_Execution_v1.zip) · [Results](./G09F6X/GeneCoDy_G09F6X_R1_return_v1.zip) · [SHA-256](./G09F6X/GeneCoDy_G09F6X_R1_return_v1.zip.sha256)
 
@@ -1429,6 +1429,21 @@ Last-observation starts lifted S by 12.61 points. Widening the encoder lost 0.31
 2026-12-27 · [Execution](./G09F6Y/GeneCoDy_G09F6Y_Execution_v1.zip) SHA-256 `c35d1d7e801ec5a5c320f0a9324d3985af08849302ebf42618731337893fda68`. Two fresh early0 runs, Y1 on idle physical GPU 6 and Y2 on idle physical GPU 7. Both initialize at the first observed expression with the same three-point encoder and X3 parameter digest (256-wide history encoder, two 512-wide node layers, eight latent attributes, 451,566 parameters). Y1 overwrites expression only at the second and third history windows, preserving latent values and their gradients. Y2 leaves the entire state untouched. Both forecast freely after the third window, with no further observations. The primary comparison measures both corrections jointly.
 
 Reuse the 2,000 paired updates, original legal masks, overlap loss, numerical gates and 7,064 trajectories from X. Evaluate the fixed final snapshot only, with training and scoring using the same history rule. Compare held displacement and centered skill on all 57 histories and 56 nonfixed starts alongside short, 6–10, F and end189. Include archived X3 and U3 references. No long-range held targets on early0. Prepared for server execution. Candidate.6 remains unchanged.
+
+## G09F6Y review
+
+2026-12-27 · [Review](./G09F6Y/G09F6Y_Review_CN.md) · [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/5f17fabf5da9db9aa036398d1f1d20bcbc7953e8) · SHA-256 `e78482850aece85360913b551cce0d2e0a1252141665cda58a0d762b8ca47413`. Both arms completed 2,000 updates and 15 numerical audits. Y1 applied 8,000 training expression corrections and Y2 applied none. Both passed all 7,064 paths. All 62 manifest entries reproduced from the returned records. MSESS and centered skill are in percent.
+
+| Model | S | M | L | F | To 189 | Held, 57 histories | Held, 56 alternate histories | Held centered |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| U3 | 0.43 | 19.13 | 32.56 | 32.62 | 41.60 | 13.80 | 13.65 | 0.26 |
+| X3 | 13.47 | 25.73 | 38.91 | 52.85 | 59.04 | 8.86 | 8.76 | 0.18 |
+| Y1 | 13.08 | 25.65 | 40.06 | 52.46 | 58.39 | −4.83 | −4.93 | 0.35 |
+| Y2 | −1.62 | 16.92 | 26.68 | 35.26 | 40.50 | 11.83 | 11.75 | 0.80 |
+
+The joint objective was missed. Y1 beat Y2 on S, L and F for every one of the 57 shared early histories, yet lost to both Y2 and X3 on the nine held targets for all 57. Relative to X3, mean displacement cost 13.71 points while within-interval changes recovered 0.03 points. The two corrections were tested jointly. A single seed and nine shared targets provide no long-range held evidence on early0.
+
+Retain Candidate.6 unchanged. Keep X3 as the fit reference and U3 as the held reference. Proposed next step pending approval is to compare the two complete models from scratch on middle0 and middle1 with matched starts and lead-specific held evaluation. No new run issued.
 
 ## Transfer procedure
 
