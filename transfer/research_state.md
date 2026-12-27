@@ -2,6 +2,9 @@
 
 Updated 2026-12-27 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+<!-- G09F6Y awaiting return -->
+**G09F6Y issued · Two history corrections versus none at X3 capacity.** [Execution](./G09F6Y/GeneCoDy_G09F6Y_Execution_v1.zip) · [SHA-256](./G09F6Y/GeneCoDy_G09F6Y_Execution_v1.zip.sha256) · [Design](#g09f6y-history-calibration)
+
 **G09F6X_R1 reviewed · G09F6X_R1_MATCHED_TRAINING_PASS · X3 for trajectory fits, U3 for held performance.** [Review](./G09F6X/G09F6X_R1_Review_CN.md) · [Execution](./G09F6X/GeneCoDy_G09F6X_R1_Execution_v1.zip) · [Results](./G09F6X/GeneCoDy_G09F6X_R1_return_v1.zip) · [SHA-256](./G09F6X/GeneCoDy_G09F6X_R1_return_v1.zip.sha256)
 
 **G09F6X reviewed · G09F6X_INCOMPLETE · 0 real updates in each arm.** [Review](./G09F6X/G09F6X_Review_CN.md) · [Execution](./G09F6X/GeneCoDy_G09F6X_Execution_v1.zip) · [Results](./G09F6X/GeneCoDy_G09F6X_return_v1.zip) · [SHA-256](./G09F6X/GeneCoDy_G09F6X_return_v1.zip.sha256)
@@ -1421,6 +1424,12 @@ Compare X1 to archived U3, then X2 to X1 and X3 to X2. Use the 7,064 V training 
 | X3 | 13.47 | 25.73 | 38.91 | 52.85 | 59.04 | 8.86 | 0.18 |
 
 Last-observation starts lifted S by 12.61 points. Widening the encoder lost 0.31 on S. Widening the node network added 0.74 on S and 6.98 on F. On the same 57 early histories, X3 beat U3 on every history in each training band and only 10 histories on the nine held targets. Most held loss came from the mean displacement. The 57 starts share nine targets, with no long-range held coverage. Retain Candidate.6. Next proposal is a matched-capacity test of history integration with and without a final observation correction. No new run issued.
+
+## G09F6Y history calibration
+
+2026-12-27 · [Execution](./G09F6Y/GeneCoDy_G09F6Y_Execution_v1.zip) SHA-256 `c35d1d7e801ec5a5c320f0a9324d3985af08849302ebf42618731337893fda68`. Two fresh early0 runs, Y1 on idle physical GPU 6 and Y2 on idle physical GPU 7. Both initialize at the first observed expression with the same three-point encoder and X3 parameter digest (256-wide history encoder, two 512-wide node layers, eight latent attributes, 451,566 parameters). Y1 overwrites expression only at the second and third history windows, preserving latent values and their gradients. Y2 leaves the entire state untouched. Both forecast freely after the third window, with no further observations. The primary comparison measures both corrections jointly.
+
+Reuse the 2,000 paired updates, original legal masks, overlap loss, numerical gates and 7,064 trajectories from X. Evaluate the fixed final snapshot only, with training and scoring using the same history rule. Compare held displacement and centered skill on all 57 histories and 56 nonfixed starts alongside short, 6–10, F and end189. Include archived X3 and U3 references. No long-range held targets on early0. Prepared for server execution. Candidate.6 remains unchanged.
 
 ## Transfer procedure
 
