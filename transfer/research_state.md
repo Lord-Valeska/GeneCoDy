@@ -2,7 +2,7 @@
 
 Updated 2026-12-28 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6Z_R1 returned · G09F6Z_R1_INCOMPLETE · review pending.** [Execution](./G09F6Z/GeneCoDy_G09F6Z_R1_Execution_v1.zip) · [Results](./G09F6Z/GeneCoDy_G09F6Z_R1_return_v1.zip) · [SHA-256](./G09F6Z/GeneCoDy_G09F6Z_R1_return_v1.zip.sha256)
+**G09F6Z_R1 reviewed · G09F6Z_R1_INCOMPLETE · Z1 complete, Z2 and Z3 stopped at 750.** [Review](./G09F6Z/G09F6Z_R1_Review_CN.md) · [Execution](./G09F6Z/GeneCoDy_G09F6Z_R1_Execution_v1.zip) · [Results](./G09F6Z/GeneCoDy_G09F6Z_R1_return_v1.zip) · [SHA-256](./G09F6Z/GeneCoDy_G09F6Z_R1_return_v1.zip.sha256)
 
 **G09F6Z reviewed · G09F6Z_INCOMPLETE · RK4 stage outside expression domain in all three arms.** [Review](./G09F6Z/G09F6Z_Review_CN.md) · [Execution](./G09F6Z/GeneCoDy_G09F6Z_Execution_v1.zip) · [Results](./G09F6Z/GeneCoDy_G09F6Z_return_v1.zip) · [SHA-256](./G09F6Z/GeneCoDy_G09F6Z_return_v1.zip.sha256)
 
@@ -1460,6 +1460,20 @@ Each completed fit must account for 4,000 supervised arrivals at each boundary. 
 2026-12-27 · [Review](./G09F6Z/G09F6Z_Review_CN.md) · [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/28e41dfd75be8926f2176746922765771ca3be95). Z1, Z2 and Z3 completed 335, 242 and 244 updates. All failed on a negative expression component in the input to k4 before the first observation replacement of the failing path. The failed updates were 336, 243 and 245. No frozen scoring or scientific conclusion. The original return and checkpoints are retained.
 
 [R1 execution](./G09F6Z/GeneCoDy_G09F6Z_R1_Execution_v1.zip) SHA-256 `e9f5463ea2b2ac2ccaa6e0650ef408bbb13b2937a84a566f6296677ec93f107a`. Use the original seed, schedule, weights, GPUs 5–7 and all existing gates. Reject finite out-of-domain trial stages before evaluating the next derivative and subdivide only the affected nominal RK4 step. Keep the refined grid nested. Preserve all valid gradients without clipping states. Record rejected trial magnitudes. No new run started. Candidate.6 and main unchanged.
+
+## G09F6Z_R1 review
+
+2026-12-28 · [Review](./G09F6Z/G09F6Z_R1_Review_CN.md) · [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/0d240b182ce359047f0620471257ed39ef72805d) · SHA-256 `2b1e78a7ccc9c55d157b717b35bd153448b62a0be00da8d68705b71ecf573481`. Only Z1 completed 2,000 updates, 15 audits and all 7,064 paths. Both Z2 and Z3 stopped at the step-750 state refinement check with maximum relative differences of 0.002023 and 0.001345 against 0.001. No frozen results for either arm. Z1 scores below were reconstructed from the per-history records since the cohort comparison is empty.
+
+| Model | S | M | L | F | To 189 | Held, 57 histories | Held centered |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| X3 | 13.47 | 25.73 | 38.91 | 52.85 | 59.04 | 8.86 | 0.18 |
+| Y1 | 13.08 | 25.65 | 40.06 | 52.46 | 58.39 | −4.83 | 0.35 |
+| Z1 | 13.45 | 24.79 | 35.65 | 45.14 | 49.27 | 11.51 | 0.62 |
+
+With weight 0.1, Z1 outperformed Y1 on all 57 held histories, yet lost to Y1 and X3 on all 57 Full paths after averaging endpoints within history. The held gain mainly reflects improved mean displacement. The Full loss mainly reflects poorer temporal variation. Z1 beat X3 on 32/57 held histories. Archived references used fixed grids. The same nine held targets are reused and early0 provides no long-range held evidence.
+
+Retain X3 as the fit reference and Z1 as a research candidate. Candidate.6 remains unchanged. Proposed next comparison pending approval is a fresh matched middle1 fit of Y1, Z1 and X3 with the same solver policy, emphasizing the 194 histories with nine L targets and the 56 with nine F targets. No further training started.
 
 ## Transfer procedure
 
