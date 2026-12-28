@@ -1,6 +1,9 @@
 # GeneCoDy research state
 
-Updated 2026-12-28 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
+Updated 2026-12-29 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
+
+<!-- G09F7A awaiting return -->
+**G09F7A issued · middle1 matched initialization · awaiting results.** [Execution](./G09F7A/GeneCoDy_G09F7A_Execution_v1.zip) · [SHA-256](./G09F7A/GeneCoDy_G09F7A_Execution_v1.zip.sha256)
 
 **G09F6Z_R2 reviewed · G09F6Z_R2_RESUMED_TRAINING_PASS · retain Z1 for comparison with X3 and Y1.** [Review](./G09F6Z/G09F6Z_R2_Review_CN.md) · [Execution](./G09F6Z/GeneCoDy_G09F6Z_R2_Execution_v1.zip) · [Results](./G09F6Z/GeneCoDy_G09F6Z_R2_return_v1.zip) · [SHA-256](./G09F6Z/GeneCoDy_G09F6Z_R2_return_v1.zip.sha256)
 
@@ -1496,6 +1499,12 @@ R2 adds a local RK4 step-doubling test for expression and latent state separatel
 All scores in percent. The encoder sees the three observations, so history agreement is a reconstruction measure. Higher weights improved it while reducing future skill. Z1 won 40/57 and 47/57 held histories against Z2 and Z3. Relative to X3 it gained 2.66 points on held targets and lost 7.71 on F training trajectories. Most held skill came from displacement to the interval mean. The early0 held leads span only 17–43. All starts share nine targets. Training integration policies differ across archives.
 
 Close the weight sweep. Keep Z1 as the supervised option and X3 as the fit reference. Proposed G09F7A pending approval would train X3, Y1 and Z1 from scratch on middle1 under identical R2 integration control, comparing 194 histories with all nine held targets in L and 56 with all nine in F. No new run, contract change or main update.
+
+## G09F7A · matched initialization on middle1
+
+2026-12-29 · [Execution](./G09F7A/GeneCoDy_G09F7A_Execution_v1.zip) SHA-256 `f93adab788f57c66bc657c9350f81b5871b13548ecb655e873176608db37ab61`. The owner approved one fresh matched seed for A1 (X3, start at t2, GPU 5), A2 (Y1, start at t0 with expression corrections at t1 and t2, GPU 6) and A3 (Z1, same as A2 with a 0.1 pre-correction expression loss, GPU 7). Reserve GPU 4 for Chromocon. Use the same R2 local error control from step zero, 2,000 updates, 4,000 matched training paths and 8,245 random training evaluation paths per arm. Read held expression only after training stops. Only the final checkpoint is evaluated.
+
+Among 848 eligible histories compare all nine targets for 194 L and 56 F histories separately. Recommend A2 or A3 only if it beats both peers on each of those two held MSESS panels under the paired numerical criterion and loses at most 1 percentage point on training S versus A1 on both grids. Otherwise retain A1 as the fit reference. No automatic promotion. The gap is internal, the held targets repeat across histories and this is a single-seed development comparison. Candidate.6 and main are unchanged.
 
 ## Transfer procedure
 
