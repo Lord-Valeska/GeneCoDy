@@ -2,8 +2,7 @@
 
 Updated 2026-12-28 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-<!-- G09F6Z_R2 awaiting return -->
-**G09F6Z_R2 issued · Resume Z2 and Z3 only from step 750. Z1 retained.** [Execution](./G09F6Z/GeneCoDy_G09F6Z_R2_Execution_v1.zip) · [SHA-256](./G09F6Z/GeneCoDy_G09F6Z_R2_Execution_v1.zip.sha256)
+**G09F6Z_R2 returned · G09F6Z_R2_RESUMED_TRAINING_PASS · review pending.** [Execution](./G09F6Z/GeneCoDy_G09F6Z_R2_Execution_v1.zip) · [Results](./G09F6Z/GeneCoDy_G09F6Z_R2_return_v1.zip) · [SHA-256](./G09F6Z/GeneCoDy_G09F6Z_R2_return_v1.zip.sha256)
 
 **G09F6Z_R1 reviewed · G09F6Z_R1_INCOMPLETE · Z1 complete, Z2 and Z3 stopped at 750.** [Review](./G09F6Z/G09F6Z_R1_Review_CN.md) · [Execution](./G09F6Z/GeneCoDy_G09F6Z_R1_Execution_v1.zip) · [Results](./G09F6Z/GeneCoDy_G09F6Z_R1_return_v1.zip) · [SHA-256](./G09F6Z/GeneCoDy_G09F6Z_R1_return_v1.zip.sha256)
 
