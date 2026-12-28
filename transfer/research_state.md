@@ -2,7 +2,7 @@
 
 Updated 2026-12-28 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F6Z_R2 returned · G09F6Z_R2_RESUMED_TRAINING_PASS · review pending.** [Execution](./G09F6Z/GeneCoDy_G09F6Z_R2_Execution_v1.zip) · [Results](./G09F6Z/GeneCoDy_G09F6Z_R2_return_v1.zip) · [SHA-256](./G09F6Z/GeneCoDy_G09F6Z_R2_return_v1.zip.sha256)
+**G09F6Z_R2 reviewed · G09F6Z_R2_RESUMED_TRAINING_PASS · retain Z1 for comparison with X3 and Y1.** [Review](./G09F6Z/G09F6Z_R2_Review_CN.md) · [Execution](./G09F6Z/GeneCoDy_G09F6Z_R2_Execution_v1.zip) · [Results](./G09F6Z/GeneCoDy_G09F6Z_R2_return_v1.zip) · [SHA-256](./G09F6Z/GeneCoDy_G09F6Z_R2_return_v1.zip.sha256)
 
 **G09F6Z_R1 reviewed · G09F6Z_R1_INCOMPLETE · Z1 complete, Z2 and Z3 stopped at 750.** [Review](./G09F6Z/G09F6Z_R1_Review_CN.md) · [Execution](./G09F6Z/GeneCoDy_G09F6Z_R1_Execution_v1.zip) · [Results](./G09F6Z/GeneCoDy_G09F6Z_R1_return_v1.zip) · [SHA-256](./G09F6Z/GeneCoDy_G09F6Z_R1_return_v1.zip.sha256)
 
@@ -1482,6 +1482,20 @@ Retain X3 as the fit reference and Z1 as a research candidate. Candidate.6 remai
 2026-12-28 · [Execution](./G09F6Z/GeneCoDy_G09F6Z_R2_Execution_v1.zip) SHA-256 `4066008f9db6a8709dafaf1a339737036f8b52321a914d05600ff4e738c27877`. [R1 source](./G09F6Z/GeneCoDy_G09F6Z_R1_return_v1.zip) SHA-256 `2b1e78a7ccc9c55d157b717b35bd153448b62a0be00da8d68705b71ecf573481`. The owner approved restoring Z2 and Z3 from their respective step-750 model and Adam snapshots on idle GPUs 6 and 7. Z1 remains the frozen R1 reference with no new training or evaluation. Preserve the failed R1 audit and require the identical step-750 pair to pass all existing gates before update 751. Run exactly 1,250 new updates per arm through step 2,000 with the same weights, optimizer schedule, observation policy and random path pairs.
 
 R2 adds a local RK4 step-doubling test for expression and latent state separately at 5e−6 relative error. All prior domain, state, loss and gradient thresholds stay unchanged. Evaluate only the final snapshot after both fits exit. Use matched histories and flag the difference in integration policy versus Z1. Do not promote partial runs. Candidate.6 and main remain unchanged.
+
+## G09F6Z_R2 review
+
+2026-12-28 · [Review in Chinese](./G09F6Z/G09F6Z_R2_Review_CN.md) · [Archive](./G09F6Z/GeneCoDy_G09F6Z_R2_return_v1.zip) SHA-256 `a6fb297f5c72d47a632c4f754fb1fe5b61a8754a4010de6df2cea8f8ec0085b1`. Regenerated the training and evaluation plans, rebuilt all 70 archive members byte for byte from the ledgers, and independently recomputed matched scores. Z2 and Z3 each resumed the recorded step-750 model and Adam state, passed the original audit pair under local error control and completed 1,250 further updates with all 15 audits and 7,064 evaluation paths per arm passing. Private snapshots stayed on the server. Z1 was read from the R1 archive only.
+
+| Arm | History weight | Pre-correction t1 / t2 | S | L | F | Held | Held centered |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Z1 | 0.1 | 74.32 / 54.85 | 13.45 | 35.65 | 45.14 | 11.51 | 0.62 |
+| Z2 | 0.5 | 91.08 / 86.64 | 9.34 | 32.21 | 42.86 | 8.62 | 0.89 |
+| Z3 | 1.0 | 94.45 / 92.30 | 8.88 | 28.74 | 44.22 | 7.44 | −0.43 |
+
+All scores in percent. The encoder sees the three observations, so history agreement is a reconstruction measure. Higher weights improved it while reducing future skill. Z1 won 40/57 and 47/57 held histories against Z2 and Z3. Relative to X3 it gained 2.66 points on held targets and lost 7.71 on F training trajectories. Most held skill came from displacement to the interval mean. The early0 held leads span only 17–43. All starts share nine targets. Training integration policies differ across archives.
+
+Close the weight sweep. Keep Z1 as the supervised option and X3 as the fit reference. Proposed G09F7A pending approval would train X3, Y1 and Z1 from scratch on middle1 under identical R2 integration control, comparing 194 histories with all nine held targets in L and 56 with all nine in F. No new run, contract change or main update.
 
 ## Transfer procedure
 
