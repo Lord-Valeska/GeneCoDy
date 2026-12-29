@@ -2,7 +2,10 @@
 
 Updated 2026-12-29 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F7B returned · G09F7B_FROZEN_ATTRIBUTION_PASS · review pending.** [Execution](./G09F7B/GeneCoDy_G09F7B_Execution_v1.zip) · [Results](./G09F7B/GeneCoDy_G09F7B_return_v1.zip) · [SHA-256](./G09F7B/GeneCoDy_G09F7B_return_v1.zip.sha256)
+<!-- G09F7C awaiting return -->
+**G09F7C issued · fixed A1 on middle0.** [Execution](./G09F7C/GeneCoDy_G09F7C_Execution_v1.zip) · [SHA-256](./G09F7C/GeneCoDy_G09F7C_Execution_v1.zip.sha256)
+
+**G09F7B reviewed · G09F7B_FROZEN_ATTRIBUTION_PASS.** [Review](./G09F7B/G09F7B_Review_CN.md) · [Execution](./G09F7B/GeneCoDy_G09F7B_Execution_v1.zip) · [Results](./G09F7B/GeneCoDy_G09F7B_return_v1.zip) · [SHA-256](./G09F7B/GeneCoDy_G09F7B_return_v1.zip.sha256)
 
 **G09F7A reviewed · G09F7A_MATCHED_TRAINING_PASS · A1 (X3) selected.** [Review](./G09F7A/G09F7A_Review_CN.md) · [Execution](./G09F7A/GeneCoDy_G09F7A_Execution_v1.zip) · [Results](./G09F7A/GeneCoDy_G09F7A_return_v1.zip) · [SHA-256](./G09F7A/GeneCoDy_G09F7A_return_v1.zip.sha256)
 
@@ -1524,6 +1527,14 @@ Select A1 under the approved rule. Initialize expression at the final observatio
 ## G09F7B · expression-stratified attribution of frozen A1 skill
 
 2026-12-29 · [Execution](./G09F7B/GeneCoDy_G09F7B_Execution_v1.zip) SHA-256 `35a0d8936b9a842e629696dd396f72269bdff0055bd1ceb22c3412f34592ea23`. The G09F7A archive retains four aggregate error sums per history and grid. Its 56 middle1 F histories individually scored 55.90% to 62.26% with mean 59.13418%. The archive cannot identify gene contributions. This evaluation reuses the private step-2,000 A1 checkpoint with zero training updates. Require exact history support and both grid checks before computing additive percentage points, numbers of improved genes, expression deciles, high-expression exclusion scores and gross positive concentration. No gene-level observations or weights may be published. Candidate.7 and main remain unchanged.
+
+### G09F7B review · 2026-12-29
+
+[Review](./G09F7B/G09F7B_Review_CN.md) accepted. Both G09F7A grids reproduce the frozen result. Of 2,000 genes, 1,064 improved in pooled SSE, 957 won a strict majority of starts. The 100 highest training CPM genes contributed 57.1370 points of 59.1342. Excluding the top 200 gives −1.58% on the remaining genes. Displacement accounts for 58.9161 points and within-target changes 0.2181. This limits claims about gene coverage and temporal detail. Keep candidate.7.
+
+## G09F7C · fixed-design middle0 validation
+
+2026-12-29 · [Closeout matrix](./G09F7C/Functional_v2_Closeout_CN.md) · [Execution](./G09F7C/GeneCoDy_G09F7C_Execution_v1.zip) SHA-256 `19bf8c7b9649c83f061d346e791ce1664d94c9ccb1209d5f6d9bb5ec3287339c`. One fresh A1 fit on physical GPU 7, 2,000 updates, same solver and audits. Freeze before scoring. Report all 218 histories, 128 M/all9 and 19 L/all9, including expression attribution and complement scores. No all-nine F panel exists on middle0. Preserve unfavorable results and complete the development ledger after review. No new search or main changes.
 
 ## Transfer procedure
 
