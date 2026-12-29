@@ -2,7 +2,9 @@
 
 Updated 2026-12-30 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F7C returned · G09F7C_FIXED_A1_VALIDATION_PASS · review pending.** [Execution](./G09F7C/GeneCoDy_G09F7C_Execution_v1.zip) · [Results](./G09F7C/GeneCoDy_G09F7C_return_v1.zip) · [SHA-256](./G09F7C/GeneCoDy_G09F7C_return_v1.zip.sha256)
+**Functional Dynamics v2.0 · development phase closed · A1 (X3), candidate.7 retained.** [Closeout](./G09F7C/Functional_v2_Closeout_CN.md) · [Metrics](./G09F7C/Functional_v2_Metrics.csv)
+
+**G09F7C reviewed · G09F7C_FIXED_A1_VALIDATION_PASS.** [Review](./G09F7C/G09F7C_Review_CN.md) · [Execution](./G09F7C/GeneCoDy_G09F7C_Execution_v1.zip) · [Results](./G09F7C/GeneCoDy_G09F7C_return_v1.zip) · [SHA-256](./G09F7C/GeneCoDy_G09F7C_return_v1.zip.sha256)
 
 **G09F7B reviewed · G09F7B_FROZEN_ATTRIBUTION_PASS.** [Review](./G09F7B/G09F7B_Review_CN.md) · [Execution](./G09F7B/GeneCoDy_G09F7B_Execution_v1.zip) · [Results](./G09F7B/GeneCoDy_G09F7B_return_v1.zip) · [SHA-256](./G09F7B/GeneCoDy_G09F7B_return_v1.zip.sha256)
 
@@ -1534,6 +1536,20 @@ Select A1 under the approved rule. Initialize expression at the final observatio
 ## G09F7C · fixed-design middle0 validation
 
 2026-12-29 · [Closeout matrix](./G09F7C/Functional_v2_Closeout_CN.md) · [Execution](./G09F7C/GeneCoDy_G09F7C_Execution_v1.zip) SHA-256 `19bf8c7b9649c83f061d346e791ce1664d94c9ccb1209d5f6d9bb5ec3287339c`. One fresh A1 fit on physical GPU 7, 2,000 updates, same solver and audits. Freeze before scoring. Report all 218 histories, 128 M/all9 and 19 L/all9, including expression attribution and complement scores. No all-nine F panel exists on middle0. Preserve unfavorable results and complete the development ledger after review. No new search or main changes.
+
+### 2026-12-30 · G09F7C accepted and functional model selection closed
+
+[Review](./G09F7C/G09F7C_Review_CN.md) · [Final development matrix](./G09F7C/Functional_v2_Closeout_CN.md) · [Both grids](./G09F7C/Functional_v2_Metrics.csv). Verified returned files, 2,000 updates, 15 paired audits, all 6,387 train evaluations and 218 nine-target forecasts with no training cell overlap. Public per-history totals reproduce both grids. Private arrays and snapshots remain on the server.
+
+| Split | Train S / M / L / F (%) | Held by target S / M / L / F (%) | All held (%) | Centered all held (%) |
+|---|---|---|---:|---:|
+| early0 X3, historical solver | 13.47 / 25.73 / 38.91 / 52.85 | 5.14 / 8.69 / — / — | 8.86 | 0.18 |
+| middle0 A1 | 14.21 / 20.76 / 28.22 / 49.46 | 8.90 / 14.30 / −1.32 / — | 11.59 | −3.60 |
+| middle1 A1 | 13.55 / 22.74 / 31.40 / 47.30 | 7.13 / 26.17 / 56.24 / 60.09 | 37.56 | 3.48 |
+
+Train bands use endpoint distance and the legal path. Held slices use target distance. Full nine-target M/L on middle0 gave 17.57% / −3.82%. Its top 20 training-expression genes contributed +11.39 points overall, ranks 21–100 contributed −5.13. Across 2,000 genes, 1,417 improved in pooled SSE. Excluding the top 200 gave 11.88% overall and 4.07% on L/all9. High expression can drive losses too. Only middle1 has F/all9, with 59.13% and strong concentration. Evidence supports some displacement prediction, limited temporal detail and interval-dependent long-range performance.
+
+Freeze candidate.7 as the functional comparator. Retain fold-specific checkpoint identities and negative results. No promotion, production weight selection, new search, structural or coupled training. Official v1.0 and main remain unchanged.
 
 ## Transfer procedure
 
