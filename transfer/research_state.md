@@ -2,6 +2,9 @@
 
 Updated 2026-12-29 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
+<!-- G09F7B awaiting return -->
+**G09F7B issued · frozen A1 gene attribution · awaiting results.** [Execution](./G09F7B/GeneCoDy_G09F7B_Execution_v1.zip) · [SHA-256](./G09F7B/GeneCoDy_G09F7B_Execution_v1.zip.sha256)
+
 **G09F7A reviewed · G09F7A_MATCHED_TRAINING_PASS · A1 (X3) selected.** [Review](./G09F7A/G09F7A_Review_CN.md) · [Execution](./G09F7A/GeneCoDy_G09F7A_Execution_v1.zip) · [Results](./G09F7A/GeneCoDy_G09F7A_return_v1.zip) · [SHA-256](./G09F7A/GeneCoDy_G09F7A_return_v1.zip.sha256)
 
 **G09F6Z_R2 reviewed · G09F6Z_R2_RESUMED_TRAINING_PASS · retain Z1 for comparison with X3 and Y1.** [Review](./G09F6Z/G09F6Z_R2_Review_CN.md) · [Execution](./G09F6Z/GeneCoDy_G09F6Z_R2_Execution_v1.zip) · [Results](./G09F6Z/GeneCoDy_G09F6Z_R2_return_v1.zip) · [SHA-256](./G09F6Z/GeneCoDy_G09F6Z_R2_return_v1.zip.sha256)
@@ -1518,6 +1521,10 @@ Among 848 eligible histories compare all nine targets for 194 L and 56 F histori
 | Training S | 13.55 | 14.21 | 14.22 |
 
 Select A1 under the approved rule. Initialize expression at the final observation and latent attributes with the full three-point encoder. Integrate freely from t2 with no history loss. A1 beat A2 on 193/194 L and 40/56 F histories and A3 on all 250. Both alternatives passed the short guard. Neither led on both held panels. The main advantage came from cumulative displacement. A2 had higher centered F skill on every F history. For the 86 histories ending at 126–130, A3 beat A1 on 83, with 85 histories spanning the large clock interval. Keep these limitations with the selection. This is a single-seed internal-gap development comparison with shared targets, no direct test of the previous T3 configuration. Initialization selection is closed. Official contracts, production weights and main remain unchanged.
+
+## G09F7B · expression-stratified attribution of frozen A1 skill
+
+2026-12-29 · [Execution](./G09F7B/GeneCoDy_G09F7B_Execution_v1.zip) SHA-256 `35a0d8936b9a842e629696dd396f72269bdff0055bd1ceb22c3412f34592ea23`. The G09F7A archive retains four aggregate error sums per history and grid. Its 56 middle1 F histories individually scored 55.90% to 62.26% with mean 59.13418%. The archive cannot identify gene contributions. This evaluation reuses the private step-2,000 A1 checkpoint with zero training updates. Require exact history support and both grid checks before computing additive percentage points, numbers of improved genes, expression deciles, high-expression exclusion scores and gross positive concentration. No gene-level observations or weights may be published. Candidate.7 and main remain unchanged.
 
 ## Transfer procedure
 
