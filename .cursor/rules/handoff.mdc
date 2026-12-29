@@ -3,9 +3,11 @@ description: Current GeneCoDy handoff (not an accumulating experiment log)
 alwaysApply: true
 ---
 
-2026-12-15: G09E4 stable structural dynamics is published on `main`. The official contact operator is A3 tanh saturation with fixed b=4. M3 integration is RK4_MAX020, with REF16 and REF32 as diagnostic references. The model code and the ten official contracts are those in `36f2c26943cd388f67a34ab0ad6f48209018b004`; the consolidation commit adds documentation and checkpoints without changing that model code. G09F has not started.
+2026-12-30 · Standalone Functional Dynamics v2.0 is X3 (A1), in `models/functional/official_v2/`. Read its README and `docs/GeneCoDy_Official_Functional_Dynamics_Contract_v2.0.md`. Initialize once from three observations at t2. Keep the 18,000-value state and R2 solver separate from v1. No v2 production checkpoint has been selected. Development checkpoints stay private on the training server. Keep them and all archived returns. Functional model selection is closed. No further comparison or structural training is running as part of this release.
 
-`models/checkpoints/` is the long-term weight store. The only retained training version is `models/checkpoints/G09E4D/`:
+Structural and coupled v1 remain unchanged. The structural operator is A3 tanh with b=4. Keep RK4_MAX020 for those v1 M3 callers, REF16 and REF32 for diagnostics. Coupled v1 still uses functional v1.
+
+`models/checkpoints/` is the long-term weight store. The only version stored in the repository is `models/checkpoints/G09E4D/`:
 
 - `F_step300.pt`
 - `S-A3_step300.pt`
