@@ -2,8 +2,7 @@
 
 Updated 2026-12-29 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-<!-- G09F7B awaiting return -->
-**G09F7B issued · frozen A1 gene attribution · awaiting results.** [Execution](./G09F7B/GeneCoDy_G09F7B_Execution_v1.zip) · [SHA-256](./G09F7B/GeneCoDy_G09F7B_Execution_v1.zip.sha256)
+**G09F7B returned · G09F7B_FROZEN_ATTRIBUTION_PASS · review pending.** [Execution](./G09F7B/GeneCoDy_G09F7B_Execution_v1.zip) · [Results](./G09F7B/GeneCoDy_G09F7B_return_v1.zip) · [SHA-256](./G09F7B/GeneCoDy_G09F7B_return_v1.zip.sha256)
 
 **G09F7A reviewed · G09F7A_MATCHED_TRAINING_PASS · A1 (X3) selected.** [Review](./G09F7A/G09F7A_Review_CN.md) · [Execution](./G09F7A/GeneCoDy_G09F7A_Execution_v1.zip) · [Results](./G09F7A/GeneCoDy_G09F7A_return_v1.zip) · [SHA-256](./G09F7A/GeneCoDy_G09F7A_return_v1.zip.sha256)
 
