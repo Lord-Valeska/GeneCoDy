@@ -1,9 +1,8 @@
 # GeneCoDy research state
 
-Updated 2026-12-29 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
+Updated 2026-12-30 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-<!-- G09F7C awaiting return -->
-**G09F7C issued · fixed A1 on middle0.** [Execution](./G09F7C/GeneCoDy_G09F7C_Execution_v1.zip) · [SHA-256](./G09F7C/GeneCoDy_G09F7C_Execution_v1.zip.sha256)
+**G09F7C returned · G09F7C_FIXED_A1_VALIDATION_PASS · review pending.** [Execution](./G09F7C/GeneCoDy_G09F7C_Execution_v1.zip) · [Results](./G09F7C/GeneCoDy_G09F7C_return_v1.zip) · [SHA-256](./G09F7C/GeneCoDy_G09F7C_return_v1.zip.sha256)
 
 **G09F7B reviewed · G09F7B_FROZEN_ATTRIBUTION_PASS.** [Review](./G09F7B/G09F7B_Review_CN.md) · [Execution](./G09F7B/GeneCoDy_G09F7B_Execution_v1.zip) · [Results](./G09F7B/GeneCoDy_G09F7B_return_v1.zip) · [SHA-256](./G09F7B/GeneCoDy_G09F7B_return_v1.zip.sha256)
 
