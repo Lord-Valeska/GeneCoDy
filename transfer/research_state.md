@@ -2,7 +2,7 @@
 
 Updated 2026-12-29 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
 
-**G09F7A returned · G09F7A_MATCHED_TRAINING_PASS · review pending.** [Execution](./G09F7A/GeneCoDy_G09F7A_Execution_v1.zip) · [Results](./G09F7A/GeneCoDy_G09F7A_return_v1.zip) · [SHA-256](./G09F7A/GeneCoDy_G09F7A_return_v1.zip.sha256)
+**G09F7A reviewed · G09F7A_MATCHED_TRAINING_PASS · A1 (X3) selected.** [Review](./G09F7A/G09F7A_Review_CN.md) · [Execution](./G09F7A/GeneCoDy_G09F7A_Execution_v1.zip) · [Results](./G09F7A/GeneCoDy_G09F7A_return_v1.zip) · [SHA-256](./G09F7A/GeneCoDy_G09F7A_return_v1.zip.sha256)
 
 **G09F6Z_R2 reviewed · G09F6Z_R2_RESUMED_TRAINING_PASS · retain Z1 for comparison with X3 and Y1.** [Review](./G09F6Z/G09F6Z_R2_Review_CN.md) · [Execution](./G09F6Z/GeneCoDy_G09F6Z_R2_Execution_v1.zip) · [Results](./G09F6Z/GeneCoDy_G09F6Z_R2_return_v1.zip) · [SHA-256](./G09F6Z/GeneCoDy_G09F6Z_R2_return_v1.zip.sha256)
 
@@ -24,7 +24,7 @@ Updated 2026-12-29 · [Published baseline](https://github.com/Lord-Valeska/GeneC
 
 **G09F6S reviewed · G09F6S_FUNCTIONAL_FIT_PASS · S3 selected with a tradeoff.** [Review](./G09F6S/G09F6S_Review_CN.md) · [Execution](./G09F6S/GeneCoDy_G09F6S_Execution_v1.zip) · [S1](./G09F6S/GeneCoDy_G09F6S_S1_return_v1.zip) · [SHA-256](./G09F6S/GeneCoDy_G09F6S_S1_return_v1.zip.sha256) · [S2](./G09F6S/GeneCoDy_G09F6S_S2_return_v1.zip) · [SHA-256](./G09F6S/GeneCoDy_G09F6S_S2_return_v1.zip.sha256) · [S3](./G09F6S/GeneCoDy_G09F6S_S3_return_v1.zip) · [SHA-256](./G09F6S/GeneCoDy_G09F6S_S3_return_v1.zip.sha256)
 
-**Functional Dynamics v2.0 candidate.6 · T3 retained after G09F6U.** [Contract](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) · [Contract checksum](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md.sha256)
+**Functional Dynamics v2.0 candidate.7 · A1 encodes three observations and starts at t2.** [Contract](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) · [Contract checksum](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md.sha256)
 
 **G09F6R reviewed · G09F6R_FUNCTIONAL_FIT_PASS · P3 under the original criteria.** [Review](#g09f6r-review) · [Execution](./G09F6R/GeneCoDy_G09F6R_Execution_v1.zip) · [R1](./G09F6R/GeneCoDy_G09F6R_R1_return_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_R1_return_v1.zip.sha256) · [R2](./G09F6R/GeneCoDy_G09F6R_R2_return_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_R2_return_v1.zip.sha256) · [R3](./G09F6R/GeneCoDy_G09F6R_R3_return_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_R3_return_v1.zip.sha256)
 
@@ -1504,6 +1504,20 @@ Close the weight sweep. Keep Z1 as the supervised option and X3 as the fit refer
 2026-12-29 · [Execution](./G09F7A/GeneCoDy_G09F7A_Execution_v1.zip) SHA-256 `f93adab788f57c66bc657c9350f81b5871b13548ecb655e873176608db37ab61`. The owner approved one fresh matched seed for A1 (X3, start at t2, GPU 5), A2 (Y1, start at t0 with expression corrections at t1 and t2, GPU 6) and A3 (Z1, same as A2 with a 0.1 pre-correction expression loss, GPU 7). Reserve GPU 4 for Chromocon. Use the same R2 local error control from step zero, 2,000 updates, 4,000 matched training paths and 8,245 random training evaluation paths per arm. Read held expression only after training stops. Only the final checkpoint is evaluated.
 
 Among 848 eligible histories compare all nine targets for 194 L and 56 F histories separately. Recommend A2 or A3 only if it beats both peers on each of those two held MSESS panels under the paired numerical criterion and loses at most 1 percentage point on training S versus A1 on both grids. Otherwise retain A1 as the fit reference. No automatic promotion. The gap is internal, the held targets repeat across histories and this is a single-seed development comparison. Candidate.6 and main are unchanged.
+
+## G09F7A review and initialization decision
+
+2026-12-29 · [Review](./G09F7A/G09F7A_Review_CN.md) · [Candidate.7](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) · [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/dc6e40b756af44e11b72e4c747e7a59a0355994c). ZIP SHA-256 `1e992d3e46dc8ab731dcdd3cd76855e3ba75f69e4412bf6ad381e9c6c7bddd74`. All 76 archive members replayed byte for byte. Independently regenerated the training and evaluation plans and recomputed paired scores from path sums. Each fresh arm completed 2,000 updates, 15 numerical audits and 8,245 training evaluation paths. All models used identical training draws, capacity and R2 integration control. The 556 training cells and 65 held forecast cells were disjoint.
+
+| Skill in percent | A1 (X3) | A2 (Y1) | A3 (Z1) |
+|---|---:|---:|---:|
+| Held L, all nine targets, 194 histories | 57.51 | 54.84 | 45.00 |
+| Held F, all nine targets, 56 histories | 59.13 | 58.06 | 46.73 |
+| Held, all 848 histories | 37.56 | 37.13 | 31.39 |
+| Centered held L / F | 4.17 / 3.93 | 4.10 / 4.81 | 1.63 / 1.27 |
+| Training S | 13.55 | 14.21 | 14.22 |
+
+Select A1 under the approved rule. Initialize expression at the final observation and latent attributes with the full three-point encoder. Integrate freely from t2 with no history loss. A1 beat A2 on 193/194 L and 40/56 F histories and A3 on all 250. Both alternatives passed the short guard. Neither led on both held panels. The main advantage came from cumulative displacement. A2 had higher centered F skill on every F history. For the 86 histories ending at 126–130, A3 beat A1 on 83, with 85 histories spanning the large clock interval. Keep these limitations with the selection. This is a single-seed internal-gap development comparison with shared targets, no direct test of the previous T3 configuration. Initialization selection is closed. Official contracts, production weights and main remain unchanged.
 
 ## Transfer procedure
 
