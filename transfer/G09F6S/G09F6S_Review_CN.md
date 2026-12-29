@@ -1,6 +1,6 @@
 # G09F6S 验收 · 功能网络隐属性时间尺度
 
-2026-12-25 · [返回提交](https://github.com/Lord-Valeska/GeneCoDy/commit/a1c33e25c4f3c02005f01d8cca4ff6387d3ddc95) · [执行包](./GeneCoDy_G09F6S_Execution_v1.zip) · [候选合同](../G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md)
+2026-12-25 · [返回提交](https://github.com/Lord-Valeska/GeneCoDy/commit/a1c33e25c4f3c02005f01d8cca4ff6387d3ddc95) · [执行包](./GeneCoDy_G09F6S_Execution_v1.zip) · [候选合同](https://github.com/Lord-Valeska/GeneCoDy/blob/9e155164d32388ff938db3b8f17934a0190b0b9b/transfer/G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md)
 
 **三组执行通过，科学判定均为 tradeoff。下一轮采用 S3，保留 R3 作为 Global 验证基准。** S3 相对 R3 将连续训练平方误差降低 10.384%，Local 验证误差降低 5.620%，Global 验证误差增加 0.838%。因此 S3 是容量实验的机制选择，Global 验证预测纪录仍属于 R3。这里使用已见过的单一 early0 划分与一个种子，其他预留时段尚待确认。
 

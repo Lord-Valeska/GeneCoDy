@@ -1,6 +1,6 @@
 # G09F7A 验收与初始化选型
 
-2026-12-29 · [执行包](./GeneCoDy_G09F7A_Execution_v1.zip) · [回传包](./GeneCoDy_G09F7A_return_v1.zip) · [候选合同](../G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md)
+2026-12-29 · [执行包](./GeneCoDy_G09F7A_Execution_v1.zip) · [回传包](./GeneCoDy_G09F7A_return_v1.zip) · [候选合同](https://github.com/Lord-Valeska/GeneCoDy/blob/7e57d698529c477f548110e86a7e385cbb067860/transfer/G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md)
 
 **G09F7A_MATCHED_TRAINING_PASS。选 A1（X3）写入 v2.0-candidate.7。** 输入三次观测，由历史编码器估计最后观测时刻的隐属性，表达直接用最后一次实测值，从 t2 起自由积分。保留 A2 和 A3 作对照，结束本轮初始化选型。
 

@@ -2,7 +2,7 @@
 
 2026-12-26 · [结果提交 80ba4db](https://github.com/Lord-Valeska/GeneCoDy/commit/80ba4dbd873c4b69b6d736f7d91ccbcb2cce28cd) · [执行包](./GeneCoDy_G09F6U_Execution_v1.zip) · [U1](./GeneCoDy_G09F6U_U1_return_v1.zip) · [U2](./GeneCoDy_G09F6U_U2_return_v1.zip) · [U3](./GeneCoDy_G09F6U_U3_return_v1.zip)
 
-**三组执行通过，均未达到替换 T3 的条件。** 保留 [Functional Dynamics v2.0 candidate.6](../G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) 的 T3、32 宽历史编码器和原训练日程。固定 Global 历史为 [0,5,7]，最后阶段 Local 占 25%，Global 占 75%。S3 仍为近历史和换起点对照。本轮只补充候选决策证据，未选新权重。
+**三组执行通过，均未达到替换 T3 的条件。** 保留 [Functional Dynamics v2.0 candidate.6](https://github.com/Lord-Valeska/GeneCoDy/blob/f441157964480aba9c980a9aaa46c3277374c7c2/transfer/G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) 的 T3、32 宽历史编码器和原训练日程。固定 Global 历史为 [0,5,7]，最后阶段 Local 占 25%，Global 占 75%。S3 仍为近历史和换起点对照。本轮只补充候选决策证据，未选新权重。
 
 ## 1. 预定终点
 

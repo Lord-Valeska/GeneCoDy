@@ -1,8 +1,8 @@
 # GeneCoDy research state
 
-Updated 2026-12-30 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/f62e2c87eeee6e051d21537c336b4f1a77d76d8c) · [Transfer directory](./)
+Updated 2026-12-30 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/a364e1622864510d1600ba5cfe89d18f2dbeaf90) · [Transfer directory](./)
 
-**Functional Dynamics v2.0 · development phase closed · A1 (X3), candidate.7 retained.** [Closeout](./G09F7C/Functional_v2_Closeout_CN.md) · [Metrics](./G09F7C/Functional_v2_Metrics.csv)
+**Functional Dynamics v2.0 · development phase closed · X3 (A1) released on main.** [Closeout](./G09F7C/Functional_v2_Closeout_CN.md) · [Metrics](./G09F7C/Functional_v2_Metrics.csv)
 
 **G09F7C reviewed · G09F7C_FIXED_A1_VALIDATION_PASS.** [Review](./G09F7C/G09F7C_Review_CN.md) · [Execution](./G09F7C/GeneCoDy_G09F7C_Execution_v1.zip) · [Results](./G09F7C/GeneCoDy_G09F7C_return_v1.zip) · [SHA-256](./G09F7C/GeneCoDy_G09F7C_return_v1.zip.sha256)
 
@@ -30,7 +30,7 @@ Updated 2026-12-30 · [Published baseline](https://github.com/Lord-Valeska/GeneC
 
 **G09F6S reviewed · G09F6S_FUNCTIONAL_FIT_PASS · S3 selected with a tradeoff.** [Review](./G09F6S/G09F6S_Review_CN.md) · [Execution](./G09F6S/GeneCoDy_G09F6S_Execution_v1.zip) · [S1](./G09F6S/GeneCoDy_G09F6S_S1_return_v1.zip) · [SHA-256](./G09F6S/GeneCoDy_G09F6S_S1_return_v1.zip.sha256) · [S2](./G09F6S/GeneCoDy_G09F6S_S2_return_v1.zip) · [SHA-256](./G09F6S/GeneCoDy_G09F6S_S2_return_v1.zip.sha256) · [S3](./G09F6S/GeneCoDy_G09F6S_S3_return_v1.zip) · [SHA-256](./G09F6S/GeneCoDy_G09F6S_S3_return_v1.zip.sha256)
 
-**Functional Dynamics v2.0 candidate.7 · A1 encodes three observations and starts at t2.** [Contract](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) · [Contract checksum](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md.sha256)
+**Functional Dynamics v2.0 · X3 (A1) published.** [Official contract](https://github.com/Lord-Valeska/GeneCoDy/blob/a364e1622864510d1600ba5cfe89d18f2dbeaf90/docs/GeneCoDy_Official_Functional_Dynamics_Contract_v2.0.md) · [Code, dependencies and tests](https://github.com/Lord-Valeska/GeneCoDy/tree/a364e1622864510d1600ba5cfe89d18f2dbeaf90/models/functional/official_v2)
 
 **G09F6R reviewed · G09F6R_FUNCTIONAL_FIT_PASS · P3 under the original criteria.** [Review](#g09f6r-review) · [Execution](./G09F6R/GeneCoDy_G09F6R_Execution_v1.zip) · [R1](./G09F6R/GeneCoDy_G09F6R_R1_return_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_R1_return_v1.zip.sha256) · [R2](./G09F6R/GeneCoDy_G09F6R_R2_return_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_R2_return_v1.zip.sha256) · [R3](./G09F6R/GeneCoDy_G09F6R_R3_return_v1.zip) · [SHA-256](./G09F6R/GeneCoDy_G09F6R_R3_return_v1.zip.sha256)
 
@@ -1308,7 +1308,7 @@ R3 reduced raw Global and Local held MSE relative to P3 by 5.226% and 5.558%. Th
 
 ## G09F6S latent time scales
 
-2026-12-24 · **Owner decision.** [Candidate.4](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) adopts **G09F6R R3**. Keep the fixed [0,5,7] early0 Global history, shared node update, eight latent attributes, signed expression correction u X Wv(h − h0), 12,962 parameters and existing losses. The standing R3 multiplier is one. Official v1.0 and main remain unchanged.
+2026-12-24 · **Owner decision.** [Candidate.4](https://github.com/Lord-Valeska/GeneCoDy/blob/ec889df0bff057e1f91b10e02e5d0b94f0431f99/transfer/G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) adopts **G09F6R R3**. Keep the fixed [0,5,7] early0 Global history, shared node update, eight latent attributes, signed expression correction u X Wv(h − h0), 12,962 parameters and existing losses. The standing R3 multiplier is one. Official v1.0 and main remain unchanged.
 
 The owner revised the selection priorities after R. The historical review and its prespecified outcome remain available above. Relative to P3, R3 reduced held Global and Local MSE by 5.23% and 5.56%. Its Global training fit was weaker (32.532% versus 34.908%). On the nine held targets, 76.318% of persistence energy came from displacement to the regional mean. Shift skill rose from 24.175% to 29.997%, while centered skill fell from 0.638% to −0.163%. R3 is a development candidate. Confirmation on other time regions remains open.
 
@@ -1351,7 +1351,7 @@ GPU 4 reserved for Chromocon. The widths include the corresponding four head inp
 
 ## G09F6T review
 
-2026-12-25 · [Full review](./G09F6T/G09F6T_Review_CN.md) · [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/d4b960e563c7373e8f28c7e95a05a556b46cea62) · [Candidate.6](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) SHA-256 `a9e8c8aaba7d44f31fcde4b3e1b76d5628e7e2b452d07a62d28c76f54616e505`. No change to main. No retry or additional experiment started.
+2026-12-25 · [Full review](./G09F6T/G09F6T_Review_CN.md) · [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/d4b960e563c7373e8f28c7e95a05a556b46cea62) · [Candidate.6](https://github.com/Lord-Valeska/GeneCoDy/blob/a640481e47ed4c0cbe035a4ed4b07829227480ca/transfer/G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) SHA-256 `a9e8c8aaba7d44f31fcde4b3e1b76d5628e7e2b452d07a62d28c76f54616e505`. No change to main. No retry or additional experiment started.
 
 The cohort remains incomplete. T1 and T3 each passed 2,000 updates, both frozen evaluations and all 15 audits. T2 completed 1,487 updates and 11 audits. It stopped during the next forward solve at the aggregate RK4 admissibility check. No held read or score for T2. The returned ledger does not isolate the violation or path. T1 and T3 scored after the optimization barrier. Verified execution identity, all three returns, 5,487 optimizer steps and 750 score comparisons across two grids and snapshots.
 
@@ -1366,7 +1366,7 @@ Select T3 under the prespecified two Global endpoints. The 54→256→256 trunk 
 
 ## G09F6U random trajectories
 
-2026-12-25 · [Execution](./G09F6U/GeneCoDy_G09F6U_Execution_v1.zip) SHA-256 `71162f81fab269a32f082c8dee97d4410ddf7a87cb838efd5be01ba1b4f8fca3`. Prepared for one parallel launch on physical GPUs 5, 6 and 7. GPU 4 stays free for Chromocon. The scientific baseline remains [candidate.6](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md).
+2026-12-25 · [Execution](./G09F6U/GeneCoDy_G09F6U_Execution_v1.zip) SHA-256 `71162f81fab269a32f082c8dee97d4410ddf7a87cb838efd5be01ba1b4f8fca3`. Prepared for one parallel launch on physical GPUs 5, 6 and 7. GPU 4 stays free for Chromocon. The scientific baseline remains [candidate.6](https://github.com/Lord-Valeska/GeneCoDy/blob/a640481e47ed4c0cbe035a4ed4b07829227480ca/transfer/G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md).
 
 The three fresh fits share 2,000 updates, two overlapping paths per update and the same sampled histories and spans. Every training window after each history through its endpoint is scored. Integrate across 27–58 with no training observations there. The 4,000 paths cover all 151 attainable target windows, including 615 very long rollouts ending at 189. Fixed Global and the six-window Local panels are evaluation only.
 
@@ -1378,7 +1378,7 @@ Review step 2,000 on both grids after all optimizers stop. Check preservation of
 
 ## G09F6U review
 
-2026-12-26 · [Review](./G09F6U/G09F6U_Review_CN.md) · [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/80ba4dbd873c4b69b6d736f7d91ccbcb2cce28cd) · [Candidate.6 decision record](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) SHA-256 `52b9f4fbf8883df6e516988845e9dcd0be958517daf2166e228e629368f662bf`.
+2026-12-26 · [Review](./G09F6U/G09F6U_Review_CN.md) · [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/80ba4dbd873c4b69b6d736f7d91ccbcb2cce28cd) · [Candidate.6 decision record](https://github.com/Lord-Valeska/GeneCoDy/blob/f441157964480aba9c980a9aaa46c3277374c7c2/transfer/G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) SHA-256 `52b9f4fbf8883df6e516988845e9dcd0be958517daf2166e228e629368f662bf`.
 
 All three arms passed execution. The ledger replay verified 6,000 Adam updates, 45 paired-grid audits, the joint evaluation barrier, both frozen snapshots and 1,350 comparison entries. This was an aggregate review of returned records. No weights were published. The single-seed early0 panels are reused development data.
 
@@ -1513,7 +1513,7 @@ Among 848 eligible histories compare all nine targets for 194 L and 56 F histori
 
 ## G09F7A review and initialization decision
 
-2026-12-29 · [Review](./G09F7A/G09F7A_Review_CN.md) · [Candidate.7](./G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) · [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/dc6e40b756af44e11b72e4c747e7a59a0355994c). ZIP SHA-256 `1e992d3e46dc8ab731dcdd3cd76855e3ba75f69e4412bf6ad381e9c6c7bddd74`. All 76 archive members replayed byte for byte. Independently regenerated the training and evaluation plans and recomputed paired scores from path sums. Each fresh arm completed 2,000 updates, 15 numerical audits and 8,245 training evaluation paths. All models used identical training draws, capacity and R2 integration control. The 556 training cells and 65 held forecast cells were disjoint.
+2026-12-29 · [Review](./G09F7A/G09F7A_Review_CN.md) · [Candidate.7](https://github.com/Lord-Valeska/GeneCoDy/blob/7e57d698529c477f548110e86a7e385cbb067860/transfer/G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md) · [Return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/dc6e40b756af44e11b72e4c747e7a59a0355994c). ZIP SHA-256 `1e992d3e46dc8ab731dcdd3cd76855e3ba75f69e4412bf6ad381e9c6c7bddd74`. All 76 archive members replayed byte for byte. Independently regenerated the training and evaluation plans and recomputed paired scores from path sums. Each fresh arm completed 2,000 updates, 15 numerical audits and 8,245 training evaluation paths. All models used identical training draws, capacity and R2 integration control. The 556 training cells and 65 held forecast cells were disjoint.
 
 | Skill in percent | A1 (X3) | A2 (Y1) | A3 (Z1) |
 |---|---:|---:|---:|
@@ -1550,6 +1550,12 @@ Select A1 under the approved rule. Initialize expression at the final observatio
 Train bands use endpoint distance and the legal path. Held slices use target distance. Full nine-target M/L on middle0 gave 17.57% / −3.82%. Its top 20 training-expression genes contributed +11.39 points overall, ranks 21–100 contributed −5.13. Across 2,000 genes, 1,417 improved in pooled SSE. Excluding the top 200 gave 11.88% overall and 4.07% on L/all9. High expression can drive losses too. Only middle1 has F/all9, with 59.13% and strong concentration. Evidence supports some displacement prediction, limited temporal detail and interval-dependent long-range performance.
 
 Freeze candidate.7 as the functional comparator. Retain fold-specific checkpoint identities and negative results. No promotion, production weight selection, new search, structural or coupled training. Official v1.0 and main remain unchanged.
+
+## Functional Dynamics v2.0 release · 2026-12-30
+
+[Main commit](https://github.com/Lord-Valeska/GeneCoDy/commit/a364e1622864510d1600ba5cfe89d18f2dbeaf90) publishes the standalone X3 model, its training and frozen evaluation APIs, the contract, dependency pins and tests. Use the official v2 package for the functional baseline. Retain native v1 for structural and coupled v1 workflows. No private weights or observations were published. No new fit, alternative initialization comparison or structural run was launched.
+
+The seven CPU tests passed, including the three official FCELL schedules. The synthetic regression matched G09F7C on three optimizer updates and the gap rollout. The release check used Git LFS pointers and no external RNA file. Full real-data scoring remains documented in the archived research returns. The standalone candidate document and checksum were removed from the live transfer tree. Historical links are pinned to their original revisions. Keep all execution and result archives immutable.
 
 ## Transfer procedure
 

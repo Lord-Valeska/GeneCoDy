@@ -1,6 +1,6 @@
 # G09F6T 验收报告 · 节点动力学网络容量
 
-2026-12-25 · [返回提交](https://github.com/Lord-Valeska/GeneCoDy/commit/d4b960e563c7373e8f28c7e95a05a556b46cea62) · [执行包](./GeneCoDy_G09F6T_Execution_v1.zip) · [候选合同](../G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md)
+2026-12-25 · [返回提交](https://github.com/Lord-Valeska/GeneCoDy/commit/d4b960e563c7373e8f28c7e95a05a556b46cea62) · [执行包](./GeneCoDy_G09F6T_Execution_v1.zip) · [候选合同](https://github.com/Lord-Valeska/GeneCoDy/blob/a640481e47ed4c0cbe035a4ed4b07829227480ca/transfer/G09F6Q/GeneCoDy_Functional_Dynamics_v2.0_Candidate.md)
 
 **整批 G09F6T_INCOMPLETE。T1 和 T3 通过，T2 在第 1,488 次更新前被拦截。** 按预先规定的两项 Global 指标，选择 T3（54→256→256，95,982 个可训练参数）作为开发候选。相对 S3，T3 使整条轨迹训练平方误差减少 30.88%，Global 验证平方误差减少 3.73%。T3 的 Global 验证 MSESS 也高于 R3 2.253 个百分点。以近期历史或轨迹中段重新初始化时，T3 表现弱于 S3。
 
