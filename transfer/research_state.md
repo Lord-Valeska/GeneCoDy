@@ -2,8 +2,7 @@
 
 Updated 2026-12-30 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/a364e1622864510d1600ba5cfe89d18f2dbeaf90) · [Transfer directory](./)
 
-<!-- G09G1 R1 awaiting return -->
-**G09G1 R1 issued · EMA cache correction · ready for dispatch.** [Execution](./structural/G09G1/GeneCoDy_G09G1_R1_Execution_v1.zip) · [SHA-256](./structural/G09G1/GeneCoDy_G09G1_R1_Execution_v1.zip.sha256)
+**G09G1 R1 returned · G09G1_R1_EXECUTION_PASS · review pending.** [Execution](./structural/G09G1/GeneCoDy_G09G1_R1_Execution_v1.zip) · [Results](./structural/G09G1/GeneCoDy_G09G1_R1_return_v1.zip) · [SHA-256](./structural/G09G1/GeneCoDy_G09G1_R1_return_v1.zip.sha256)
 
 2026-12-30 · The R1 package keeps the original model, seed, 200-step plan, losses, safety thresholds and evaluation. The training fix moves the LRU decorator outside the no-gradient wrapper. Separate filenames protect the first return. Start all three arms from scratch in a new directory when dispatched. CPU synthetic tests passed all 20 cache refreshes per arm and a separate 26-update test of each arm including step-25 readback of live weights, EMA and Adam. Numerical reference checks were tested separately on the toy fixture. No R1 GPU run was started during review. SHA-256 `5ce70eb895e1a24a7064b2574763ac920e6d547433fb47513dfec68939347b69`.
 
