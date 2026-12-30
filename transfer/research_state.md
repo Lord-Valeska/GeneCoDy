@@ -2,7 +2,14 @@
 
 Updated 2026-12-30 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/a364e1622864510d1600ba5cfe89d18f2dbeaf90) · [Transfer directory](./)
 
-**G09G1 returned · G09G1_BLOCKED · review pending.** [Execution](./structural/G09G1/GeneCoDy_G09G1_Execution_v1.zip) · [Results](./structural/G09G1/GeneCoDy_G09G1_return_v1.zip) · [SHA-256](./structural/G09G1/GeneCoDy_G09G1_return_v1.zip.sha256)
+<!-- G09G1 R1 awaiting return -->
+**G09G1 R1 issued · EMA cache correction · ready for dispatch.** [Execution](./structural/G09G1/GeneCoDy_G09G1_R1_Execution_v1.zip) · [SHA-256](./structural/G09G1/GeneCoDy_G09G1_R1_Execution_v1.zip.sha256)
+
+2026-12-30 · The R1 package keeps the original model, seed, 200-step plan, losses, safety thresholds and evaluation. The training fix moves the LRU decorator outside the no-gradient wrapper. Separate filenames protect the first return. Start all three arms from scratch in a new directory when dispatched. CPU synthetic tests passed all 20 cache refreshes per arm and a separate 26-update test of each arm including step-25 readback of live weights, EMA and Adam. Numerical reference checks were tested separately on the toy fixture. No R1 GPU run was started during review. SHA-256 `5ce70eb895e1a24a7064b2574763ac920e6d547433fb47513dfec68939347b69`.
+
+**G09G1 v1 · G09G1_BLOCKED reviewed.** [Execution](./structural/G09G1/GeneCoDy_G09G1_Execution_v1.zip) · [Results](./structural/G09G1/GeneCoDy_G09G1_return_v1.zip) · [SHA-256](./structural/G09G1/GeneCoDy_G09G1_return_v1.zip.sha256)
+
+[Original return commit](https://github.com/Lord-Valeska/GeneCoDy/commit/f7744fc424e36d12590580d48c6cab025f42bad7). Verified return SHA-256 `4f323beac73299bf59469c53a86cfc23f8f3df774e45888a9d2927b10490cf8c`, 47 payload hashes and all 23 issued files. On GPUs 5/6/7 all three preflights passed, as did both step-1 warning audits for B and C. Each arm recorded steps 1–9. All failed with AttributeError at fit.py line 293, after Adam and EMA at step 10, before the ledger write and first scheduled checkpoint at 25. The outer no_grad wrapper hid cache_clear, reproduced on CPU using PyTorch 2.6.0. No held phase, no saved endpoint and no scientific verdict. GPU 4 was reserved for Chromocon.
 
 2026-12-30 · [Functional](./functional/) · [Structural](./structural/) · [Coupled](./coupled/). Keep each new task in its subject directory. The archived F1/F2, F5A and F6A joint studies are in coupled. F3/F4 structural research is in structural. RNA-focused studies from F6B through F7C are in functional, including the early H-only studies. All historical task trees moved unchanged. Historical commit links continue to resolve at their original locations. Use the new locations for new returns, not the obsolete paths embedded in historical launchers.
 
