@@ -1,9 +1,8 @@
 # GeneCoDy research state
 
-Updated 2026-12-30 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/a364e1622864510d1600ba5cfe89d18f2dbeaf90) · [Transfer directory](./)
+Updated 2026-12-31 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/a364e1622864510d1600ba5cfe89d18f2dbeaf90) · [Transfer directory](./)
 
-<!-- G09G2 awaiting return -->
-**G09G2 issued · paired structural supervision study.** [Execution](./structural/G09G2/GeneCoDy_G09G2_Execution_v1.zip) · [SHA-256](./structural/G09G2/GeneCoDy_G09G2_Execution_v1.zip.sha256)
+**G09G2 returned · G09G2_EXECUTION_PASS · review pending.** [Execution](./structural/G09G2/GeneCoDy_G09G2_Execution_v1.zip) · [Results](./structural/G09G2/GeneCoDy_G09G2_return_v1.zip) · [SHA-256](./structural/G09G2/GeneCoDy_G09G2_return_v1.zip.sha256)
 
 2026-12-30 · G2-A reuses the accepted G1 R1 B result without rerunning it. Only G2-B and G2-C train in parallel from matched fresh initializations. Keep Rich 128D, P35, middle1, 200 paired updates, full KL, overlap, both grids and all numerical gates. Give direct gene-profile change and centered change 50% or 100% of the dynamics loss respectively. Report all bands, history and distinct t2 weighting, within-block and mean-shift contributions. Only physical GPUs 4–7 are eligible, prefer 6 and 7 and leave capacity for Chromocon. Execution SHA-256 `17c95d282bfef192353b7dd54d035e14695ad84304a78e7cb9eac72acbe30b20`.
 
