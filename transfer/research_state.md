@@ -2,7 +2,16 @@
 
 Updated 2026-12-30 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/a364e1622864510d1600ba5cfe89d18f2dbeaf90) · [Transfer directory](./)
 
-**G09G1 R1 returned · G09G1_R1_EXECUTION_PASS · review pending.** [Execution](./structural/G09G1/GeneCoDy_G09G1_R1_Execution_v1.zip) · [Results](./structural/G09G1/GeneCoDy_G09G1_R1_return_v1.zip) · [SHA-256](./structural/G09G1/GeneCoDy_G09G1_R1_return_v1.zip.sha256)
+<!-- G09G2 awaiting return -->
+**G09G2 issued · paired structural supervision study.** [Execution](./structural/G09G2/GeneCoDy_G09G2_Execution_v1.zip) · [SHA-256](./structural/G09G2/GeneCoDy_G09G2_Execution_v1.zip.sha256)
+
+2026-12-30 · G2-A reuses the accepted G1 R1 B result without rerunning it. Only G2-B and G2-C train in parallel from matched fresh initializations. Keep Rich 128D, P35, middle1, 200 paired updates, full KL, overlap, both grids and all numerical gates. Give direct gene-profile change and centered change 50% or 100% of the dynamics loss respectively. Report all bands, history and distinct t2 weighting, within-block and mean-shift contributions. Only physical GPUs 4–7 are eligible, prefer 6 and 7 and leave capacity for Chromocon. Execution SHA-256 `17c95d282bfef192353b7dd54d035e14695ad84304a78e7cb9eac72acbe30b20`.
+
+For subsequent reviews, archive the acceptance report and full metrics table in the corresponding task folder and update this research state on transfer/research-state. Keep raw data, private logs and model weights off the branch.
+
+**G09G1 R1 returned · G09G1_R1_EXECUTION_PASS · accepted.** [Execution](./structural/G09G1/GeneCoDy_G09G1_R1_Execution_v1.zip) · [Results](./structural/G09G1/GeneCoDy_G09G1_R1_return_v1.zip) · [SHA-256](./structural/G09G1/GeneCoDy_G09G1_R1_return_v1.zip.sha256)
+
+2026-12-30 · [Independent review](./structural/G09G1/G09G1_R1_Review_CN.md) · [Metrics](./structural/G09G1/G09G1_R1_metrics.csv). Verified 600 updates, 28 reference comparisons, 2,688 paired-grid paths and 7,776 panel rows from the returned ledgers. Select B (128D edge-aware) as the next research comparator under the registered rule. Held gene-profile skill A/B/C = 2.761% / 3.442% / 0.134%. B won mainly at M and lost every S and all-nine F comparison to A. Equal weighting of 121 distinct endpoints of the 848 histories reverses the A/B ordering (3.552% / 3.359%). Only 0.0394 percentage points of B's gain came from within-target variation. Retain A for comparison. No publication or default checkpoint change.
 
 2026-12-30 · The R1 package keeps the original model, seed, 200-step plan, losses, safety thresholds and evaluation. The training fix moves the LRU decorator outside the no-gradient wrapper. Separate filenames protect the first return. Start all three arms from scratch in a new directory when dispatched. CPU synthetic tests passed all 20 cache refreshes per arm and a separate 26-update test of each arm including step-25 readback of live weights, EMA and Adam. Numerical reference checks were tested separately on the toy fixture. No R1 GPU run was started during review. SHA-256 `5ce70eb895e1a24a7064b2574763ac920e6d547433fb47513dfec68939347b69`.
 
