@@ -2,8 +2,7 @@
 
 Updated 2026-12-30 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/a364e1622864510d1600ba5cfe89d18f2dbeaf90) · [Transfer directory](./)
 
-<!-- G09G1 awaiting return -->
-**G09G1 issued · structural encoder comparison · awaiting return.** [Execution](./structural/G09G1/GeneCoDy_G09G1_Execution_v1.zip) · [SHA-256](./structural/G09G1/GeneCoDy_G09G1_Execution_v1.zip.sha256)
+**G09G1 returned · G09G1_BLOCKED · review pending.** [Execution](./structural/G09G1/GeneCoDy_G09G1_Execution_v1.zip) · [Results](./structural/G09G1/GeneCoDy_G09G1_return_v1.zip) · [SHA-256](./structural/G09G1/GeneCoDy_G09G1_return_v1.zip.sha256)
 
 2026-12-30 · [Functional](./functional/) · [Structural](./structural/) · [Coupled](./coupled/). Keep each new task in its subject directory. The archived F1/F2, F5A and F6A joint studies are in coupled. F3/F4 structural research is in structural. RNA-focused studies from F6B through F7C are in functional, including the early H-only studies. All historical task trees moved unchanged. Historical commit links continue to resolve at their original locations. Use the new locations for new returns, not the obsolete paths embedded in historical launchers.
 
