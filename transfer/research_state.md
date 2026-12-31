@@ -1,9 +1,8 @@
 # GeneCoDy research state
 
-Updated 2026-12-31 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/a364e1622864510d1600ba5cfe89d18f2dbeaf90) · [Transfer directory](./)
+Updated 2027-01-01 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/a364e1622864510d1600ba5cfe89d18f2dbeaf90) · [Transfer directory](./)
 
-<!-- G09G5 awaiting return -->
-**G09G5 issued · observed contact history in the structural initializer.** [Execution](./structural/G09G5/GeneCoDy_G09G5_Execution_v1.zip) · [SHA-256](./structural/G09G5/GeneCoDy_G09G5_Execution_v1.zip.sha256)
+**G09G5 returned · G09G5_EXECUTION_PASS · review pending.** [Execution](./structural/G09G5/GeneCoDy_G09G5_Execution_v1.zip) · [Results](./structural/G09G5/GeneCoDy_G09G5_return_v1.zip) · [SHA-256](./structural/G09G5/GeneCoDy_G09G5_return_v1.zip.sha256)
 
 2026-12-31 · Approved middle1 comparison. A reuses G2-C and its archived local and motion evaluations. Train B (duplicated current profile) and C (two signed profile changes divided by the actual intervals) on two idle physical GPUs among 4–7, preserving Chromocon. Both add a zero-initialized 44-to-32 linear map to gene memory before tanh, use train-only channel RMS, and retain the original G2-C rates, free rollout, loss and 200-step plan. Require both arms to pass before held-out evaluation. Prioritize short multi-target and within-block direction and skill, with long and very long accuracy and full KL checks. No Functional, coupled, contract or main changes. Execution SHA-256 `29d89980a7ffab5d59d4636d5d0c142d57e7eb1820ef7b9b1cc271b65515b428`.
 
