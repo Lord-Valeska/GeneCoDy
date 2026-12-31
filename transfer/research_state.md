@@ -2,7 +2,11 @@
 
 Updated 2026-12-31 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/a364e1622864510d1600ba5cfe89d18f2dbeaf90) · [Transfer directory](./)
 
-**G09G4 returned · G09G4_EXECUTION_PASS · review pending.** [Execution](./structural/G09G4/GeneCoDy_G09G4_Execution_v1.zip) · [Results](./structural/G09G4/GeneCoDy_G09G4_return_v1.zip) · [SHA-256](./structural/G09G4/GeneCoDy_G09G4_return_v1.zip.sha256)
+**G09G4 returned · G09G4_EXECUTION_PASS · accepted.** [Execution](./structural/G09G4/GeneCoDy_G09G4_Execution_v1.zip) · [Results](./structural/G09G4/GeneCoDy_G09G4_return_v1.zip) · [SHA-256](./structural/G09G4/GeneCoDy_G09G4_return_v1.zip.sha256)
+
+2026-12-31 · [G09G4 review](./structural/G09G4/G09G4_Review_CN.md) · [Main](./structural/G09G4/G09G4_metrics.csv) · [Paired](./structural/G09G4/G09G4_paired.csv) · [Local](./structural/G09G4/G09G4_local.csv) · [Motion](./structural/G09G4/G09G4_motion.csv) · [Rates](./structural/G09G4/G09G4_rates.csv)
+
+G4-B passed execution but missed both short training and local generalization criteria. Keep G2-C. At t2, the second half of memory moved 4.23 times as fast by mean RMS derivative on 134 matched paths. Held short displacement improved from −0.588% to −0.488% through smaller predictions (+0.126 pp magnitude, −0.026 pp alignment). Short centered skill fell from −0.306% to −0.350%, with negative cosine on all 52 eligible histories in both arms. Nine-window centered skill fell from 1.177% to 1.086% on 848/848 histories. Long displacement fell from 33.092% to 32.427%, very long held near 33.24%. Single-seed middle1 development interpolation. G5 proposal pending approval to test signed observed contact differences in memory initialization against an equal-size level input. No G5 launch, Functional, coupled, contract or main change.
 
 2026-12-31 · G4-A reuses the G2-C control. Train only G4-B on middle1, from the same fresh initialization, architecture and 200-update plan as G2-C. Change only the last 16 memory rates to 8–32 and retain 0.5–8 on the first 16. No G3 temporal difference term. Retain all numerical gates, paired main panels and 134 archived control paths. Measure increment magnitude and alignment and verify the original G2-C checkpoint for paired supplementary motion readouts when available. One idle GPU in physical 4–7, prefer 7. No Functional, coupled or main change. Execution SHA-256 `120a63c78f7c360c5bd06b3c5ce083766216d5f75346987abdd1a100b2d47037`.
 
