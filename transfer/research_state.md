@@ -2,6 +2,11 @@
 
 Updated 2026-12-31 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/a364e1622864510d1600ba5cfe89d18f2dbeaf90) · [Transfer directory](./)
 
+<!-- G09G3 awaiting return -->
+**G09G3 issued · multi-scale temporal differences.** [Execution](./structural/G09G3/GeneCoDy_G09G3_Execution_v1.zip) · [SHA-256](./structural/G09G3/GeneCoDy_G09G3_Execution_v1.zip.sha256)
+
+2026-12-31 · The approved middle1 study supersedes the earlier middle0 proposal. G3-A reuses the accepted G2-C endpoint. Train only G3-B, freshly initialized with the same model and 200-step plan. Add 0.05 times normalized profile increment error at lags 3, 10, 30 and 60 along each continuous rollout. Exclude pairs crossing the segment gap or training embargo. Keep the original 12 paired panels and both grids. Score local change separately from overall displacement. Use a verified G2-C checkpoint only for supplemental local scores if available. One idle physical GPU from 4–7, prefer 7. Functional and coupled unchanged. Execution SHA-256 `a0a3d265ba506d36b650f5b9aeff0b3fa507c273614d42d564b0a26fb4235168`.
+
 **G09G2 returned · G09G2_EXECUTION_PASS · accepted.** [Execution](./structural/G09G2/GeneCoDy_G09G2_Execution_v1.zip) · [Results](./structural/G09G2/GeneCoDy_G09G2_return_v1.zip) · [SHA-256](./structural/G09G2/GeneCoDy_G09G2_return_v1.zip.sha256)
 
 2026-12-31 · [Independent review](./structural/G09G2/G09G2_Review_CN.md) · [Full panel metrics](./structural/G09G2/G09G2_metrics.csv) · [Matched targets](./structural/G09G2/G09G2_matched_windows.csv). G2-A is archived G1 R1 B. Verified 400 new updates, 20 reference comparisons, 1,792 paired-grid paths and all 7,776 panel rows including A. Held gene-profile skill A/B/C = 3.442 / 16.611 / 21.846%, short = −1.154 / −0.295 / −0.588%, very long = 3.305 / 27.350 / 33.242%. Nine-target centered skill = 0.450 / 0.925 / 1.177%. Within-block changes account for only 0.052 pp of C’s 18.404 pp improvement over A. Short centered skill deteriorated on all 52 eligible histories. All very long forecasts cross the segment boundary and 85 of 86 short histories straddle it at initialization. Both new arms pass vs A. C wins on profiles and B on full KL, with no unique winner under the registered rule. Proposed G09G3 is a matched middle0 retraining comparison in one evaluation segment, pending approval. No promotion or new run.
