@@ -2,6 +2,11 @@
 
 Updated 2026-12-31 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/a364e1622864510d1600ba5cfe89d18f2dbeaf90) · [Transfer directory](./)
 
+<!-- G09G4 awaiting return -->
+**G09G4 issued · fast and slow memory.** [Execution](./structural/G09G4/GeneCoDy_G09G4_Execution_v1.zip) · [SHA-256](./structural/G09G4/GeneCoDy_G09G4_Execution_v1.zip.sha256)
+
+2026-12-31 · G4-A reuses the G2-C control. Train only G4-B on middle1, from the same fresh initialization, architecture and 200-update plan as G2-C. Change only the last 16 memory rates to 8–32 and retain 0.5–8 on the first 16. No G3 temporal difference term. Retain all numerical gates, paired main panels and 134 archived control paths. Measure increment magnitude and alignment and verify the original G2-C checkpoint for paired supplementary motion readouts when available. One idle GPU in physical 4–7, prefer 7. No Functional, coupled or main change. Execution SHA-256 `120a63c78f7c360c5bd06b3c5ce083766216d5f75346987abdd1a100b2d47037`.
+
 **G09G3 returned · G09G3_EXECUTION_PASS · reviewed. Local fit and held criteria failed.** [Execution](./structural/G09G3/GeneCoDy_G09G3_Execution_v1.zip) · [Results](./structural/G09G3/GeneCoDy_G09G3_return_v1.zip) · [SHA-256](./structural/G09G3/GeneCoDy_G09G3_return_v1.zip.sha256)
 
 2026-12-31 · [Review](./structural/G09G3/G09G3_Review_CN.md) · [Metrics](./structural/G09G3/G09G3_metrics.csv) · [Paired results](./structural/G09G3/G09G3_paired.csv) · [Local lags](./structural/G09G3/G09G3_local.csv) · [Within-block decomposition](./structural/G09G3/G09G3_within.csv). Verified 200 new updates and 10 reference comparisons, plus 896 primary and 134 supplementary paired-grid paths. G2-C → G3-B held displacement = 21.846 → 19.743%, S = −0.588 → 0.006%, L = 33.092 → 31.565%, F = 33.242 → 33.840%. Short displacement improved on 86/86 histories but remained negative on all 52 multi-target histories. Nine-target centered skill fell from 1.177 to 1.126% on 848/848 histories. Full KL improved. Keep G2-C as the research reference. Do not transfer the added loss to Functional X3. A proposed fast/slow memory experiment is pending approval. No new training, contract or main change.
