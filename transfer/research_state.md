@@ -2,8 +2,7 @@
 
 Updated 2026-12-31 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/a364e1622864510d1600ba5cfe89d18f2dbeaf90) · [Transfer directory](./)
 
-<!-- G09G4 awaiting return -->
-**G09G4 issued · fast and slow memory.** [Execution](./structural/G09G4/GeneCoDy_G09G4_Execution_v1.zip) · [SHA-256](./structural/G09G4/GeneCoDy_G09G4_Execution_v1.zip.sha256)
+**G09G4 returned · G09G4_EXECUTION_PASS · review pending.** [Execution](./structural/G09G4/GeneCoDy_G09G4_Execution_v1.zip) · [Results](./structural/G09G4/GeneCoDy_G09G4_return_v1.zip) · [SHA-256](./structural/G09G4/GeneCoDy_G09G4_return_v1.zip.sha256)
 
 2026-12-31 · G4-A reuses the G2-C control. Train only G4-B on middle1, from the same fresh initialization, architecture and 200-update plan as G2-C. Change only the last 16 memory rates to 8–32 and retain 0.5–8 on the first 16. No G3 temporal difference term. Retain all numerical gates, paired main panels and 134 archived control paths. Measure increment magnitude and alignment and verify the original G2-C checkpoint for paired supplementary motion readouts when available. One idle GPU in physical 4–7, prefer 7. No Functional, coupled or main change. Execution SHA-256 `120a63c78f7c360c5bd06b3c5ce083766216d5f75346987abdd1a100b2d47037`.
 
