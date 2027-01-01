@@ -2,6 +2,11 @@
 
 Updated 2027-01-01 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/a364e1622864510d1600ba5cfe89d18f2dbeaf90) · [Transfer directory](./)
 
+<!-- G09G7 awaiting return -->
+**G09G7 issued · awaiting return.** [Execution](./structural/G09G7/GeneCoDy_G09G7_Execution_v1.zip) · [SHA-256](./structural/G09G7/GeneCoDy_G09G7_Execution_v1.zip.sha256)
+
+2027-01-01 · Approved G09G7 structural continuation. A adds 64 signed memory attributes to the existing 32. B adds a direct projection into the U derivative. C also adds a state-dependent skew term for the new attributes. All resume G6-C600 including the inherited Adam, EMA and scale tensors. Run matched steps 601–1000 with unchanged G6-C objective, 45,900 supervised future points per arm, three parallel H100s among physical 4–7, leaving one for Chromocon at all times. Evaluate only the terminal checkpoints after all training audits, including exact trend and detrended moments. Reuse archived G6-C1000 as the reference. Supersedes the pending proposals below. No main, Functional, coupled or contract changes. Execution SHA-256 `c5f685d90f87ec38e12c7b02f4c801b888530da6b90777bf918af8c026421a34`.
+
 **G09G6 returned · G09G6_EXECUTION_PASS · accepted. Short internal criterion unmet.** [Execution](./structural/G09G6/GeneCoDy_G09G6_Execution_v1.zip) · [Results](./structural/G09G6/GeneCoDy_G09G6_return_v1.zip) · [SHA-256](./structural/G09G6/GeneCoDy_G09G6_return_v1.zip.sha256)
 
 2027-01-01 · [G09G6 review](./structural/G09G6/G09G6_Review_CN.md) · [Curves](./structural/G09G6/G09G6_curves.png) · [Metrics](./structural/G09G6/G09G6_metrics.csv) · [Deltas](./structural/G09G6/G09G6_deltas.csv) · [Paired](./structural/G09G6/G09G6_paired.csv) · [Motion and lags](./structural/G09G6/G09G6_motion.csv) · [Training](./structural/G09G6/G09G6_training.csv) · [Rates](./structural/G09G6/G09G6_rates.csv) · [Timing](./structural/G09G6/G09G6_timing.csv)
