@@ -2,8 +2,7 @@
 
 Updated 2027-01-01 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/a364e1622864510d1600ba5cfe89d18f2dbeaf90) · [Transfer directory](./)
 
-<!-- G09G6 awaiting return -->
-**G09G6 issued · continued training and fixed-path learning curves.** [Execution](./structural/G09G6/GeneCoDy_G09G6_Execution_v1.zip) · [SHA-256](./structural/G09G6/GeneCoDy_G09G6_Execution_v1.zip.sha256)
+**G09G6 returned · G09G6_EXECUTION_PASS · review pending.** [Execution](./structural/G09G6/GeneCoDy_G09G6_Execution_v1.zip) · [Results](./structural/G09G6/GeneCoDy_G09G6_return_v1.zip) · [SHA-256](./structural/G09G6/GeneCoDy_G09G6_return_v1.zip.sha256)
 
 2027-01-01 · The approved training-duration study supersedes the joint initializer proposal for G6. Resume G5-B and G5-C at step 200 with the original Adam and EMA states. Train through 1000, adding 91,800 supervised future points per arm. Compare fixed step 100, 200, 400, 600, 800 and 1000 on identical 48 train and 848 held paths per arm. Reuse the accepted step-200 results. Preserve both grids and all gates. Reduce repeated score computations and use two idle H100s among physical GPUs 4–7 for training with an optional third for frozen evaluation. Preserve Chromocon. No main, Functional, coupled or contract changes. Execution SHA-256 `4d6ff24414171f1be4339e74b9f96e9f4f0ef51ad7e87abf04f71bcf158360c8`.
 
