@@ -2,8 +2,7 @@
 
 Updated 2027-01-02 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/a364e1622864510d1600ba5cfe89d18f2dbeaf90) · [Transfer directory](./)
 
-<!-- G09G7_R1 awaiting return -->
-**G09G7_R1 issued · awaiting return.** [Execution](./structural/G09G7/GeneCoDy_G09G7_R1_Execution_v1.zip) · [SHA-256](./structural/G09G7/GeneCoDy_G09G7_R1_Execution_v1.zip.sha256)
+**G09G7_R1 returned · G09G7_R1_EXECUTION_PASS · review pending.** [Execution](./structural/G09G7/GeneCoDy_G09G7_R1_Execution_v1.zip) · [Results](./structural/G09G7/GeneCoDy_G09G7_R1_return_v1.zip) · [SHA-256](./structural/G09G7/GeneCoDy_G09G7_R1_return_v1.zip.sha256)
 
 2027-01-02 · [G7 blocked-run review](./structural/G09G7/G09G7_Blocked_Review_CN.md). All three private tracebacks confirm augmented history at restore.py line 92, after C600 restore and before any new updates or held-out evaluation. The original combined check did not identify the failing component. R1 records independent history differences and separately requires exact inherited U, Y and scores on each matched input, plus finite nonzero V. No change to the ODE, numerical tolerances, optimizer, paired schedule, GPU reservation or evaluation. No server rerun yet at issue. SHA-256 `1896761bd9316910b5881a0c9bad832964be26282e17c3435a304280c5f79339`.
 
