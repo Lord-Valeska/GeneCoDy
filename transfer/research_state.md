@@ -2,6 +2,11 @@
 
 Updated 2027-01-02 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/a364e1622864510d1600ba5cfe89d18f2dbeaf90) · [Transfer directory](./)
 
+<!-- G09G8 awaiting return -->
+**G09G8 issued · awaiting return.** [Execution](./structural/G09G8/GeneCoDy_G09G8_Execution_v1.zip) · [SHA-256](./structural/G09G8/GeneCoDy_G09G8_Execution_v1.zip.sha256)
+
+2027-01-02 · The approved design supersedes the earlier middle0 proposal. Train all three full architectures from scratch on middle1, with no checkpoint input, an empty Adam state and EMA initialized from each fresh encoder. Keep G7_R1 initialization and loss. A has 96 memory attributes, B adds a direct velocity projection and C also adds a state-dependent rotation. Match the original 1,000 base updates (2,000 paths and 115,221 supervised future points per arm). Use three idle H100s among physical GPUs 4–7 in parallel, reserving the remaining card for Chromocon through evaluation. Evaluate only the frozen endpoints after the joint training audit. Compare each arm against the corresponding G7_R1 continuation and G6-C1000 on the same histories, including distinct start times, short internal change, nine-target detrended variation, long and very long displacement and full KL. No other run or contract change. Execution SHA-256 `ed0f0100dea02802067ea1a07e9bfb674e2f550cd47f2bd8cb439564ef1710e2`.
+
 **G09G7_R1 returned · G09G7_R1_EXECUTION_PASS · accepted. No arm met all local criteria.** [Execution](./structural/G09G7/GeneCoDy_G09G7_R1_Execution_v1.zip) · [Results](./structural/G09G7/GeneCoDy_G09G7_R1_return_v1.zip) · [SHA-256](./structural/G09G7/GeneCoDy_G09G7_R1_return_v1.zip.sha256)
 
 2027-01-02 · [Review (CN)](./structural/G09G7/G09G7_R1_Review_CN.md) · [Metrics](./structural/G09G7/G09G7_R1_metrics.csv) · [Deltas](./structural/G09G7/G09G7_R1_deltas.csv) · [Motion](./structural/G09G7/G09G7_R1_motion.csv) · [Paired contrasts](./structural/G09G7/G09G7_R1_paired.csv) · [Trends](./structural/G09G7/G09G7_R1_trends.csv) · [Target contrasts](./structural/G09G7/G09G7_R1_target_contrasts.csv) · [Initial rates](./structural/G09G7/G09G7_R1_rates.csv) · [Training](./structural/G09G7/G09G7_R1_training.csv) · [Timing](./structural/G09G7/G09G7_R1_timing.csv)
