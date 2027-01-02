@@ -1,8 +1,13 @@
 # GeneCoDy research state
 
-Updated 2027-01-01 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/a364e1622864510d1600ba5cfe89d18f2dbeaf90) · [Transfer directory](./)
+Updated 2027-01-02 · [Published baseline](https://github.com/Lord-Valeska/GeneCoDy/commit/a364e1622864510d1600ba5cfe89d18f2dbeaf90) · [Transfer directory](./)
 
-**G09G7 returned · G09G7_BLOCKED · review pending.** [Execution](./structural/G09G7/GeneCoDy_G09G7_Execution_v1.zip) · [Results](./structural/G09G7/GeneCoDy_G09G7_return_v1.zip) · [SHA-256](./structural/G09G7/GeneCoDy_G09G7_return_v1.zip.sha256)
+<!-- G09G7_R1 awaiting return -->
+**G09G7_R1 issued · awaiting return.** [Execution](./structural/G09G7/GeneCoDy_G09G7_R1_Execution_v1.zip) · [SHA-256](./structural/G09G7/GeneCoDy_G09G7_R1_Execution_v1.zip.sha256)
+
+2027-01-02 · [G7 blocked-run review](./structural/G09G7/G09G7_Blocked_Review_CN.md). All three private tracebacks confirm augmented history at restore.py line 92, after C600 restore and before any new updates or held-out evaluation. The original combined check did not identify the failing component. R1 records independent history differences and separately requires exact inherited U, Y and scores on each matched input, plus finite nonzero V. No change to the ODE, numerical tolerances, optimizer, paired schedule, GPU reservation or evaluation. No server rerun yet at issue. SHA-256 `1896761bd9316910b5881a0c9bad832964be26282e17c3435a304280c5f79339`.
+
+**G09G7 returned · G09G7_BLOCKED · preflight reviewed.** [Execution](./structural/G09G7/GeneCoDy_G09G7_Execution_v1.zip) · [Results](./structural/G09G7/GeneCoDy_G09G7_return_v1.zip) · [SHA-256](./structural/G09G7/GeneCoDy_G09G7_return_v1.zip.sha256)
 
 2027-01-01 · Approved G09G7 structural continuation. A adds 64 signed memory attributes to the existing 32. B adds a direct projection into the U derivative. C also adds a state-dependent skew term for the new attributes. All resume G6-C600 including the inherited Adam, EMA and scale tensors. Run matched steps 601–1000 with unchanged G6-C objective, 45,900 supervised future points per arm, three parallel H100s among physical 4–7, leaving one for Chromocon at all times. Evaluate only the terminal checkpoints after all training audits, including exact trend and detrended moments. Reuse archived G6-C1000 as the reference. Supersedes the pending proposals below. No main, Functional, coupled or contract changes. Execution SHA-256 `c5f685d90f87ec38e12c7b02f4c801b888530da6b90777bf918af8c026421a34`.
 
